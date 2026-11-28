@@ -16,6 +16,8 @@ Kullanim: WORK=/tmp/sk python3 render_sogutma_kulesi_3d.py still 0 3 6 ... | ren
 import os
 from dikey_kit import *
 import santral
+if Q2:
+    import cevre
 from altyazi_kelime import Altyazi
 
 NAME = "yeni-kurallar-ornegi"
@@ -95,13 +97,16 @@ def buhar(S, t, n=200, yay=1.0, gorunur=1.0, a0=0.5):
         S.particle(tuple(pos), size, (0.86, 0.88, 0.9, a), kind=1, seed=k * 0.71 + ph, rot=k * 1.7)
 
 
-def santral_sahne(S, t, kule_ic=False):
+def santral_sahne(S, t, kule_ic=False, goz=None):
     I = np.eye(4)
-    S.add(PLANE_HI, TRS((0, 0, 0), s=(4000, 1, 4000)), CIM_MAT)
+    CV = Q2 and cevre.ACIK          # KALITE=2 cevre doldurma (2026-11-28); KALITE'siz bu blok hic calismaz
+    if not CV:
+        S.add(PLANE_HI, TRS((0, 0, 0), s=(4000, 1, 4000)), CIM_MAT)
     S.add(BOX, TRS((15, 0.04, 0), s=(150, 0.08, 90)), ZEMIN_MAT)
     S.add(BOX, TRS((10, 0.06, 40), s=(260, 0.1, 9)), ZEMIN_MAT.but(pat="asfalt", scale=1.0))
     S.add(BOX, TRS((-60, 0.06, -60), s=(9, 0.1, 200)), ZEMIN_MAT.but(pat="asfalt", scale=1.0))
-    S.add(PLANE, TRS((-330, 0.25, -120), s=(420, 1, 640)), SU_MAT)                       # gol
+    if not CV:
+        S.add(PLANE, TRS((-330, 0.25, -120), s=(420, 1, 640)), SU_MAT)                   # gol
     santral.containment_pwr(S, I)
     santral.building(S, TRS((52, 0, -2)), 58, 34, 38, santral.PANEL, doors=2, windows=6)
     santral.building(S, TRS((0, 0, -34)), 40, 22, 24, santral.PANEL_BEJ, windows=5)
@@ -126,8 +131,9 @@ def santral_sahne(S, t, kule_ic=False):
     S.add(PLANE, Tt @ TRS((0, 0.7, 0), s=(2 * RB + 5, 1, 2 * RB + 5)), SU_MAT)
     santral.tank(S, TRS((95, 0, 30)), 7, 12)
     santral.tank(S, TRS((95, 0, 52)), 7, 12)
-    for k in range(4):
-        santral.pylon(S, TRS((160 + k * 70, 0, -40 - k * 12)), 34)
+    if not CV:
+        for k in range(4):
+            santral.pylon(S, TRS((160 + k * 70, 0, -40 - k * 12)), 34)
     santral.fence(S, TRS((20, 0, 52)), 200)
     for i, x in enumerate((-20, 20, 60, 100)):
         santral.lamp_post(S, TRS((x, 0, 46), ry(math.pi / 2)), on=0.0)
@@ -136,6 +142,11 @@ def santral_sahne(S, t, kule_ic=False):
     santral.fence(S, TRS((-110, 0, 66)), 60)
     santral.car(S, TRS((-5 + (t * 4.0) % 80, 0, 38), ry(math.pi / 2)))
     santral.car(S, TRS((70, 0, 44)), col=(0.75, 0.75, 0.78))
+    if CV:
+        # arazi, orman, yollar, otopark, cit + kapi, salt sahasi, nakil hatlari, gol kiyisi, daglar (cevre.py)
+        cevre.cevre_doldur(S, (0, 0, 0), 430.0, 5, "santral_gunduz", goz=goz, t=t, gol=(-330.0, -120.0, 210.0, 320.0),
+                           gorus=_gorus(), pompa=(-110.0, -150.0), su_mat=SU_MAT)
+        return
     # uzak tepeler/agac kumeleri (ufuk)
     rng = np.random.default_rng(3)
     for k in range(40):
@@ -143,6 +154,31 @@ def santral_sahne(S, t, kule_ic=False):
         d = rng.uniform(700, 1400)
         S.add(SPH_LO, TRS((math.cos(a) * d, 0, math.sin(a) * d), s=(rng.uniform(60, 140), rng.uniform(25, 60), 80)),
               Mat(srgb((48, 62, 40)), 1.0, pat="cim", scale=0.05))
+
+
+_GORUS = []
+
+
+def _gorus():
+    """videodaki tum dis planlarin kamera bakis cizgileri (cevre: bu cizgileri kesen agac konmaz). Plan
+    fonksiyonlari bir kez, cizim yapilmadan (dis_sahne/ic_sahne yakalanarak) calistirilir."""
+    if _GORUS:
+        return _GORUS
+    g = globals()
+    asil = g["dis_sahne"], g["ic_sahne"]
+    bos = np.zeros((H, W, 3), np.uint8)
+
+    def yakala(t, cam, **kw):
+        _GORUS.append((tuple(cam.eye), tuple(cam.tgt)))
+        return bos
+    g["dis_sahne"] = g["ic_sahne"] = yakala
+    try:
+        for (t0, fn) in SHOTS:
+            for u in (0.0, 1.5, 3.0):
+                fn(u, max(0.0, t0) + u)
+    finally:
+        g["dis_sahne"], g["ic_sahne"] = asil
+    return _GORUS
 
 
 def cam_at(eye, tgt, fov=45, ap=0.0):
@@ -162,7 +198,7 @@ def orbit(u, ang0, dang, d0, d1, h0, h1, tgt, fov, dur=3.0):
 def dis_sahne(t, cam, **kw):
     S = Sahne()
     ortam(S, soguk=kw.get("soguk", False))
-    santral_sahne(S, t)
+    santral_sahne(S, t, goz=cam.eye)
     buhar(S, t, yay=kw.get("yay", 1.0), gorunur=kw.get("gorunur", 1.0))
     S.exposure *= kw.get("poz", 1.0)
     return ciz(S, cam, t)
@@ -223,7 +259,7 @@ def ic_sahne(t, cam, ust=False):
     ortam(S)
     S.amb = 0.8
     S.exposure = 1.35
-    santral_sahne(S, t)
+    santral_sahne(S, t, goz=cam.eye)
     rng = np.random.default_rng(11)
     c = np.array(TOWER)
     for k in range(Q(380, 900)):              # asagi suzulen ilik su damlalari

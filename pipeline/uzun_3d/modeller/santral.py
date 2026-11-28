@@ -191,10 +191,16 @@ def fence(S, T, length=60.0):
         S.add(CYL_LO, T @ align((-length / 2, 0.1, 0), (length / 2, 0.1, 0), 0.025), m)
 
 
-def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True):
-    """tam bir PWR santral yerlesimi (koruma kabi merkezde, 0,0)."""
+def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True, goz=None, gorus=()):
+    """tam bir PWR santral yerlesimi (koruma kabi merkezde, 0,0).
+    KALITE=2: cevre.cevre_doldur ile cevre doldurulur (goz: LOD, gorus: bakis cizgileri bos kalir)."""
     I = np.eye(4)
-    S.add(PLANE_HI, TRS((0, 0, 0), s=(3000, 1, 3000)), CIM)
+    CV = False
+    if Q2:
+        import cevre
+        CV = cevre.ACIK
+    if not CV:
+        S.add(PLANE_HI, TRS((0, 0, 0), s=(3000, 1, 3000)), CIM)
     S.add(BOX, TRS((10, 0.05, 40), s=(260, 0.1, 9)), ASFALT)
     S.add(BOX, TRS((-60, 0.05, 0), s=(9, 0.1, 160)), ASFALT)
     S.add(BOX, TRS((15, 0.04, 0), s=(150, 0.08, 90)), Mat(srgb((120, 118, 112)), 0.9, pat="beton", scale=0.2))
@@ -208,9 +214,13 @@ def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True):
     tank(S, TRS((95, 0, 52)), 7, 12)
     for i, x in enumerate((-20, 20, 60, 100)):
         lamp_post(S, TRS((x, 0, 46), ry(math.pi / 2)), on=1.0 if night else 0.0)
-    for k in range(4):
-        pylon(S, TRS((160 + k * 70, 0, -40 - k * 12)), 34)
+    if not CV:
+        for k in range(4):
+            pylon(S, TRS((160 + k * 70, 0, -40 - k * 12)), 34)
     fence(S, TRS((20, 0, 52)), 200)
+    if CV:
+        cevre.cevre_doldur(S, (0, 0, 0), 400.0, 5, "santral_gece" if night else "santral_gunduz", goz=goz, t=t,
+                           gol=(-330.0, -120.0, 210.0, 320.0), gorus=gorus)
     if people:
         human(S, TRS((30, 0, 42), ry(0.4)), walk=t * 3.0)
         human(S, TRS((33, 0, 43.5), ry(0.6)), col=(0.2, 0.45, 0.8), walk=t * 3.0 + 1.0)
@@ -400,3 +410,11 @@ def tank_details(S, T, r, h):
     for y in (h * 0.33, h * 0.66):
         S.add(("tank_bant", lambda: m_lathe([(1.0, 0), (1.006, 0), (1.006, 1), (1.0, 1)], 64, smooth=False)),
               T @ TRS((0, y, 0), s=(r, 0.25, r)), CELIK_KOYU)
+
+
+def _cevre_acik():
+    """KALITE=2 ve cevre doldurma acik mi (bolum betikleri golge kutusunu buna gore birakir)."""
+    if not Q2:
+        return False
+    import cevre
+    return cevre.ACIK

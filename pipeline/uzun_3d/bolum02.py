@@ -173,7 +173,13 @@ def s1_dis(v, u):
     gece(S)
     S.exposure = 1.7
     cut = fade(u, S1["kubbe"] + 1.0, S1["kubbe"] + 5.0) * 0.85
-    santral.plant_pwr(S, t=u, night=True, cut=cut, steam=0.03)
+    if not G.Q2:
+        santral.plant_pwr(S, t=u, night=True, cut=cut, steam=0.03)
+    else:       # KALITE=2: kamera once (cevre LOD'u ve bakis cizgisi icin)
+        keys = [(0, (-230, 14, 210), (0, 40, -40), 40), (S1["kubbe"], (-150, 30, 150), (0, 36, -10), 40),
+                (S1["kalp"] + 0.5, (-55, 52, 55), (0, 20, 0), 42)]
+        cam0 = path(u, keys, far=8000, aperture=0.12)
+        santral.plant_pwr(S, t=u, night=True, cut=cut, steam=0.03, goz=cam0.eye, gorus=[(k[1], k[2]) for k in keys])
     if cut > 0.01:
         yakit.vessel(S, TRS((0, 6, 0), s=1.0), cut=0.0, head=True)
         S.add(CYL, TRS((0, 3, 0), s=(9, 6, 9)), santral.BETON_KOYU)
@@ -181,7 +187,8 @@ def s1_dis(v, u):
             a = math.pi / 4 + k * math.pi / 2
             S.add(CYL, TRS((math.cos(a) * 11, 12, math.sin(a) * 11), s=(2.2, 14, 2.2)), santral.CELIK.but(col=srgb((150, 150, 150))))
         S.light((0, 22, 0), 9, (1.0, 0.85, 0.65), 5.0 * cut)
-    S.shadow_box = ((0, 20, -40), 170)
+    if not (G.Q2 and getattr(santral, "_cevre_acik", lambda: False)()):
+        S.shadow_box = ((0, 20, -40), 170)
     cam = path(u, [(0, (-230, 14, 210), (0, 40, -40), 40), (S1["kubbe"], (-150, 30, 150), (0, 36, -10), 40),
                    (S1["kalp"] + 0.5, (-55, 52, 55), (0, 20, 0), 42)], far=8000, aperture=0.12)
     img = ciz(S, cam, u)
