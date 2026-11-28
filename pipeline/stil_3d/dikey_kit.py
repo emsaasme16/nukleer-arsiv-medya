@@ -25,6 +25,9 @@ import yakit, atom, kapan        # noqa
 from common3d import T, pill, blit, F_XB, F_B, F_SB, F_M, F_GR, CYAN, AMBER, WHITE, MUTED, RED, GREEN, FPS  # noqa
 
 W, H = 1080, 1920
+if G.Q2:
+    # KALITE=2: kare hizi ortam degiskeniyle (zaman cizelgesi saniye tabanli; kare sayisi buna gore olceklenir)
+    FPS = int(os.environ.get("FPS", str(FPS)))
 NAVYTXT = (10, 22, 56)
 # Zemin/yer duzlemleri icin varsayilan mat malzeme (kullanici 2026-11-27 parlama sikayeti): koyu ton, tam purluzlu,
 # metal yok. Yer duzlemine acik gri/parlak beton koyma; bloom zemine ulasmasin diye zemin HDR'de esigin altinda kalir.
@@ -82,7 +85,14 @@ def blend(a, b, w):
 
 
 def shots(t, lst, xf=0.7):
-    """lst: [(baslangic, fn)] -> fn(t - baslangic, t); gecislerde capraz karisim."""
+    """lst: [(baslangic, fn)] -> fn(t - baslangic, t); gecislerde capraz karisim.
+    KALITE=2: 3D katman kare suresi icinde alt orneklerle birikir (G.birikim: hareket bulanikligi + TAA)."""
+    if G.Q2:
+        return G.birikim(lambda tt: _shots(tt, lst, xf), t, FPS)
+    return _shots(t, lst, xf)
+
+
+def _shots(t, lst, xf=0.7):
     i = max([j for j in range(len(lst)) if lst[j][0] <= t] or [0])
     img = lst[i][1](t - lst[i][0], t)
     if i + 1 < len(lst):
@@ -241,6 +251,8 @@ def end_card(img, t, t0, rows, bolum, title="KAYNAKLAR"):
 # ----------------------------------------------------------------- render surucusu
 VENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "19", "-maxrate", "9000k", "-bufsize", "18000k",
         "-pix_fmt", "yuv420p", "-g", "60"]
+if os.environ.get("VENC"):          # kalite testi: kodlama ayarlari disaridan (varsayilan degismez)
+    VENC = os.environ["VENC"].split()
 
 
 def _worker(args):

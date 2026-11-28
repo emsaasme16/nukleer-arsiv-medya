@@ -52,6 +52,8 @@ def m_kule():
 
 
 KULE = ("kule200", m_kule)
+if Q2:      # KALITE=2: ~6 kat cokgen (200 dilim x 120 satir)
+    KULE = ("kule200_q2", lambda: m_hyperboloid(RB, RT, RTOP, TH - 12.0, (TH - 12.0) * 0.78, 200, 120, 1.2))
 
 
 def ortam(S, soguk=False):
@@ -77,6 +79,9 @@ def ortam(S, soguk=False):
 def buhar(S, t, n=200, yay=1.0, gorunur=1.0, a0=0.5):
     """tepeden yukselen ilik su buhari: ruzgarla egilir, buyur, seyrelir (gorunur bulut -> havaya karisir)."""
     rng = np.random.default_rng(7)
+    sz = 1.0
+    if Q2:      # KALITE=2: 2,4 kat parcacik, daha kucuk ve seyrek (toplam ortme yaklasik ayni, daha ince yapi)
+        n, sz, a0 = int(n * 2.4), 0.78, a0 * 0.68
     top = np.array(TOWER) + (0, TH - 12.0, 0)
     for k in range(n):
         ph = (k / n + t * 0.035) % 1.0
@@ -85,7 +90,7 @@ def buhar(S, t, n=200, yay=1.0, gorunur=1.0, a0=0.5):
         hgt = ph * TH * 0.95 * yay
         drift = np.array([1.0, 0, 0.35]) * (ph ** 1.4) * TH * 0.9 * yay
         pos = top + np.array([math.cos(ang) * rr, hgt, math.sin(ang) * rr]) + drift
-        size = RTOP * (0.5 + 1.5 * ph)
+        size = RTOP * (0.5 + 1.5 * ph) * sz
         a = a0 * gorunur * (1 - ph) ** 1.5 * min(1.0, ph * 7)
         S.particle(tuple(pos), size, (0.86, 0.88, 0.9, a), kind=1, seed=k * 0.71 + ph, rot=k * 1.7)
 
@@ -112,8 +117,10 @@ def santral_sahne(S, t, kule_ic=False):
         p1 = np.array([math.cos(a1) * RB, 12.2, math.sin(a1) * RB])
         p2 = np.array([math.cos(a1) * RB, 0, math.sin(a1) * RB])
         p3 = np.array([math.cos(a0) * RB, 12.2, math.sin(a0) * RB])
-        S.add(CYL_LO, Tt @ align(p0, p1, 0.55), KULE_BETON)
-        S.add(CYL_LO, Tt @ align(p2, p3, 0.55), KULE_BETON)
+        S.add(Q(CYL_LO, CYL), Tt @ align(p0, p1, 0.55), KULE_BETON)
+        S.add(Q(CYL_LO, CYL), Tt @ align(p2, p3, 0.55), KULE_BETON)
+    if Q2:
+        santral.tower_details(S, Tt, "k200", RB, RT, RTOP, TH - 12.0, 12.0, KULE_BETON)
     S.add(("havuz_k", lambda: m_lathe([(1.0, 0), (1.0, 1.0), (1.03, 1.0), (1.03, 0)], 80)),
           Tt @ TRS((0, 0, 0), s=(RB + 3, 1.2, RB + 3)), santral.BETON_KOYU)
     S.add(PLANE, Tt @ TRS((0, 0.7, 0), s=(2 * RB + 5, 1, 2 * RB + 5)), SU_MAT)
@@ -219,7 +226,7 @@ def ic_sahne(t, cam, ust=False):
     santral_sahne(S, t)
     rng = np.random.default_rng(11)
     c = np.array(TOWER)
-    for k in range(380):                      # asagi suzulen ilik su damlalari
+    for k in range(Q(380, 900)):              # asagi suzulen ilik su damlalari
         r = RB * 0.85 * math.sqrt(rng.uniform())
         a = rng.uniform(0, 6.28)
         y = 13.0 - ((rng.uniform() * 13.0 + t * 9.0) % 13.0)

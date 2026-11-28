@@ -83,3 +83,34 @@ soyut küreler yalnızca atom altı ölçekte. Ekranda "canlandırma / şematik 
   Poppins'te → ↔ ⁻ ⁴ yok: `T()` ve `card()` bunları DejaVu ile çizer.
 - Bölüm 2: `TAIL=14 python3 sesler.py $WORK`, `WORK=$WORK python3 bolum02.py still 12 200`, `... render`,
   `python3 kucuk_resim02.py ../../bolum-02`. Metin zamanlaması `at(sahne, "ifade")` (karakter oranı) ile senaryodan.
+
+## KALITE=2 (görüntü kalitesi testi, 2026-11-28) — yalnız ortam değişkeniyle
+
+`KALITE` tanımlı değilse (ya da 1 ise) motor ve modeller bugünküyle **bire bir aynı** çıktı verir (eski/yeni kodla
+KALITE'siz render: Short 6 kare + iki başka Short 6 kare + Bölüm 2 iki kare, piksel farkı 0). Pazartesi 02:00 bölüm ve
+07:00 Shorts rutinleri bir şey değiştirmeden çalışır. `KALITE=2` açınca (`gercekci.Q2`):
+
+- **Birikim** (`G.birikim(fn, t, fps)`): kare süresi içinde (t ± 0,5/fps) `KALITE_ALT` (4) alt örnek; her alt örnekte
+  kamera Halton(2,3) ile alt piksel kaydırılır (TAA benzeri kenar yumuşatma, 4x MSAA ile 16 konum) ve doğrusal ışıkta
+  ortalanır (hareket bulanıklığı). Yazılar birikimden sonra çizildiği için keskin kalır. İsteğe bağlı iç çözünürlük:
+  `KALITE_SS=1.5` (Lanczos ile küçültme; varsayılan 1.0, maliyet ×2,25).
+- **Gölge**: harita 4096, PCSS (16 örnek engelleyici arama + değişken yarıçaplı 16 örnek PCF, piksel başına döndürülen
+  Poisson diski). `ZEMIN_MAT` ve `shadow_box` kuralı aynen geçerli.
+- **Ortam ışığı (IBL)**: HDRI indirilemedi (polyhaven / ambientCG ağda 403); gökyüzü gölgelendiricisi (bulutlar dahil)
+  512×256 eşdikdörtgen haritaya çizilir → 7 pürüzlülük mip'i (yatayda sarmalı Gauss) + 9 katsayılı küresel harmonik
+  ışınım haritası. Yansımalar (metal, su) ve dağınık ortam ışığı bundan gelir. Gök ayarı değişmedikçe önbellekte.
+- **Dokular**: indirme yok (ağ kapalı); prosedürel dokulara türev tabanlı normal haritası (Mikkelsen) ve mikro ayrıntı:
+  beton (gözenek + 1,25 m'de kalıp/döküm izi + dikey akıntı lekesi), boyalı panel (trapez sac oluğu + ek yeri), çim,
+  asfalt (lastik izi), toprak, seramik; su yüzeyine ikinci dalgacık oktavı. Fırçalı metalde kabartma YOK (ince
+  çubuklarda kumlanma yaptı), yalnız yavaş değişen pürüzlülük. Ayrıntılar piksel ayak izine göre uzakta söner.
+- **Geometri** (`santral.py`, `yakit.py`, sogutma betiği): kule 200×120 bölüm, üst saçak bileziği, taban kirişi,
+  kolon kaidesi, sahanlıklı kafesli dış merdiven, uçak ikaz lambaları, iç püskürtme boruları; koruma kabı 192 bölüm +
+  havalandırma bacası, ana buhar hatları, ekipman kapağı sahanlığı/merdiveni, kubbe korkuluğu; binalar pahlı gövde,
+  parapet, çatı HVAC + fan, iniş boruları, kablo tavası, pencere kasası/kayıtları, çatı merdiveni; tank kubbesi, merdiveni,
+  korkuluğu, bantları; çit üst/alt borusu; yakıt demetinde 48 bölümlü çubuk, ızgara karıştırma kanatçıkları, üst başlık
+  yaprak yayları. Buhar: 2,4× parçacık (daha küçük/seyrek), alan bükümlü çok oktavlı gürültü, güneşe göre sarma
+  aydınlatma + Henyey-Greenstein ileri saçılma (güneşe karşı gümüş kenar).
+- **Son işlem**: ACES aynı; kromatik sapma yok; keskinleştirme yok; gren birikimden sonra çok hafif (σ ≈ 0,9).
+- Bölüm 2 1440p: `KALITE=2 KALITE_CIKIS=1440` → 3D 2560×1440, yazılar 1920 düzeninden 4/3 ölçekle yeniden çizilir.
+  Aralık render'ı: `kalite_test.py <modul> T0 T1 FPS <ses kaynağı mp4> <çıkış>` (KT_WORK, WORKERS, VENC).
+- Maliyet ve sonuçlar: `ornek/kalite-testi/RAPOR.md`.

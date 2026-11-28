@@ -90,14 +90,15 @@ def assembly(S, T, L=ROD_L, grids=8, lod=0, rod_mat=ZIRK, glow=0.0, top_only=Fal
         S.add(BOX, T @ TRS((0, hb + L + ht / 2, 0), s=(ASSY, ht, ASSY)), PASLANMAZ.but(pat="kafes", scale=1 / ASSY))
         return
     off = -8 * PITCH
+    RODM = CYL_LO if lod < 0 else (CYL if not Q2 else ("cyl_hi", lambda: m_cyl(48)))
     for i in range(17):
         for j in range(17):
             x, z = off + i * PITCH, off + j * PITCH
             if (i, j) in GT:
-                S.add(CYL_LO if lod < 0 else CYL, T @ TRS((x, hb + L / 2 + 0.03, z), s=(0.0061, L + 0.06, 0.0061)), PASLANMAZ)
+                S.add(RODM if Q2 else (CYL_LO if lod < 0 else CYL), T @ TRS((x, hb + L / 2 + 0.03, z), s=(0.0061, L + 0.06, 0.0061)), PASLANMAZ)
             else:
                 m = rod_mat if glow <= 0 else rod_mat.but(emi=(0.6 * glow, 0.2 * glow, 0.04 * glow))
-                S.add(CYL_LO if lod < 0 else CYL, T @ TRS((x, hb + L / 2, z), s=(ROD_R, L, ROD_R)), m)
+                S.add(RODM if Q2 else (CYL_LO if lod < 0 else CYL), T @ TRS((x, hb + L / 2, z), s=(ROD_R, L, ROD_R)), m)
     gm = Mat(srgb((185, 186, 190)), 0.35, 1.0)
     for g in range(grids):
         y = hb + 0.12 + (L - 0.24) * g / (grids - 1)
@@ -107,6 +108,21 @@ def assembly(S, T, L=ROD_L, grids=8, lod=0, rod_mat=ZIRK, glow=0.0, top_only=Fal
                 continue
             S.add(BOX, T @ TRS((c, y, 0), s=(0.0005 if 0 < k < 17 else 0.0012, 0.04, ASSY)), gm)
             S.add(BOX, T @ TRS((0, y, c), s=(ASSY, 0.04, 0.0005 if 0 < k < 17 else 0.0012)), gm)
+        if Q2 and lod == 0:          # izgara ustu karistirma kanatciklari (kesisimlerde egik kucuk plakalar)
+            for a in range(1, 17):
+                for b in range(1, 17):
+                    cx, cz = off - PITCH / 2 + a * PITCH, off - PITCH / 2 + b * PITCH
+                    S.add(BOX, T @ TRS((cx, y + 0.023, cz), ry(math.pi / 4 + (a + b) % 2 * math.pi / 2) @ rx(0.5),
+                                       (0.0035, 0.006, 0.0004)), gm)
+    if Q2 and lod == 0:              # ust baslik baski yaylari (yaprak yay paketleri) ve kenar pahlari
+        for k in range(4):
+            R = ry(k * math.pi / 2)
+            for q in range(3):
+                S.add(BOX, T @ TRS((0, hb + L + ht + 0.012 + q * 0.006, 0), R) @ TRS((ASSY * 0.36, 0, 0), rz(0.25 - q * 0.05),
+                                                                                     (0.012, 0.003, 0.16 - q * 0.03)), PASLANMAZ)
+        for sx in (-1, 1):
+            for sz in (-1, 1):
+                S.add(CYL, T @ TRS((sx * ASSY * 0.48, hb + L + ht / 2, sz * ASSY * 0.48), s=(0.006, ht, 0.006)), PASLANMAZ)
     S.add(BOX, T @ TRS((0, hb / 2, 0), s=(ASSY, hb, ASSY)), PASLANMAZ.but(pat="kafes", scale=1 / ASSY))
     S.add(BOX, T @ TRS((0, hb + L + ht / 2, 0), s=(ASSY, ht, ASSY)), PASLANMAZ.but(pat="kafes", scale=1 / ASSY))
     for sx, sz in ((-1, -1), (1, 1), (-1, 1), (1, -1)):

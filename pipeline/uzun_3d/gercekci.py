@@ -12,11 +12,24 @@ Dunya koordinati METRE, y YUKARI. Kamera look-at. Ozellikler:
 Kullanim: S = Sahne(); S.add(mesh, M, Mat(...)); S.particles(...); img = render(S, cam)
 """
 import math
+import os
 import numpy as np
 import cv2
 
 W, H = 1920, 1080
-SHADOW = 2048
+# KALITE=2 (2026-11-28 kalite testi): yalnizca ortam degiskeniyle acilir; yoksa her sey eskisiyle bire bir ayni.
+KALITE = int(os.environ.get("KALITE", "1") or "1")
+Q2 = KALITE >= 2
+SHADOW = 4096 if Q2 else 2048
+SS = float(os.environ.get("KALITE_SS", "1.0")) if Q2 else 1.0     # ic cozunurluk carpani (Lanczos ile kucultulur)
+ALT = int(os.environ.get("KALITE_ALT", "4")) if Q2 else 1        # kare basina alt ornek (hareket bulanikligi + TAA)
+_JIT = [0.0, 0.0]        # alt piksel kaydirma (cikis pikseli), yalnizca birikim() icinde sifirdan farkli
+_SEED = [0.0]
+
+
+def Q(a, b):
+    """KALITE=2 ise b, degilse a."""
+    return b if Q2 else a
 
 # ----------------------------------------------------------------- matematik
 def norm(v):
@@ -98,6 +111,11 @@ class Cam:
         self.near, self.far = near, far
         self.V = look_at(self.eye, self.tgt, up)
         self.P = perspective(self.fov, W / H, near, far)
+        if _JIT[0] or _JIT[1]:           # KALITE=2: alt piksel titretme (TAA birikimi)
+            P = self.P.copy()
+            P[0] += (2.0 * _JIT[0] / W) * P[3]
+            P[1] += (-2.0 * _JIT[1] / H) * P[3]
+            self.P = P
         self.VP = self.P @ self.V
         self.focus = focus if focus is not None else float(np.linalg.norm(self.tgt - self.eye))
         self.aperture = aperture          # 0: keskin; 1: belirgin alan derinligi
@@ -622,6 +640,174 @@ void main(){
 """
 
 
+# ----------------------------------------------------------------- KALITE=2 golgelendirici turevleri
+# Varsayilan golgelendiriciler (yukarida) degismez; asagidakiler yalnizca Q2'de derlenir.
+_POI = """
+const vec2 POI[16] = vec2[](vec2(-0.942,-0.399), vec2(0.946,-0.769), vec2(-0.094,-0.929), vec2(0.345,0.294),
+  vec2(-0.916,0.458), vec2(-0.815,-0.879), vec2(-0.383,0.277), vec2(0.975,0.756), vec2(0.443,-0.975),
+  vec2(0.537,-0.474), vec2(-0.265,-0.419), vec2(0.792,0.191), vec2(-0.242,0.997), vec2(-0.814,0.914),
+  vec2(0.200,0.786), vec2(0.144,-0.141));
+"""
+
+def _fs_main_q2():
+    s = FS_MAIN
+    s = s.replace("uniform float ambK; uniform float envK;\n",
+                  "uniform float ambK; uniform float envK;\n"
+                  "uniform sampler2D shadowRaw; uniform vec4 shQ;   // x: texel, y: derinlik araligi (m), z: texel basina m, w: isik acisi tan\n"
+                  "uniform sampler2D envMap; uniform sampler2D irrMap; uniform float envLod; uniform float seed;\n" + _POI)
+    old_sh = """  float s = 0.0; float tx = 1.0/2048.0;
+  for(int i=-1;i<=1;i++) for(int j=-1;j<=1;j++) s += texture(shadowMap, vec3(p.xy+vec2(i,j)*tx*1.2, p.z-b));
+  return s/9.0;"""
+    new_sh = """  float tx = shQ.x;
+  float ang = hash(vec3(gl_FragCoord.xy, seed))*6.2831; float ca = cos(ang), sa = sin(ang);
+  mat2 rot = mat2(ca, sa, -sa, ca);
+  float zb = 0.0, nb = 0.0;                         // PCSS 1: engelleyici arama
+  for(int i=0;i<16;i+=2){ float d = texture(shadowRaw, p.xy + rot*POI[i]*tx*10.0).r; if (d < p.z - b){ zb += d; nb += 1.0; } }
+  if (nb < 0.5) return 1.0;
+  zb /= nb;
+  float pen = clamp((p.z - zb) * shQ.y * shQ.w / shQ.z, 1.0, 12.0);    // yari golge genisligi (texel)
+  float s = 0.0;                                    // PCSS 2: degisken yaricapli PCF
+  for(int i=0;i<16;i++) s += texture(shadowMap, vec3(p.xy + rot*POI[i]*pen*tx, p.z - b*(1.0 + 0.12*pen)));
+  return s/16.0;"""
+    assert old_sh in s
+    s = s.replace(old_sh, new_sh)
+    s = s.replace("float D_GGX(", """vec3 envS(sampler2D m, vec3 d, float lod){ d = normalize(d);
+  vec2 uv = vec2(atan(d.z, d.x)*0.15915494 + 0.5, 1.0 - acos(clamp(d.y, -1.0, 1.0))*0.31830989);
+  return textureLod(m, uv, lod).rgb; }
+vec3 bumpN(vec3 N, vec3 pos, float h){            // turev tabanli normal haritasi (Mikkelsen 2010)
+  vec3 dpx = dFdx(pos), dpy = dFdy(pos); float dhx = dFdx(h), dhy = dFdy(h);
+  vec3 r1 = cross(dpy, N), r2 = cross(N, dpx); float det = dot(dpx, r1);
+  if (abs(det) < 1e-12) return N;
+  vec3 g = sign(det)*(dhx*r1 + dhy*r2);
+  return normalize(abs(det)*N - g); }
+float D_GGX(""", 1)
+    # mikro ayrinti + kalip izleri: desen blogundan sonra, isiktan once
+    old_l = "  vec3 L = normalize(sunDir);\n  float NoL"
+    new_l = """  {                                                 // KALITE=2: prosedurel normal haritasi + mikro ayrinti
+    float fw = length(fwidth(v_w)) + 1e-6;          // piksel ayak izi (m): ince ayrinti uzakta soner
+    float hb = 0.0;
+    vec3 wp = v_w;
+    if (pat==1){
+      float wv = 1.0 - abs(N.y);
+      float lift = fract(wp.y/1.25);                // kalip (dokum) izleri: 1,25 m'de bir yatay ek
+      float seamL = smoothstep(0.0, 0.04, lift)*(1.0 - smoothstep(0.96, 1.0, lift));
+      base *= mix(1.0, 0.86 + 0.14*seamL, wv*clamp(1.0 - fw/0.6, 0.0, 1.0));
+      float streak = fbm(vec3(wp.x*0.9, wp.y*0.06, wp.z*0.9));    // dikey akinti lekeleri
+      base *= 1.0 - 0.16*wv*smoothstep(0.45, 0.85, streak);
+      hb = 0.012*fbm(wp*2.2)*clamp(1.0 - fw*2.2/0.5, 0.0, 1.0) + 0.0025*noise(wp*24.0)*clamp(1.0 - fw*24.0/0.5, 0.0, 1.0)
+         - 0.006*(1.0 - seamL)*wv;
+    } else if (pat==3){
+      // firca izi kabartmasi yok (ince cubuklarda kumlanma yapiyordu); yalniz yavas degisen puruzluluk
+      float ff = clamp(1.0 - fw*7.0/0.5, 0.0, 1.0);
+      rough = clamp(rough*(1.0 + ff*0.3*(noise(wp*7.0) - 0.5)), 0.05, 1.0);
+    } else if (pat==5){
+      float f = fract(LP.y*1.0); float fx = fract(LP.x*0.5 + LP.z*0.5);
+      float seam = smoothstep(0.0,0.02,f)*(1.0-smoothstep(0.98,1.0,f))*smoothstep(0.0,0.01,fx)*(1.0-smoothstep(0.99,1.0,fx));
+      float rib = sin(fract(LP.x*2.0 + LP.z*2.0)*6.2831)*0.5 + 0.5;        // trapez sac olugu
+      hb = 0.01*seam + 0.008*rib*clamp(1.0 - fw*2.0/0.5, 0.0, 1.0) + 0.0004*noise(wp*60.0)*clamp(1.0 - fw*60.0/0.5, 0.0, 1.0);
+    } else if (pat==9){
+      hb = 0.03*fbm(wp*1.4)*clamp(1.0 - fw*1.4/0.5, 0.0, 1.0) + 0.012*noise(wp*11.0)*clamp(1.0 - fw*11.0/0.5, 0.0, 1.0);
+      base *= 0.9 + 0.2*noise(wp*0.15);
+    } else if (pat==10){
+      hb = 0.006*fbm(wp*0.9) + 0.0015*noise(wp*45.0)*clamp(1.0 - fw*45.0/0.5, 0.0, 1.0);
+      base *= 1.0 - 0.12*smoothstep(0.6, 0.9, fbm(wp*0.12));                // yag/lastik izleri
+    } else if (pat==6){
+      hb = 0.02*fbm(wp*2.0)*clamp(1.0 - fw*2.0/0.5, 0.0, 1.0);
+    } else if (pat==7){
+      vec3 ap = P*400.0; float fa = length(fwidth(ap));
+      hb = 0.00002*noise(ap)*clamp(1.0 - fa/0.5, 0.0, 1.0);
+    }
+    N = bumpN(N, v_w, hb);
+    if (dot(N, V) < 0.0) N = normalize(N + V*(0.01 - dot(N, V)));
+  }
+  vec3 L = normalize(sunDir);
+  float NoL"""
+    assert old_l in s
+    s = s.replace(old_l, new_l)
+    # su: ikinci dalga oktavi (ince dalgacik)
+    old_w = "    N = normalize(N + vec3(-(hx-h0)/e, 0.0, -(hz-h0)/e)*0.35);"
+    new_w = old_w + """
+    vec3 q2 = q*4.3 + vec3(-t*0.37, 0, t*0.29);
+    float g0 = noise(q2), gx = noise(q2 + vec3(0.05,0,0)), gz = noise(q2 + vec3(0,0,0.05));
+    N = normalize(N + vec3(-(gx-g0)/0.05, 0.0, -(gz-g0)/0.05)*0.06);"""
+    assert old_w in s
+    s = s.replace(old_w, new_w)
+    # ortam: on-filtrelenmis gokyuzu haritasi (IBL)
+    old_a = "  float hemi = N.y*0.5+0.5;\n  vec3 amb = mix(gndCol, mix(skyHor, skyZen, 0.5), hemi) * ambK;"
+    assert old_a in s
+    s = s.replace(old_a, "  vec3 amb = envS(irrMap, N, 0.0) * ambK;")
+    old_e = "  vec3 env = skyColor(R, rough) * envK;"
+    assert old_e in s
+    s = s.replace(old_e, "  vec3 env = envS(envMap, R, rough*envLod) * envK;")
+    return s
+
+
+FS_ENV = """
+#version 330
+uniform float time;
+""" + _NOISE + _SKY + """
+in vec2 uv; out vec4 frag;
+void main(){
+  float ph = (uv.x - 0.5)*6.2831853; float th = (1.0 - uv.y)*3.14159265;   // satir 0 = zenit
+  vec3 d = vec3(sin(th)*cos(ph), cos(th), sin(th)*sin(ph));
+  vec3 c = skyColor(d, 0.0);
+  if (skyMisc.y > 0.0 && d.y > 0.0){
+    vec2 p = d.xz / (d.y + 0.15) * 1.2 + vec2(time*0.01, 0.0);
+    float cl = smoothstep(0.45, 0.85, fbm(vec3(p*1.4, time*0.02)));
+    vec3 cc = mix(skyHor*1.1, sunCol*0.25 + skyZen*0.6, 0.5);
+    c = mix(c, cc, cl * skyMisc.y * smoothstep(0.0, 0.2, d.y));
+  }
+  c = mix(c, gndCol, smoothstep(0.0, -0.12, d.y));
+  frag = vec4(c, 1.0);
+}
+"""
+
+VS_PART_Q2 = VS_PART.replace("out vec2 v_uv;", "out vec2 v_q; out vec2 v_uv;").replace(
+    "v_uv = in_xy;", "v_uv = in_xy; v_q = q;")
+FS_PART_Q2 = """
+#version 330
+uniform vec3 eye; uniform vec4 fogP; uniform vec3 fogCol;
+uniform vec3 sunDir; uniform vec3 sunCol; uniform vec3 camR; uniform vec3 camU; uniform vec3 camF; uniform float partLit;
+""" + _NOISE + """
+in vec2 v_q; in vec2 v_uv; in vec4 v_col; in vec4 v_par; in vec3 v_w;
+out vec4 frag;
+void main(){
+  float r = length(v_uv);
+  if (r > 1.0) discard;
+  float a; vec3 c = v_col.rgb;
+  int kind = int(v_par.x+0.5);
+  if (kind == 1){       // buhar/duman: alan bukumlu cok oktavli gurultu, isikla saçilma
+    float n = fbm(vec3(v_uv*1.6 + v_par.y, v_par.y*0.3));
+    float n2 = fbm(vec3(v_uv*4.3 + v_par.y*1.7, v_par.y*0.7 + 3.0));
+    vec2 w = v_uv + 0.28*vec2(n - 0.5, n2 - 0.5);
+    float rw = length(w);
+    a = smoothstep(1.0, 0.12, rw) * (0.3 + 0.95*n) * (0.7 + 0.6*n2);
+    a = clamp(a, 0.0, 1.0);
+    if (partLit > 0.0){
+      vec3 nr = normalize(camR*v_q.x + camU*v_q.y - camF*sqrt(max(1.0 - dot(v_q, v_q), 0.04)));
+      float wrap = clamp(dot(nr, sunDir)*0.5 + 0.5, 0.0, 1.0);
+      float ct = dot(normalize(v_w - eye), sunDir);
+      float g = 0.55; float hg = (1.0 - g*g) / pow(1.0 + g*g - 2.0*g*ct, 1.5);   // Henyey-Greenstein (izotropige gore)
+      float dens = clamp(a*1.4, 0.0, 1.0);
+      vec3 tint = sunCol / max(max(sunCol.r, sunCol.g), max(sunCol.b, 1e-3));
+      float lit = mix(0.72, 1.12, wrap) * mix(1.0, 0.82, dens*(1.0 - wrap));     // golgede kalan cekirdek koyu
+      c = c * mix(vec3(1.0), tint, 0.35*wrap) * lit * partLit + c * (1.0 - partLit);
+      c += c * clamp(hg - 1.0, 0.0, 3.0) * 0.18 * (1.0 - dens*0.6) * partLit;     // gunese karsi gumus kenar
+    }
+  } else if (kind == 2){
+    a = smoothstep(1.0, 0.85, r) * smoothstep(0.55, 0.85, r) + 0.15*smoothstep(1.0,0.0,r);
+  } else {
+    a = pow(max(1.0 - r, 0.0), 2.2);
+  }
+  float dist = length(eye - v_w);
+  float fog = clamp(1.0 - exp(-dist*fogP.x), 0.0, fogP.w);
+  c = mix(c, fogCol, fog*0.7);
+  float al = a * v_col.a;
+  frag = vec4(c*al, v_par.w > 0.5 ? 0.0 : al);
+}
+"""
+
+
 # ----------------------------------------------------------------- sahne
 class Sahne:
     def __init__(self):
@@ -682,26 +868,73 @@ PLANE = ("plane", m_plane)
 PLANE_HI = ("plane_hi", lambda: m_plane(24))
 
 
+def _eq_dirs(w, h):
+    """esdikdortgen dokunun satir/sutun yonleri (satir 0 = v 0 = nadir; envS ile ayni)."""
+    v = (np.arange(h) + 0.5) / h
+    u = (np.arange(w) + 0.5) / w
+    th = (1.0 - v) * math.pi
+    ph = (u - 0.5) * 2 * math.pi
+    TH, PH = np.meshgrid(th, ph, indexing="ij")
+    d = np.stack([np.sin(TH) * np.cos(PH), np.cos(TH), np.sin(TH) * np.sin(PH)], -1)
+    dw = np.sin(TH) * (math.pi / h) * (2 * math.pi / w)
+    return d, dw
+
+
+def _sh9(d):
+    x, y, z = d[..., 0], d[..., 1], d[..., 2]
+    return np.stack([0.282095 * np.ones_like(x), 0.488603 * y, 0.488603 * z, 0.488603 * x, 1.092548 * x * y,
+                     1.092548 * y * z, 0.315392 * (3 * z * z - 1), 1.092548 * x * z, 0.546274 * (x * x - y * y)], -1)
+
+
+def _sh_irradiance(env, w, h):
+    """daginik isinim / pi (kosinus agirlikli ortalama parlaklik), Ramamoorthi-Hanrahan 9 katsayi."""
+    eh, ew = env.shape[:2]
+    d, dw = _eq_dirs(ew, eh)
+    Y = _sh9(d)
+    L = np.einsum("hwk,hwc,hw->kc", Y, env, dw)
+    A = np.array([math.pi, 2 * math.pi / 3, 2 * math.pi / 3, 2 * math.pi / 3, math.pi / 4, math.pi / 4, math.pi / 4,
+                  math.pi / 4, math.pi / 4])
+    d2, _ = _eq_dirs(w, h)
+    E = np.einsum("hwk,kc->hwc", _sh9(d2), L * A[:, None]) / math.pi
+    return np.ascontiguousarray(np.maximum(E, 0), np.float32)
+
+
 class Renderer:
     def __init__(self, samples=4):
         import moderngl
         self.mgl = moderngl
         ctx = moderngl.create_standalone_context(backend="egl")
         self.ctx = ctx
-        self.p_main = ctx.program(vertex_shader=VS_MAIN, fragment_shader=FS_MAIN)
+        if Q2:
+            self.p_main = ctx.program(vertex_shader=VS_MAIN, fragment_shader=_fs_main_q2())
+        else:
+            self.p_main = ctx.program(vertex_shader=VS_MAIN, fragment_shader=FS_MAIN)
         self.p_shadow = ctx.program(vertex_shader=VS_SHADOW, fragment_shader=FS_SHADOW)
         self.p_geo = ctx.program(vertex_shader=VS_GEO, fragment_shader=FS_GEO)
         self.p_sky = ctx.program(vertex_shader=VS_FULL, fragment_shader=FS_SKY)
         self.p_ssao = ctx.program(vertex_shader=VS_FULL, fragment_shader=FS_SSAO)
-        self.p_part = ctx.program(vertex_shader=VS_PART, fragment_shader=FS_PART)
-        self.ms = ctx.framebuffer(color_attachments=[ctx.renderbuffer((W, H), 4, samples=samples, dtype="f2")],
-                                  depth_attachment=ctx.depth_renderbuffer((W, H), samples=samples))
-        self.res = ctx.framebuffer(color_attachments=[ctx.renderbuffer((W, H), 4, dtype="f2")])
+        if Q2:
+            self.p_part = ctx.program(vertex_shader=VS_PART_Q2, fragment_shader=FS_PART_Q2)
+            self.p_env = ctx.program(vertex_shader=VS_FULL, fragment_shader=FS_ENV)
+        else:
+            self.p_part = ctx.program(vertex_shader=VS_PART, fragment_shader=FS_PART)
+        RW, RH = int(round(W * SS)), int(round(H * SS))
+        self.RW, self.RH = RW, RH
+        self.ms = ctx.framebuffer(color_attachments=[ctx.renderbuffer((RW, RH), 4, samples=samples, dtype="f2")],
+                                  depth_attachment=ctx.depth_renderbuffer((RW, RH), samples=samples))
+        self.res = ctx.framebuffer(color_attachments=[ctx.renderbuffer((RW, RH), 4, dtype="f2")])
         self.shadow_tex = ctx.depth_texture((SHADOW, SHADOW))
         self.shadow_tex.compare_func = "<="
         self.shadow_tex.repeat_x = self.shadow_tex.repeat_y = False
         self.shadow_fbo = ctx.framebuffer(depth_attachment=self.shadow_tex)
-        gw, gh = W // 2, H // 2
+        if Q2:
+            self.shadow_raw = ctx.sampler(texture=self.shadow_tex, compare_func="", repeat_x=False, repeat_y=False,
+                                          filter=(moderngl.NEAREST, moderngl.NEAREST))
+            self.env_key = None
+            self.env_fbo = ctx.framebuffer(color_attachments=[ctx.texture((512, 256), 4, dtype="f4")])
+            self.vao_env = ctx.vertex_array(self.p_env, [(ctx.buffer(np.array([-1, -1, 3, -1, -1, 3], np.float32).tobytes()),
+                                                          "2f", "in_xy")])
+        gw, gh = RW // 2, RH // 2
         self.gw, self.gh = gw, gh
         self.geo_tex = ctx.texture((gw, gh), 4, dtype="f4")
         self.geo_tex.filter = (moderngl.NEAREST, moderngl.NEAREST)
@@ -826,8 +1059,10 @@ class Renderer:
             self.vao_ssao.render(mgl.TRIANGLES, vertices=3)
             ao = np.frombuffer(self.ao_tex.read(), np.uint8).reshape(self.gh, self.gw, 4)[::-1, :, 0].astype(np.float32) / 255.0
         # --- ana gecis
+        if Q2:
+            self._env(S)
         self.ms.use()
-        ctx.viewport = (0, 0, W, H)
+        ctx.viewport = (0, 0, self.RW, self.RH)
         if S.bg is None:
             ctx.disable(mgl.DEPTH_TEST)
             ctx.clear(0, 0, 0, 1, depth=1.0)
@@ -849,6 +1084,17 @@ class Renderer:
         self._set(p, "shadowBias", float(S.shadow_bias))
         self.shadow_tex.use(1)
         self._set(p, "shadowMap", 1)
+        if Q2:
+            self.shadow_raw.use(2)
+            self._set(p, "shadowRaw", 2)
+            # x: texel; y: ortografik derinlik araligi (m); z: texel basina dunya (m); w: yari golge acisi (tan)
+            self._set(p, "shQ", (1.0 / SHADOW, float(r * 4.0 - 0.1), float(2 * r / SHADOW), 0.012))
+            self.env_tex.use(3)
+            self.irr_tex.use(4)
+            self._set(p, "envMap", 3)
+            self._set(p, "irrMap", 4)
+            self._set(p, "envLod", float(self.env_levels - 1))
+            self._set(p, "seed", float(_SEED[0]))
         self._set(p, "fogP", tuple(float(x) for x in S.fog))
         self._set(p, "fogCol", tuple(float(x) for x in S.fog_col))
         self._set(p, "caus", tuple(float(x) for x in S.caus))
@@ -878,8 +1124,60 @@ class Renderer:
         if S.parts:
             self._particles(S, cam)
         ctx.copy_framebuffer(self.res, self.ms)
-        img = np.frombuffer(self.res.read(components=4, dtype="f2"), np.float16).reshape(H, W, 4)[::-1, :, :3].astype(np.float32)
+        img = np.frombuffer(self.res.read(components=4, dtype="f2"), np.float16).reshape(self.RH, self.RW, 4)[::-1, :, :3].astype(np.float32)
+        if Q2:
+            self.shadow_raw.clear(2)
         return img, geo, ao
+
+    # ------------------------------------------------------------- KALITE=2: gokyuzunden on-filtrelenmis ortam haritasi
+    def _env(self, S):
+        """HDRI indirilemedigi icin (polyhaven/ambientCG agda kapali) prosedurel gokyuzu (bulutlar dahil) 512x256
+        esdikdortgen haritaya cizilir; puruzluluk seviyeleri icin 7 mip (yatayda sarmali Gauss), daginik isik icin
+        9 katsayili kuresel harmonik isinim haritasi uretilir. Ayni gok ayarlari icin onbellekte tutulur."""
+        key = (tuple(norm(S.sun_dir)), tuple(S.sun_col), tuple(S.sky_zen), tuple(S.sky_hor), tuple(S.gnd), float(S.clouds),
+               round(float(S.time) / 2.0))
+        if key == self.env_key:
+            return
+        ctx, mgl = self.ctx, self.mgl
+        self.env_fbo.use()
+        ctx.viewport = (0, 0, 512, 256)
+        ctx.disable(mgl.DEPTH_TEST)
+        ctx.disable(mgl.BLEND)
+        self._uni_sky(self.p_env, S)
+        self.vao_env.render(mgl.TRIANGLES, vertices=3)
+        raw = np.frombuffer(self.env_fbo.color_attachments[0].read(), np.float32).reshape(256, 512, 4)[:, :, :3]
+        # okunan satir 0 = uv.y 0 = alt (nadir); dokuya yazarken de satir 0 = v 0 -> envS ile ayni yon
+        raw = np.nan_to_num(raw, nan=0.0, posinf=50.0)
+        levels = []
+        cur = raw.copy()
+        n = 7
+        for k in range(n):
+            h, w = cur.shape[:2]
+            if k > 0:
+                rough = k / (n - 1)
+                ang = 0.9 * rough * rough + 0.02                    # GGX lobu (yaklasik, radyan)
+                sig = max(0.6, ang / (2 * math.pi / w))
+                pad = int(min(w // 2, 3 * sig + 2))
+                big = np.pad(cur, ((pad, pad), (pad, pad), (0, 0)), mode="edge")
+                big[:, :pad] = np.pad(cur, ((pad, pad), (0, 0), (0, 0)), mode="edge")[:, w - pad:]
+                big[:, pad + w:] = np.pad(cur, ((pad, pad), (0, 0), (0, 0)), mode="edge")[:, :pad]
+                cur = cv2.GaussianBlur(big, (0, 0), sig)[pad:pad + h, pad:pad + w]
+            levels.append(np.ascontiguousarray(cur, np.float32))
+            if k < n - 1:
+                cur = cv2.resize(cur, (w // 2, h // 2), interpolation=cv2.INTER_AREA)
+        if getattr(self, "env_tex", None) is None:
+            self.env_tex = ctx.texture((512, 256), 3, dtype="f4")
+            self.env_tex.build_mipmaps(0, n - 1)
+            self.env_tex.filter = (mgl.LINEAR_MIPMAP_LINEAR, mgl.LINEAR)
+            self.env_tex.repeat_y = False
+            self.irr_tex = ctx.texture((64, 32), 3, dtype="f4")
+            self.irr_tex.filter = (mgl.LINEAR, mgl.LINEAR)
+            self.irr_tex.repeat_y = False
+        for k, lv in enumerate(levels):
+            self.env_tex.write(lv.tobytes(), level=k)
+        self.env_levels = n
+        self.irr_tex.write(_sh_irradiance(levels[3], 64, 32).tobytes())
+        self.env_key = key
 
     def _uni_sky(self, p, S):
         self._set(p, "sunDir", tuple(float(x) for x in norm(S.sun_dir)))
@@ -908,6 +1206,11 @@ class Renderer:
         self._set(p, "eye", tuple(float(x) for x in cam.eye))
         self._set(p, "fogP", tuple(float(x) for x in S.fog))
         self._set(p, "fogCol", tuple(float(x) for x in S.fog_col))
+        if Q2:
+            self._set(p, "sunDir", tuple(float(x) for x in norm(S.sun_dir)))
+            self._set(p, "sunCol", tuple(float(x) for x in S.sun_col))
+            self._set(p, "camF", tuple(float(x) for x in cam.fwd))
+            self._set(p, "partLit", 1.0)
         ibo = ctx.buffer(arr.tobytes())
         vao = ctx.vertex_array(p, [(self.pquad, "2f", "in_xy"), (ibo, "4f 4f 4f/i", "p_pos", "p_col", "p_par")])
         ctx.depth_mask = False
@@ -938,6 +1241,31 @@ def _aces(x):
 
 
 def post(S, cam, img, geo, ao, t=0.0):
+    if Q2:
+        return _post_q2(S, cam, img, geo, ao, t)
+    return _post(S, cam, img, geo, ao, t)
+
+
+def _post_q2(S, cam, img, geo, ao, t):
+    """KALITE=2: ic cozunurlukte ayni zincir (ACES korunur), gren burada yok (birikim sonrasi cok hafif eklenir),
+    keskinlestirme / kromatik sapma yok; SS > 1 ise Lanczos ile cikis boyutuna kucultulur."""
+    global W, H
+    ow, oh = W, H
+    rh, rw = img.shape[:2]
+    g0 = S.grain
+    S.grain = 0.0
+    try:
+        W, H = rw, rh
+        out = _post(S, cam, img, geo, ao, t, u8=False)
+    finally:
+        W, H = ow, oh
+        S.grain = g0
+    if (rh, rw) != (oh, ow):
+        out = cv2.resize(out, (ow, oh), interpolation=cv2.INTER_LANCZOS4)
+    return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def _post(S, cam, img, geo, ao, t=0.0, u8=True):
     global _GRN
     hdr = np.nan_to_num(img, nan=0.0, posinf=60.0, neginf=0.0)
     hdr = np.minimum(hdr, 60.0)
@@ -980,6 +1308,8 @@ def post(S, cam, img, geo, ao, t=0.0):
             rg = np.random.default_rng(5)
             _GRN = [cv2.resize(rg.normal(0, 1.6, (H // 2, W // 2)).astype(np.float32), (W, H)) for _ in range(6)]
         out = out + _GRN[int(t * 30) % 6][..., None] * S.grain
+    if not u8:
+        return out
     return np.clip(out, 0, 255).astype(np.uint8)
 
 
@@ -988,6 +1318,61 @@ def ciz(S, cam, t=0.0):
     R = renderer()
     img, geo, ao = R.render(S, cam)
     return post(S, cam, img, geo, ao, t)
+
+
+# ----------------------------------------------------------------- KALITE=2: zaman icinde birikim
+def _halton(i, b):
+    f, r = 1.0, 0.0
+    while i > 0:
+        f /= b
+        r += f * (i % b)
+        i //= b
+    return r
+
+
+_GRN2 = {}
+
+
+def birikim(fn, t, fps=30, n=None, grain=0.9):
+    """fn(t) -> uint8 RGB (yalniz 3D katman). KALITE=2'de kare suresi icinde (t +- 0,5/fps) n alt ornek alinir;
+    her alt ornekte kamera alt piksel kaydirilir (Halton 2,3 -> TAA benzeri kenar yumusatma) ve dogrusal isikta
+    ortalanir (hareket bulanikligi). Sonra cok hafif gren. Q2 degilse dogrudan fn(t)."""
+    n = ALT if n is None else n
+    if not Q2 or n <= 1:
+        return fn(t)
+    acc = None
+    try:
+        for k in range(n):
+            _JIT[0], _JIT[1] = _halton(k + 1, 2) - 0.5, _halton(k + 1, 3) - 0.5
+            _SEED[0] = (k * 7.13 + t * 3.1) % 97.0
+            dt = ((k + 0.5) / n - 0.5) / fps
+            im = fn(t + dt).astype(np.float32) * (1.0 / 255.0)
+            lin = im * im * (0.7 + 0.3 * im)            # sRGB'ye yakin dogrusallastirma (hizli)
+            acc = lin if acc is None else acc + lin
+    finally:
+        _JIT[0] = _JIT[1] = 0.0
+        _SEED[0] = 0.0
+    acc /= n
+    out = _to_srgb(acc) * 255.0
+    if grain > 0:
+        h, w = out.shape[:2]
+        key = (h, w)
+        if key not in _GRN2:
+            rg = np.random.default_rng(11)
+            _GRN2[key] = [cv2.resize(rg.normal(0, 1.0, (h // 2, w // 2)).astype(np.float32), (w, h),
+                                     interpolation=cv2.INTER_CUBIC) for _ in range(8)]
+        out += _GRN2[key][int(round(t * fps)) % 8][..., None] * grain
+    return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def _to_srgb(lin):
+    """lin = x^2 (0.7 + 0.3x) ifadesinin tersi (Newton, 3 adim)."""
+    x = np.sqrt(np.maximum(lin, 0))
+    for _ in range(3):
+        f = x * x * (0.7 + 0.3 * x) - lin
+        d = x * (1.4 + 0.9 * x) + 1e-6
+        x = np.clip(x - f / d, 0, 1)
+    return x
 
 
 # ----------------------------------------------------------------- ortam hazir ayarlari

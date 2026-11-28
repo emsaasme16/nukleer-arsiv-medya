@@ -1094,8 +1094,42 @@ def scene7(t, u):
 # ================================================================= kare
 SCENES = [scene1, scene2, scene3, scene4, scene5, scene6, scene7]
 
+# KALITE=2 (2026-11-28 kalite testi): yalniz ortam degiskeniyle; yoksa asagidaki blok hic calismaz.
+#   KALITE_CIKIS=1440: 3D 2560x1440'ta cizilir; yazilar 1920x1080 duzen koordinatlarindan 4/3 olcekle
+#   (yazi tipi buyuk boyutta yeniden cizilir, bulaniklasmaz). proj() 1920 duzenine geri olcekler.
+#   Kare: G.birikim ile alt ornekler (hareket bulanikligi + TAA).
+if G.Q2 and os.environ.get("KALITE_CIKIS") == "1440":
+    G.W, G.H = 2560, 1440
+    _OL = 2560 / 1920
+    import render_kit as _rk
+    from common3d import pill as _pill
+
+    def label(img, txt, x, y, a, size=46, col=WHITE, font=F_B, maxw=900):
+        if a > 0.003:
+            blit(img, T(txt, font, int(round(size * _OL)), col, maxw=int(maxw * _OL)), x * _OL, y * _OL, op=a)
+
+    def cardl(img, lines, x, y, a, size=50, amber=False, scale=1.0):
+        if a > 0.003:
+            blit(img, card(lines, int(round(size * _OL)), amber), x * _OL, y * _OL, op=a, scale=scale)
+
+    def proj(cam, p):
+        r = cam.project(p)
+        return (r[0] / _OL, r[1] / _OL) if r else (-999, -999)
+
+    def corner_tag(img, txt, a):
+        if a <= 0:
+            return
+        sp = _pill(txt, F_SB, int(26 * _OL), CYAN, CYAN, padx=int(22 * _OL), pady=int(10 * _OL), fill_a=0.55)
+        blit(img, sp, 40 * _OL + sp[1].shape[1] / 2, 52 * _OL, op=a)
+
 
 def frame(t):
+    if G.Q2:
+        return G.birikim(_frame, t, FPS)
+    return _frame(t)
+
+
+def _frame(t):
     bounds = [STARTS[k] - GAP / 2 for k in range(1, 7)]
     k = sum(1 for b in bounds if t >= b)
     XF = 0.55

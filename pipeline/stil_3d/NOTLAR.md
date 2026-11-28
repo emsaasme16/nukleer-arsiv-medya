@@ -79,3 +79,18 @@ uyarı/alt not yok ("canlandırma", "şematik", "yapay ses" vb.); yapay ses bilg
   ort. ~51), dış planlar poz 0,8; sonra `NORM=0 ... olc` ile ham eğri ölçülür, `hedef_hesapla()` log parlaklıkta
   ileri/geri kırpmanın (0,5 sn'de ≤ %14) ortalamasını `HEDEF` listesine yazar, `esitle()` her kareyi bu hedefe kazanç
   (< 1) ya da gama (> 1, beyazı patlatmaz) ile çeker. Son kart karartması 4 sn'ye yayıldı. Sonuç: en kötü %0,97 / %17,6.
+
+## KALITE=2 (2026-11-28 kalite testi)
+
+Ayrıntı: `../uzun_3d/NOTLAR.md` → "KALITE=2". Ortam değişkeni yoksa çıktı değişmez. Short için:
+
+```
+ffmpeg -i ../../sogutma-kulesi-duman-mi.mp4 -vn -c:a pcm_s16le $WORK/mix.wav        # ses mevcut videodan
+KALITE=2 FPS=60 LP_NUM_THREADS=1 WORK=$WORK OUTMP4=cikis.mp4 \
+  VENC="-c:v libx264 -preset slow -crf 16 -profile:v high -pix_fmt yuv420p -g 120" \
+  python3 render_sogutma_kulesi_3d.py render
+```
+
+`FPS` yalnız KALITE=2'de okunur (zaman çizelgesi saniye tabanlı; kare sayısı ölçeklenir, ses/altyazı zamanı aynı).
+`VENC` verilirse `dikey_kit.render` kodlama ayarlarını ondan alır. `dikey_kit.shots` KALITE=2'de 3D katmanı
+`G.birikim` ile alt örneklerden toplar.

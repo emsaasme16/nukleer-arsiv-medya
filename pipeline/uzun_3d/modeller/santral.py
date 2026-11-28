@@ -28,7 +28,10 @@ def tower_mesh(h=150.0):
 def cooling_tower(S, T, h=150.0, mat=BETON, steam=None, t=0.0, steam_col=(0.85, 0.87, 0.9), steam_a=0.5):
     """dogal cekisli kule: kabuk 10 m yukseklikte X kolonlar uzerinde baslar; tabanda su havuzu."""
     rb = 0.42 * h * 0.62
-    S.add(tower_mesh(h), T @ TRS((0, 10.0, 0)), mat)
+    S.add(tower_mesh(h) if not Q2 else ("kule_q2_%d" % int(h), lambda: m_hyperboloid(
+        rb, 0.26 * h * 0.62, 0.29 * h * 0.62, h - 10.0, (h - 10.0) * 0.78, 200, 120, 0.8)), T @ TRS((0, 10.0, 0)), mat)
+    if Q2:
+        tower_details(S, T, "k%d" % int(h), rb, 0.26 * h * 0.62, 0.29 * h * 0.62, h - 10.0, 10.0, mat)
     n = 48
     for i in range(n):
         a0 = 2 * math.pi * i / n
@@ -37,8 +40,8 @@ def cooling_tower(S, T, h=150.0, mat=BETON, steam=None, t=0.0, steam_col=(0.85, 
         p1 = np.array([math.cos(a1) * rb, 10.2, math.sin(a1) * rb])
         p2 = np.array([math.cos(a1) * rb, 0, math.sin(a1) * rb])
         p3 = np.array([math.cos(a0) * rb, 10.2, math.sin(a0) * rb])
-        S.add(CYL_LO, T @ align(p0, p1, 0.45), mat)
-        S.add(CYL_LO, T @ align(p2, p3, 0.45), mat)
+        S.add(Q(CYL_LO, CYL), T @ align(p0, p1, 0.45), mat)
+        S.add(Q(CYL_LO, CYL), T @ align(p2, p3, 0.45), mat)
     S.add(("havuz_kenar", lambda: m_lathe([(1.0, 0), (1.0, 1.0), (1.03, 1.0), (1.03, 0)], 72)),
           T @ TRS((0, 0, 0), s=(rb + 3, 1.2, rb + 3)), BETON_KOYU)
     S.add(PLANE, T @ TRS((0, 0.6, 0), s=(2 * rb + 5, 1, 2 * rb + 5)),
@@ -47,14 +50,16 @@ def cooling_tower(S, T, h=150.0, mat=BETON, steam=None, t=0.0, steam_col=(0.85, 
         top = h
         rtop = 0.29 * h * 0.62
         rng = np.random.default_rng(7)
-        N = 70
+        N = Q(70, 170)
+        if Q2:
+            steam_a = steam_a * 0.62
         for k in range(N):
             ph = (k / N + t * steam) % 1.0
             ang = rng.uniform(0, 6.28)
             rr = rng.uniform(0, 0.8) * rtop
             drift = np.array([1.0, 0, 0.3]) * ph * h * 0.9
             pos = np.array([math.cos(ang) * rr, top + ph * h * 0.75, math.sin(ang) * rr]) + drift
-            size = rtop * (0.55 + 1.6 * ph)
+            size = rtop * (0.55 + 1.6 * ph) * Q(1.0, 0.8)
             a = steam_a * (1 - ph) ** 1.3 * min(1.0, ph * 8)
             S.particle(tuple((T @ np.append(pos, 1))[:3]), size, (*steam_col, a), kind=1, seed=k * 0.71 + ph,
                        rot=k * 1.7)
@@ -63,9 +68,14 @@ def cooling_tower(S, T, h=150.0, mat=BETON, steam=None, t=0.0, steam_col=(0.85, 
 def containment_pwr(S, T, r=21.0, h=48.0, mat=BETON, alpha=1.0):
     """buyuk kuru PWR koruma kabi: dikey silindir + yari kure kubbe, kubbe tabani bilezik, gergi kolonlari."""
     m = mat.but(alpha=alpha)
-    S.add(("kab_govde", lambda: m_lathe([(1, 0), (1, 1)], 96)), T @ TRS((0, 0, 0), s=(r, h, r)), m)
-    S.add(("kubbe", lambda: m_lathe([(math.cos(a), math.sin(a)) for a in np.linspace(0, math.pi / 2, 24)], 96)),
+    sg = Q(96, 192)
+    S.add(("kab_govde", lambda: m_lathe([(1, 0), (1, 1)], 96)) if not Q2 else
+          ("kab_govde_q2", lambda: m_lathe([(1, y) for y in np.linspace(0, 1, 9)], sg)), T @ TRS((0, 0, 0), s=(r, h, r)), m)
+    S.add(("kubbe", lambda: m_lathe([(math.cos(a), math.sin(a)) for a in np.linspace(0, math.pi / 2, 24)], 96)) if not Q2
+          else ("kubbe_q2", lambda: m_lathe([(math.cos(a), math.sin(a)) for a in np.linspace(0, math.pi / 2, 48)], sg)),
           T @ TRS((0, h, 0), s=(r * 1.001, r * 0.92, r * 1.001)), m)
+    if Q2 and alpha >= 0.999:
+        containment_details(S, T, r, h, mat)
     S.add(("bilezik", lambda: m_lathe([(1.0, 0), (1.04, 0), (1.04, 1), (1.0, 1)], 96, smooth=False)),
           T @ TRS((0, h - 1.2, 0), s=(r, 1.4, r)), m.but(col=tuple(c * 0.9 for c in mat.col)))
     for i in range(3):        # 3 gergi kolonu (buttress)
@@ -77,7 +87,12 @@ def containment_pwr(S, T, r=21.0, h=48.0, mat=BETON, alpha=1.0):
 
 
 def building(S, T, w, h, d, mat=PANEL, roof=BETON_KOYU, doors=0, windows=0, t=0.0, lit=0.0):
-    S.add(BOX, T @ TRS((0, h / 2, 0), s=(w, h, d)), mat)
+    if Q2:
+        S.add(("bina_%d_%d_%d" % (w * 10, h * 10, d * 10), lambda: m_chamfer_box(w, h, d, 0.18)),
+              T @ TRS((0, h / 2, 0)), mat)
+        building_details(S, T, w, h, d, mat, roof)
+    else:
+        S.add(BOX, T @ TRS((0, h / 2, 0), s=(w, h, d)), mat)
     S.add(BOX, T @ TRS((0, h + 0.4, 0), s=(w + 0.6, 0.8, d + 0.6)), roof)
     for i in range(doors):
         x = -w / 2 + w * (i + 1) / (doors + 1)
@@ -87,6 +102,13 @@ def building(S, T, w, h, d, mat=PANEL, roof=BETON_KOYU, doors=0, windows=0, t=0.
         e = (1.0, 0.8, 0.55) if (lit > 0 and (i * 7) % 3 != 0) else (0, 0, 0)
         S.add(BOX, T @ TRS((x, h * 0.72, d / 2 + 0.06), s=(w / windows * 0.6, 1.6, 0.1)),
               CAM.but(emi=tuple(c * lit for c in e)))
+        if Q2:                                                   # pencere kasasi ve kayitlari
+            ww = w / windows * 0.6
+            for (cx, cy, sx, sy) in ((0, 0.85, ww + 0.2, 0.12), (0, -0.85, ww + 0.3, 0.18), (-ww / 2 - 0.05, 0, 0.12, 1.8),
+                                     (ww / 2 + 0.05, 0, 0.12, 1.8)):
+                S.add(BOX, T @ TRS((x + cx, h * 0.72 + cy, d / 2 + 0.12), s=(sx, sy, 0.16)), CELIK_KOYU)
+            for k in range(1, max(2, int(ww / 1.2))):
+                S.add(BOX, T @ TRS((x - ww / 2 + ww * k / max(2, int(ww / 1.2)), h * 0.72, d / 2 + 0.12), s=(0.06, 1.6, 0.06)), CELIK_KOYU)
 
 
 def lamp_post(S, T, h=9.0, on=1.0):
@@ -153,7 +175,9 @@ def pylon(S, T, h=32.0):
 
 
 def tank(S, T, r=6.0, h=10.0):
-    S.add(CYL, T @ TRS((0, h / 2, 0), s=(r, h, r)), Mat(srgb((200, 202, 205)), 0.45, 0.4, pat="boya", scale=0.6))
+    S.add(Q(CYL, CYL_HI), T @ TRS((0, h / 2, 0), s=(r, h, r)), Mat(srgb((200, 202, 205)), 0.45, 0.4, pat="boya", scale=0.6))
+    if Q2:
+        tank_details(S, T, r, h)
 
 
 def fence(S, T, length=60.0):
@@ -162,6 +186,9 @@ def fence(S, T, length=60.0):
     for i in range(n + 1):
         S.add(CYL_LO, T @ TRS((-length / 2 + i * 3, 1.2, 0), s=(0.05, 2.4, 0.05)), m)
     S.add(BOX, T @ TRS((0, 1.2, 0), s=(length, 2.2, 0.02)), m.but(alpha=0.25))
+    if Q2:
+        S.add(CYL_LO, T @ align((-length / 2, 2.35, 0), (length / 2, 2.35, 0), 0.035), m)
+        S.add(CYL_LO, T @ align((-length / 2, 0.1, 0), (length / 2, 0.1, 0), 0.025), m)
 
 
 def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True):
@@ -190,3 +217,186 @@ def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True):
     car(S, TRS((-5 + (t * 4.0) % 80, 0, 38), ry(math.pi / 2)), lights=1.0 if night else 0.0)
     car(S, TRS((70, 0, 44)), col=(0.75, 0.75, 0.78))
     car(S, TRS((74, 0, 44)), col=(0.08, 0.1, 0.2))
+
+
+# ----------------------------------------------------------------- KALITE=2 ayrintilari (yalnizca Q2'de cagrilir)
+CYL_HI = ("cyl_hi", lambda: m_cyl(48))
+KORKULUK = Mat(srgb((196, 170, 60)), 0.55, 0.3, pat="boya", scale=2.0)          # sari boyali korkuluk
+GALVANIZ = Mat(srgb((150, 154, 158)), 0.45, 0.85, pat="fircali", scale=2.0)
+UYARI = Mat(srgb((60, 10, 8)), 0.4, emi=(4.0, 0.25, 0.12))                       # ucak ikaz lambasi
+
+
+def hyper_r(y, r_base, r_throat, r_top, h, y_throat):
+    """m_hyperboloid ile ayni profil: kabuk yuksekligi y'deki dis yaricap."""
+    if y <= y_throat:
+        k = y / y_throat
+        return r_throat + (r_base - r_throat) * (1 - k) ** 1.6
+    k = (y - y_throat) / (h - y_throat)
+    return r_throat + (r_top - r_throat) * k ** 1.8
+
+
+def m_chamfer_box(w, h, d, b):
+    """pahli kutu (metre olcekli, merkez orijinde): 24 noktanin dis bukey kabugu, duz normaller."""
+    from scipy.spatial import ConvexHull
+    pts = []
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            for sz in (-1, 1):
+                pts += [(sx * (w / 2 - b), sy * (h / 2 - b), sz * d / 2), (sx * (w / 2 - b), sy * h / 2, sz * (d / 2 - b)),
+                        (sx * w / 2, sy * (h / 2 - b), sz * (d / 2 - b))]
+    v = np.array(pts, float)
+    hull = ConvexHull(v)
+    tris = []
+    for f, eq in zip(hull.simplices, hull.equations):
+        a, bb, c = v[f[0]], v[f[1]], v[f[2]]
+        nn = eq[:3]
+        if np.dot(np.cross(bb - a, c - a), nn) < 0:
+            bb, c = c, bb
+        for q in (a, bb, c):
+            tris.append((*q, *nn))
+    return np.array(tris, np.float32)
+
+
+def _box_tris(c, s, R=None):
+    """birlesik mesh icin: kutu ucgenleri (konum + normal) dunya disinda yerel koordinatta."""
+    bx = m_box().astype(np.float64)
+    R = np.eye(3) if R is None else R
+    p = (bx[:, :3] * np.asarray(s)) @ R.T + np.asarray(c)
+    n = bx[:, 3:] @ R.T
+    return np.concatenate([p, n], 1)
+
+
+def _cyl_tris(a, b, r, seg=8):
+    M = align(a, b, r)
+    cy = m_cyl(seg, False).astype(np.float64)
+    p = cy[:, :3] @ M[:3, :3].T + M[:3, 3]
+    Ninv = np.linalg.inv(M[:3, :3]).T
+    n = cy[:, 3:] @ Ninv.T
+    n /= np.linalg.norm(n, axis=1, keepdims=True) + 1e-12
+    return np.concatenate([p, n], 1)
+
+
+def m_tower_ladder(rfun, y0, y1, off=0.6, width=0.5, step=0.32, cage=1.4):
+    """kabuk disinda profili izleyen dikme merdiven: iki korkuluk, basamaklar, emniyet kafesi halkalari,
+    her 30 m'de dinlenme sahanligi. Tek mesh (yerel: +x yonunde, y yukari)."""
+    parts = []
+    ys = np.arange(y0, y1, 1.0)
+    for sz in (-width / 2, width / 2):
+        pts = [(rfun(y) + off, y, sz) for y in ys]
+        parts.append(m_tube(pts, 0.035, 6).astype(np.float64))
+    for y in np.arange(y0 + 0.2, y1, step):
+        x = rfun(y) + off
+        parts.append(_box_tris((x, y, 0), (0.04, 0.04, width)))
+    for y in np.arange(y0 + 2.5, y1, cage):
+        x = rfun(y) + off
+        ring = [(x + 0.35 + 0.42 * math.cos(a), y, 0.42 * math.sin(a) * 1.3) for a in np.linspace(-1.9, 1.9, 12)]
+        parts.append(m_tube(ring, 0.02, 4).astype(np.float64))
+    for y in np.arange(y0 + 30, y1 - 5, 30):
+        x = rfun(y) + off
+        parts.append(_box_tris((x + 0.6, y - 0.05, 0), (1.6, 0.08, 2.4)))
+        for sz in (-1.2, 1.2):
+            parts.append(_box_tris((x + 0.6, y + 0.55, sz), (1.6, 0.05, 0.05)))
+        parts.append(_box_tris((x + 1.4, y + 0.55, 0), (0.05, 0.05, 2.4)))
+    return np.concatenate(parts).astype(np.float32)
+
+
+def m_spray(rb, n=28):
+    """kule icindeki sicak su dagitim (puskurtme) borulari: merkez yukselen boru + radyal kollar + halka."""
+    parts = [_cyl_tris((0, 0, 0), (0, 1.0, 0), 1.2, 16)]
+    for i in range(n):
+        a = 2 * math.pi * i / n
+        parts.append(_cyl_tris((0, 1.0, 0), (math.cos(a) * rb, 1.0, math.sin(a) * rb), 0.18, 8))
+        for k in range(1, 7):                          # puskurtme memeleri
+            q = k / 7 * rb
+            parts.append(_box_tris((math.cos(a) * q, 0.78, math.sin(a) * q), (0.12, 0.35, 0.12)))
+    for rr in (rb * 0.45, rb * 0.8):
+        ring = [(rr * math.cos(a), 1.0, rr * math.sin(a)) for a in np.linspace(0, 2 * math.pi, 96)]
+        parts.append(m_tube(ring, 0.14, 6).astype(np.float64))
+    return np.concatenate(parts).astype(np.float32)
+
+
+def tower_details(S, T, key, rb, rt, rtop, hs, y0, mat, ladder_ang=0.67, ic=True):
+    """dogal cekisli kule ayrintilari (Q2): ust saçak bilezigi, taban bilezik kirisi, dis merdiven, ikaz lambalari,
+    ic puskurtme borulari. key: mesh onbellek anahtari."""
+    yt = hs * 0.78
+    rf = lambda y: hyper_r(y, rb, rt, rtop, hs, yt)
+    S.add(("%s_sacak" % key, lambda: m_lathe([(rtop - 1.6, hs - 0.2), (rtop + 0.55, hs - 0.2), (rtop + 0.75, hs + 0.6),
+                                              (rtop + 0.55, hs + 1.2), (rtop - 1.6, hs + 1.2)], 200, smooth=False)),
+          T @ TRS((0, y0, 0)), mat)
+    S.add(("%s_kiris" % key, lambda: m_lathe([(rb - 1.4, 0), (rb + 0.5, 0), (rb + 0.5, 1.6), (rb - 1.4, 1.6)], 200,
+                                             smooth=False)), T @ TRS((0, y0 - 0.6, 0)), mat)
+    S.add(("%s_merdiven" % key, lambda: m_tower_ladder(rf, 0.5, hs + 1.0)), T @ TRS((0, y0, 0), ry(-ladder_ang)), GALVANIZ)
+    for i in range(8):
+        a = 2 * math.pi * i / 8 + 0.2
+        S.add(SPH_LO, T @ TRS((math.cos(a) * (rtop + 0.8), y0 + hs + 1.5, math.sin(a) * (rtop + 0.8)), s=0.35), UYARI)
+    for i in range(4):
+        a = 2 * math.pi * i / 4 + 0.6
+        r = rf(hs * 0.5) + 0.5
+        S.add(SPH_LO, T @ TRS((math.cos(a) * r, y0 + hs * 0.5, math.sin(a) * r), s=0.3), UYARI)
+    if ic:
+        S.add(("%s_puskurtme" % key, lambda: m_spray(rb * 0.9)), T @ TRS((0, y0 + 0.6, 0)), GALVANIZ.but(col=srgb((128, 130, 132)), rough=0.75, metal=0.2))
+    # kolon temel kaideleri (X kolonlarin oturdugu)
+    S.add(("%s_kaide" % key, lambda: m_lathe([(rb - 1.0, 0), (rb + 1.0, 0), (rb + 1.0, 0.5), (rb - 1.0, 0.5)], 200,
+                                             smooth=False)), T @ TRS((0, 0.0, 0)), mat)
+
+
+def containment_details(S, T, r, h, mat):
+    """koruma kabi ayrintilari (Q2): havalandirma bacasi (kab yuzeyinde, kubbe ustune kadar), ana buhar borulari,
+    personel kapisi sahanligi + korkuluk, kubbe tepesinde korkuluklu platform."""
+    a = 0.35 * math.pi
+    top = h + r * 0.92 + 9.0
+    cx, cz = math.cos(a) * (r + 1.6), math.sin(a) * (r + 1.6)
+    S.add(CYL_HI, T @ TRS((cx, top / 2, cz), s=(1.1, top, 1.1)), GALVANIZ)
+    for y in np.arange(6.0, h + r * 0.6, 6.0):
+        S.add(BOX, T @ TRS((math.cos(a) * (r + 0.8), y, math.sin(a) * (r + 0.8)), ry(-a), (1.6, 0.35, 0.35)), GALVANIZ)
+    S.add(CYL_HI, T @ TRS((cx, top + 0.3, cz), s=(1.25, 0.6, 1.25)), CELIK_KOYU)
+    for z in (-5.5, 5.5):                                         # ana buhar hatlari -> turbin binasi
+        S.add(CYL_HI, T @ align((r * 0.98, 24.0, z), (24.0, 24.0, z), 0.55), CELIK)
+        for x in (r + 0.8, r + 2.0):
+            S.add(BOX, T @ TRS((x, 12.0, z), s=(0.35, 24.0, 0.35)), CELIK_KOYU)
+    ah = 2.3                                                     # ekipman kapagi sahanligi
+    px, pz = math.cos(ah) * (r + 1.6), math.sin(ah) * (r + 1.6)
+    S.add(BOX, T @ TRS((px, 7.0, pz), ry(-ah), (3.0, 0.2, 6.0)), GALVANIZ)
+    for sz in (-3.0, 3.0):
+        S.add(BOX, T @ TRS((px, 8.1, pz), ry(-ah)) @ TRS((0, 0, sz), s=(3.0, 0.06, 0.06)), KORKULUK)
+    for k in range(8):
+        y = 7.0 * k / 8
+        S.add(BOX, T @ TRS((math.cos(ah) * (r + 3.2 + k * 0.28), y + 0.4, math.sin(ah) * (r + 3.2 + k * 0.28)), ry(-ah),
+                           (0.28, 0.08, 1.2)), GALVANIZ)
+    S.add(CYL_HI, T @ TRS((0, h + r * 0.92 + 0.15, 0), s=(2.2, 0.3, 2.2)), CELIK_KOYU)
+    S.add(("kubbe_korkuluk", lambda: m_torus(1.0, 0.012, 64, 6)), T @ TRS((0, h + r * 0.92 + 1.2, 0), s=(2.2, 1, 2.2)),
+          KORKULUK)
+
+
+def building_details(S, T, w, h, d, mat, roof, seed=0):
+    """bina ayrintilari (Q2): parapet, cati havalandirma (HVAC) uniteleri ve fanlar, dis inis borulari,
+    duvarda kablo tavasi/boru hatti, pencere kayitlari, cati merdiveni."""
+    rng = np.random.default_rng(seed + int(w * 7 + d * 3))
+    for (cx, cz, sx, sz) in ((0, d / 2, w + 0.6, 0.3), (0, -d / 2, w + 0.6, 0.3), (w / 2, 0, 0.3, d + 0.6), (-w / 2, 0, 0.3, d + 0.6)):
+        S.add(BOX, T @ TRS((cx, h + 1.2, cz), s=(sx, 0.9, sz)), roof)
+    nu = max(1, int(w * d / 500))
+    for k in range(nu):
+        ux, uz = rng.uniform(-w * 0.35, w * 0.35), rng.uniform(-d * 0.3, d * 0.3)
+        uw, ud = rng.uniform(2.5, 4.5), rng.uniform(2.0, 3.0)
+        S.add(("hvac", lambda: m_chamfer_box(1.0, 1.0, 1.0, 0.06)), T @ TRS((ux, h + 1.6, uz), s=(uw, 1.6, ud)), GALVANIZ)
+        for f in (-0.25, 0.25):
+            S.add(CYL, T @ TRS((ux + f * uw, h + 2.45, uz), s=(uw * 0.18, 0.12, uw * 0.18)), CELIK_KOYU)
+    for sx in (-1, 1):                                          # inis borulari (on yuz koseleri)
+        S.add(CYL_LO, T @ TRS((sx * (w / 2 - 0.6), h / 2, d / 2 + 0.2), s=(0.12, h, 0.12)), CELIK_KOYU)
+    S.add(BOX, T @ TRS((0, h * 0.45, d / 2 + 0.25), s=(w * 0.8, 0.25, 0.4)), GALVANIZ)            # kablo tavasi
+    for x in np.linspace(-w * 0.4, w * 0.4, max(2, int(w / 6))):
+        S.add(BOX, T @ TRS((x, h * 0.45 - 0.3, d / 2 + 0.2), s=(0.12, 0.5, 0.3)), GALVANIZ)
+    lx = w / 2 - 1.5                                            # cati merdiveni (yan yuz)
+    S.add(("bina_merdiven_%d" % int(h), lambda: m_tower_ladder(lambda y: 0.0, 0.3, h + 1.6, 0.0, 0.45, 0.3, 1.5)),
+          T @ TRS((w / 2 + 0.1, 0, d / 2 - 2.0)), GALVANIZ)
+
+
+def tank_details(S, T, r, h):
+    S.add(("tank_kubbe", lambda: m_lathe([(math.cos(a), math.sin(a) * 0.18) for a in np.linspace(0, math.pi / 2, 16)], 64)),
+          T @ TRS((0, h, 0), s=(r, r, r)), Mat(srgb((200, 202, 205)), 0.45, 0.4, pat="boya", scale=0.6))
+    S.add(("tank_merdiven_%d" % int(h), lambda: m_tower_ladder(lambda y: 0.0, 0.3, h + 0.6, 0.0, 0.45, 0.3, 1.5)),
+          T @ TRS((r + 0.05, 0, 0)), GALVANIZ)
+    S.add(("tank_korkuluk", lambda: m_torus(1.0, 0.01, 64, 6)), T @ TRS((0, h + 1.1, 0), s=(r * 0.98, 1, r * 0.98)), KORKULUK)
+    for y in (h * 0.33, h * 0.66):
+        S.add(("tank_bant", lambda: m_lathe([(1.0, 0), (1.006, 0), (1.006, 1), (1.0, 1)], 64, smooth=False)),
+              T @ TRS((0, y, 0), s=(r, 0.25, r)), CELIK_KOYU)
