@@ -7,35 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 6. reaktoru-yoneten-gec-notronlar.mp4 (57,80 sn)
-
-**YouTube başlığı:** Reaktörü kim yönetir? Geç kalan nötronlar #Shorts
-
-**YouTube açıklaması:**
-60 saniyede: Bir uranyum-235 çekirdeği bölündüğünde nötronların %99'undan fazlası yaklaşık 10⁻¹³ saniye içinde çıkar; bunlara anlık nötron denir. ABD Enerji Bakanlığı'nın (DOE) reaktör teorisi el kitabına göre küçük bir kısmı ise gecikmiş nötrondur: önce bir bölünme parçası beta bozunmasına uğrar, nötron ancak ondan sonra çıkar. Bu bekleme saniyenin bir kesrinden neredeyse bir dakikaya kadar sürer. U-235'te bütün nötronların yalnızca 0,0065'i (1.000'de 6,5) gecikmiş nötrondur. El kitabının örneğinde, yalnız anlık nötronlarla bir nötron kuşağı 5 × 10⁻⁵ saniye (saniyenin 20 binde biri) sürer; gecikmiş nötronlar hesaba katılınca 0,0813 saniyeye çıkar (yaklaşık 1.600 kat; hesap). El kitabına göre gecikmiş nötronlar tepkimeyi yavaşlatmasaydı güç çok hızlı sıçrardı ve kontrol mümkün olmazdı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), "DOE Fundamentals Handbook: Nuclear Physics and Reactor Theory, Volume 1" (DOE-HDBK-1019/1-93), "Prompt and Delayed Neutrons": https://www.energy.gov/documents/doe-hdbk-1019-93vol1
-
-Devamı kanalda: Bölüm 3.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-60 saniyede: 1.000 nötrondan yalnızca 6,5'i geç doğar ve reaktörü onlar yönetir. Nötronların %99'undan fazlası bölünmeyle aynı anda çıkar; gecikmiş nötronlar ise bir bölünme parçası bozunduktan sonra, saniyenin kesrinden neredeyse bir dakikaya kadar bekleyip gelir. Bu gecikme nötron kuşağını yaklaşık 1.600 kat uzatır ve reaktörü kontrol edilebilir yapar. Kaynak: ABD Enerji Bakanlığı (DOE-HDBK-1019/1-93, Prompt and Delayed Neutrons). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- DOE-HDBK-1019/1-93, s. 29: "The great majority (over 99%) of the neutrons produced in fission are released within about 10-13 seconds of the actual fission event. These are called prompt neutrons. A small portion of fission neutrons are delayed neutrons, which are produced for some time after the fission process has taken place. The delayed neutrons are emitted immediately following the first beta decay of a fission fragment known as a delayed neutron precursor."
-- DOE-HDBK-1019/1-93, s. 30: "The delayed neutron fractions (β) for the fissile nuclides of most interest are as follows: uranium-233 (0.0026), uranium-235 (0.0065), uranium-238 (0.0148), and plutonium-239 (0.0021)." (Tablo 3: U-235 öncül grupları yarı ömrü 0,23-55,7 s.)
-- DOE-HDBK-1019/1-93, s. 32 (özet): "Half-lives vary from fractions of a second to almost a minute."
-- DOE-HDBK-1019/1-93, s. 31: "A neutron generation time in the range of 10-4 seconds to 10-5 seconds or faster could result in very rapid power excursions, and control would not be possible without the dependence upon delayed neutrons to slow down the rate of the reaction."
-- DOE-HDBK-1019/1-93, s. 31 (örnek): "If a reactor were to be operated in a sustained chain reaction using only prompt neutrons (β = 0), the generation time from the previous example would be about 5 x 10-5 seconds. However, by operating the reactor such that a 0.0065 fraction of neutrons are delayed, the generation life time is extended to 0.0813 seconds, providing time for adequate operator control." (0,0813 / 0,00005 ≈ 1.626 → "yaklaşık 1.600 kat", hesap.)
-- Görsel not: atom ölçeğinde bölünme parçası olarak Rb-93 paketi çizildi (genel "bölünme parçası"; seste ve ekranda belirli bir çekirdek adı yok); hızlı/yavaş zincirlerdeki tempo farkı temsilîdir.
-
----
-
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
