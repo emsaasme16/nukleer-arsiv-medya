@@ -46,7 +46,7 @@ TRAFO = Mat(srgb((92, 100, 96)), 0.6, 0.2, pat="boya", scale=1.0)
 BETON = Mat(srgb((150, 146, 138)), 0.92, pat="beton", scale=0.35)
 GOVDE = Mat(srgb((70, 56, 42)), 1.0, pat="ahsap", scale=1.0)
 YAPRAK = [Mat(srgb(c), 1.0, pat="cim", scale=0.4) for c in ((30, 44, 30), (36, 50, 32), (46, 60, 34), (56, 66, 38))]
-CALI = Mat(srgb((54, 70, 38)), 1.0, pat="cim", scale=0.5)
+CALI = Mat(srgb((34, 46, 28)), 1.0, pat="cim", scale=0.6)
 OT = Mat(srgb((46, 56, 34)), 1.0, pat="cim", scale=0.5)
 ARAC_RENK = [(0.55, 0.05, 0.05), (0.75, 0.75, 0.78), (0.08, 0.1, 0.2), (0.35, 0.36, 0.38), (0.9, 0.9, 0.88),
              (0.12, 0.22, 0.4)]
@@ -342,6 +342,9 @@ def _yerlesim(A, merkez, yaricap, tohum, tur, gol, gorus, bos, yollar, R_out):
     bx = c[0] + np.cos(aa) * rr
     bz = c[2] + np.sin(aa) * rr
     okb = np.ones(m, bool)
+    fo = fbm(bx / 260.0, bz / 260.0, tohum + 31, 4)                 # yalniz orman kenari ve tarla siniri boyunca
+    he = np.abs(fbm(bx / 140.0, bz / 140.0, tohum + 41, 2) - 0.5)
+    okb &= ((fo > 0.5) & (fo < 0.58)) | (he < 0.04)
     if gol is not None:
         okb &= A.gol_d(bx, bz) > 6.0
     for (qx, qz, qr) in bos:
@@ -428,8 +431,15 @@ def _tree_mesh(T, idx, cen, col, lod, part):
 
 
 def _bush_mesh(B, idx, cen):
-    Ms = [TRS((B["x"][i] - cen[0], B["y"][i] - cen[1] + B["s"][i] * 0.35, B["z"][i] - cen[2]), ry(i * 1.3),
-              (B["s"][i] * 1.2, B["s"][i] * 0.7, B["s"][i])) for i in idx]
+    """cali: 3 duzensiz, ic ice gecen kucuk top (tek puruzsuz kubbe degil)."""
+    Ms = []
+    for i in idx:
+        s = B["s"][i]
+        for k, (ox, oz, f) in enumerate(((0, 0, 1.0), (0.55, 0.3, 0.7), (-0.4, 0.5, 0.65))):
+            a = i * 1.3 + k * 2.1
+            Ms.append(TRS((B["x"][i] - cen[0] + (ox * math.cos(a) - oz * math.sin(a)) * s,
+                           B["y"][i] - cen[1] + s * 0.3 * f, B["z"][i] - cen[2] + (ox * math.sin(a) + oz * math.cos(a)) * s),
+                          ry(a) @ rx(0.3 * k), (s * 0.8 * f, s * 0.6 * f, s * 0.75 * f)))
     return _cat([_xf_many(_base("sph64"), Ms)])
 
 
@@ -1039,8 +1049,8 @@ def _hazirla(key, merkez, yaricap, tohum, santral_tur, gol, gorus, bos, pompa, R
                 ok &= (x - bx) ** 2 + (z - bz) ** 2 > (br + 10) ** 2
             return ok
         return f
-    for (nm, mat, th0, th1, s, sd) in (("tarla", TARLA, 0.62, 0.72, 180.0, 61), ("kuru", CIM_B, 0.3, 0.4, 220.0, 71),
-                                       ("koyu", CIM_C, 0.55, 0.75, 120.0, 81)):
+    for (nm, mat, th0, th1, s, sd) in (("tarla", TARLA, 0.66, 2.0, 180.0, 61), ("kuru", CIM_B, -1.0, 0.34, 220.0, 71),
+                                       ("koyu", CIM_C, 0.63, 2.0, 120.0, 81)):
         statik.append(("cv_%s_%s" % (key, nm), (lambda m=maske(th0, th1, s, sd): m_grid(A, c[0], c[2], half_in, 12.0,
                                                                                          mask=m, lift=0.22)),
                        mat.but(cast=False), T4((c[0], 0, c[2]))))
