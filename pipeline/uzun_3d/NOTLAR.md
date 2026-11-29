@@ -141,3 +141,43 @@ uzunluğu desene özel veri taşır (bkz. `_fs_yesil`); `Sahne.site_c` saha merk
   yönünde 90° dilim açar. Kap kubbesinde güneş lekesi oluşmasın diye `bolum03.mat_kap` daha mat çelik (pürüzlülük 0,78) kullanır.
 - Poppins'te ↑ ↓ yok ve `T()`/`card()` bunları çizmez: ekranda "artar / düşer / azalır" yazılır.
 - Küçük resim: `KALITE=2 KALITE_CIKIS=1440 python3 kucuk_resim03.py ../../bolum-03`.
+
+## 4. aşama (2026-11-29): Dünya, bulut, kozmik ışın, uçak modelleri
+
+Yeni, yeniden kullanılabilir modüller `modeller/` altında. Mevcut betikler bunları çağırmaz; KALITE'siz çıktı bire bir aynı
+(6 kare + Bölüm 2 t = 4, piksel farkı 0). Motor değişikliği yalnız iki isteğe bağlı kanca:
+`S.arka = fn(R, S, cam)` (gökyüzü yerine tam ekran arka plan; `R.ms` bağlı, derinlik 1,0) ve
+`S.on_cizim = fn(R, S, cam)` (parçacıklardan sonra, derinlik testi açık / yazımı kapalı). Atanmazsa motor eski yoldan geçer.
+
+- `arka.py`: `gurultu_hacmi()` (128³ RGBA dösenebilir Perlin-Worley + Worley fbm, ~7 sn bir kez; `~/.cache/nukleer_arsiv/`,
+  `NA_ONBELLEK` ile değişir, atomik yazım → çok süreçli render güvenli), `doku3d(R)`, `program(R, ad, fs)`, `kamera(prog, cam)`,
+  `ara_hedef`, `kopyala`. Göz ışını `invP` + `kamR` ile kurulur (inv(VP) ile uzak düzlemden kurmak float32'de ekranda kare
+  bloklar üretiyordu).
+- `bulut.py`: `bulut_denizi(S, irtifa=11000, taban=6200, tepe=8200, kaplama=0.6, tip=0.55, t=0, gunes=None,
+  ruzgar=(14,0,5), olcek=1.0, adim=200, parlaklik=1.0, ortam=1.0, yer=True, yer_y=0, pus=None, su=0.55,
+  kaplama_olcek=26000, sekil_olcek=5200, ayrinti_olcek=420, sonum=0.05, gunes_col=(2.6,2.5,2.35), gunes_disk=0, uzak=160000)`.
+  Metre birimi. Seyirde uçak bulut denizinin üstünde; alçakta `irtifa=göz y, taban=1700, tepe=2900, tip=0.95, yer=False`
+  (yeri motor nesneleri / `cevre` çizer). `S.sun_*`, `S.sky_*`, `S.gnd` (IBL alt yarıküre: bulut üstünde parlak), `S.fog`
+  de ayarlanır. Uçak hızıyla akış: `ruzgar=(230, 0, 6)` (+x uçuşta bulutlar geriye akar).
+- `dunya.py`: `dunya(S, merkez=(0,0,0), R=6371, t=0, donme=0.02, bulut_donme=0.026, faz=0, eksen_egim=0.41,
+  gunes=(0.8,0.25,0.5), gunes_siddet=22, yildiz=1, sehir=1.6, parlama=1, bulut=1, poz=1, kabartma=4, atm_olcek=1)`;
+  `alan_cizgileri(S, merkez, R, gorunurluk=1, Lar=(2.0,2.9,4.1), n_boylam=6, kalinlik=None, egim=0.18, t=0)`.
+  km birimi önerilir (`Cam(..., near=50, far=400000)`). Haritalar (4096×2048: yüzey RGB, ek RGBA, bulut) ilk çağrıda ~65 sn,
+  sonra önbellekten. Dünya `gl_FragDepth` yazar: alan çizgileri arkada doğru gizlenir. Alan çizgisi mesh'leri önbellekli
+  (eski betikteki gibi her karede yeni anahtar üretmez).
+- `kozmik.py`: `kesit(S, t, oran=7, x_yari=11, seed=7, sabit=(), genislik=1.5, guc=3.2, isik=1, flash=True, parl=1,
+  iz_boyu=9, iz_guc=0.16)`, `kamera(alt=-1.6, ust=40, x=0, fov=26)`, `olcek_ciz(img, cam, x=-9.8, isaretler=((0,"0 km"),
+  (11,"≈ 11 km")), yaz=fn(img, metin, x, y))`, `saganak(seed, x0, E0)`, `yagmur(t, ...)`, `yogunluk_profili()`.
+  km birimi, y = irtifa. `sabit=[(başlangıç_sn, x_km, E_GeV)]` büyük sağanak yerleştirir. Benzetim: atmosfer derinliği
+  X = 1030·e^(−y/7,2) g/cm², hadron λ ≈ 90-110, EM X0 = 37 g/cm², kritik enerji 0,16 GeV, muon 2 MeV/(g/cm²).
+  Zaman ortalamalı iz yoğunluğu 8-12 km'de en çok, yerde ~%11 (tepeye göre).
+- `ucak.py`: `ucak(S, T, t=0, flap=0, aileron=0, teker=0, isik=1, buhar=0, fan_hiz=2.5, ayrinti=True)`. Burun +x, sağ kanat +z,
+  metre; `T` ölçek içerebilir (kozmik kesitte `TRS(..., s=0.048)` km'de ~3 km simge). `kanat_plan(z)`, `kesit(x)`, `yuzey(x, th)`
+  yardımcıları kamera kapsamı hesabı için dışarıdan kullanılabilir.
+
+Örnek / karşılaştırma: `ornek/kalite-testi/gorsel_test.py` (`KALITE=2 python3 gorsel_test.py hepsi CIKIS`), sonuçlar ve kare
+süreleri `ornek/kalite-testi/RAPOR.md` → "4. aşama".
+
+Kare süresi (KALITE=2, 4 alt örnek, 1080×1920, 4 çekirdek, önbellek dolu): Dünya 2,4-3,8 sn; kozmik kesit 3-3,7 sn;
+uçak gök fonunda 3,8 sn; bulut denizi + uçak 11-16 sn (bulut ray-marching kare süresinin ~%70'i); kalkış (cevre + bulut)
+~15 sn. KALITE'siz (tek örnek): ucak-1 2,3 sn, kozmik 1,3 sn, Dünya 0,7 sn.

@@ -98,3 +98,36 @@ KALITE=2 FPS=60 LP_NUM_THREADS=1 WORK=$WORK OUTMP4=cikis.mp4 \
 - 3. aşama (2026-11-29, ağaç ve yeşil alan): `cevre_doldur` kullanan Short'lar (soğutma kulesi, reaktör kritik, uçak
   radyasyon) KALITE=2'de yeni ağaç/çim/kıyıyı kendiliğinden alır; betik değişikliği gerekmez. Eski görünüm:
   `KALITE_YESIL=0`. Ayrıntı: `../uzun_3d/NOTLAR.md`, `ornek/kalite-testi/RAPOR.md`.
+
+## Dünya / bulut / kozmik ışın / uçak modelleri (2026-11-29, 4. aşama)
+
+Ayrıntı ve fonksiyon imzaları: `../uzun_3d/NOTLAR.md` → "4. aşama". Mevcut Short betikleri bu modelleri kendiliğinden
+KULLANMAZ (çıktıları değişmez); yeni Short'ta `dikey_kit` içe aktarıldıktan sonra:
+
+```
+from dikey_kit import *
+import bulut, dunya, kozmik, ucak            # ../uzun_3d/modeller yolda
+
+def sh_seyir(u, t):                            # bulut denizinin üstünde seyir (metre)
+    P = np.array((0.0, 11000.0, 0.0)); S = Sahne()
+    bulut.bulut_denizi(S, irtifa=11000, t=t, gunes=(-0.45, 0.42, 0.75), ruzgar=(230, 0, 6))
+    S.exposure, S.bloom, S.bloom_th, S.shadow_box = 0.6, 0.22, 2.5, (tuple(P), 40)
+    ucak.ucak(S, TRS(tuple(P)), t=t)
+    return ciz(S, Cam(tuple(P + (-150, 22, 135)), tuple(P + (4, -8, 0)), fov=40, near=0.3, far=250000), t)
+
+def sh_dunya(u, t):                            # uzaydan Dünya (km)
+    S = Sahne(); dunya.dunya(S, t=t, faz=1.0); dunya.alan_cizgileri(S, gorunurluk=0.8, t=t)
+    S.exposure, S.bloom, S.bloom_th, S.ssao, S.shadow = 1.0, 0.3, 2.0, 0.0, False
+    return ciz(S, Cam((-20000, 9000, 46000), (0, 0, 0), fov=38, near=50, far=400000), t)
+
+def sh_kozmik(u, t):                           # hava sağanağı yan kesiti (km); ölçek yazısı frame() içinde
+    S = Sahne(); kozmik.kesit(S, t)
+    ucak.ucak(S, TRS((3, 11, 1), s=0.048), t=t, isik=0, ayrinti=False)
+    return ciz(S, kozmik.kamera(), t)
+# frame(): img = shots(...); kozmik.olcek_ciz(img, kozmik.kamera(), yaz=lambda im, s, x, y: label(im, s, x + 70, y, 1, 40, WHITE, F_B))
+```
+
+Kurallar: tek model (uçak, Dünya) kadraj genişliğinin %60'ını geçmez (`ornek/kalite-testi/gorsel_test.py:ucak_kapsama`);
+motor yakın çekimi yerine kanat üstü bakış (`ucak-2` örneği). PARLAMA YOK: örnek karelerde ≥245 piksel oranı en çok %0,19.
+Kare süresi: bulut denizi + uçak 11-16 sn / kare (KALITE=2, 4 alt örnek); 60 fps 50 sn'lik Short ≈ 3000 kare → 4 çekirdekte
+~9-13 saat. Gerekirse `bulut_denizi(..., olcek=0.5)` (ara doku + bikubik büyütme; bulut-1 karesi 13,3 → 5,3 sn, bulutlar hafif yumuşar).
