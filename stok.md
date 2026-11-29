@@ -7,37 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. ucakta-radyasyon-alir-miyiz.mp4 (52,08 sn)
-
-**YouTube başlığı:** Uçakta radyasyon alır mıyız? #Shorts
-
-**YouTube açıklaması:**
-Uçak kalkıyor ve aldığın radyasyon artıyor. Neden? Uzaydan Dünya'ya sürekli kozmik radyasyon gelir; Dünya'nın manyetik kalkanı ve atmosferi bunun çoğunu durdurur. ABD Çevre Koruma Ajansı'na (EPA) göre uçarken uzaya daha yakınız ve bizi koruyan atmosfer azaldığı için yerdekinden daha fazla kozmik radyasyon alırız. ABD'de doğu kıyısından batı kıyısına (New York - Los Angeles) tek yön bir uçuş yaklaşık 2-5 milirem (0,02-0,05 mSv) verir; bu uzunlukta iki uçuş, yaklaşık bir göğüs röntgeni kadardır (ABD Nükleer Düzenleme Kurulu'na göre bir göğüs röntgeni yaklaşık 10 milirem). ABD'de kişi başına yıllık ortalama doz 620 milirem; EPA'ya göre çoğu insan toplam dozuna kayda değer bir şey ekleyecek kadar sık uçmaz. Hava yolu ekiplerinin kozmik radyasyon dozunu ABD Federal Havacılık İdaresi (FAA) takip eder. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Çevre Koruma Ajansı (EPA), "Cosmic Radiation" (RadTown): https://www.epa.gov/radtown/cosmic-radiation
-- ABD Nükleer Düzenleme Kurulu (NRC), "Doses in Our Daily Lives": https://www.nrc.gov/about-nrc/radiation/around-us/doses-daily-lives.html
-
-Devamı kanalda: Bölüm 7.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Uçak kalkıyor ve aldığın radyasyon artıyor. Yükseldikçe uzaya yaklaşırız ve bizi koruyan atmosfer azalır. ABD'de kıyıdan kıyıya tek yön bir uçuş yaklaşık 2-5 milirem verir; iki uçuş yaklaşık bir göğüs röntgeni kadardır. Yıllık ortalama doz ise 620 milirem. Kaynaklar: ABD Çevre Koruma Ajansı (EPA, Cosmic Radiation), ABD Nükleer Düzenleme Kurulu (NRC, Doses in Our Daily Lives). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- EPA, Cosmic Radiation: "Radiation from space is called cosmic radiation, which is constantly hitting the Earth."
-- EPA: "The Earth's atmosphere and magnetic shield protect us from cosmic radiation." / "The magnetic shield diverts most of the radiation around the earth. Earth's atmosphere shields us from most of the remaining radiation that travels to Earth."
-- EPA: "When we fly in an airplane, we are closer to outer space. With less atmosphere to protect us, we are exposed to more cosmic radiation than when we are standing on the ground."
-- EPA: "If we take a one-way flight across the country (New York to Los Angeles), we likely receive 2-5 millirem (mrem), or 0.02-0.05 millisieverts (mSv), of radiation. The radiation from two cross-country flights is about equal to the radiation dose from a single chest x-ray."
-- EPA: "In the United States, the average dose of radiation people receive is 620 mrem (6.2 mSv) per year. Most people do not fly frequently enough to add a significant amount to their total radiation dose." / "The Federal Aviation Administration (FAA) tracks crew members' exposure to cosmic radiation".
-- NRC, Doses in Our Daily Lives: "a chest x-ray typically gives a dose of about 0.01 rem (10 millirem)".
-- Görsel not: uçak genel çift motorlu yolcu uçağı (belirli model/firma yok, logo yok); Dünya'nın manyetik alan çizgileri ve parçacık sapması temsilîdir.
-
----
-
 ## 2. reaktor-yakiti-bomba-yakitiyla-ayni-mi.mp4 (58,76 sn)
 
 **YouTube başlığı:** Reaktör yakıtı bomba yakıtıyla aynı mı? #Shorts
