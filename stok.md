@@ -7,36 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 2. kontrol-cubugu-reaktoru-nasil-durdurur.mp4 (57,77 sn)
-
-**YouTube başlığı:** Reaktörü bir anda ne durdurur? #Shorts
-
-**YouTube açıklaması:**
-60 saniyede: Reaktörde her bölünme yeni nötronlar doğurur, bu nötronlar da yeni bölünmeler başlatır. Kontrol çubukları bu zinciri dizginler. ABD Nükleer Düzenleme Kurulu'na (NRC) göre kontrol çubuğu hafniyum, bor gibi bir madde içeren çubuk, plaka ya da tüptür ve nötronları yutarak yeni bölünmeleri önler. ABD Enerji Bakanlığı'nın (DOE) reaktör teorisi el kitabına göre çubuklar çekirdeğe girip çıkabilir ve genellikle gümüş, indiyum, kadmiyum, bor ya da hafniyum içerir; ayar çubukları ince ayar içindir, güvenlik çubukları güvensiz bir durumda çok hızlı durdurma sağlar. Çubukların hızla içeri sokulmasına "scram" (reaktör tripi) denir; NRC'ye göre otomatik olarak ya da operatör tarafından elle başlatılabilir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Control rod": https://www.nrc.gov/reading-rm/basic-ref/glossary/control-rod.html
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Scram": https://www.nrc.gov/reading-rm/basic-ref/glossary/scram.html
-- ABD Enerji Bakanlığı (DOE), "DOE Fundamentals Handbook: Nuclear Physics and Reactor Theory, Volume 2" (DOE-HDBK-1019/2-93), "Control Rods": https://www.energy.gov/documents/doe-hdbk-1019-93vol2
-
-Devamı kanalda: Bölüm 5.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-60 saniyede: Reaktörü bir anda ne durdurur? Bor, hafniyum, kadmiyum gibi nötron yutan maddeler içeren kontrol çubukları. Çubuklar çekirdeğe girip çıkarak gücü ayarlar; tehlikeli bir durumda hızla içeri girer. Buna scram denir ve otomatik ya da elle başlatılabilir. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Glossary: Control rod, Scram), ABD Enerji Bakanlığı (DOE-HDBK-1019/2-93, Control Rods). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC Glossary, Control rod: "A rod, plate, or tube containing a material such as hafnium, boron, etc., used to control the power of a nuclear reactor. By absorbing neutrons, a control rod prevents the neutrons from causing further fissions."
-- NRC Glossary, Scram: "The sudden shutting down of a nuclear reactor, usually by rapid insertion of control rods, either automatically or manually by the reactor operator. Also known as a "reactor trip"."
-- DOE-HDBK-1019/2-93, s. 48: "These rods are able to be moved into or out of the reactor core and typically contain elements such as silver, indium, cadmium, boron, or hafnium."
-- DOE-HDBK-1019/2-93, s. 49: "Regulating rods - used for fine adjustments and to maintain desired power or temperature." / "Safety rods - provide a means for very fast shutdown in the event of an unsafe condition. Addition of a large amount of negative reactivity by rapidly inserting the safety rods is referred to as a "scram" or "trip.""
-- Görsel not: 24 çubuklu kontrol çubuğu kümesi (örümcek başlık) 17×17 demetin kılavuz tüplerine girer (genel PWR biçimi, ölçüler sade); atom ölçeğinde soğurucu olarak bor-10 çekirdeği (5 proton, 5 nötron) çizildi; çubukların iniş hızı temsilîdir.
-
----
-
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
