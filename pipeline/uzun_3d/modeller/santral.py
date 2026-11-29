@@ -191,7 +191,7 @@ def fence(S, T, length=60.0):
         S.add(CYL_LO, T @ align((-length / 2, 0.1, 0), (length / 2, 0.1, 0), 0.025), m)
 
 
-def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True, goz=None, gorus=()):
+def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True, goz=None, gorus=(), arac=True):
     """tam bir PWR santral yerlesimi (koruma kabi merkezde, 0,0).
     KALITE=2: cevre.cevre_doldur ile cevre doldurulur (goz: LOD, gorus: bakis cizgileri bos kalir)."""
     I = np.eye(4)
@@ -224,7 +224,8 @@ def plant_pwr(S, t=0.0, night=True, cut=0.0, steam=0.04, lit=1.0, people=True, g
     if people:
         human(S, TRS((30, 0, 42), ry(0.4)), walk=t * 3.0)
         human(S, TRS((33, 0, 43.5), ry(0.6)), col=(0.2, 0.45, 0.8), walk=t * 3.0 + 1.0)
-    car(S, TRS((-5 + (t * 4.0) % 80, 0, 38), ry(math.pi / 2)), lights=1.0 if night else 0.0)
+    if arac:          # Bolum 3: arac=False -> hareketli arac sahneye disaridan eklenir
+        car(S, TRS((-5 + (t * 4.0) % 80, 0, 38), ry(math.pi / 2)), lights=1.0 if night else 0.0)
     car(S, TRS((70, 0, 44)), col=(0.75, 0.75, 0.78))
     car(S, TRS((74, 0, 44)), col=(0.08, 0.1, 0.2))
 

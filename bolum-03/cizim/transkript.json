@@ -1,0 +1,135 @@
+[
+ {
+  "generation_id": "hMfdptnVxEYIYYfqjo4b",
+  "text": "Gece yarısı bir nükleer santralin giriş yolunda tek bir araç ilerliyor. Ne hızlanıyor ne yavaşlıyor. Yolun sonundaki beton kubbenin altında da benzer bir şey oluyor. Reaktör sabit bir güçte çalışıyor. Nükleer Düzenleme Kuruluna göre elektrik üretecek ısıyı elde etmek için her saniye trilyonlarca fisyon gerekir. Geçen bölümde fare kapanlı masayı görmüştük. Tek bir top, birkaç saniye içinde bütün masayı harekete geçirdi ve sonra her şey durdu. Reaktörde ise zincir ne sönüyor ne de büyüyor. Bunu sabit hızda giden bir araç gibi düşünün. Sürücü gaza ne fazla basıyor ne de ayağını çekiyor. Hız göstergesinin ibresi aynı yerde duruyor. Bugünün sorusu şu: Zincirleme tepkime neden kontrolden çıkmadan sürer? Cevap üç parçadan oluşuyor: Nötronların sayımı, onları yutan çubuklar ve birkaç saniye geç kalan küçük bir nötron grubu",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/0YFrGrXdK6d5nNl43FZB/hMfdptnVxEYIYYfqjo4b/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-hMfdptnVxEYIYYfqjo4b.txt%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=V0GZk9Q7xxZw2lTXTOJLGzzfWTQ=",
+  "word_count": 124,
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/0YFrGrXdK6d5nNl43FZB/hMfdptnVxEYIYYfqjo4b/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-hMfdptnVxEYIYYfqjo4b-words.json%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=4SCG8fcIcobUF-N4-ef0G_sRZWg=",
+  "language_code": "tur",
+  "language_probability": 0.9949038624763489,
+  "spoken_duration_secs": 52.86,
+  "source": {
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/content_asset/A9rbr4wKElKtEin6UcvM/asset_preview.mp3?Expires=1795953600&KeyName=assets-cdn-key-1&Signature=58foGI1Y_c1c9EPOp-ZDrqf0h_o="
+  },
+  "product_link": {
+   "product": "speech_to_text",
+   "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=a986efe0d3434c4d9af6a2fab7cef3c4"
+  }
+ },
+ {
+  "generation_id": "3PjozQxOqfCziqzFc3Yj",
+  "text": "Zinciri anlamak için nötronları kuşak kuşak saymamız gerekiyor. Bir kuşaktaki fisyonlardan doğan nötronlar bir sonraki kuşağın fisyonlarını başlatır. Enerji Bakanlığı'nın el kitabı bu sayım için tek bir oran kullanır. Etkin çoğalma katsayısı, kısaca K. Bir kuşakta fisyonla üretilen nötronların bir önceki kuşakta yutulan ve dışarı kaçan nötronların toplamına oranıdır. Bin nötronla başlayalım. K bire eşitse sonraki kuşakta yine bin nötron olur. Sonra yine bin. Nüfus ne artar ne azalır. El kitabı bu duruma kritik der. K birden küçükse, örneğin sıfır virgül dokuzsa bin nötron dokuz yüze, sonra sekiz yüz ona iner. Zincir yavaş yavaş söner. Buna kritik altı denir. K birden büyükse, örneğin bir virgül birse bin nötron bin yüze, sonra bin iki yüz ona çıkar. Buna da kritik üstü denir. Nötron nüfusu onunla birlikte de güç her kuşakta artar. Kritik kelimesi kulağa tehlikeli gelebilir ama Nükleer Düzenleme Kuruluna göre normal çalışmada yakıt zaten kritik durumdadır. Her fisyon süre gelen bir tepkime dizisini devam ettirecek kadar nötron salar. Geçen bölümün sorusunu hatırlıyor musun? Masadaki toplardan hiçbiri kaçmasaydı ne olurdu? Her kuşak bir öncekinden büyük olurdu. Masa kritik üstü olurdu ve kapanlar daha da hızlı tükenirdi.",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/62Mt9afBLKtYD7p9Czy2/3PjozQxOqfCziqzFc3Yj/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-3PjozQxOqfCziqzFc3Yj.txt%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=47IavIbyU1mLzhR_YA3-W1LqZ7Q=",
+  "word_count": 185,
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/62Mt9afBLKtYD7p9Czy2/3PjozQxOqfCziqzFc3Yj/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-3PjozQxOqfCziqzFc3Yj-words.json%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=pryUwa0Gj66Hn0BGFFL8GayW_Ak=",
+  "language_code": "tur",
+  "language_probability": 0.9836575388908386,
+  "spoken_duration_secs": 82.98,
+  "source": {
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/content_asset/PBJvw7R87o6AX24NsJI7/asset_preview.mp3?Expires=1795953600&KeyName=assets-cdn-key-1&Signature=3Ry1XwE_NjrSGBA-3qA9c33t01A="
+  },
+  "product_link": {
+   "product": "speech_to_text",
+   "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=a986efe0d3434c4d9af6a2fab7cef3c4"
+  }
+ },
+ {
+  "generation_id": "hQfg9SRAeUf8uYn8RufB",
+  "text": "Şimdi tek bir nötronu takip edelim. Bir peletin içinde bir fisyonda doğuyor. Enerji Bakanlığı'nın el kitabına göre fisyon nötronları ortalama iki mega elektron volt enerjiyle doğar. Önünde üç yol var. Birincisi kaçmak. Nükleer Düzenleme Kuruluna göre bazı nötronlar çekirdek bölgesinden dışarı sızar ve reaktör kabının çevresindeki kalın beton kalkanda yutulur. El kitabına göre genel olarak reaktör büyüdükçe kaçan nötronların oranı küçülür. İkincisi bölünmeyen bir maddede yutulmak. Kurul bu maddelere nötron zehri der. Kontrol çubukları suda çözünmüş bor, bazı fisyon ürünleri, çelik yapı parçaları ve bölünmediği zaman uranyum 238. Üçüncüsü işe yaramak. Nötron peletten çıkar, çubukların arasındaki suya girer ve su molekülleriyle çarpışa çarpışa yavaşlar. El kitabındaki örneğe göre su bir nötronu yaklaşık on dokuz çarpışmada termal enerjiye kadar yavaşlatır. Kurula göre su kaçmaya çalışan nötronların bir kısmını da çekirdeğe geri yansıtır. Nötron yavaşladıkça uranyum 235'in onu yutma olasılığı artar. Sonunda bir çekirdek onu yutar ve bölünür. Yeni bir kuşak doğar. Kurula göre sabit bir güç için kaçan ve yutulan nötronları karşılayacak kadar nötron üretilmelidir. Kah işte bu üç yolun toplam hesabıdır. Bu kayıpların bir kısmını operatör değiştiremez. Yapı malzemeleri uranyum 238 ve fisyon ürünleri ama iki zehri ayarlayabilir. Kontrol çubuklarını ve basınçlı su reaktörlerinde suya katılan bor miktarını",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/QNqA1xh2bKwXuMt1sKGs/hQfg9SRAeUf8uYn8RufB/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-hQfg9SRAeUf8uYn8RufB.txt%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=EQrUHuSNNHiJH16d55m1VujSPgA=",
+  "word_count": 198,
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/QNqA1xh2bKwXuMt1sKGs/hQfg9SRAeUf8uYn8RufB/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-hQfg9SRAeUf8uYn8RufB-words.json%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=R3755JkwoGCQtWidS5BhsD8tN8Q=",
+  "language_code": "tur",
+  "language_probability": 0.9871354103088379,
+  "spoken_duration_secs": 92.14,
+  "source": {
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/content_asset/YWT79XNyOMpYCmvntvy5/asset_preview.mp3?Expires=1795953600&KeyName=assets-cdn-key-1&Signature=lGmL0fF1nPabEAUb0beEjkdjGPo="
+  },
+  "product_link": {
+   "product": "speech_to_text",
+   "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=a986efe0d3434c4d9af6a2fab7cef3c4"
+  }
+ },
+ {
+  "generation_id": "tW7G9XAocUDYiPOA9Yiw",
+  "text": "Araca geri dönelim. Sürücü hızı pedallarla ayarlar. Reaktörde bu işi kontrol çubukları yapar. Nükleer Düzenleme Kurulu, kontrol çubuğunu hafniyum ya da bor gibi bir madde içeren bir çubuk, levha ya da tüp diye tanımlar. Çubuk nötronları yutar ve onların yeni fisyonlara yol açmasını engeller. Kural basit: Çubuklar çekirdeğe girerse fisyon için daha az nötron kalır ve güç düşer. Çubuklar çekilirse daha çok nötron fisyona yol açar ve güç artar. Basınçlı su reaktöründe çubuklar reaktör kabının üstünden yakıt demetlerinin içindeki kılavuz tüplere iner. Kaynar su reaktöründe ise kabın altından yukarı doğru girer. Basınçlı su reaktörünün kapağının üstünde kontrol çubuğu sürücü mekanizmaları durur. Her biri bir milin ucundaki çubuk kümesini yukarı çeker ya da aşağı indirir. Kurul, bir reaktörün kritiklikten uzaklaşmasına reaktivite der. Artı reaktivite eklemek reaktörü kritik üstüne doğru götürür ve güç artar. Eksi reaktivite eklemek kritik altına doğru götürür ve güç düşer. Kurulun tanımına göre kritik üstü bir reaktörün gücünü arttırmanın koşuludur. Yani sürücü hızlanmak için gaza bir süre biraz daha fazla basar. Bir de yavaş ayar var. Basınçlı su reaktörlerinde operatör soğutma suyunda çözünmüş bor miktarını da arttırıp azaltabilir.",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/keyZ9YvdzcHaGcSWTUn4/tW7G9XAocUDYiPOA9Yiw/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-tW7G9XAocUDYiPOA9Yiw.txt%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=BgG2k_yjsEeGSwq_fB6ePK5Uhvc=",
+  "word_count": 180,
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/keyZ9YvdzcHaGcSWTUn4/tW7G9XAocUDYiPOA9Yiw/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-tW7G9XAocUDYiPOA9Yiw-words.json%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=YbKitkMqdi2vm5sR841_1pAZTKQ=",
+  "language_code": "tur",
+  "language_probability": 0.9827793836593628,
+  "spoken_duration_secs": 81,
+  "source": {
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/content_asset/eyVk84kV9zTkJ7Roddg2/asset_preview.mp3?Expires=1795953600&KeyName=assets-cdn-key-1&Signature=n5gP-7vnZDnlIA0BLJKelwAew0o="
+  },
+  "product_link": {
+   "product": "speech_to_text",
+   "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=a986efe0d3434c4d9af6a2fab7cef3c4"
+  }
+ },
+ {
+  "generation_id": "L9xAatXrJSalvZorYHmW",
+  "text": "Şimdi asıl soruya gelelim. Bu kontrol nasıl bu kadar sakin yapılabiliyor? Geçen bölümde gördük. Nötronun yakalanmasından fisyona kadar geçen süre saniyenin on trilyonda biri. Enerji Bakanlığı'nın el kitabına göre fisyon nötronlarının %99'undan fazlası fisyondan sonraki bu kısacık sürede çıkar. Bunlara anlık nötronlar denir. Ama küçük bir grup geç kalır. Bazı fisyon parçaları beta bozunmasıyla dönüştükten hemen sonra bir nötron fırlatır. El kitabı bu parçalara gecikmeli nötron öncülleri der. Örneklerden biri brom 87. Uranyum 235'te nötronların yalnızca %0,65'i gecikmelidir. Yani her on bin nötrondan altmış beşi. Bu nötronlar öncüllerin yarı ömrüne bağlı olarak saniyenin kesirlerinden neredeyse bir dakikaya kadar gecikir. Ortalama gecikme yaklaşık on iki buçuk saniyedir. Şimdi hesap yapalım. El kitabındaki örnekte yalnızca anlık nötronlarla bir kuşak saniyenin yirmi binde biri kadar sürer. Gecikmeli nötronlar hesaba katılınca ortalama kuşak süresi yaklaşık 0,08 saniyeye çıkar. Bu yaklaşık bin altı yüz kat daha uzun demek. El kitabına göre yalnızca anlık nötronlar olsaydı güç çok hızlı değişirdi ve reaktör kontrol edilemezdi. Gücün ne kadar hızlı artabileceğini büyük ölçüde gecikmeli nötronlar belirler. Bu da operatöre yeterli zaman tanır. El kitabına göre artı reaktivite eklendiğinde güç önce küçük ve ani bir sıçrama yapar. Buna anlık sıçrama denir. Sonrasında güç öncüllerin yarı ömrünün izin verdiğinden daha hızlı artamaz. Araç benzetmesine dönersek gaza bastığında araç bir anda fırlamaz, yavaş yavaş hızlanır. El kitabı bir sınırı da açıkça yazar. Eklenen artı reaktivite gecikmeli nötron oranına eşit olursa reaktör yalnızca anlık nötronlarla kritik olur. Buna anlık kritik denir. El kitabına göre bu duruma yaklaşan bir reaktör gücün çok hızlı yükselmesi nedeniyle hasar görebilir. Bu sınır o kadar önemlidir ki el kitabı ona bağlı bir reaktivite birimi tanımlar. Bir dolar gecikmeli nötron oranına eşit reaktivitedir.",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/VajZsE0gxfEz0PjKOGpo/L9xAatXrJSalvZorYHmW/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-L9xAatXrJSalvZorYHmW.txt%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=ka5MOusGIiihmVJoQ_Xc4rsXdSU=",
+  "word_count": 275,
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/VajZsE0gxfEz0PjKOGpo/L9xAatXrJSalvZorYHmW/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-L9xAatXrJSalvZorYHmW-words.json%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=jhJfycwXf8aDdjvquy-WdYIRTpE=",
+  "language_code": "tur",
+  "language_probability": 0.987583577632904,
+  "spoken_duration_secs": 128.64,
+  "source": {
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/content_asset/YR07FWBi9xMSxHq3viPi/asset_preview.mp3?Expires=1795953600&KeyName=assets-cdn-key-1&Signature=SxX5y4sWZ1yLfzEErFRxIOGkiws="
+  },
+  "product_link": {
+   "product": "speech_to_text",
+   "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=a986efe0d3434c4d9af6a2fab7cef3c4"
+  }
+ },
+ {
+  "generation_id": "tVIHaGrLJArCNvlZj3UQ",
+  "text": "Reaktörün bir de kendi kendine işleyen bir dengesi var. Bu denge yavaşlatıcı olarak kullanılan sudan gelir. Nükleer Düzenleme Kurulu'na göre soğutma suyu ısınırsa yoğunluğu azalır. Daha az yoğun su nötronları daha az yavaşlatır ve daha çok nötron çekirdekten kaçar. Böylece güç düşer. Su soğursa tersi olur. Kurul bunu suyun eksi sıcaklık katsayısı diye anlatır ve reaktörün çalışmasını kararlı hale getirdiğini söyler. Araç benzetmesinde bu, hız arttıkça kendiliğinden biraz daha dikleşen bir yokuş gibidir. Kaynar su reaktöründe çekirdeğin üst kısmındaki su buhar kabarcıklarıyla karışıktır ve nötronlar altta daha iyi yavaşlar. Basınçlı su reaktöründe ise yüksek basınç kabarcıkların oluşmasını büyük ölçüde engeller. Kurula göre tesisin hem normal hem de acil durum sistemleri yakıtın sıcaklığını hasar oluşmayacak kadar düşük tutacak biçimde tasarlanmalıdır. Peki bir şey ters giderse? Koşullar bir işletme sınırına yaklaşırsa reaktör koruma sistemi kontrol çubuklarını hızla çekirdeğe sokar. Buna reaktör açması ya da scram denir. Kurula göre bu iki ila dört saniye sürer. Zincir kırılır ve güç birkaç saniyede büyük ölçüde düşer ama ısı hemen bitmez. Geçen bölümde gördüğümüz gibi fisyon ürünleri bozulmaya devam eder. Kurula göre bu bozulma ısısını almak için reaktör durduktan sonra da çalışan sistemler vardır.",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/gTJr7xeNbWskjUTvwy0h/tVIHaGrLJArCNvlZj3UQ/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-tVIHaGrLJArCNvlZj3UQ.txt%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=TkcsZ-K2zCjzSmFJ74Zsrhx17v0=",
+  "word_count": 188,
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/gTJr7xeNbWskjUTvwy0h/tVIHaGrLJArCNvlZj3UQ/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-tVIHaGrLJArCNvlZj3UQ-words.json%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=f1e8VilJyVGZHZCaRjQmIqd3wS8=",
+  "language_code": "tur",
+  "language_probability": 0.9921544194221497,
+  "spoken_duration_secs": 84.2,
+  "source": {
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/content_asset/kvNfamVPjk9Toe0s0A3Y/asset_preview.mp3?Expires=1795953600&KeyName=assets-cdn-key-1&Signature=0edYJbRaeMunNXC6eXbtPy7GSJ4="
+  },
+  "product_link": {
+   "product": "speech_to_text",
+   "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=a986efe0d3434c4d9af6a2fab7cef3c4"
+  }
+ },
+ {
+  "generation_id": "wz8ekd5W09PppNeM2WFF",
+  "text": "Toparlayalım. Bir, zincirin durumu tek bir oranla anlatılır. K. K bire eşitse reaktör kritiktir ve güç sabittir. İki, nötronlar ya kaçar ya bölünmeyen maddelerde yutulur ya da yeni bir fisyona yol açar. Üç, kontrol çubukları ve suda çözünmüş bor operatörün ayarlayabildiği nötron yutuculardır. Dört, nötronların küçük bir kısmının geç gelmesi gücün yavaş ve kontrollü değişmesini sağlar. Beş, ısınan su gücü kendiliğinden frenler. Gerekirse çubuklar birkaç saniyede çekirdeğe girer. Bütün bu hesap yakıtla başlar. Peki madenden çıkan uranyum reaktöre giren o küçük seramik peletlere nasıl dönüşür? Bir sonraki bölümün konusu bu. Yakıt madenden peletlere. Sence bir araçta gecikmeli nötronların karşılığı ne olurdu? Yorumlara yaz.",
+  "model_id": "eleven_scribe_v1",
+  "download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/GPs7pLt9zIaTsuvm59SC/wz8ekd5W09PppNeM2WFF/content.txt?response-content-disposition=attachment%3B%20filename%3D%22transcript-wz8ekd5W09PppNeM2WFF.txt%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=TwjMElhP1JSm77uc1tWN-_xSqAg=",
+  "word_count": 103,
+  "words_download_url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/GPs7pLt9zIaTsuvm59SC/wz8ekd5W09PppNeM2WFF/words.json?response-content-disposition=attachment%3B%20filename%3D%22transcript-wz8ekd5W09PppNeM2WFF-words.json%22&Expires=1795953600&KeyName=assets-cdn-key-1&Signature=qozchJAOtZa0eAHHVuO00uD8Bhc=",
+  "language_code": "tur",
+  "language_probability": 0.9793428182601929,
+  "spoken_duration_secs": 49.78,
+  "source": {
+   "kind": "audio",
+   "url": "https://elevenlabsusercontent.com/database/workspace/a986efe0d3434c4d9af6a2fab7cef3c4/content_generation/content_asset/IxZOjYJ6P2Jcyf1eivSX/asset_preview.mp3?Expires=1795953600&KeyName=assets-cdn-key-1&Signature=oWhREDSLP_qaS2emsB9fU6fgiX4="
+  },
+  "product_link": {
+   "product": "speech_to_text",
+   "url": "https://elevenlabs.io/app/speech-to-text?mode=switchWorkspace&oobCode=a986efe0d3434c4d9af6a2fab7cef3c4"
+  }
+ }
+]

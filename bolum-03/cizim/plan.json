@@ -1,0 +1,47 @@
+{
+ "bolum": 3,
+ "ad": "zincirleme-tepkime",
+ "betik": "pipeline/uzun_3d/bolum03.py",
+ "fps": 60,
+ "kare": 35566,
+ "dilim": 8,
+ "aralik": [
+  [
+   0,
+   4446
+  ],
+  [
+   4446,
+   8892
+  ],
+  [
+   8892,
+   13337
+  ],
+  [
+   13337,
+   17783
+  ],
+  [
+   17783,
+   22229
+  ],
+  [
+   22229,
+   26674
+  ],
+  [
+   26674,
+   31120
+  ],
+  [
+   31120,
+   35566
+  ]
+ ],
+ "env": {
+  "KALITE": "2",
+  "KALITE_CIKIS": "1440"
+ },
+ "venc": "-c:v libx264 -preset slow -crf 18 -maxrate 10M -bufsize 20M -profile:v high -pix_fmt yuv420p -g 120"
+}

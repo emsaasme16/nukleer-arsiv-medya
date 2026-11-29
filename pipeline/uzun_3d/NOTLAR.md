@@ -123,3 +123,21 @@ yumuşak kıyı + sığ su + sazlık ve kameraya yakın çim demetleri çizer. �
 desen 14-24 (yaprak, igne, arazi, kiyi, su_sig, kabuk, ot2, yolkenari) yalnız KALITE=2 şaderinde; normal vektörünün
 uzunluğu desene özel veri taşır (bkz. `_fs_yesil`); `Sahne.site_c` saha merkezi/yarıçapı. Karşılaştırma ve süre:
 `ornek/kalite-testi/yesil_test.py`, sonuçlar `ornek/kalite-testi/RAPOR.md` (kare süresi ≈ 1,2-1,36×).
+
+## Bölüm 3 (2026-11-29): KALITE=2, 2560×1440, 60 fps, parçalı çizim
+
+- `bolum03.py`: 7 sahne; `FPS = 60` (common3d'deki 30 yerine). Sahne süreleri `$CUES` → `$WORK/cues.json` → `bolum-03/cizim/cues.json`.
+  Metin zamanlaması `at(sahne, "ifade")`: bağımsız transkriptin kelime zamanları (`bolum-03/cizim/kelimeler.json`, eleven_scribe_v1)
+  varsa ifadenin ilk iki kelimesi aranır (karakter oranı tahminine en yakın eşleşme), yoksa karakter oranı.
+- `python3 bolum03.py render_aralik K0 K1 cikis.mp4`: [K0, K1) kareleri (kare = sn × 60), sessiz, `VENC` ile, `WORKERS` süreç,
+  dilimler `$DILIM_DIR` (varsayılan `$WORK/aralik_K0_K1`) altında; var olan dilim atlanır (kaldığı yerden devam).
+  Bulut dilim rutinleri `bolum-03/cizim/plan.json`'daki 8 aralığı `env` (KALITE=2, KALITE_CIKIS=1440) ve `venc` ile çizer.
+- Senaryo biçimi: her sahnede **Seslendirme** (ElevenLabs okunuşu) + **Altyazı metni** (normal yazım, aynı cümle sayısı) +
+  **3D görsel**. `altyazi.py` Altyazı metni varsa metni oradan, zamanı seslendirme cümlelerinden alır (cümle sayısı eşit olmalı).
+- Yeni modeller: `modeller/kontrol.py` (kontrol çubuğu kümesi `rcca`, kapak üstü sürücü mekanizmaları `crdm`, beton biyolojik
+  kalkan `kalkan`), `modeller/arac.py` (pahlı gövdeli binek araç, jant, far/stop; `santral.car` eski sahneler için duruyor).
+  `santral.plant_pwr(..., arac=False)`: santralin kendi hareketli aracı kapatılır (varsayılan True → eski çıktı aynı).
+- Kesitler: `yakit.vessel(cut=1.0)` ve `kontrol.kalkan(cut=1.0)` +z yarısını açar (kamera +z tarafında). `cut=0.5` yalnız −x
+  yönünde 90° dilim açar. Kap kubbesinde güneş lekesi oluşmasın diye `bolum03.mat_kap` daha mat çelik (pürüzlülük 0,78) kullanır.
+- Poppins'te ↑ ↓ yok ve `T()`/`card()` bunları çizmez: ekranda "artar / düşer / azalır" yazılır.
+- Küçük resim: `KALITE=2 KALITE_CIKIS=1440 python3 kucuk_resim03.py ../../bolum-03`.

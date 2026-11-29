@@ -3,7 +3,8 @@
 Zaman: her sahne cues.json'daki gercek baslangic/sureye yayilir; sahne icinde cumle zamani karakter
 oranindan, her [pause] etiketi ~PAUSE_CH karakterlik sure sayilarak hesaplanir.
 Satir <= 42 karakter, altyazi basina en cok 2 satir.
-Kullanim: python3 altyazi.py senaryo.md cues.json cikti.srt"""
+Kullanim: python3 altyazi.py senaryo.md cues.json cikti.srt [kelimeler.json]
+(Bolum 3+: kelimeler.json = bagimsiz transkriptin sahne basina kelime zamanlari; cumle baslangiclari ondan)"""
 import re, sys, json
 
 PAUSE_CH = 12
@@ -12,7 +13,17 @@ MAXL = 42
 
 def scenes(md):
     t = open(md, encoding="utf-8").read()
-    return [p.strip() for p in re.findall(r"\*\*Seslendirme:\*\*\n\n(.+?)\n\n\*\*3D görsel", t, re.S)]
+    return [p.strip() for p in re.findall(r"\*\*Seslendirme:\*\*\n\n(.+?)\n\n\*\*(?:3D görsel|Altyazı metni)", t, re.S)]
+
+
+def subtitle_texts(md):
+    """Bolum 3+: 'Altyazi metni' bloklari (normal yazim). Yoksa bos liste."""
+    t = open(md, encoding="utf-8").read()
+    return [p.strip() for p in re.findall(r"\*\*Altyazı metni:\*\*\n\n(.+?)\n\n\*\*3D görsel", t, re.S)]
+
+
+def sentences(s):
+    return [x.strip() for x in re.split(r"(?<=[.?!])\s+", s.strip()) if x.strip()]
 
 
 def wrap(words):
@@ -45,10 +56,63 @@ def ts(x):
     return "%02d:%02d:%02d,%03d" % (h, m, s, ms)
 
 
-def main(md, cues, out):
+def _nrm(w):
+    w = w.replace("İ", "i").replace("I", "ı").lower()
+    return re.sub(r"[^0-9a-zçğıöşü%]", "", w)
+
+
+def _word_time(words, phrase, est):
+    """cumlenin ilk iki kelimesinin transkriptteki baslangici (tahmine en yakin, 6 sn icinde) ya da None."""
+    q = [w for w in (_nrm(x) for x in re.sub(r"\[[a-z ]+\]", " ", phrase).split()[:2]) if w]
+    best = None
+    for j in range(len(words) - len(q) + 1):
+        if q and all(_nrm(words[j + m][0]) == q[m] for m in range(len(q))):
+            if best is None or abs(words[j][1] - est) < abs(best - est):
+                best = words[j][1]
+    return best if best is not None and abs(best - est) < 6.0 else None
+
+
+def main(md, cues, out, kel=None):
     C = json.load(open(cues))
+    KEL = json.load(open(kel)) if kel else None
     cues_out = []
+    SUB = subtitle_texts(md)
     for k, txt in enumerate(scenes(md)):
+        if SUB:
+            # zaman seslendirme cumlelerinden (karakter orani + [pause]); metin Altyazi metninden (ayni cumle sayisi)
+            vs = re.split(r"(?<=[.?!])\s+", txt.strip())
+            w = []
+            for v in vs:
+                w.append(len(re.sub(r"\[[a-z ]+\]\s*", "", v)) + v.count("[pause]") * PAUSE_CH)
+            subs = sentences(SUB[k])
+            assert len(subs) == len(vs), ("cumle sayisi farkli", k + 1, len(subs), len(vs))
+            total = sum(w)
+            t0, D = C["starts"][k], C["durations"][k]
+            acc = 0
+            bnd = []
+            for v, u in zip(vs, w):
+                lead = v.count("[pause]") * PAUSE_CH if v.lstrip().startswith("[") else 0
+                a = D * (acc + lead) / total
+                if KEL is not None:
+                    wt = _word_time(KEL[k], v, a)
+                    a = wt if wt is not None else a
+                acc += u
+                bnd.append(a)
+            if KEL is not None and KEL[k]:
+                end_s = KEL[k][-1][2]
+            else:
+                end_s = D
+            for i, (v, sub) in enumerate(zip(vs, subs)):
+                a = t0 + bnd[i]
+                b = t0 + (bnd[i + 1] if i + 1 < len(bnd) else end_s)
+                parts = chunks(sub)
+                L = [sum(len(l) for l in ch) for ch in parts]
+                x = a
+                for ch, l in zip(parts, L):
+                    y = x + (b - a) * l / sum(L)
+                    cues_out.append((x, y - 0.05, ch))
+                    x = y
+            continue
         # birimler: (metin parcasi | None=pause)
         toks = re.split(r"(\[[a-z ]+\])", txt)
         items = []
@@ -81,4 +145,4 @@ def main(md, cues, out):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
