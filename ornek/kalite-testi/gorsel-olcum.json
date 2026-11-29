@@ -1,0 +1,92 @@
+{
+ "dunya-1": {
+  "sure_sn": 2.96,
+  "parlak_oran": 0.0,
+  "ort": 18.3,
+  "eski_t": 8.0
+ },
+ "dunya-2": {
+  "sure_sn": 2.32,
+  "parlak_oran": 0.0,
+  "ort": 24.8,
+  "eski_t": 9.66
+ },
+ "dunya-3": {
+  "sure_sn": 2.13,
+  "parlak_oran": 0.0,
+  "ort": 44.9,
+  "eski_t": 10.72
+ },
+ "bulut-1": {
+  "sure_sn": 10.77,
+  "parlak_oran": 0.0,
+  "ort": 176.7,
+  "ucak_kapsama": [
+   0.614,
+   0.119
+  ],
+  "eski_t": 12.0
+ },
+ "bulut-2": {
+  "sure_sn": 15.75,
+  "parlak_oran": 0.0,
+  "ort": 193.9,
+  "ucak_kapsama": [
+   0.247,
+   0.052
+  ],
+  "eski_t": 24.0
+ },
+ "bulut-3": {
+  "sure_sn": 14.54,
+  "parlak_oran": 0.00024,
+  "ort": 136.1,
+  "ucak_kapsama": [
+   0.35,
+   0.052
+  ],
+  "eski_t": 0.5
+ },
+ "kozmik-1": {
+  "sure_sn": 3.95,
+  "parlak_oran": 0.00187,
+  "ort": 67.9,
+  "eski_t": 14.98
+ },
+ "kozmik-2": {
+  "sure_sn": 3.09,
+  "parlak_oran": 0.00119,
+  "ort": 104.7,
+  "eski_t": 19.58
+ },
+ "ucak-1": {
+  "sure_sn": 3.6,
+  "parlak_oran": 7e-05,
+  "ort": 133.3,
+  "ucak_kapsama": [
+   0.573,
+   0.075
+  ],
+  "eski_t": 32.0
+ },
+ "ucak-2": {
+  "sure_sn": 14.35,
+  "parlak_oran": 0.0,
+  "ort": 171.9,
+  "ucak_kapsama": [
+   1.0,
+   0.647
+  ],
+  "eski_t": 28.0
+ },
+ "ucak-3": {
+  "sure_sn": 11.69,
+  "parlak_oran": 0.0,
+  "ort": 162.7,
+  "ucak_kapsama": [
+   0.561,
+   0.08
+  ],
+  "eski_t": 40.0
+ }
+}

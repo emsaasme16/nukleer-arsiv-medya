@@ -1289,7 +1289,13 @@ class Renderer:
             self._env(S)
         self.ms.use()
         ctx.viewport = (0, 0, self.RW, self.RH)
-        if S.bg is None:
+        arka = getattr(S, "arka", None)      # 2026-11-29: istege bagli arka plan cizicisi (modeller/arka.py)
+        if arka is not None:
+            ctx.clear(0, 0, 0, 1, depth=1.0)
+            arka(self, S, cam)                # self.ms'e cizer; isterse gl_FragDepth yazar
+            self.ms.use()
+            ctx.viewport = (0, 0, self.RW, self.RH)
+        elif S.bg is None:
             ctx.disable(mgl.DEPTH_TEST)
             ctx.clear(0, 0, 0, 1, depth=1.0)
             p = self.p_sky
@@ -1350,6 +1356,15 @@ class Renderer:
             ctx.depth_mask = True
         if S.parts:
             self._particles(S, cam)
+        on = getattr(S, "on_cizim", None)     # 2026-11-29: istege bagli on plan cizicisi (ör. kozmik isin izleri)
+        if on is not None:
+            ctx.enable(mgl.DEPTH_TEST)
+            ctx.depth_mask = False
+            on(self, S, cam)
+            self.ms.use()
+            ctx.viewport = (0, 0, self.RW, self.RH)
+            ctx.depth_mask = True
+            ctx.blend_func = (mgl.ONE, mgl.ONE_MINUS_SRC_ALPHA)
         ctx.copy_framebuffer(self.res, self.ms)
         img = np.frombuffer(self.res.read(components=4, dtype="f2"), np.float16).reshape(self.RH, self.RW, 4)[::-1, :, :3].astype(np.float32)
         if Q2:
