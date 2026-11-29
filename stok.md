@@ -38,6 +38,36 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 3. kontrol-cubugu-reaktoru-nasil-durdurur.mp4 (57,77 sn)
+
+**YouTube başlığı:** Reaktörü bir anda ne durdurur? #Shorts
+
+**YouTube açıklaması:**
+60 saniyede: Reaktörde her bölünme yeni nötronlar doğurur, bu nötronlar da yeni bölünmeler başlatır. Kontrol çubukları bu zinciri dizginler. ABD Nükleer Düzenleme Kurulu'na (NRC) göre kontrol çubuğu hafniyum, bor gibi bir madde içeren çubuk, plaka ya da tüptür ve nötronları yutarak yeni bölünmeleri önler. ABD Enerji Bakanlığı'nın (DOE) reaktör teorisi el kitabına göre çubuklar çekirdeğe girip çıkabilir ve genellikle gümüş, indiyum, kadmiyum, bor ya da hafniyum içerir; ayar çubukları ince ayar içindir, güvenlik çubukları güvensiz bir durumda çok hızlı durdurma sağlar. Çubukların hızla içeri sokulmasına "scram" (reaktör tripi) denir; NRC'ye göre otomatik olarak ya da operatör tarafından elle başlatılabilir. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Control rod": https://www.nrc.gov/reading-rm/basic-ref/glossary/control-rod.html
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Scram": https://www.nrc.gov/reading-rm/basic-ref/glossary/scram.html
+- ABD Enerji Bakanlığı (DOE), "DOE Fundamentals Handbook: Nuclear Physics and Reactor Theory, Volume 2" (DOE-HDBK-1019/2-93), "Control Rods": https://www.energy.gov/documents/doe-hdbk-1019-93vol2
+
+Devamı kanalda: Bölüm 5.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+60 saniyede: Reaktörü bir anda ne durdurur? Bor, hafniyum, kadmiyum gibi nötron yutan maddeler içeren kontrol çubukları. Çubuklar çekirdeğe girip çıkarak gücü ayarlar; tehlikeli bir durumda hızla içeri girer. Buna scram denir ve otomatik ya da elle başlatılabilir. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Glossary: Control rod, Scram), ABD Enerji Bakanlığı (DOE-HDBK-1019/2-93, Control Rods). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC Glossary, Control rod: "A rod, plate, or tube containing a material such as hafnium, boron, etc., used to control the power of a nuclear reactor. By absorbing neutrons, a control rod prevents the neutrons from causing further fissions."
+- NRC Glossary, Scram: "The sudden shutting down of a nuclear reactor, usually by rapid insertion of control rods, either automatically or manually by the reactor operator. Also known as a "reactor trip"."
+- DOE-HDBK-1019/2-93, s. 48: "These rods are able to be moved into or out of the reactor core and typically contain elements such as silver, indium, cadmium, boron, or hafnium."
+- DOE-HDBK-1019/2-93, s. 49: "Regulating rods - used for fine adjustments and to maintain desired power or temperature." / "Safety rods - provide a means for very fast shutdown in the event of an unsafe condition. Addition of a large amount of negative reactivity by rapidly inserting the safety rods is referred to as a "scram" or "trip.""
+- Görsel not: 24 çubuklu kontrol çubuğu kümesi (örümcek başlık) 17×17 demetin kılavuz tüplerine girer (genel PWR biçimi, ölçüler sade); atom ölçeğinde soğurucu olarak bor-10 çekirdeği (5 proton, 5 nötron) çizildi; çubukların iniş hızı temsilîdir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -88,3 +118,12 @@ Takip et · Kaydet 🔖
   - Tempo: 25 plan, en uzun ≈ 2,9 sn; kelime kelime altyazı kareler üzerinde kontrol edildi; MİT damgası son kartta gizlenir. Dış plan yok (çevre gerekmez).
   - Render: 3.526 kare, 4 süreç, 11.353 sn (video 3'ün dilim tekrarı ve video 1 ölçümüyle paylaşımlı; süreç başına kare ≈ 12,9 sn; salon ≈ 16 sn, pelet/oran ≈ 6-8 sn) + 1 dilim tekrarı ≈ 12 dk.
   - Kredi: 867 ses + 296 dinleme kontrolü = 1.163.
+  - Kontrol çubuğu reaktörü nasıl durdurur: flow bqSflfD3rgW3tsUMrAxz (generation 5DzG8NTNR7PIJwXmkSSV), ses 51,76 sn (kapanış eklendikten sonra 51,77), video 57,77 sn, 53,7 MB, AAC sonrası -14,1 LUFS / tepe -2,5 dBFS. Metin `pipeline/stil_3d/metinler/kontrol-cubugu-reaktoru-nasil-durdurur.txt`, kod `pipeline/stil_3d/render_kontrol_cubugu_3d.py`, birleşik ses `pipeline/stil_3d/sesler/kontrol-cubugu-reaktoru-nasil-durdurur.birlesik.mp3`. Format: 60 saniyede (Bölüm 5: Reaktörün içi). Kaynak: NRC Glossary "Control rod", "Scram"; DOE-HDBK-1019/2-93 "Control Rods" s. 48-50.
+  - Açılış cümlesi adayları: (h) "Bir reaktörü bir anda ne durdurur?" 2+2+1+2+2 = **9 (seçildi)**; (j) "Alarm çaldı. Reaktörü ne durduracak?" 2+2+2+1+2 = 9 (alarm sahnesi kaynakta yok; eşitlikte doğrulanabilir olan seçildi); (c) "Reaktörün freni, içi bor dolu bir çubuktur." 2+1+2+2+2 = 9 (cevabı hemen veriyor); (f) "Reaktörü yöneten çubuklar hiçbir şey üretmez, yalnızca yutar." 2+2+1+2+1 = 8; (e) "Nötron yutan çubuklar olmasaydı ne olurdu?" 2+2+1+1+2 = 8. İlk karede "REAKTÖRÜ BİR ANDA / NE DURDURUR?".
+  - Okunuş taraması: eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (2uDrm8gmTkIHyKXkY1Yh) yüklendi, `eleven_scribe_v1` o düğümden çalıştı; transkriptte etiket yok, "A-Be-De" → "ABD", "skram" → "scram" (bağımsız); yanlış okuma yok. Kulakla doğrulanmalı: "skram".
+  - Kapanış ton kontrolü (anlatım cümle ortalaması 154,0 Hz, aralık 10,55 yt): ilk kayıt kapanışı 109,0 Hz (−%29,2), aralık 1,55 yt → tutmadı. Bağlamlı kapanış ("[curious] Yani reaktörün freni, nötron yutan bir çubuktur. [calm] Devamı kanalda. Takip et, kaçırma.") 2 kez: V1 1ZfwLnwtOYqnkUhJYmEt 136,2 Hz (−%11,6), 2,93 yt (%28); V2 MV2zVI7qQkJosYVpwjUl 124,0 Hz (−%19,5), 6,43 yt. İkisi de ±%8'i tutmadı; en yakın V1 seçildi, "Devamı"ndan sonrası ana sese 48,92 sn'de (sessiz aralık) 30 ms geçişle eklendi, RMS eşitlendi (−0,3 dB). V1 bağımsız transkripti (37 kredi) metinle aynı. Kulakla doğrulanmalı.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde dış plan ↔ su altı geçişinde sıçrama %140 → `HEDEF` + `esitle`; finalde iki kesmede parlak kartların hızlı giriş/çıkışı %20,5 / %21,7 verdi → kart geçişleri yavaşlatıldı (`win2`), 2 dilim yeniden çizildi. Final (2 kare/sn): ≥245 en çok %0,02, sıçrama en çok %19,0.
+  - Tempo: 26 plan, en uzun ≈ 2,9 sn; kelime kelime altyazı ("Kurulu'na", "scram"; son kartta gizli) kareler üzerinde kontrol edildi. Çevre: dış planlarda `cevre_doldur` (santral_gunduz, soğutma kulesi sahnesi); su altı ve atom ölçeğinde çevre yok.
+  - Render: 3.466 kare, 4 süreç, 24.148 sn (süreç başına kare ≈ 28 sn; su altı demet ≈ 40 sn, çekirdek üstü ≈ 32 sn, dış plan ≈ 52 sn, atom ölçeği ≈ 6 sn) + 2 dilim tekrarı ≈ 52 dk. İlk denemede komşu demetlerin tam çubuk ormanı kare başına ~80 sn sürüyordu; komşular üst başlık + kılavuz tüp uçlarıyla çizildi (KALITE=2 ayarları değişmedi).
+  - Kredi: 804 ses + 2 × 100 kapanış varyantı + 285 dinleme kontrolü + 37 kapanış transkripti = 1.326.
+  - Bu çalışmanın toplamı: 3 video, 3.747 kredi (araç fiyatı; hesap sayacı üretim sırasında 36.532 → 40.279). Kalan ElevenLabs karakteri (hesap, 10:56 UTC): 211.381 (264.176 limit; sayaç bu arada başka bir kullanımla 52.795'e çıktı).
