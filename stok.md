@@ -7,6 +7,37 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
+## 1. ucakta-radyasyon-alir-miyiz.mp4 (52,08 sn)
+
+**YouTube başlığı:** Uçakta radyasyon alır mıyız? #Shorts
+
+**YouTube açıklaması:**
+Uçak kalkıyor ve aldığın radyasyon artıyor. Neden? Uzaydan Dünya'ya sürekli kozmik radyasyon gelir; Dünya'nın manyetik kalkanı ve atmosferi bunun çoğunu durdurur. ABD Çevre Koruma Ajansı'na (EPA) göre uçarken uzaya daha yakınız ve bizi koruyan atmosfer azaldığı için yerdekinden daha fazla kozmik radyasyon alırız. ABD'de doğu kıyısından batı kıyısına (New York - Los Angeles) tek yön bir uçuş yaklaşık 2-5 milirem (0,02-0,05 mSv) verir; bu uzunlukta iki uçuş, yaklaşık bir göğüs röntgeni kadardır (ABD Nükleer Düzenleme Kurulu'na göre bir göğüs röntgeni yaklaşık 10 milirem). ABD'de kişi başına yıllık ortalama doz 620 milirem; EPA'ya göre çoğu insan toplam dozuna kayda değer bir şey ekleyecek kadar sık uçmaz. Hava yolu ekiplerinin kozmik radyasyon dozunu ABD Federal Havacılık İdaresi (FAA) takip eder. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Çevre Koruma Ajansı (EPA), "Cosmic Radiation" (RadTown): https://www.epa.gov/radtown/cosmic-radiation
+- ABD Nükleer Düzenleme Kurulu (NRC), "Doses in Our Daily Lives": https://www.nrc.gov/about-nrc/radiation/around-us/doses-daily-lives.html
+
+Devamı kanalda: Bölüm 7.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Uçak kalkıyor ve aldığın radyasyon artıyor. Yükseldikçe uzaya yaklaşırız ve bizi koruyan atmosfer azalır. ABD'de kıyıdan kıyıya tek yön bir uçuş yaklaşık 2-5 milirem verir; iki uçuş yaklaşık bir göğüs röntgeni kadardır. Yıllık ortalama doz ise 620 milirem. Kaynaklar: ABD Çevre Koruma Ajansı (EPA, Cosmic Radiation), ABD Nükleer Düzenleme Kurulu (NRC, Doses in Our Daily Lives). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- EPA, Cosmic Radiation: "Radiation from space is called cosmic radiation, which is constantly hitting the Earth."
+- EPA: "The Earth's atmosphere and magnetic shield protect us from cosmic radiation." / "The magnetic shield diverts most of the radiation around the earth. Earth's atmosphere shields us from most of the remaining radiation that travels to Earth."
+- EPA: "When we fly in an airplane, we are closer to outer space. With less atmosphere to protect us, we are exposed to more cosmic radiation than when we are standing on the ground."
+- EPA: "If we take a one-way flight across the country (New York to Los Angeles), we likely receive 2-5 millirem (mrem), or 0.02-0.05 millisieverts (mSv), of radiation. The radiation from two cross-country flights is about equal to the radiation dose from a single chest x-ray."
+- EPA: "In the United States, the average dose of radiation people receive is 620 mrem (6.2 mSv) per year. Most people do not fly frequently enough to add a significant amount to their total radiation dose." / "The Federal Aviation Administration (FAA) tracks crew members' exposure to cosmic radiation".
+- NRC, Doses in Our Daily Lives: "a chest x-ray typically gives a dose of about 0.01 rem (10 millirem)".
+- Görsel not: uçak genel çift motorlu yolcu uçağı (belirli model/firma yok, logo yok); Dünya'nın manyetik alan çizgileri ve parçacık sapması temsilîdir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -40,3 +71,12 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
   - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde sahne geçişlerinde sıçrama %174,7 (dış plan ↔ atom ölçeği); `HEDEF` eğrisi + `esitle` ile yazısız ölçüm en kötü %1,60 / %16,0; final videoda (yazılar dahil, 2 kare/sn) %1,87 / %19,8.
   - Tempo: 28 plan, en uzun 2,84 sn; kelime kelime altyazı (`altyazi_kelime.py`, son kartta gizli) kareler üzerinde kontrol edildi ("bozunur,," çift virgül hatası düzeltildi, 2 dilim yeniden çizildi).
   - Kredi: 821 ses + 2 × 117 kapanış varyantı + 287 + 41 dinleme kontrolü = 1.383 (araç fiyatı); hesap sayacına göre harcanan 1.632. Kalan ElevenLabs karakteri (hesap): 90.144 (126.676 limit).
+- 2026-11-29 (günlük Shorts görevi, 23:34 UTC başlangıç; stokta 0 video vardı): KALITE=2 (TAA + hareket bulanıklığı 4 alt örnek, PCSS 4096, IBL, normal haritaları), 60 fps, libx264 slow crf 17, AAC 192k. Ses ElevenLabs `eleven_v4`, Can Seçkin (`rSuyucEH95GpZEfLV0AM`), tek take; haftalık ders dosyası (`analiz/haftalik-ders.md`) depoda yok. Hızlı yetişsin diye bu çalışmada önce render maliyeti en düşük video (uçak) çizildi.
+  - Uçakta radyasyon alır mıyız: flow EZvx36kfwuiCkS0EHDGf (generation IHU9GZvxqH4mcajTFFYq), ses 46,00 sn (kapanış eklendikten sonra 46,09), video 52,08 sn, 38,5 MB, AAC sonrası -14,1 LUFS / tepe -2,4 dBFS. Metin `pipeline/stil_3d/metinler/ucakta-radyasyon-alir-miyiz.txt`, kod `pipeline/stil_3d/render_ucak_radyasyon_3d.py`, birleşik ses `pipeline/stil_3d/sesler/ucakta-radyasyon-alir-miyiz.birlesik.mp3`. Format: 60 saniyede (Bölüm 7: Radyasyon ve doz). Kaynak: EPA RadTown "Cosmic Radiation", NRC "Doses in Our Daily Lives".
+  - Açılış cümlesi adayları (0-2 × 5 ölçüt: anlaşılır / merak / somut / doğrulanabilir / doğal Türkçe): (c) "Uçak kalkıyor. Ve aldığın radyasyon artıyor." 2+2+2+2+2 = **10 (seçildi)**; (d) "İki uzun uçuş, bir göğüs röntgeni kadar." 2+1+2+2+2 = 9; (h) "Uçakta radyasyon aldığını biliyor muydun?" 2+2+1+2+2 = 9; (g) "Yükseldikçe seni koruyan hava incelir." 2+1+1+2+2 = 8; (a) "Yılda 620 milirem: bunun ne kadarı uçuştan?" 1+2+2+2+1 = 8. İlk karede "UÇAK KALKIYOR, / RADYASYON ARTIYOR".
+  - Okunuş taraması (UTF-8, etiketler hariç): eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (SpFP4Zvvb26J0D9vBFRk) yüklendi, `eleven_scribe_v1` o düğümden çalıştı; transkriptte etiket yok, "A-Be-De" → "ABD", "altı yüz yirmi" → "620" (bağımsız); yanlış okuma yok.
+  - Kapanış ton kontrolü (YIN, oktav düzeltmeli; anlatım cümle ortalaması 135,4 Hz, aralık p90-p10 9,98 yt): ilk kayıt kapanışı 101,2 Hz (−%25,3) → tutmadı. Bağlamlı kapanış ("[curious] Hava yolu ekiplerinin … takip eder. [calm] Devamı kanalda. Takip et, kaçırma.") 2 kez: V1 bJb1rBVhXs5DGyJDrM4k 133,6 Hz (−%1,3), aralık 2,85 yt (%29) → geçti; V2 ucGQqYDya7EVgbNHWMFm 125,5 Hz (−%7,3), 5,61 yt. V1 seçildi; "Devamı"ndan sonrası ana sese 43,15 sn'de (sessiz aralık) 30 ms geçişle eklendi, RMS anlatıma eşitlendi (−1,5 dB). V1 bağımsız transkripti (40 kredi) metinle aynı; "Takip" video 45,65 sn, 'TAKİP ET' kartı eş zamanlı.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde gök (ort. ~170) ↔ uzay (~35) geçişinde sıçrama %444; gök pozu 0,85 → 0,6, uzay zemini açıldı, `HEDEF` + `esitle`; son kart karartması 3 → 4 sn (son 4 dilim yeniden çizildi). Final videoda (2 kare/sn, ekran yazısı ve altyazı bantları hariç): ≥245 en çok %0,01, sıçrama en çok %17,8.
+  - Tempo: 23 plan, en uzun ≈ 2,9 sn; kelime kelime altyazı (`altyazi_kelime.py`, "2-5 mrem", "620 mrem" normal yazımla; son kartta gizli) kareler üzerinde kontrol edildi. Çevre: kalkış planlarında `cevre_doldur(..., "bina_gunduz")` (arazi, ağaç, çim); uzay ve bulut üstü planlarda çevre yok.
+  - Render: 3.125 kare, 4 süreç, 4.273 sn (kare başına süreç başına ≈ 5,5 sn; kalkış planları ≈ 20 sn, bulut/uzay ≈ 4 sn) + son 4 dilimin yeniden çizimi ≈ 20 dk.
+  - Kredi: 721 ses + 2 × 122 kapanış varyantı + 253 dinleme kontrolü + 40 kapanış transkripti = 1.258.
