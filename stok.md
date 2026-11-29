@@ -7,7 +7,7 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 2. reaktor-yakiti-bomba-yakitiyla-ayni-mi.mp4 (58,76 sn)
+## 1. reaktor-yakiti-bomba-yakitiyla-ayni-mi.mp4 (58,76 sn)
 
 **YouTube başlığı:** Reaktör yakıtı bomba yakıtıyla aynı mı? #Shorts
 
@@ -38,7 +38,7 @@ Takip et · Kaydet 🔖
 
 ---
 
-## 3. kontrol-cubugu-reaktoru-nasil-durdurur.mp4 (57,77 sn)
+## 2. kontrol-cubugu-reaktoru-nasil-durdurur.mp4 (57,77 sn)
 
 **YouTube başlığı:** Reaktörü bir anda ne durdurur? #Shorts
 
