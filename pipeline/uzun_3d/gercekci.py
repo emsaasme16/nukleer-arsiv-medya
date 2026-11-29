@@ -142,7 +142,10 @@ def cam_lerp(c0, c1, t, **kw):
 
 # ----------------------------------------------------------------- malzeme
 PAT = {"duz": 0, "beton": 1, "ahsap": 2, "fircali": 3, "su": 4, "boya": 5, "toprak": 6, "seramik": 7,
-       "kafes": 8, "cim": 9, "asfalt": 10, "plastik": 11, "kagit": 12, "karton": 13}
+       "kafes": 8, "cim": 9, "asfalt": 10, "plastik": 11, "kagit": 12, "karton": 13,
+       # yalniz KALITE=2 golgelendiricisinde (cevre.py, 2026-11-29 agac / yesil alan): normal uzunlugu kodlu desenler
+       "yaprak": 14, "igne": 15, "arazi": 16, "kiyi": 19, "su_sig": 20, "kabuk": 21, "ot2": 22, "orman": 23,
+       "yolkenari": 24}
 
 
 class Mat:
@@ -649,6 +652,110 @@ const vec2 POI[16] = vec2[](vec2(-0.942,-0.399), vec2(0.946,-0.769), vec2(-0.094
   vec2(0.200,0.786), vec2(0.144,-0.141));
 """
 
+_YAPRAK = """
+float yaprakN(vec3 lp, float f){ return noise(lp*f)*0.55 + noise(lp*f*2.71+vec3(3.1,1.7,5.3))*0.3 + noise(lp*f*6.3+vec3(7.7))*0.15; }
+bool yaprakKes(int pat, vec3 lp, float fade){   // yaprak/igne karti: bosluklar (gokyuzu gorunur) alfa ile kesilir
+  if (pat==14) return yaprakN(lp, 9.0) < 0.38*fade;
+  if (pat==15) return yaprakN(lp, 14.0) < 0.4*fade;
+  return false;
+}
+"""
+
+# yalniz KALITE=2 (cevre.py): cok olcekli cim / tarla / saha cimi rengi. w: dunya, lq: saha merkezine gore (mesh yereli),
+# R: saha yaricapi (m), lake: gole uzaklik carpani (0 kiyi .. 1 uzak), fw: piksel ayak izi (m), hb: kabartma yuksekligi
+_ARAZI = """
+uniform vec4 siteC;     // x, z: saha merkezi (dunya), z: saha yaricapi (m)  -- Sahne.site_c (cevre.py)
+vec3 sl(float r, float g, float b){ return pow(vec3(r,g,b)/255.0, vec3(2.2)); }
+float f2(vec2 q){ vec3 p = vec3(q.x, 0.37, q.y);       // 3 oktav (zemin icin yeterli, fbm'den ucuz)
+  return (0.5*noise(p) + 0.25*noise(p*2.03 + vec3(1.7,9.2,3.1)) + 0.125*noise(p*4.12 + vec3(5.1,2.2,7.3)))*1.0714; }
+float n2(vec2 q){ return noise(vec3(q.x, 0.37, q.y)); }
+vec3 araziRenk(vec3 w, vec2 lq, float R, float lake, float fw, out float hb){
+  vec2 x = w.xz;
+  vec3 lush = sl(60.,84.,36.), mid = sl(78.,92.,44.), dry = sl(124.,118.,72.), dark = sl(42.,58.,28.), soil = sl(98.,82.,60.);
+  float k1 = clamp(1.0 - fw/1.5, 0.0, 1.0), k2 = clamp(1.0 - fw/0.25, 0.0, 1.0);
+  float dryness = smoothstep(0.42, 0.62, f2(x/320.0) + 0.2*(f2(x/55.0+7.0)-0.47));
+  float damp = clamp(smoothstep(0.5, 0.7, f2(x/150.0+13.0)) + (1.0-lake)*0.7, 0.0, 1.0);
+  vec3 c = mix(mid, lush, clamp(0.5 + (f2(x/38.0+3.0)-0.47)*2.2, 0.0, 1.0));
+  c = mix(c, dry, dryness*0.62);
+  c = mix(c, dark, damp*0.6*(1.0-dryness*0.5));
+  c *= 0.84 + 0.32*f2(x/11.0+1.3);                                   // orta olcek yamalar
+  float tn = n2(x*0.9);
+  c *= mix(1.0, 0.82 + 0.36*tn, k1);                                 // tutamlar
+  c = mix(c, c*vec3(1.2,1.1,0.66), k2*smoothstep(0.6,0.9,n2(x*3.7+2.0))*0.6);      // kuru ot uclari
+  float so = smoothstep(0.71, 0.78, f2(x/21.0+9.0) + 0.12*dryness) * (0.4 + 0.6*lake);   // toprak acikligi
+  c = mix(c, soil*(0.82 + 0.36*n2(x*2.0)), so);
+  hb = 0.035*f2(x*1.3)*k1 + 0.012*tn*k2 - 0.02*so;
+  float r = length(lq);
+  float lawn = 1.0 - smoothstep(R*0.9, R + 70.0, r + 30.0*(f2(x/40.0)-0.47));
+  if (lawn > 0.0){                                                   // saha cimi: bicilmis seritler (9 m)
+    vec3 lc = mix(sl(70.,86.,44.), sl(86.,96.,52.), f2(x/30.0)) * (0.9 + 0.16*n2(x*0.8)*k1);
+    lc = mix(lc, sl(110.,110.,64.), 0.35*smoothstep(0.55,0.75,f2(x/70.0+4.0)));     // kuruyan yamalar
+    float st = smoothstep(0.35, 0.65, abs(fract(lq.x/9.0)-0.5)*2.0);
+    lc *= 0.93 + 0.11*st;
+    c = mix(c, lc, lawn);
+    hb *= 1.0 - 0.6*lawn;
+  }
+  if (r > R + 180.0 && lake > 0.9){                                  // tarlalar: parselli, sirali
+    float zone = smoothstep(0.47, 0.55, f2(x/520.0 + 21.0));
+    if (zone > 0.0){
+      float ang = 0.6 + 1.2*n2(floor(x/900.0));
+      mat2 Rm = mat2(cos(ang), sin(ang), -sin(ang), cos(ang));
+      vec2 q = Rm*x + 30.0*vec2(f2(x/260.0)-0.47, f2(x/260.0+5.0)-0.47);
+      vec2 cs = vec2(170.0, 105.0);
+      vec2 id = floor(q/cs); vec2 fq = q - id*cs;
+      float h = hash(vec3(id, 3.7));
+      float edge = min(min(fq.x, cs.x-fq.x), min(fq.y, cs.y-fq.y));
+      float inF = smoothstep(2.0, 5.0, edge) * zone * step(0.16, h);
+      float row = sin(fq.y*(6.2831/0.9))*0.5 + 0.5;
+      float rk = clamp(1.0 - fw/0.6, 0.0, 1.0);
+      vec3 fc;
+      if (h < 0.42){ fc = sl(98.,76.,54.)*(0.88+0.24*n2(x/9.0)); fc *= mix(1.0, 0.76+0.4*row, rk); }        // surulmus
+      else if (h < 0.62){ fc = mix(sl(94.,74.,52.), sl(70.,98.,40.), mix(0.55, row, rk)); }                 // filiz sirasi
+      else if (h < 0.82){ fc = sl(166.,144.,86.)*(0.9+0.16*n2(x/14.0)); fc *= mix(1.0, 0.9+0.16*row, rk); }  // anız / ekin
+      else { fc = mix(sl(80.,96.,46.), sl(98.,104.,54.), n2(x/20.0)); }                                     // nadas
+      c = mix(c, fc, inF);
+      hb = mix(hb, 0.02*row*rk + 0.01*f2(x*2.0), inF);
+    }
+  }
+  return c;
+}
+"""
+
+VS_SHADOW_Q2 = """
+#version 330
+uniform mat4 LVP;
+in vec3 in_pos;
+in vec4 m0; in vec4 m1; in vec4 m2; in vec4 m3; in vec4 i_pbr;
+out vec3 v_lp; flat out int v_pat;
+void main(){ mat4 M = mat4(m0,m1,m2,m3); v_lp = in_pos; v_pat = int(i_pbr.z+0.5); gl_Position = LVP * M * vec4(in_pos,1.0); }
+"""
+FS_SHADOW_Q2 = """
+#version 330
+""" + _NOISE + _YAPRAK + """
+in vec3 v_lp; flat in int v_pat;
+void main(){ if (v_pat==14 || v_pat==15){ if (yaprakKes(v_pat, v_lp, 0.85)) discard; } }
+"""
+VS_GEO_Q2 = """
+#version 330
+uniform mat4 VP; uniform mat4 V;
+in vec3 in_pos; in vec3 in_nrm;
+in vec4 m0; in vec4 m1; in vec4 m2; in vec4 m3; in vec4 i_pbr;
+out vec3 v_vn; out float v_d; out vec3 v_lp; flat out int v_pat;
+void main(){ mat4 M = mat4(m0,m1,m2,m3); vec4 w = M*vec4(in_pos,1.0);
+  vec4 vp = V*w; v_d = -vp.z; v_vn = mat3(V)*(transpose(inverse(mat3(M)))*in_nrm);
+  v_lp = in_pos; v_pat = int(i_pbr.z+0.5);
+  gl_Position = VP*w; }
+"""
+FS_GEO_Q2 = """
+#version 330
+""" + _NOISE + _YAPRAK + """
+in vec3 v_vn; in float v_d; in vec3 v_lp; flat in int v_pat;
+out vec4 frag;
+void main(){ if (v_pat==14 || v_pat==15){ if (yaprakKes(v_pat, v_lp, 0.85)) discard; }
+  vec3 n = normalize(v_vn); if (n.z < 0.0) n = -n; frag = vec4(n, v_d); }
+"""
+
+
 def _fs_main_q2():
     s = FS_MAIN
     s = s.replace("uniform float ambK; uniform float envK;\n",
@@ -739,6 +846,114 @@ float D_GGX(""", 1)
     old_e = "  vec3 env = skyColor(R, rough) * envK;"
     assert old_e in s
     s = s.replace(old_e, "  vec3 env = envS(envMap, R, rough*envLod) * envK;")
+    s = _fs_yesil(s)
+    return s
+
+
+def _fs_yesil(s):
+    """KALITE=2: agac / yesil alan desenleri (cevre.py, 2026-11-29). Desen 14-24 yalniz cevre.py'de kullanilir;
+    diger desenlerin ciktisi degismez. Normal vektorunun UZUNLUGU (enc) desene ozel bir sayi tasir:
+    yaprak/igne: tac ici ortam ortusu, ot2: kok->uc, arazi: gol uzakligi, kiyi: kiyiya isaretli uzaklik, su_sig: derinlik,
+    yolkenari: yol kenarindan uzaklik."""
+    s = s.replace("void main(){\n  vec3 N = v_n;", _ARAZI + _YAPRAK + "void main(){\n  float enc = length(v_n); float hbX = 0.0;\n  vec3 N = v_n;", 1)
+    assert "float enc" in s
+    old = "  } else if (pat==4){ // su yuzeyi: dalgali normal"
+    new = """  } else if (pat==14 || pat==15){ // yaprak / igne kumesi karti
+    float fwl = length(fwidth(v_lp)) + 1e-6;
+    float fade = 1.0 - smoothstep(0.08, 0.6, fwl);          // uzakta bosluklar soner (kumlanma yok)
+    if (yaprakKes(pat, v_lp, fade)) discard;
+    ao = clamp(0.22 + 0.78*enc, 0.2, 1.0);                 // normal uzunlugu = tac ici ortam ortusu
+    float hv = noise(v_lp*0.23), hv2 = noise(v_lp*0.11 + vec3(4.1, 0.0, 7.3));     // agac / koru olcekli renk sapmasi
+    vec3 tA = pat==14 ? vec3(0.78, 0.9, 1.02) : vec3(0.85, 0.95, 1.05);           // koyu, mavimsi yesil
+    vec3 tB = pat==14 ? vec3(1.25, 1.12, 0.72) : vec3(1.08, 1.03, 0.85);          // sari-yesil
+    base *= mix(tA, tB, smoothstep(0.25, 0.75, hv*0.6 + hv2*0.4)) * (0.82 + 0.36*noise(v_lp*(pat==14 ? 2.6 : 4.2)));
+    rough = 0.82;
+  } else if (pat==21){ // agac kabugu: dikey catlaklar
+    float b = noise(vec3(LP.x*9.0, LP.y*0.9, LP.z*9.0));
+    base *= 0.66 + 0.5*b; rough = 0.96; hbX = 0.004*b;
+  } else if (pat==22){ // cim / saz demeti: kok koyu, uc acik-kuru
+    float tip = clamp((enc - 0.3)/0.7, 0.0, 1.0);
+    ao = mix(0.55, 1.0, tip);
+    if (sc > 0.5){ float hbG; base = araziRenk(v_w, v_w.xz - siteC.xy, siteC.z, 1.0, 0.3, hbG) * (base/0.05)
+                     * (0.7 + 0.5*noise(v_lp*0.35 + 9.0)); }   // scale>0,5: zemin rengini al
+    base *= 0.78 + 0.44*noise(v_lp*1.7);
+    base = mix(base, base*vec3(1.1, 1.06, 0.8), tip*tip*smoothstep(0.5, 0.9, noise(v_lp*0.7 + 2.0)));
+    rough = 0.85;
+  } else if (pat==16 || pat==19 || pat==23 || pat==24){ // arazi, kiyi, orman zemini, yol kenari
+    float fwa = length(fwidth(v_w)) + 1e-6;
+    float Rs = siteC.z;
+    float hbA;
+    if (pat==16){
+      float lake = clamp((enc - 0.3)/0.7, 0.0, 1.0);
+      base = araziRenk(v_w, v_w.xz - siteC.xy, Rs, lake, fwa, hbA); hbX = hbA;
+      float fo = clamp(enc - 1.0, 0.0, 1.0);                 // enc > 1: orman tabani (uzaktan tac dokusu)
+      if (fo > 0.0){
+        vec2 x = v_w.xz;
+        float cr = n2(x/4.5)*0.65 + n2(x/1.6)*0.35;
+        vec3 fc = mix(sl(24.,36.,20.), sl(50.,62.,32.), smoothstep(0.3, 0.75, cr)) * (0.85 + 0.3*f2(x/40.0));
+        base = mix(base, fc, fo);
+        hbX = mix(hbX, 0.3*cr*clamp(1.0 - fwa/2.0, 0.0, 1.0), fo);
+      }
+    } else if (pat==23){
+      vec2 x = v_w.xz;
+      float cr = n2(x/4.5) * 0.65 + n2(x/1.6) * 0.35;      // uzaktan tac dokusu / yakindan orman tabani
+      base = mix(sl(26.,38.,22.), sl(52.,64.,34.), smoothstep(0.3, 0.75, cr)) * (0.85 + 0.3*f2(x/40.0));
+      hbX = 0.3*cr*clamp(1.0 - fwa/2.0, 0.0, 1.0);
+    } else if (pat==19){
+      float d = (enc - 0.2)/0.8*26.0 - 14.0;                // kiyiya isaretli uzaklik (m; <0 su tarafi)
+      float lx = clamp(d/80.0, 0.0, 1.0); float lake = lx*lx*(3.0 - 2.0*lx);
+      vec3 g = araziRenk(v_w, v_w.xz - siteC.xy, Rs, lake, fwa, hbA);
+      vec2 x = v_w.xz;
+      float dd = d + (f2(x/7.0) - 0.47)*6.0 + (n2(x*0.7) - 0.5)*1.4;
+      float kk = clamp(1.0 - fwa/0.3, 0.0, 1.0);
+      vec3 wet = sl(76.,68.,54.), sand = sl(148.,134.,102.)*(0.86 + 0.24*n2(x*1.5));
+      vec3 peb = sl(120.,116.,106.)*(0.66 + 0.55*n2(x*5.0));
+      vec3 cs = mix(wet, sand, smoothstep(-0.5, 1.8, dd));
+      float pm = smoothstep(0.52, 0.72, n2(x*0.45 + 4.0)) * smoothstep(-0.5, 1.0, dd) * (1.0 - smoothstep(3.5, 5.5, dd));
+      cs = mix(cs, peb, pm);
+      float gk = smoothstep(2.8, 6.5 + 2.5*n2(x*0.3), dd);
+      base = mix(cs, g, gk);
+      hbX = mix(0.01*n2(x*7.0)*kk + 0.02*pm*n2(x*5.0)*kk, hbA, gk);
+    } else {
+      float o = (enc - 0.2)/0.8*4.0;                        // yol kenarindan uzaklik (0..4 m)
+      vec2 x = v_w.xz;
+      vec3 g = araziRenk(v_w, v_w.xz - siteC.xy, Rs, 1.0, fwa, hbA);
+      float oo = o + (n2(x*0.8) - 0.5)*1.4;
+      vec3 grav = sl(116.,110.,98.)*(0.72 + 0.5*n2(x*5.0)), soilc = sl(98.,82.,62.)*(0.84 + 0.32*n2(x*1.3));
+      base = mix(grav, soilc, smoothstep(0.5, 1.5, oo));
+      base = mix(base, g, smoothstep(1.4, 3.2, oo));
+      hbX = mix(0.006*n2(x*9.0), hbA, smoothstep(1.4, 3.2, oo));
+    }
+    rough = 1.0;
+  } else if (pat==4 || pat==20){ // su yuzeyi: dalgali normal"""
+    assert old in s
+    s = s.replace(old, new, 1)
+    # sig su: kiyiya dogru renk gecisi (dalga normalinden sonra)
+    old_w = "    N = normalize(N + vec3(-(gx-g0)/0.05, 0.0, -(gz-g0)/0.05)*0.06);"
+    assert old_w in s
+    s = s.replace(old_w, old_w + """
+    if (pat==20){
+      float dp = clamp((enc - 0.2)/0.8, 0.0, 1.0);          // 0 kiyi .. 1 derin (40 m)
+      vec3 shallow = pow(vec3(96.0, 100.0, 80.0)/255.0, vec3(2.2));
+      base = mix(shallow*0.8, base, pow(smoothstep(0.0, 1.0, dp), 0.6));
+      rough = mix(0.92, rough, smoothstep(0.0, 0.5, dp));    // kiyida yansima daha da yumusak
+    }""", 1)
+    # kabartma: yeni desenler
+    old_b = "    N = bumpN(N, v_w, hb);"
+    assert old_b in s
+    s = s.replace(old_b, "    if (pat==16 || pat==19 || pat==21 || pat==23 || pat==24) hb = hbX;\n" + old_b, 1)
+    # yaprak isigi: sarma aydinlatma, tac ici ortu, gunes tarafi altin-yesil, gunese karsi gecirgenlik
+    old_c = "  vec3 col = (kd*base/PI + spec) * sunCol * NoL * sh * PI;"
+    assert old_c in s
+    s = s.replace(old_c, old_c + """
+  if (pat==14 || pat==15 || pat==22){
+    float wrap = clamp((dot(N, L) + 0.45)/1.45, 0.0, 1.0);
+    float dirAO = 0.45 + 0.55*smoothstep(0.2, 0.9, ao);
+    vec3 bl = base * mix(vec3(1.0), vec3(1.14, 1.08, 0.66), smoothstep(0.6, 1.0, ao)*wrap*0.5);
+    col = (kd*bl/PI) * sunCol * wrap * sh * PI * dirAO + spec * sunCol * NoL * sh * PI * 0.25;
+    float tr = pow(clamp(dot(-V, L), 0.0, 1.0), 3.0);
+    col += base*vec3(1.05, 1.2, 0.45) * sunCol * sh * tr * (0.2 + 0.4*(1.0 - 0.5*ao)) * (pat==22 ? 0.15 : 0.5);
+  }""", 1)
     return s
 
 
@@ -909,8 +1124,12 @@ class Renderer:
             self.p_main = ctx.program(vertex_shader=VS_MAIN, fragment_shader=_fs_main_q2())
         else:
             self.p_main = ctx.program(vertex_shader=VS_MAIN, fragment_shader=FS_MAIN)
-        self.p_shadow = ctx.program(vertex_shader=VS_SHADOW, fragment_shader=FS_SHADOW)
-        self.p_geo = ctx.program(vertex_shader=VS_GEO, fragment_shader=FS_GEO)
+        if Q2:      # yaprak kartlari golge ve SSAO derinliginde de kesilir (desen 14/15); digerleri ayni
+            self.p_shadow = ctx.program(vertex_shader=VS_SHADOW_Q2, fragment_shader=FS_SHADOW_Q2)
+            self.p_geo = ctx.program(vertex_shader=VS_GEO_Q2, fragment_shader=FS_GEO_Q2)
+        else:
+            self.p_shadow = ctx.program(vertex_shader=VS_SHADOW, fragment_shader=FS_SHADOW)
+            self.p_geo = ctx.program(vertex_shader=VS_GEO, fragment_shader=FS_GEO)
         self.p_sky = ctx.program(vertex_shader=VS_FULL, fragment_shader=FS_SKY)
         self.p_ssao = ctx.program(vertex_shader=VS_FULL, fragment_shader=FS_SSAO)
         if Q2:
@@ -973,9 +1192,12 @@ class Renderer:
 
     def _inst(self, its, full=True):
         n = len(its)
-        inst = np.zeros((n, 28 if full else 16), np.float32)
+        inst = np.zeros((n, 28 if full else (20 if Q2 else 16)), np.float32)
         for i, it in enumerate(its):
             inst[i, :16] = np.asarray(it[2], np.float32).T.reshape(-1)
+            if Q2 and not full:
+                m = it[3]
+                inst[i, 16:20] = (m.rough, m.metal, m.pat, m.scale)
             if full:
                 m = it[3]
                 inst[i, 16:19] = m.col
@@ -1006,6 +1228,10 @@ class Renderer:
             if full:
                 attrs = [(vbo, "3f 3f", "in_pos", "in_nrm"),
                          (ibo, "4f 4f 4f 4f 4f 4f 4f/i", "m0", "m1", "m2", "m3", "i_col", "i_pbr", "i_emi")]
+            elif Q2 and fmt_main:
+                attrs = [(vbo, "3f 3f", "in_pos", "in_nrm"), (ibo, "4f 4f 4f 4f 4f/i", "m0", "m1", "m2", "m3", "i_pbr")]
+            elif Q2:
+                attrs = [(vbo, "3f 12x", "in_pos"), (ibo, "4f 4f 4f 4f 4f/i", "m0", "m1", "m2", "m3", "i_pbr")]
             elif fmt_main:      # geo: konum + normal
                 attrs = [(vbo, "3f 3f", "in_pos", "in_nrm"), (ibo, "4f 4f 4f 4f/i", "m0", "m1", "m2", "m3")]
             else:               # golge: yalniz konum
@@ -1095,6 +1321,7 @@ class Renderer:
             self._set(p, "irrMap", 4)
             self._set(p, "envLod", float(self.env_levels - 1))
             self._set(p, "seed", float(_SEED[0]))
+            self._set(p, "siteC", tuple(float(v) for v in getattr(S, "site_c", (0.0, 0.0, 0.0, 0.0))))
         self._set(p, "fogP", tuple(float(x) for x in S.fog))
         self._set(p, "fogCol", tuple(float(x) for x in S.fog_col))
         self._set(p, "caus", tuple(float(x) for x in S.caus))

@@ -288,7 +288,7 @@ def _yerlesim(A, merkez, yaricap, tohum, tur, gol, gorus, bos, yollar, R_out):
     c = np.asarray(merkez, float)
     # aday noktalar: halka alaninda duzgun rastgele, yogunluk maskesi ile
     area = math.pi * (R_out ** 2 - yaricap ** 2)
-    n_c = int(area / 140.0)                                 # ~140 m2'ye bir aday (orman icinde 1/~150 m2 agac)
+    n_c = int(area / (115.0 if YESIL else 140.0))                                 # ~140 m2'ye bir aday (orman icinde 1/~150 m2 agac)
     rr = np.sqrt(rng.uniform((yaricap + 20) ** 2, R_out ** 2, n_c))
     aa = rng.uniform(0, 2 * math.pi, n_c)
     x = c[0] + np.cos(aa) * rr
@@ -297,12 +297,15 @@ def _yerlesim(A, merkez, yaricap, tohum, tur, gol, gorus, bos, yollar, R_out):
     hedge = np.abs(fbm(x / 140.0, z / 140.0, tohum + 41, 2) - 0.5)         # tarla sinirlari (ince seritler)
     dens = np.where(forest > 0.56, 0.9, 0.0) + np.where(hedge < 0.025, 0.5, 0.0) + 0.02
     dens *= _sm((rr - yaricap - 20) / 120.0)
+    if YESIL and gol is not None:                    # kiyi agaclari (gol kenarinda seyrek sira)
+        gd_ = A.gol_d(x, z)
+        dens = dens + np.where((gd_ > 7.0) & (gd_ < 24.0) & (fbm(x / 90.0, z / 90.0, tohum + 61, 2) > 0.45), 0.35, 0.0)
     keep = rng.uniform(0, 1, n_c) < dens
     x, z, rr = x[keep], z[keep], rr[keep]
     # bos alanlar
     ok = np.ones(len(x), bool)
     if gol is not None:
-        ok &= A.gol_d(x, z) > 14.0
+        ok &= A.gol_d(x, z) > (7.0 if YESIL else 14.0)
     for (bx, bz, br) in bos:
         ok &= (x - bx) ** 2 + (z - bz) ** 2 > br * br
     for pts, w in yollar:
@@ -336,7 +339,7 @@ def _yerlesim(A, merkez, yaricap, tohum, tur, gol, gorus, bos, yollar, R_out):
         ok &= ~(blk | near | on)
     T = dict(x=x[ok], z=z[ok], y=y[ok], kind=kind[ok], hgt=hgt[ok], rot=rot[ok], col=col[ok])
     # calilar: orman kenari ve saha kenari
-    m = int(area / 2500.0)
+    m = int(area / (1300.0 if YESIL else 2500.0))
     rr = np.sqrt(rng.uniform((yaricap * 0.75) ** 2, (yaricap + 700) ** 2, m))
     aa = rng.uniform(0, 2 * math.pi, m)
     bx = c[0] + np.cos(aa) * rr
@@ -344,7 +347,7 @@ def _yerlesim(A, merkez, yaricap, tohum, tur, gol, gorus, bos, yollar, R_out):
     okb = np.ones(m, bool)
     fo = fbm(bx / 260.0, bz / 260.0, tohum + 31, 4)                 # yalniz orman kenari ve tarla siniri boyunca
     he = np.abs(fbm(bx / 140.0, bz / 140.0, tohum + 41, 2) - 0.5)
-    okb &= ((fo > 0.5) & (fo < 0.58)) | (he < 0.04)
+    okb &= ((fo > 0.5) & (fo < (0.6 if YESIL else 0.58))) | (he < 0.04)
     if gol is not None:
         okb &= A.gol_d(bx, bz) > 6.0
     for (qx, qz, qr) in bos:
@@ -938,6 +941,7 @@ def cevre_doldur(S, merkez, yaricap, tohum, tur, goz=None, t=0.0, gol=None, goru
                  R_dis=2600.0, su_mat=None, golge=None):
     """sahneye cevre ekler (bkz. modul aciklamasi). S.shadow_box dolu alani kapsayacak bicimde genisletilir
     (golge=(merkez, yaricap) verilirse o kullanilir)."""
+    n_once = len(S.items)                 # cevreden once sahnede olanlar (yakin cim bunlarin altina girmez)
     gece = tur.endswith("gece")
     santral_tur = tur.startswith("santral")
     merkez = tuple(float(v) for v in merkez)
@@ -965,7 +969,10 @@ def cevre_doldur(S, merkez, yaricap, tohum, tur, goz=None, t=0.0, gol=None, goru
         S.add((k, fn), T4(c), Mat(col, 1.0, cast=False))
     # --- agaclar: karo + LOD + ruzgar ------------------------------------------------------
     sb_c, sb_r = st["golge"] if golge is None else golge
-    for kk, (cen, idx_t, idx_b, idx_g) in st["karo"].items():
+    if YESIL:
+        S.site_c = (float(c[0]), float(c[2]), float(yaricap), 0.0)
+        _yesil_ciz(S, st, key, eye, t, sb_c, sb_r, goz, n_once)
+    for kk, (cen, idx_t, idx_b, idx_g) in ([] if YESIL else st["karo"].items()):
         d = math.hypot(cen[0] - eye[0], cen[2] - eye[2])
         lod = 0 if d < 420.0 else (1 if d < 1300.0 else 2)
         ph = (kk[0] * 1.7 + kk[1] * 2.3)
@@ -1004,7 +1011,7 @@ def cevre_doldur(S, merkez, yaricap, tohum, tur, goz=None, t=0.0, gol=None, goru
         santral.building(S, T4((px, merkez[1], pz)), 26, 9, 16, santral.BETON_KOYU, windows=2, lit=0.5 if gece else 0.0)
     if gol is not None:
         sm_ = su_mat if su_mat is not None else Mat(srgb((34, 46, 54)), 0.78, 0.0, pat="su", scale=0.25)
-        S.add(st["su"], np.eye(4), sm_.but(cast=False))
+        S.add(st["su"], np.eye(4), sm_.but(cast=False, pat="su_sig") if YESIL else sm_.but(cast=False))
     # --- canlilik ---------------------------------------------------------------------------
     _canli(S, st, t, gece, c)
     # --- gece isiklari ----------------------------------------------------------------------
@@ -1035,7 +1042,8 @@ def _hazirla(key, merkez, yaricap, tohum, santral_tur, gol, gorus, bos, pompa, R
     zem = [("cv_%s_ic" % key, lambda: m_grid(A, c[0], c[2], half_in, 12.0), CIM_A, T4((c[0], 0, c[2]))),
            ("cv_%s_dis" % key, lambda: m_grid(A, c[0], c[2], 6000.0, 75.0, hole=half_in, drop=0.4), CIM_A.but(cast=False),
             T4((c[0], 0, c[2])))]
-    statik += zem
+    if not YESIL:
+        statik += zem
     # tarla/toprak katmanlari (arazi uzerine serili, 0,25 m yukarida)
 
     def maske(th0, th1, s, sd):
@@ -1049,12 +1057,12 @@ def _hazirla(key, merkez, yaricap, tohum, santral_tur, gol, gorus, bos, pompa, R
                 ok &= (x - bx) ** 2 + (z - bz) ** 2 > (br + 10) ** 2
             return ok
         return f
-    for (nm, mat, th0, th1, s, sd) in (("tarla", TARLA, 0.66, 2.0, 180.0, 61), ("kuru", CIM_B, -1.0, 0.34, 220.0, 71),
-                                       ("koyu", CIM_C, 0.63, 2.0, 120.0, 81)):
+    for (nm, mat, th0, th1, s, sd) in (() if YESIL else (("tarla", TARLA, 0.66, 2.0, 180.0, 61), ("kuru", CIM_B, -1.0, 0.34, 220.0, 71),
+                                       ("koyu", CIM_C, 0.63, 2.0, 120.0, 81))):
         statik.append(("cv_%s_%s" % (key, nm), (lambda m=maske(th0, th1, s, sd): m_grid(A, c[0], c[2], half_in, 12.0,
                                                                                          mask=m, lift=0.22)),
                        mat.but(cast=False), T4((c[0], 0, c[2]))))
-    if gol is not None:
+    if gol is not None and not YESIL:
         gx_, gz_ = gol[0], gol[1]
         statik.append(("cv_%s_kum" % key, lambda: m_grid(A, gx_, gz_, max(gol[2], gol[3]) + 30.0, 4.0,
                                                           mask=lambda x, z: (np.abs(A.gol_d(x, z) - 3.0) < 6.0), lift=0.12),
@@ -1067,6 +1075,9 @@ def _hazirla(key, merkez, yaricap, tohum, santral_tur, gol, gorus, bos, pompa, R
     for pts in sa["hat"]:                                     # hat koridoru acik (agac yok)
         yol_kac.append((pts, 40.0))
     T, B, Gd = _yerlesim(A, merkez, yaricap, tohum, None, gol, gorus, bos_all, yol_kac, R_dis)
+    if YESIL:
+        T = _yesil_hazirla(st, key, A, c, yaricap, tohum, gol, gorus, bos_all, sa, T, B, half_in, R_dis)
+        Gd["bk"] = _bicim(st, Gd["x"], Gd["z"])
     st["T"], st["B"], st["G"] = T, B, Gd
     kt, kb, kg = _karolar(T, B, Gd, tohum)
     karo = {}
@@ -1118,7 +1129,7 @@ def _hazirla(key, merkez, yaricap, tohum, santral_tur, gol, gorus, bos, pompa, R
     st["lamba"] = sa["lamba"]
     st["yollar"] = sa["yollar"]
     # gol suyu yuzeyi: kiyi cizgisinin 3 m disina kadar duz levha (kenari zeminin altinda kalir)
-    if gol is not None:
+    if gol is not None and not YESIL:
         st["su"] = ("cv_%s_su" % key, lambda: _water(A, gol, c[1]))
     # kasaba isiklari (gece)
     kas = _kasaba(c, tohum, A)
@@ -1192,3 +1203,702 @@ def _canli(S, st, t, gece, c):
             u = (k + 0.5) / 8
             w = math.sin(t * 4.0 - u * 5.0) * 0.35 * u
             S.add(BOX, T4((x + 0.1 + u * 2.4, y0 + 11.0, z + w), ry(math.cos(t * 4.0 - u * 5.0) * 0.4 * u), (0.32, 1.6, 0.03)), fm)
+
+
+# ================================================================= 3. asama: agac ve yesil alan (KALITE=2, 2026-11-29)
+# KALITE_YESIL=0 -> 2. asama gorunumu (karsilastirma icin). Yeni desenler gercekci.py'de (yalniz KALITE=2 golgelendiricisi):
+#   yaprak/igne (14/15): gurultuyle delikli, kenari duzensiz kart; normal UZUNLUGU tac ici ortam ortusu tasir
+#   arazi (16): cok olcekli cim (kuru/nemli yama, toprak acikligi, saha cimi bicim seritleri, sirali tarla parselleri);
+#               normal uzunlugu: 0,3..1 gol uzakligi, 1..2 orman tabani
+#   kiyi (19), su_sig (20), kabuk (21), ot2 (22), yolkenari (24)
+YESIL = ACIK and os.environ.get("KALITE_YESIL", "1") != "0"
+
+KABUK = Mat(srgb((78, 70, 60)), 0.96, pat="kabuk", scale=1.0)
+# 0-1 igne yaprakli (koyu mavi-yesil), 2-5 yaprakli (yesil, sari-yesil, koyu)
+YAPRAK2 = [Mat(srgb(c), 0.82, pat=p) for c, p in (((33, 49, 34), "igne"), ((38, 54, 34), "igne"), ((60, 78, 34), "yaprak"),
+                                                    ((66, 82, 34), "yaprak"), ((78, 88, 38), "yaprak"), ((46, 64, 30), "yaprak"))]
+CALI2 = [Mat(srgb((44, 60, 30)), 0.85, pat="yaprak"), Mat(srgb((58, 70, 34)), 0.85, pat="yaprak")]
+ARAZI = Mat(srgb((62, 78, 44)), 1.0, pat="arazi", scale=1.0)
+KIYI = Mat(srgb((120, 108, 86)), 1.0, pat="kiyi", scale=1.0)
+YOLKENARI = Mat(srgb((100, 96, 88)), 1.0, pat="yolkenari", scale=1.0)
+OT2 = Mat((0.04, 0.05, 0.032), 0.85, pat="ot2", scale=1.0, cast=False)       # scale 1: zemin rengini alir
+SAZ = Mat(srgb((104, 110, 56)), 0.85, pat="ot2", scale=0.2, cast=False)
+NV = 6                                    # agac prototipi cesidi (tur ve LOD basina)
+
+
+def _enc(tris, f):
+    """normal vektorlerini f (n,) uzunluguna olcekle (golgelendiriciye ek veri)."""
+    n = tris[:, 3:6]
+    n = n / (np.linalg.norm(n, axis=1, keepdims=True) + 1e-12)
+    tris[:, 3:6] = n * np.asarray(f, np.float64).reshape(-1, 1)
+    return tris
+
+
+def _frustum(a, b, r0, r1, sides):
+    """konik govde/dal parcasi (kapaksiz) a->b."""
+    a, b = np.asarray(a, float), np.asarray(b, float)
+    d = b - a
+    L = np.linalg.norm(d) + 1e-9
+    d /= L
+    u = np.cross(d, (0, 1, 0) if abs(d[1]) < 0.9 else (1, 0, 0))
+    u /= np.linalg.norm(u)
+    v = np.cross(d, u)
+    out = []
+    for i in range(sides):
+        a0, a1 = 2 * math.pi * i / sides, 2 * math.pi * (i + 1) / sides
+        n0 = u * math.cos(a0) + v * math.sin(a0)
+        n1 = u * math.cos(a1) + v * math.sin(a1)
+        p = [a + n0 * r0, a + n1 * r0, b + n1 * r1, b + n0 * r1]
+        nn = [n0, n1, n1, n0]
+        for k in (0, 1, 2, 0, 2, 3):
+            out.append((*p[k], *nn[k]))
+    return out
+
+
+def _card(rng, c, nrm, size, nv=6, jit=(0.55, 1.0), stretch=1.0):
+    """duzensiz cokgen yaprak kumesi karti (merkezden yelpaze). nrm: kart normali."""
+    nrm = np.asarray(nrm, float)
+    nrm /= np.linalg.norm(nrm) + 1e-9
+    u = np.cross(nrm, rng.normal(0, 1, 3))
+    u /= np.linalg.norm(u) + 1e-9
+    v = np.cross(nrm, u)
+    a0 = rng.uniform(0, 2 * math.pi)
+    rim = []
+    for k in range(nv):
+        a = a0 + 2 * math.pi * k / nv + rng.uniform(-0.25, 0.25)
+        r = size * rng.uniform(*jit)
+        rim.append(c + (u * math.cos(a) * stretch + v * math.sin(a)) * r + nrm * rng.normal(0, size * 0.12))
+    tris = []
+    for k in range(nv):
+        tris += [c, rim[k], rim[(k + 1) % nv]]
+    return tris
+
+
+def _proto_yaprakli(seed, lod):
+    """yaprakli agac (yukseklik 1). Donus: (yaprak tris, odun tris); yaprak normalleri tac merkezinden disa, uzunluk = AO."""
+    rng = np.random.default_rng(1000 + seed * 13 + lod)
+    hb = rng.uniform(0.36, 0.48)
+    lean = rng.normal(0, 0.025, 2)
+    C = np.array([lean[0], hb + rng.uniform(0.22, 0.28), lean[1]])
+    rad = np.array([rng.uniform(0.31, 0.4), rng.uniform(0.26, 0.33), rng.uniform(0.31, 0.4)])
+    top = np.array([lean[0] * 0.6, hb, lean[1] * 0.6])
+    wood = []
+    if lod == 0:
+        wood += _frustum((0, -0.05, 0), top, 0.032, 0.02, 7)
+    elif lod == 1:
+        wood += _frustum((0, -0.05, 0), top, 0.034, 0.022, 4)
+    nb = int(rng.integers(4, 7))
+    ends = []
+    for k in range(nb):
+        az = 2 * math.pi * k / nb + rng.uniform(-0.4, 0.4)
+        el = rng.uniform(0.55, 1.1)
+        dvec = np.array([math.cos(az) * math.cos(el), math.sin(el), math.sin(az) * math.cos(el)])
+        s0 = top - np.array([0, rng.uniform(0, 0.08), 0])
+        e = C + dvec * rad * rng.uniform(0.6, 0.85)
+        ends.append(e)
+        if lod == 0:
+            wood += _frustum(s0, e, 0.013, 0.005, 5)
+            m = s0 + (e - s0) * rng.uniform(0.45, 0.65)
+            for _ in range(int(rng.integers(1, 3))):
+                d2 = rng.normal(0, 1, 3)
+                d2[1] = abs(d2[1]) + 0.3
+                d2 /= np.linalg.norm(d2)
+                e2 = C + d2 * rad * rng.uniform(0.6, 0.9)
+                wood += _frustum(m, e2, 0.006, 0.003, 4)
+                ends.append(e2)
+    for _ in range(int(rng.integers(2, 5))):
+        d2 = rng.normal(0, 1, 3)
+        d2 /= np.linalg.norm(d2)
+        ends.append(C + d2 * rad * rng.uniform(0.3, 0.7))
+    # LOD: kume sayisi, kume basina kart, kart boyu
+    ncard, csz, nv = {0: (13, 0.05, 7), 1: (3, 0.1, 6), 2: (1, 0.17, 6), 3: (1, 0.27, 7)}[lod]
+    for _ in range(int(rng.integers(3, 6))):                     # tac yuzeyini dolduran ek kumeler
+        d2 = rng.normal(0, 1, 3)
+        d2[1] = abs(d2[1]) * 0.8
+        d2 /= np.linalg.norm(d2)
+        ends.append(C + d2 * rad * rng.uniform(0.75, 0.95))
+    if lod == 3:
+        ends = [C + np.array([math.cos(a) * 0.5, rng.uniform(-0.2, 0.35), math.sin(a) * 0.5]) * rad
+                for a in rng.uniform(0, 2 * math.pi, 4)] + [C + np.array([0, 0.5, 0]) * rad]
+    elif lod == 2:
+        ends = ends[:8]
+    elif lod == 1:
+        ends = ends[:11]
+    leaf = []
+    for e in ends:
+        cr = rng.uniform(0.09, 0.15)
+        for _ in range(ncard):
+            off = rng.normal(0, 1, 3)
+            off = off / (np.linalg.norm(off) + 1e-9) * cr * rng.uniform(0.2, 1.0) * (1.0 if lod == 0 else 0.6 if lod == 1 else 0.0)
+            p = e + off
+            outw = (p - C) / rad
+            nrm = outw / (np.linalg.norm(outw) + 1e-9) + rng.normal(0, 0.6, 3)
+            nrm[1] += 0.4
+            leaf += _card(rng, p, nrm, csz * rng.uniform(0.8, 1.2), nv, (0.4, 1.0) if lod == 0 else (0.55, 1.0))
+    leaf = np.array(leaf, np.float64).reshape(-1, 3)
+    q = (leaf - C) / rad
+    e = np.linalg.norm(q, axis=1)
+    ndir = q / (e[:, None] + 1e-9)
+    ndir[:, 1] += 0.25
+    ao = np.clip(0.18 + 0.82 * _sm((e - 0.15) / 0.85) ** 1.2 + 0.12 * q[:, 1], 0.1, 1.0)
+    leaf = _enc(np.concatenate([leaf, ndir], 1), ao)
+    wood = np.array(wood, np.float64).reshape(-1, 6) if wood else np.zeros((0, 6))
+    return leaf, wood
+
+
+def _proto_igne(seed, lod):
+    """igne yaprakli agac (yukseklik 1): govde + katmanli sarkan dal halkalari (dal kartlari)."""
+    rng = np.random.default_rng(2000 + seed * 17 + lod)
+    Rb = rng.uniform(0.2, 0.27)
+    y0 = rng.uniform(0.08, 0.16)
+    wood = []
+    if lod == 0:
+        wood += _frustum((0, -0.05, 0), (0, 0.97, 0), 0.022, 0.003, 6)
+    elif lod == 1:
+        wood += _frustum((0, -0.05, 0), (0, 0.6, 0), 0.024, 0.01, 4)
+    nlev = {0: int(rng.integers(13, 17)), 1: 8, 2: 5, 3: 4}[lod]
+    nbr = {0: (7, 9), 1: (5, 6), 2: (4, 5), 3: (3, 4)}[lod]
+    leaf = []
+    aoL = []
+    ys = np.sort(y0 + (0.95 - y0) * (np.arange(nlev) + rng.uniform(-0.25, 0.25, nlev)) / nlev)
+    for li, y in enumerate(ys):
+        f = (0.97 - y) / (0.97 - y0)
+        R = Rb * max(f, 0.05) ** 0.85 * rng.uniform(0.85, 1.1)
+        nb = int(rng.integers(*nbr))
+        a0 = li * 2.39996
+        for k in range(nb):
+            az = a0 + 2 * math.pi * k / nb + rng.uniform(-0.3, 0.3)
+            dvec = np.array([math.cos(az), 0, math.sin(az)])
+            side = np.array([-dvec[2], 0, dvec[0]])
+            Rk = R * rng.uniform(0.8, 1.15)
+            w = Rk * rng.uniform(0.5, 0.75) * (1.0 if lod == 0 else 1.25 if lod == 1 else 1.5)
+            sp = [0.0, 0.3, 0.65, 1.0] if lod == 0 else [0.0, 0.5, 1.0]
+            wp = [0.12, 1.0, 0.75, 0.0] if lod == 0 else [0.15, 1.0, 0.0]
+            for tilt in ((0.0,) if lod else (0.0, 0.65, -0.65)):
+                sd = side * math.cos(tilt) + np.array([0, -abs(math.sin(tilt)), 0]) * (0.0 if tilt == 0 else 1.0)
+                sd = sd * (1.0 if tilt == 0 else 0.75)
+                P = []
+                for s_, ww in zip(sp, wp):
+                    c = np.array([0, y, 0]) + dvec * Rk * s_ + np.array([0, -0.12 * Rk * s_ - 0.3 * Rk * s_ * s_, 0])
+                    if tilt:
+                        c = c + np.array([0, -0.06 * Rk, 0]) + side * np.sign(tilt) * w * 0.25 * s_
+                    P.append((c - sd * w * 0.5 * ww, c + sd * w * 0.5 * ww, s_))
+                for (l0, r0, s0), (l1, r1, s1) in zip(P[:-1], P[1:]):
+                    for tri in ((l0, r0, r1), (l0, r1, l1)):
+                        if np.linalg.norm(np.cross(tri[1] - tri[0], tri[2] - tri[0])) < 1e-9:
+                            continue
+                        for pnt in tri:
+                            leaf.append(pnt)
+                            ss = np.linalg.norm((pnt - np.array([0, pnt[1], 0]))) / (Rk + 1e-9)
+                            aoL.append(np.clip(0.15 + 0.7 * ss ** 0.8 + 0.25 * (y - y0) / (0.95 - y0), 0.1, 1.0))
+    # tepe: iki capraz kucuk kart
+    for a in (0.0, math.pi / 2):
+        d = np.array([math.cos(a), 0, math.sin(a)]) * 0.035
+        for tri in ((np.array([0, 0.9, 0]) - d, np.array([0, 0.9, 0]) + d, np.array([0, 1.02, 0])),):
+            for pnt in tri:
+                leaf.append(pnt)
+                aoL.append(1.0)
+    leaf = np.array(leaf, np.float64)
+    radial = leaf * np.array([1, 0, 1])
+    rn = np.linalg.norm(radial, axis=1, keepdims=True) + 1e-9
+    ndir = radial / rn * 0.8 + np.array([0, 0.7, 0])
+    leaf = _enc(np.concatenate([leaf, ndir], 1), np.array(aoL))
+    wood = np.array(wood, np.float64).reshape(-1, 6) if wood else np.zeros((0, 6))
+    return leaf, wood
+
+
+def _proto_cali(seed, lod):
+    """cali (yaricap 1): 3-4 kume, alt kisim koyu."""
+    rng = np.random.default_rng(3000 + seed * 7 + lod)
+    leaf = []
+    nk = 5 if lod == 0 else 4
+    for k in range(nk):
+        c = np.array([rng.normal(0, 0.45), rng.uniform(0.35, 0.75), rng.normal(0, 0.45)])
+        for _ in range(9 if lod == 0 else 4):
+            p = c + rng.normal(0, 0.25, 3)
+            leaf += _card(rng, p, (p - np.array([0, 0.2, 0])) + rng.normal(0, 0.5, 3), (0.24 if lod == 0 else 0.5) * rng.uniform(0.8, 1.2), 5)
+    leaf = np.array(leaf, np.float64)
+    C = np.array([0, 0.45, 0])
+    q = leaf - C
+    e = np.linalg.norm(q / np.array([1.0, 0.6, 1.0]), axis=1)
+    ao = np.clip(0.15 + 0.75 * _sm(e / 1.0) + 0.3 * np.clip(leaf[:, 1] - 0.3, 0, 1), 0.1, 1.0)
+    return _enc(np.concatenate([leaf, q], 1), ao)
+
+
+def _proto_ot(seed, n_blade=7, h=1.0, lean=0.35, w=0.05):
+    """cim / saz demeti (yukseklik ~h): tek ucgen ince yapraklar; normal uzunlugu kok 0,3 -> uc 1."""
+    rng = np.random.default_rng(4000 + seed)
+    tris = []
+    for k in range(n_blade):
+        a = rng.uniform(0, 2 * math.pi)
+        d = np.array([math.cos(a), 0, math.sin(a)])
+        s = np.array([-d[2], 0, d[0]]) * w * rng.uniform(0.7, 1.3)
+        hh = h * rng.uniform(0.6, 1.1)
+        base = d * rng.uniform(0, 0.08)
+        tip = base + d * hh * lean * rng.uniform(0.4, 1.2) + np.array([0, hh, 0])
+        nrm = np.cross(s, tip - base)
+        nrm /= np.linalg.norm(nrm) + 1e-9
+        nrm = nrm * 0.5 + np.array([0, 0.5, 0])
+        nrm /= np.linalg.norm(nrm)
+        for p, f in ((base - s, 0.3), (base + s, 0.3), (tip, 1.0)):
+            tris.append((*p, *(nrm * f)))
+    return np.array(tris, np.float64)
+
+
+_PR = {}
+
+
+def _proto(kind, lod, var):
+    k = (kind, lod, var)
+    p = _PR.get(k)
+    if p is None:
+        p = (_proto_igne if kind == 0 else _proto_yaprakli)(var, lod)
+        _PR[k] = p
+    return p
+
+
+def _inst_many(base, P, rot, S3):
+    if len(P) == 0 or len(base) == 0:
+        return np.zeros((0, 6))
+    c, s = np.cos(rot), np.sin(rot)
+    # ry(rot): x' = c x + s z ; z' = -s x + c z
+    bp = base[None, :, :3] * S3[:, None, :]
+    x = c[:, None] * bp[..., 0] + s[:, None] * bp[..., 2]
+    z = -s[:, None] * bp[..., 0] + c[:, None] * bp[..., 2]
+    pos = np.stack([x, bp[..., 1], z], -1) + P[:, None, :]
+    bn = base[None, :, 3:]
+    nx = c[:, None] * bn[..., 0] + s[:, None] * bn[..., 2]
+    nz = -s[:, None] * bn[..., 0] + c[:, None] * bn[..., 2]
+    nrm = np.stack([nx, np.broadcast_to(bn[..., 1], nx.shape), nz], -1)
+    return np.concatenate([pos, nrm], -1).reshape(-1, 6)
+
+
+def _tree_mesh2(T, idx, cen, col, lod, part):
+    """yeni agac karosu: part 'yap' (yaprak kartlari, renk grubu col) ya da 'odun' (govde + dallar, yalniz lod 0)."""
+    out = []
+    for var in range(NV):
+        sel = [i for i in idx if (part == "odun" or T["kind"][i] == (0 if col < 2 else 1)) and T["var"][i] == var
+               and (lod < 3 or i % 3)]
+        if not sel:
+            continue
+        sel = np.array(sel)
+        for kind in (0, 1):
+            s2 = sel[T["kind"][sel] == kind]
+            if not len(s2):
+                continue
+            leaf, wood = _proto(kind, lod, var)
+            h = T["hgt"][s2]
+            wf = T["wf"][s2]
+            P = np.stack([T["x"][s2] - cen[0], T["y"][s2] - cen[1], T["z"][s2] - cen[2]], 1)
+            S3 = np.stack([h * wf, h, h * wf], 1)
+            out.append(_inst_many(leaf if part == "yap" else wood, P, T["rot"][s2], S3))
+    return _cat(out)
+
+
+def _bush_mesh2(B, idx, cen, lod, grp):
+    out = []
+    for var in range(4):
+        sel = np.array([i for i in idx if (i % 4) == var and (i // 4) % 2 == grp], int)
+        if not len(sel):
+            continue
+        base = _PR.get(("cali", lod, var))
+        if base is None:
+            base = _PR[("cali", lod, var)] = _proto_cali(var, lod)
+        s = B["s"][sel]
+        P = np.stack([B["x"][sel] - cen[0], B["y"][sel] - cen[1] - 0.15, B["z"][sel] - cen[2]], 1)
+        S3 = np.stack([s * 1.1, s * 0.9, s * 1.1], 1)
+        out.append(_inst_many(base, P, sel * 1.7 % 6.283, S3))
+    return _cat(out)
+
+
+def _grass_mesh2(Gd, idx, cen):
+    out = []
+    for var in range(4):
+        sel = np.array([i for i in idx if i % 4 == var], int)
+        if not len(sel):
+            continue
+        base = _PR.get(("ot", var))
+        if base is None:
+            base = _PR[("ot", var)] = _proto_ot(var, 9, 0.45, 0.3, 0.02)
+        s = Gd["s"][sel] * Gd["bk"][sel]
+        P = np.stack([Gd["x"][sel] - cen[0], Gd["y"][sel] - cen[1] - 0.03, Gd["z"][sel] - cen[2]], 1)
+        out.append(_inst_many(base, P, Gd["r"][sel], np.stack([s, s, s], 1)))
+    return _cat(out)
+
+
+# ----------------------------------------------------------------- arazi (normal uzunlugu kodlu)
+def _grid_enc(A, c, half, step, encf, hole=0.0, drop=0.0):
+    tri = m_grid(A, c[0], c[2], half, step, hole=hole, drop=drop).astype(np.float64)
+    x = tri[:, 0] + c[0]
+    z = tri[:, 2] + c[2]
+    return _enc(tri, encf(x, z)).astype(np.float32)
+
+
+def _grid_h(A, c, half, step):
+    """m_grid'in cizdigi (dogrusal ucgen) yuzeyin yuksekligi: kiyi/yol seritleri zemine tam oturur."""
+    n = int(round(2 * half / step))
+    xs = np.linspace(-half, half, n + 1)
+    X, Z = np.meshgrid(xs, xs, indexing="ij")
+    Hh = A.h(X + c[0], Z + c[2])
+
+    def f(x, z):
+        u = (np.asarray(x) - c[0] + half) / step
+        v = (np.asarray(z) - c[2] + half) / step
+        i = np.clip(np.floor(u).astype(int), 0, n - 1)
+        j = np.clip(np.floor(v).astype(int), 0, n - 1)
+        fu, fv = np.clip(u - i, 0, 1), np.clip(v - j, 0, 1)
+        h00, h10, h01, h11 = Hh[i, j], Hh[i + 1, j], Hh[i, j + 1], Hh[i + 1, j + 1]
+        return np.where(fu >= fv, h00 + fu * (h10 - h00) + fv * (h11 - h10), h00 + fv * (h01 - h00) + fu * (h11 - h01))
+    return f
+
+
+def _kiyi_cizgisi(A, gol, n=1100):
+    """gol_d = 0 egrisi (kapali, yumusak) + disa normal."""
+    gx, gz, ax, az = gol
+    th = np.linspace(0, 2 * math.pi, n, endpoint=False)
+    lo, hi = np.full(n, 0.3), np.full(n, 1.8)
+    for _ in range(40):
+        m = (lo + hi) / 2
+        d = A.gol_d(gx + np.cos(th) * ax * m, gz + np.sin(th) * az * m)
+        lo = np.where(d < 0, m, lo)
+        hi = np.where(d < 0, hi, m)
+    s = (lo + hi) / 2
+    P = np.stack([gx + np.cos(th) * ax * s, gz + np.sin(th) * az * s], 1)
+    for _ in range(2):                                         # hafif yumusatma
+        P = (np.roll(P, 1, 0) + 2 * P + np.roll(P, -1, 0)) / 4
+    e = 0.5
+    gxd = (A.gol_d(P[:, 0] + e, P[:, 1]) - A.gol_d(P[:, 0] - e, P[:, 1]))
+    gzd = (A.gol_d(P[:, 0], P[:, 1] + e) - A.gol_d(P[:, 0], P[:, 1] - e))
+    N = np.stack([gxd, gzd], 1)
+    N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-9
+    for _ in range(3):
+        N = (np.roll(N, 2, 0) + np.roll(N, 1, 0) + N + np.roll(N, -1, 0) + np.roll(N, -2, 0))
+        N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-9
+    return P, N
+
+
+def _serit(A, P, N, offs, encs, hfun, lift, closed=True):
+    """P (n,2) cizgi, N (n,2) yan yon; offs: yan uzakliklar; encs: her yan sutunun kodu. Donus: tris (m,6)."""
+    n = len(P)
+    cols = []
+    for o in offs:
+        Q = P + N * o
+        y = hfun(Q[:, 0], Q[:, 1]) + lift
+        cols.append(np.stack([Q[:, 0], y, Q[:, 1]], 1))
+    nr = A.nrm(P[:, 0], P[:, 1])
+    tris = []
+    rng_i = range(n) if closed else range(n - 1)
+    idx = np.array(list(rng_i))
+    idx1 = (idx + 1) % n
+    for k in range(len(offs) - 1):
+        a, b = cols[k], cols[k + 1]
+        ea, eb = encs[k], encs[k + 1]
+        q = [(a[idx], ea, nr[idx]), (b[idx], eb, nr[idx]), (b[idx1], eb, nr[idx1]), (a[idx1], ea, nr[idx1])]
+        for t in (0, 1, 2, 0, 2, 3):
+            p, e, nn = q[t]
+            tris.append(np.concatenate([p, nn * e], 1))
+    T_ = np.stack(tris, 1).reshape(-1, 6)
+    return T_
+
+
+def _su_mesh(P, N, gol, y0):
+    """sig su renk gecisi: kiyidan iceri halkalar + merkez yelpazesi; normal uzunlugu = derinlik kodu."""
+    gx, gz = gol[0], gol[1]
+    ds = [3.0, 0.0, -2.0, -5.0, -10.0, -18.0, -30.0, -45.0]
+    rings = [P + N * d for d in ds]
+    encs = [0.2 + 0.8 * min(1.0, max(0.0, -d / 40.0)) for d in ds]
+    y = y0 - 0.35
+    tris = []
+    n = len(P)
+    i0 = np.arange(n)
+    i1 = (i0 + 1) % n
+    up = np.array([0.0, 1.0, 0.0])
+    for k in range(len(ds) - 1):
+        a, b = rings[k], rings[k + 1]
+        q = [(a[i0], encs[k]), (b[i0], encs[k + 1]), (b[i1], encs[k + 1]), (a[i1], encs[k])]
+        for t in (0, 2, 1, 0, 3, 2):
+            p, e = q[t]
+            tris.append(np.concatenate([p[:, :1], np.full((n, 1), y), p[:, 1:], np.tile(up * e, (n, 1))], 1))
+    last = rings[-1]
+    cpt = np.tile([gx, y, gz, 0, 1.0, 0], (n, 1))
+    a = np.concatenate([last[i0, :1], np.full((n, 1), y), last[i0, 1:], np.tile(up, (n, 1))], 1)
+    b = np.concatenate([last[i1, :1], np.full((n, 1), y), last[i1, 1:], np.tile(up, (n, 1))], 1)
+    tris.append(a)
+    tris.append(cpt)
+    tris.append(b)
+    T1 = np.stack(tris[:-3], 1).reshape(-1, 6) if len(tris) > 3 else np.zeros((0, 6))
+    T2 = np.stack(tris[-3:], 1).reshape(-1, 6)
+    return np.concatenate([T1, T2]).astype(np.float32)
+
+
+def _saz_mesh(A, P, N, tohum, bos):
+    """sazlik: kiyi boyunca gurultu maskeli kumeler (su icinde ve kiyida)."""
+    rng = np.random.default_rng(tohum + 333)
+    base = [_proto_ot(50 + k, 30, 1.7, 0.22, 0.028) for k in range(3)]
+    out = []
+    m = fbm(P[:, 0] / 70.0, P[:, 1] / 70.0, tohum + 444, 3)
+    for i in range(0, len(P), 2):
+        if m[i] < 0.5:
+            continue
+        x0, z0 = P[i]
+        if any((x0 - bx) ** 2 + (z0 - bz) ** 2 < (br + 4) ** 2 for (bx, bz, br) in bos):
+            continue
+        for _ in range(int(4 + 12 * _sm((m[i] - 0.5) / 0.12))):
+            d = rng.uniform(-3.0, 0.6)
+            q = P[i] + N[i] * d + rng.normal(0, 1.3, 2)
+            y = float(A.h(q[0], q[1]))
+            y = max(y, -0.6)
+            s = rng.uniform(0.7, 1.25)
+            out.append(_inst_many(base[int(rng.integers(0, 3))], np.array([[q[0], y - 0.05, q[1]]]),
+                                  np.array([rng.uniform(0, 6.28)]), np.array([[s, s, s]])))
+    return _cat(out)
+
+
+def _yol_seritleri(A, yollar, hfun):
+    """yol kenari: asfaltin altindan 4 m disariya cakil -> toprak -> cim gecisi (yolkenari deseni)."""
+    out = []
+    for pts, w in yollar:
+        P = np.array(_resample(pts, 3.0), float)
+        if len(P) < 2:
+            continue
+        d = np.gradient(P, axis=0)
+        d /= np.linalg.norm(d, axis=1, keepdims=True) + 1e-9
+        N = np.stack([-d[:, 1], d[:, 0]], 1)
+        h = w / 2
+        for sg in (-1, 1):
+            offs = [sg * (h - 0.4), sg * (h + 0.4), sg * (h + 1.2), sg * (h + 2.2), sg * (h + 3.2), sg * (h + 4.2)]
+            encs = [0.2 + 0.8 * min(1.0, max(0.0, abs(o) - h) / 4.0) for o in offs]
+            out.append(_serit(A, P, N, offs, encs, hfun, 0.05, closed=False))
+    return _cat(out)
+
+
+# ----------------------------------------------------------------- kameraya yakin cim demetleri (dinamik hucreler)
+HUCRE = 12.0
+
+
+def _engeller(items):
+    """cevre eklenmeden once sahnede olan, zemine oturan buyuk nesnelerin ayak izleri: (Minv, lo, hi, cx, cz, r)."""
+    out = []
+    for (key, fn, M, mat) in items:
+        M = np.asarray(M, float)
+        b = _BND.get(key)
+        if b is None:
+            try:
+                v = np.asarray(fn(), np.float64)[:, :3]
+                b = (v.min(0), v.max(0))
+            except Exception:
+                b = None
+            _BND[key] = b
+        if b is None:
+            continue
+        lo, hi = b
+        corners = np.array([[x, y, z] for x in (lo[0], hi[0]) for y in (lo[1], hi[1]) for z in (lo[2], hi[2])])
+        wc = corners @ M[:3, :3].T + M[:3, 3]
+        if wc[:, 1].min() > 1.5 or wc[:, 1].max() < -0.5:
+            continue
+        r = 0.5 * math.hypot(wc[:, 0].max() - wc[:, 0].min(), wc[:, 2].max() - wc[:, 2].min())
+        if r < 1.2:
+            continue
+        out.append((np.linalg.inv(M), lo, hi, float(wc[:, 0].mean()), float(wc[:, 2].mean()), r))
+    return out
+
+
+_BND = {}
+
+
+def _hucre_mesh(st, kx, kz, lod, eng):
+    A = st["A"]
+    rng = np.random.default_rng(abs(hash((kx, kz, lod, 7))) % (2 ** 31))
+    n = int(HUCRE * HUCRE * {0: 12.0, 1: 6.5, 2: 2.6}[lod])
+    x = (kx + rng.uniform(0, 1, n)) * HUCRE
+    z = (kz + rng.uniform(0, 1, n)) * HUCRE
+    ok = np.ones(n, bool)
+    if st.get("gol") is not None:
+        ok &= A.gol_d(x, z) > 2.0
+    for (bx, bz, br) in st["bos_all"]:
+        ok &= (x - bx) ** 2 + (z - bz) ** 2 > br * br
+    for pts, w in st["yollar"]:
+        ok &= _dist_poly(x, z, pts) > w * 0.5 + 1.0
+    y = A.h(x, z)
+    cxm, czm = (kx + 0.5) * HUCRE, (kz + 0.5) * HUCRE
+    for (Mi, lo, hi, ex, ez, r) in eng:
+        if (ex - cxm) ** 2 + (ez - czm) ** 2 > (r + HUCRE) ** 2:
+            continue
+        p = np.stack([x, y + 0.1, z], 1) @ Mi[:3, :3].T + Mi[:3, 3]
+        m = 0.35 / max(1e-6, float(np.abs(Mi[:3, :3]).max()))
+        inside = ((p[:, 0] > lo[0] - m) & (p[:, 0] < hi[0] + m) & (p[:, 2] > lo[2] - m) & (p[:, 2] < hi[2] + m) &
+                  (p[:, 1] > lo[1] - 1.0) & (p[:, 1] < hi[1] + 1.0))
+        ok &= ~inside
+    x, z, y = x[ok], z[ok], y[ok]
+    cy = float(y.min()) if len(y) else 0.0
+    out = []
+    k = len(x)
+    var = rng.integers(0, 4, k)
+    s = rng.uniform(0.45, 1.2, k) * (1.0 if lod < 2 else 1.1)
+    s = s * _bicim(st, x, z)
+    rot = rng.uniform(0, 6.283, k)
+    for v in range(4):
+        base = _PR.get(("ot", v))
+        if base is None:
+            base = _PR[("ot", v)] = _proto_ot(v, 9, 0.45, 0.3, 0.02)
+        sel = var == v
+        P = np.stack([x[sel] - cxm, y[sel] - cy - 0.03, z[sel] - czm], 1)
+        out.append(_inst_many(base, P, rot[sel], np.stack([s[sel]] * 3, 1)))
+    return _cat(out), cy
+
+
+def _bicim(st, x, z):
+    """saha cimi bicilmis: saha yaricapi icinde demet boyu 0,28; disarida yuksek ot (yumusak gecis)."""
+    c = st["A"].c
+    r = np.hypot(np.asarray(x) - c[0], np.asarray(z) - c[2])
+    return 0.28 + 0.72 * _sm((r - st["R"] * 0.9) / 80.0)
+
+
+def _yakin_cim(S, st, eye, t, n_once):
+    A = st["A"]
+    ge = float(A.h(eye[0], eye[2]))
+    if eye[1] - ge > 40.0:
+        return
+    if "eng" not in st:
+        st["eng"] = _engeller(S.items[:n_once])
+    eng = st["eng"]
+    Rr = 54.0
+    k0x, k1x = int(math.floor((eye[0] - Rr) / HUCRE)), int(math.floor((eye[0] + Rr) / HUCRE))
+    k0z, k1z = int(math.floor((eye[2] - Rr) / HUCRE)), int(math.floor((eye[2] + Rr) / HUCRE))
+    for kx in range(k0x, k1x + 1):
+        for kz in range(k0z, k1z + 1):
+            cx, cz = (kx + 0.5) * HUCRE, (kz + 0.5) * HUCRE
+            d = math.hypot(cx - eye[0], cz - eye[2])
+            if d > Rr:
+                continue
+            lod = 0 if d < 16.0 else (1 if d < 32.0 else 2)
+            key = ("cvh_%s_%d_%d_%d" % (st["key"], kx, kz, lod))
+            ent = st["hucre"].get(key)
+            if ent is None:
+                ent = st["hucre"][key] = _hucre_mesh(st, kx, kz, lod, eng)
+            mesh, cy = ent
+            ph = cx * 0.045 + cz * 0.03
+            sw = 0.05 * math.sin(t * 2.3 - ph) + 0.02 * math.sin(t * 4.1 - ph * 1.7)
+            Msw = T4((cx, cy, cz)) @ np.array([[1, sw, 0, 0], [0, 1, 0, 0], [0, sw * 0.5, 1, 0], [0, 0, 0, 1]], float)
+            S.add((key, (lambda m=mesh: m)), Msw, OT2)
+
+
+def _gorus_ok(x, z, y, hgt, gorus, on_r=300.0):
+    """_yerlesim'deki bakis cizgisi kurali (agac tepesi cizgiyi kesiyorsa ya da alcak kameranin on planindaysa False)."""
+    ok = np.ones(len(x), bool)
+    for (e, tg) in gorus:
+        e = np.asarray(e, float)
+        tg = np.asarray(tg, float)
+        d = tg - e
+        L2 = d[0] ** 2 + d[2] ** 2 + 1e-9
+        s = ((x - e[0]) * d[0] + (z - e[2]) * d[2]) / L2
+        sc = np.clip(s, 0, 1)
+        px, pz = e[0] + d[0] * sc, e[2] + d[2] * sc
+        hd = np.sqrt((x - px) ** 2 + (z - pz) ** 2)
+        yl = e[1] + d[1] * sc
+        w = 30.0 + 0.06 * np.sqrt(L2) * sc
+        blk = (hd < w) & (y + hgt * 1.1 > yl - 3.0) & (s > -0.05)
+        near = (x - e[0]) ** 2 + (z - e[2]) ** 2 < 70.0 ** 2
+        fw = math.atan2(d[0], d[2])
+        da = np.abs((np.arctan2(x - e[0], z - e[2]) - fw + math.pi) % (2 * math.pi) - math.pi)
+        on = (e[1] < 150.0) & ((x - e[0]) ** 2 + (z - e[2]) ** 2 < on_r ** 2) & (da < 0.66)
+        ok &= ~(blk | near | on)
+    return ok
+
+
+def _yesil_hazirla(st, key, A, c, yaricap, tohum, gol, gorus, bos_all, sa, T, B, half_in, R_dis):
+    """3. asama: agac ozellikleri (cesit, renk, en), orman kenarinda genc agaclar, kodlu arazi, kiyi, su, saz, yol kenari."""
+    rng = np.random.default_rng(tohum + 555)
+    # genc agaclar: orman kenari calilarinin bir kismi (4-7,5 m)
+    pick = rng.uniform(0, 1, len(B["x"])) < 0.3
+    gx_, gz_, gy_ = B["x"][pick], B["z"][pick], B["y"][pick] - 0.1
+    gh_ = rng.uniform(4.0, 7.5, len(gx_))
+    okg = _gorus_ok(gx_, gz_, gy_, gh_, gorus)
+    n0 = len(T["x"])
+    st["R"] = float(yaricap)
+    st["A"] = A
+    T = {k: np.concatenate([v, {"x": gx_, "z": gz_, "y": gy_, "kind": np.ones(len(gx_), int), "hgt": gh_,
+                                "rot": rng.uniform(0, 6.283, len(gx_)), "col": np.full(len(gx_), 2)}[k][okg]])
+         for k, v in T.items()}
+    n = len(T["x"])
+    T["var"] = rng.integers(0, NV, n)
+    T["wf"] = rng.uniform(0.85, 1.15, n)
+    T["col2"] = np.where(T["kind"] == 0, rng.integers(0, 2, n), 2 + rng.integers(0, 4, n))
+    T["hgt"] = np.where(T["kind"] == 0, T["hgt"] * 1.05, T["hgt"])
+    # orman yogunlugu (gercek agac konumlarindan): zeminde orman tabani / uzaktan tac dokusu
+    from scipy.ndimage import gaussian_filter
+    cs = 10.0
+    Rg = R_dis + 200.0
+    nb = int(2 * Rg / cs)
+    Hh, _, _ = np.histogram2d(T["x"] - c[0], T["z"] - c[2], bins=nb, range=[[-Rg, Rg], [-Rg, Rg]])
+    Dn = gaussian_filter(Hh, 1.3)
+
+    def forest(x, z):
+        u = (np.asarray(x) - c[0] + Rg) / cs - 0.5
+        v = (np.asarray(z) - c[2] + Rg) / cs - 0.5
+        i = np.clip(np.floor(u).astype(int), 0, nb - 2)
+        j = np.clip(np.floor(v).astype(int), 0, nb - 2)
+        fu, fv = np.clip(u - i, 0, 1), np.clip(v - j, 0, 1)
+        d = (Dn[i, j] * (1 - fu) * (1 - fv) + Dn[i + 1, j] * fu * (1 - fv) + Dn[i, j + 1] * (1 - fu) * fv +
+             Dn[i + 1, j + 1] * fu * fv)
+        return _sm((d - 0.12) / 0.33)
+
+    def encf(x, z):
+        lk = np.ones(np.shape(x)) if gol is None else _sm(A.gol_d(x, z) / 80.0)
+        return 0.3 + 0.7 * lk + forest(x, z) * lk ** 8
+
+    statik = st["statik"]
+    statik.insert(0, ("cv2_%s_ic" % key, lambda: _grid_enc(A, c, half_in, 12.0, encf), ARAZI, T4((c[0], 0, c[2]))))
+    statik.insert(1, ("cv2_%s_dis" % key, lambda: _grid_enc(A, c, 6000.0, 75.0, encf, hole=half_in, drop=0.4),
+                      ARAZI.but(cast=False), T4((c[0], 0, c[2]))))
+    hfun = _grid_h(A, c, half_in, 12.0)
+    if gol is not None:
+        P, N = _kiyi_cizgisi(A, gol)
+        offs = [-14.0, -8.0, -4.0, -2.0, -0.8, 0.0, 0.8, 1.8, 3.0, 4.5, 6.5, 9.0, 12.0]
+        encs = [0.2 + 0.8 * min(1.0, max(0.0, (o + 14.0) / 26.0)) for o in offs]
+        statik.append(("cv2_%s_kiyi" % key, lambda: _serit(A, P, N, offs, encs, hfun, 0.1).astype(np.float32),
+                       KIYI.but(cast=False), np.eye(4)))
+        st["su"] = ("cv2_%s_su" % key, lambda: _su_mesh(P, N, gol, c[1]))
+        st["saz"] = ("cv2_%s_saz" % key, lambda: _saz_mesh(A, P, N, tohum, bos_all))
+    statik.append(("cv2_%s_yolk" % key, lambda: _yol_seritleri(A, sa["yollar"], hfun).astype(np.float32),
+                   YOLKENARI.but(cast=False), np.eye(4)))
+    st["key"] = key
+    st["R"] = float(yaricap)
+    st["hucre"] = {}
+    st["bos_all"] = bos_all
+    st["gol"] = gol
+    return T
+
+
+def _yesil_ciz(S, st, key, eye, t, sb_c, sb_r, goz, n_once):
+    """agac / cali / cim karolari (yeni LOD), saz, kameraya yakin cim."""
+    for kk, (cen, idx_t, idx_b, idx_g) in st["karo"].items():
+        d = math.hypot(cen[0] - eye[0], cen[2] - eye[2])
+        lod = 0 if d < 220.0 else (1 if d < 650.0 else (2 if d < 1500.0 else 3))
+        ph = (kk[0] * 1.7 + kk[1] * 2.3)
+        sway = 0.0035 * math.sin(t * 1.9 + ph) + 0.0015 * math.sin(t * 3.7 + ph * 1.3)
+        Msw = T4(cen) @ np.array([[1, sway, 0, 0], [0, 1, 0, 0], [0, sway * 0.4, 1, 0], [0, 0, 0, 1]], float)
+        incast = math.hypot(cen[0] - sb_c[0], cen[2] - sb_c[2]) < sb_r + KARO
+        if len(idx_t):
+            for col in (0, 2):                    # iki malzeme (igne / yaprak); agac basina renk sapmasi golgelendiricide
+                mk = "cv2_%s_k%d_%d_c%d_l%d" % (key, kk[0], kk[1], col, lod)
+                S.add((mk, (lambda i=idx_t, ce=cen, co=col, lo=lod: _tree_mesh2(st["T"], i, ce, co, lo, "yap"))),
+                      Msw, YAPRAK2[col].but(cast=incast))
+            if lod <= 1:
+                mk = "cv2_%s_k%d_%d_odun%d" % (key, kk[0], kk[1], lod)
+                S.add((mk, (lambda i=idx_t, ce=cen, lo=lod: _tree_mesh2(st["T"], i, ce, -1, lo, "odun"))), Msw,
+                      KABUK.but(cast=incast))
+        if len(idx_b) and d < 1400:
+            bl = 0 if d < 350 else 1
+            for g in range(2):
+                mk = "cv2_%s_k%d_%d_cali%d_%d" % (key, kk[0], kk[1], g, bl)
+                S.add((mk, (lambda i=idx_b, ce=cen, lo=bl, g=g: _bush_mesh2(st["B"], i, ce, lo, g))), Msw,
+                      CALI2[g].but(cast=incast))
+        if len(idx_g) and d < 380:
+            mk = "cv2_%s_k%d_%d_ot" % (key, kk[0], kk[1])
+            S.add((mk, (lambda i=idx_g, ce=cen: _grass_mesh2(st["G"], i, ce))), Msw, OT2)
+    if "saz" in st:
+        sw = 0.012 * math.sin(t * 1.7) + 0.005 * math.sin(t * 3.9)
+        S.add(st["saz"], np.array([[1, sw, 0, 0], [0, 1, 0, 0], [0, sw * 0.6, 1, 0], [0, 0, 0, 1]], float), SAZ)
+    if goz is not None and os.environ.get("KALITE_YAKINCIM", "1") != "0":
+        _yakin_cim(S, st, np.asarray(eye, float), t, n_once)

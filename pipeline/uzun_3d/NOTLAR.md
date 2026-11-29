@@ -114,3 +114,12 @@ KALITE'siz render: Short 6 kare + iki başka Short 6 kare + Bölüm 2 iki kare, 
 - Bölüm 2 1440p: `KALITE=2 KALITE_CIKIS=1440` → 3D 2560×1440, yazılar 1920 düzeninden 4/3 ölçekle yeniden çizilir.
   Aralık render'ı: `kalite_test.py <modul> T0 T1 FPS <ses kaynağı mp4> <çıkış>` (KT_WORK, WORKERS, VENC).
 - Maliyet ve sonuçlar: `ornek/kalite-testi/RAPOR.md`.
+
+## KALITE=2 · 3. aşama: ağaç ve yeşil alan (2026-11-29)
+
+`cevre.cevre_doldur` KALITE=2'de artık dallı/kartlı ağaçlar (4 LOD), çok ölçekli çim/tarla zemini, yol kenarı geçişi,
+yumuşak kıyı + sığ su + sazlık ve kameraya yakın çim demetleri çizer. Çağrı biçimi değişmedi. Ortam değişkenleri:
+`KALITE_YESIL=0` → 2. aşama görünümü (karşılaştırma); `KALITE_YAKINCIM=0` → yakın çim kapalı. Motor: `gercekci.py`
+desen 14-24 (yaprak, igne, arazi, kiyi, su_sig, kabuk, ot2, yolkenari) yalnız KALITE=2 şaderinde; normal vektörünün
+uzunluğu desene özel veri taşır (bkz. `_fs_yesil`); `Sahne.site_c` saha merkezi/yarıçapı. Karşılaştırma ve süre:
+`ornek/kalite-testi/yesil_test.py`, sonuçlar `ornek/kalite-testi/RAPOR.md` (kare süresi ≈ 1,2-1,36×).

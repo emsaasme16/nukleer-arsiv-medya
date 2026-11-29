@@ -94,3 +94,7 @@ KALITE=2 FPS=60 LP_NUM_THREADS=1 WORK=$WORK OUTMP4=cikis.mp4 \
 `FPS` yalnız KALITE=2'de okunur (zaman çizelgesi saniye tabanlı; kare sayısı ölçeklenir, ses/altyazı zamanı aynı).
 `VENC` verilirse `dikey_kit.render` kodlama ayarlarını ondan alır. `dikey_kit.shots` KALITE=2'de 3D katmanı
 `G.birikim` ile alt örneklerden toplar.
+
+- 3. aşama (2026-11-29, ağaç ve yeşil alan): `cevre_doldur` kullanan Short'lar (soğutma kulesi, reaktör kritik, uçak
+  radyasyon) KALITE=2'de yeni ağaç/çim/kıyıyı kendiliğinden alır; betik değişikliği gerekmez. Eski görünüm:
+  `KALITE_YESIL=0`. Ayrıntı: `../uzun_3d/NOTLAR.md`, `ornek/kalite-testi/RAPOR.md`.
