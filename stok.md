@@ -7,37 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. reaktor-yakiti-bomba-yakitiyla-ayni-mi.mp4 (58,76 sn)
-
-**YouTube başlığı:** Reaktör yakıtı bomba yakıtıyla aynı mı? #Shorts
-
-**YouTube açıklaması:**
-Mit mi, gerçek mi? "Reaktör yakıtı, bomba yakıtıyla aynıdır." ABD Nükleer Düzenleme Kurulu'na (NRC) göre madenden çıkan uranyumun yaklaşık %99,3'ü uranyum-238, yalnızca %0,7'si uranyum-235'tir. Hafif su reaktörü yakıtı için U-235 oranı %3-5'e çıkarılır; buna zenginleştirme denir. Uranyum, uranyum hekzaflorür (UF6) gazına dönüştürülür ve gaz santrifüjlerinde yüksek hızla döndürülür: ağır moleküller dışa, U-235 içeren hafif moleküller merkeze yakın toplanır; biraz zenginleşen akış bir sonraki santrifüje geçer. NRC, en az %20 U-235 içeren uranyuma yüksek zenginleştirilmiş uranyum der; reaktör yakıtı bu sınırın çok altındadır. Hatta silahlardan gelen yüksek zenginleştirilmiş uranyum, fakirleştirilmiş uranyumla karıştırılarak reaktör yakıtına dönüştürülebilir. Sonuç: mit; uranyum aynı, oran aynı değil. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Uranium Enrichment": https://www.nrc.gov/materials/fuel-cycle-fac/ur-enrichment.html
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: High-enriched uranium" (tam metin sözlük): https://www.nrc.gov/reading-rm/basic-ref/glossary/full-text.html
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Depleted uranium": https://www.nrc.gov/reading-rm/basic-ref/glossary/depleted-uranium.html
-
-Devamı kanalda: Bölüm 4.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Mit mi, gerçek mi? Reaktör yakıtı bomba yakıtıyla aynı mı? Doğal uranyumun yalnızca %0,7'si U-235; reaktör yakıtı için bu oran %3-5'e çıkarılır. NRC, en az %20 U-235'e yüksek zenginleştirilmiş uranyum der. Silahlardan gelen uranyum bile seyreltilip reaktör yakıtı yapılabilir. Sonuç: mit. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC, Uranium Enrichment; Glossary). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, Uranium Enrichment: "When uranium is mined, it consists of approximately 99.3% uranium-238 (U238), 0.7% uranium-235 (U235), and < 0.01% uranium-234 (U234)."
-- NRC: "Commercially, the U235 isotope is enriched to 3 to 5% (from the natural state of 0.7%) and is then further processed to create nuclear fuel." / "U235 when concentrated (or "enriched") is fissionable in light-water reactors"
-- NRC: "At the conversion plant, uranium oxide is converted to the chemical form of uranium hexafluoride (UF6) to be usable in an enrichment facility." / "UF6 gas is placed in a gas centrifuge cylinder and rotated at a high speed." / "The lighter gas molecules (containing U235) collect closer to the center." / "The stream that is slightly enriched in U235 is withdrawn and fed into the next centrifuge; the next higher stage."
-- NRC Glossary: "High-enriched uranium: Uranium enriched to at least 20 percent uranium-235 (a higher concentration than exists in natural uranium ore)."
-- NRC Glossary: "Depleted uranium ... Depleted uranium can be blended with highly enriched uranium, such as that from weapons, to make reactor fuel."
-- Görsel not: oran ızgarası 150 küre (1 amber ≈ %0,7, 6 amber = %4, 30 amber = %20); santrifüj salonu ve makine ölçüleri kaynakta yok, sade genel biçim; gazın dönüşü görsel hızdadır.
-
----
-
 ## 2. kontrol-cubugu-reaktoru-nasil-durdurur.mp4 (57,77 sn)
 
 **YouTube başlığı:** Reaktörü bir anda ne durdurur? #Shorts
