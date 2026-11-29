@@ -38,6 +38,37 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 2. reaktor-yakiti-bomba-yakitiyla-ayni-mi.mp4 (58,76 sn)
+
+**YouTube başlığı:** Reaktör yakıtı bomba yakıtıyla aynı mı? #Shorts
+
+**YouTube açıklaması:**
+Mit mi, gerçek mi? "Reaktör yakıtı, bomba yakıtıyla aynıdır." ABD Nükleer Düzenleme Kurulu'na (NRC) göre madenden çıkan uranyumun yaklaşık %99,3'ü uranyum-238, yalnızca %0,7'si uranyum-235'tir. Hafif su reaktörü yakıtı için U-235 oranı %3-5'e çıkarılır; buna zenginleştirme denir. Uranyum, uranyum hekzaflorür (UF6) gazına dönüştürülür ve gaz santrifüjlerinde yüksek hızla döndürülür: ağır moleküller dışa, U-235 içeren hafif moleküller merkeze yakın toplanır; biraz zenginleşen akış bir sonraki santrifüje geçer. NRC, en az %20 U-235 içeren uranyuma yüksek zenginleştirilmiş uranyum der; reaktör yakıtı bu sınırın çok altındadır. Hatta silahlardan gelen yüksek zenginleştirilmiş uranyum, fakirleştirilmiş uranyumla karıştırılarak reaktör yakıtına dönüştürülebilir. Sonuç: mit; uranyum aynı, oran aynı değil. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Uranium Enrichment": https://www.nrc.gov/materials/fuel-cycle-fac/ur-enrichment.html
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: High-enriched uranium" (tam metin sözlük): https://www.nrc.gov/reading-rm/basic-ref/glossary/full-text.html
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Depleted uranium": https://www.nrc.gov/reading-rm/basic-ref/glossary/depleted-uranium.html
+
+Devamı kanalda: Bölüm 4.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Mit mi, gerçek mi? Reaktör yakıtı bomba yakıtıyla aynı mı? Doğal uranyumun yalnızca %0,7'si U-235; reaktör yakıtı için bu oran %3-5'e çıkarılır. NRC, en az %20 U-235'e yüksek zenginleştirilmiş uranyum der. Silahlardan gelen uranyum bile seyreltilip reaktör yakıtı yapılabilir. Sonuç: mit. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC, Uranium Enrichment; Glossary). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC, Uranium Enrichment: "When uranium is mined, it consists of approximately 99.3% uranium-238 (U238), 0.7% uranium-235 (U235), and < 0.01% uranium-234 (U234)."
+- NRC: "Commercially, the U235 isotope is enriched to 3 to 5% (from the natural state of 0.7%) and is then further processed to create nuclear fuel." / "U235 when concentrated (or "enriched") is fissionable in light-water reactors"
+- NRC: "At the conversion plant, uranium oxide is converted to the chemical form of uranium hexafluoride (UF6) to be usable in an enrichment facility." / "UF6 gas is placed in a gas centrifuge cylinder and rotated at a high speed." / "The lighter gas molecules (containing U235) collect closer to the center." / "The stream that is slightly enriched in U235 is withdrawn and fed into the next centrifuge; the next higher stage."
+- NRC Glossary: "High-enriched uranium: Uranium enriched to at least 20 percent uranium-235 (a higher concentration than exists in natural uranium ore)."
+- NRC Glossary: "Depleted uranium ... Depleted uranium can be blended with highly enriched uranium, such as that from weapons, to make reactor fuel."
+- Görsel not: oran ızgarası 150 küre (1 amber ≈ %0,7, 6 amber = %4, 30 amber = %20); santrifüj salonu ve makine ölçüleri kaynakta yok, sade genel biçim; gazın dönüşü görsel hızdadır.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -80,3 +111,11 @@ Takip et · Kaydet 🔖
   - Tempo: 23 plan, en uzun ≈ 2,9 sn; kelime kelime altyazı (`altyazi_kelime.py`, "2-5 mrem", "620 mrem" normal yazımla; son kartta gizli) kareler üzerinde kontrol edildi. Çevre: kalkış planlarında `cevre_doldur(..., "bina_gunduz")` (arazi, ağaç, çim); uzay ve bulut üstü planlarda çevre yok.
   - Render: 3.125 kare, 4 süreç, 4.273 sn (kare başına süreç başına ≈ 5,5 sn; kalkış planları ≈ 20 sn, bulut/uzay ≈ 4 sn) + son 4 dilimin yeniden çizimi ≈ 20 dk.
   - Kredi: 721 ses + 2 × 122 kapanış varyantı + 253 dinleme kontrolü + 40 kapanış transkripti = 1.258.
+  - Reaktör yakıtı bomba yakıtıyla aynı mı: flow Jg03aERovGmYsJgy3zdX (generation Chbn7jr3Gg8e6N7w84fU), ses 53,76 sn, video 58,76 sn, 52,3 MB, AAC sonrası -14,2 LUFS / tepe -2,3 dBFS. Metin `pipeline/stil_3d/metinler/reaktor-yakiti-bomba-yakitiyla-ayni-mi.txt`, kod `pipeline/stil_3d/render_reaktor_yakiti_3d.py`, ses `pipeline/stil_3d/sesler/reaktor-yakiti-bomba-yakitiyla-ayni-mi.mp3`. Format: Mit mi, gerçek mi? (Bölüm 4: Yakıt). Kaynak: NRC "Uranium Enrichment", NRC Glossary (High-enriched uranium, Depleted uranium).
+  - Açılış cümlesi adayları: (b) "Reaktör yakıtı, bomba yakıtıyla aynı mı? Mit mi, gerçek mi?" 2+2+1+2+2 = **9 (seçildi; format Mit mi, gerçek mi)**; (d) "Bir yakıt peleti ile bir bomba: aynı uranyum mu?" 2+2+2+2+1 = 9; (i) "Silah uranyumu, reaktörde elektrik üretebilir." 2+2+1+2+2 = 9; (a) "Madenden çıkan uranyumun yalnızca %0,7'si reaktörde bölünür." 1+1+2+2+1 = 7; (g) "150 uranyum atomundan yalnızca biri bölünen türden." 2+1+2+1+1 = 7. Aynı günün öbür Short'ları (c) ve (h) kalıbını kullanıyor. İlk karede "REAKTÖR YAKITI, / BOMBA YAKITIYLA / AYNI MI?".
+  - Okunuş taraması: eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (CvlyQzFM7qWbQtH3X1PN) yüklendi, `eleven_scribe_v1` o düğümden çalıştı; transkriptte etiket yok, sayılar normal yazıma dönmüş ("%99,3'ü", "238'dir", "%0,7", "%20") → bağımsız; yanlış okuma yok.
+  - Kapanış ton kontrolü: anlatım cümle ortalaması 133,9 Hz, aralık 8,83 yt; kapanış 127,1 Hz (−%5,1), aralık 6,52 yt (%74) → ilk kayıtta geçti, yeniden üretim yok. "Takip" video 53,42 sn, 'TAKİP ET' kartı eş zamanlı.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçüm: santrifüj salonunda (boru hizasındaki kamera) ≥245 %2,45; kamera sıralar arasına/yukarı alındı, tavan lambaları ve boru parlaklığı düşürüldü (≤ %0,02). `HEDEF` + `esitle`; 48. sn'de üç parlak kartın aynı anda kaybolması %21 sıçrama verdi → kart çıkışları 0,6 sn'ye yayıldı, 1 dilim yeniden çizildi. Final (2 kare/sn): ≥245 en çok %1,46 (yakıt çubuğu kılıfındaki ince yansıma, 41 sn), sıçrama en çok %17,6.
+  - Tempo: 25 plan, en uzun ≈ 2,9 sn; kelime kelime altyazı kareler üzerinde kontrol edildi; MİT damgası son kartta gizlenir. Dış plan yok (çevre gerekmez).
+  - Render: 3.526 kare, 4 süreç, 11.353 sn (video 3'ün dilim tekrarı ve video 1 ölçümüyle paylaşımlı; süreç başına kare ≈ 12,9 sn; salon ≈ 16 sn, pelet/oran ≈ 6-8 sn) + 1 dilim tekrarı ≈ 12 dk.
+  - Kredi: 867 ses + 296 dinleme kontrolü = 1.163.
