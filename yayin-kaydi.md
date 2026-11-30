@@ -98,3 +98,12 @@ Beş videonun görüntüsü `pipeline/stil_3d/` ile 3D olarak yeniden üretildi;
 - YouTube: https://youtu.be/5ZgtelTouVQ · "Fisyon: Bir Nötron Çekirdeği Nasıl Böler? | Nükleer Arşiv Bölüm 2" · Herkese açık, Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 28 etiket. 2026-11-26 17:10, zamanlanmış görev, Claude in Chrome ile YouTube Studio'dan yüklendi (okunuş düzeltmeli sürüm, okunus-tamam.txt'de listeli). Açıklama bolum-02/yayin.md + keşfet etiketleri.
 - Küçük resim: kucuk-resim-1.png YÜKLENEMEDİ. YouTube özel küçük resim için kanalın telefon numarasıyla doğrulanmasını istiyor; kullanıcı doğrulayıp Studio'dan elle eklemeli (şu an otomatik kare).
 - Altyazı (bolum-02/altyazi-tr.srt) yüklenmedi.
+
+## Bölüm 3 uzun video (2026-11-30)
+
+- YouTube: https://youtu.be/zbk-bCQ2eIM · "Zincirleme Tepkime ve Kritiklik: Reaktör Neden Kontrolden Çıkmaz? | Nükleer Arşiv Bölüm 3" · Herkese açık, Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 28 etiket. 2026-11-30 17:20, zamanlanmış görev, Claude in Chrome ile YouTube Studio'dan yüklendi (üst kalite, 5 parça birleştirildi, 436.492.590 bayt; içerik kontrolü sürerken "Yine de yayınla"). Açıklama bolum-03/yayin.md.
+- Küçük resim: kucuk-resim-1.png ("k = 1") yüklendi; Ayrıntılar sayfasında gözle doğrulandı.
+- Altyazı: bolum-03/altyazi-tr.srt normal yazımla geldi; 0,7 sn'den kısa 8 satır birleştirildi (175 → 167), Diller sayfasında "Manuel olarak yükle" → "Zamanlama ile" ile yüklendi, "Türkçe altyazı yüklendi" bildirimi göründü.
+- Oynatma listesi: Nükleer Arşiv · Sezon 1.
+- Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 2. Bölüm 2'nin bitiş ekranındaki video öğesi Bölüm 1'den Bölüm 3'e çevrildi.
+- Soru yorumu: "Sence bir araçta gecikmeli nötronların karşılığı ne olurdu? Yaz 👇 Bir sonraki bölümde neyi açıklayalım?" yazıldı ve sabitlendi.
