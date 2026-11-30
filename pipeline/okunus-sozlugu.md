@@ -10,10 +10,12 @@ Ekran yazısı, altyazı ve açıklamalar normal yazımla kalır. Bu liste yaln�
 
 ## Kurallı okunuşlar (görev kuralı)
 
+KULLANICI KARARI 2026-11-30: Kısaltmalar seste HARF HARF okunmaz ('A-Be-De', 'Ne-Re-Ce', 'De-O-E', 'E-Pe-A' gibi tireli yazımlar yasak); yerine Türkçe adı yazılır: DOE → 'Enerji Bakanlığı', EPA → 'Çevre Koruma Ajansı', IAEA → 'Uluslararası Atom Enerjisi Ajansı'. Aşağıdaki 'Bağımsız transkriptle doğrulananlar' bölümündeki eski 'A-Be-De' kayıtları yalnızca geçmiştir.
+
 | Ekranda | Ses metninde |
 |---|---|
-| ABD | A-Be-De |
-| NRC | Ne-Re-Ce (ya da "Nükleer Düzenleme Kurulu") |
+| ABD | kurum adından önce 'Amerikan' ('Amerikan Nükleer Düzenleme Kurulu', 'Amerikan Enerji Bakanlığı'); ülke olarak 'Amerika' ('Amerika'da', 'Amerika'nın'). 'A-Be-De' YASAK: seste 'e be de' çıkıyor (kullanıcı, 2026-11-30) |
+| NRC | Nükleer Düzenleme Kurulu (harf harf okunmaz) |
 | U-235 | uranyum iki yüz otuz beş |
 | MeV | mega elektronvolt |
 | %0,7 | yüzde sıfır virgül yedi |
