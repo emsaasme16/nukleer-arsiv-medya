@@ -7,6 +7,8 @@ Ekran yazısı, altyazı ve açıklamalar normal yazımla kalır. Bu liste yaln�
 | Ekranda | Ses metninde | Not |
 |---|---|---|
 | Three Mile Island | Tri Maayl Ayland | "Mayl" yazımı seste "meyl" çıkıyor, kullanılmaz |
+| ABD (kurumdan önce) | Amerikan (ör. 'Amerikan Nükleer Düzenleme Kurulu'na göre', 'Amerikan Enerji Bakanlığı'nın') | 2026-11-30, Can Seçkin örneği (ElevenLabs flow 6kJlz02WDkHqdjO0n1GM) dinlendi: doğal |
+| ABD (ülke) | Amerika ('Amerika'daki santrallerde') | 2026-11-30, aynı örnekte onaylandı |
 
 ## Kurallı okunuşlar (görev kuralı)
 
