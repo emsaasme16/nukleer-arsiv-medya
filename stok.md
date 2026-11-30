@@ -7,7 +7,7 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 2. reaktor-durunca-isi-biter-mi.mp4 (51,40 sn)
+## 1. reaktor-durunca-isi-biter-mi.mp4 (51,40 sn)
 
 **YouTube başlığı:** Reaktör durunca ısı da biter mi? #Shorts
 
@@ -36,7 +36,7 @@ Takip et · Kaydet 🔖
 
 ---
 
-## 3. reaktordeki-zehir-ne.mp4 (52,90 sn)
+## 2. reaktordeki-zehir-ne.mp4 (52,90 sn)
 
 **YouTube başlığı:** Reaktörün içindeki zehir ne? #Shorts
 
