@@ -7,36 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 2. reaktordeki-zehir-ne.mp4 (52,90 sn)
-
-**YouTube başlığı:** Reaktörün içindeki zehir ne? #Shorts
-
-**YouTube açıklaması:**
-60 saniyede: Nötron zehiri, nötron yutan ama bölünmeyen maddedir. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre kontrol çubukları ve basınçlı su reaktöründe soğutma suyunda çözünmüş bor, operatörün ayarlayabildiği nötron zehirleridir: operatör çubukların konumunu ve bor miktarını değiştirerek toplam zehri ayarlar. Bazı zehirler ise operatörün kontrolünde değildir: uranyum-238 hızlı bir nötronu yutunca bazen bölünür, bölünmediğinde zehir gibi davranır; ksenon-135 ve samaryum-149 gibi fisyon ürünleri, reaktör kabı, yapı parçaları ve soğutma suyu da nötron yutar. Reaktör, bu kayıplara rağmen dengeyi koruyacak kadar nötron üretmelidir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Poison, neutron": https://www.nrc.gov/reading-rm/basic-ref/glossary/poison-neutron.html
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-60 saniyede: Reaktörün içinde zehir var ve operatör onu bilerek ekler. Bu zehir insanlar için değil, nötronlar için: nötron yutup bölünmeyen her madde. Kontrol çubukları ve suda çözünmüş bor ayarlanabilir; U-238, ksenon-135, samaryum-149, reaktör kabı ve su ise operatörün kontrolünde değildir. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2; NRC Glossary: Poison, neutron). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC Reactor Concepts Manual, bölüm 2: "The neutrons that are lost to the fission process either "leak out" of the fuel area (escape) or are absorbed by materials that do not fission. The materials that absorbed neutrons and do not fission are called "neutron poisons.""
-- Aynı bölüm: "Neutron Poisons: Control Rods, Soluble Boron, Fission Products, Uranium-238, Structural Components" / "Any material that absorbs neutrons and does not fission is a "poison" to the fission process. The reactor vessel, structural components, and the reactor coolant all absorb neutrons. Several fission products ... absorb neutrons (for example, xenon-135 and samarium-149). Uranium-238 will sometimes fission after absorbing a fast neutron. When it does not, it acts as a neutron poison. These neutron poisons are uncontrollable by the operator."
-- Aynı bölüm: "Reactor operators can manipulate the total amount of poisons in the reactor by adjusting the position of the control rods. Also, in a pressurized water reactor, the operator can adjust the amount of boron that is dissolved in the reactor coolant. The control rods and the soluble boron are called controllable neutron poisons."
-- Aynı bölüm: "enough neutrons must be produced to overcome the losses and to maintain the "critical" balance needed for a constant power level."
-- NRC Glossary, Poison, neutron: "In reactor physics, a substance (other than fissionable material) that has a large capacity for absorbing neutrons in the vicinity of the reactor core."
-- Görsel not: çözünmüş bor, su molekülleri arasında yeşil atomlar olarak temsilîdir; çekirdekler gerçek nükleon sayılarıyla (B-10, U-238, Xe-135, Sm-149) çizildi. Bölüm 3 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
-
----
-
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
