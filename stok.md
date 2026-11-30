@@ -7,35 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. reaktor-durunca-isi-biter-mi.mp4 (51,40 sn)
-
-**YouTube başlığı:** Reaktör durunca ısı da biter mi? #Shorts
-
-**YouTube açıklaması:**
-Mit mi, gerçek mi? "Reaktör durunca ısı da biter." ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre acil durdurmada (scram) kontrol çubukları iki ila dört saniyede çekirdeğe girer; zincirleme tepkime kırılır ve güç birkaç saniyede büyük ölçüde düşer, ama çekirdekteki bölünmelerin hepsi durmaz. Bölünmeden doğan parçalar, yani fisyon ürünleri, genellikle çok radyoaktiftir: bozunurken enerji ya da parçacık salar ve bu da yakıt peletlerinin içinde ısı üretir. Buna bozunma ısısı denir. Bu ısı alınmazsa yakıt peletlerine zarar verebilir; bu yüzden santrallerde reaktör durduktan sonra da ısıyı alan sistemler (örneğin artık ısı tahliye sistemi) vardır. Sonuç: Mit. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Decay heat": https://www.nrc.gov/reading-rm/basic-ref/glossary/decay-heat.html
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Mit mi, gerçek mi? Reaktör durunca ısı da biter. Mit! Kontrol çubukları 2-4 saniyede çekirdeğe girer ve güç hızla düşer; ama radyoaktif fisyon ürünleri bozunmaya devam eder ve yakıtın içinde ısı üretir: bozunma ısısı. Bu yüzden reaktör durduktan sonra da ısıyı alan sistemler çalışır. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2; NRC Glossary: Decay heat). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC Reactor Concepts Manual, bölüm 2: "A reactor "scram" (or "trip") is the rapid (two to four seconds) insertion of the control rods into the core to stop the fission chain reaction. Even though all of the fissioning in the core is not stopped, the chain reaction is broken down, which causes a significant decrease in reactor power in just a few seconds."
-- Aynı bölüm: "The fission products are usually very highly radioactive."
-- Aynı bölüm: "Another problem with the fission products is the generation of decay heat. When an atom decays, it gives off energy or particles to become more stable. The energy or particles then interact with the surroundings to generate heat. This heat will be collected inside the fuel pellet area. If this heat (decay heat) is not removed, it could possibly cause damage to the fuel pellets or other parts of the "barrier" system. Therefore, we have systems designed to remove this heat after the plant is shut down (residual heat removal system, for example)."
-- NRC Glossary, Decay heat: "The heat produced by the decay of radioactive fission products after a reactor has been shut down."
-- Görsel not: fisyon ürünleri Rb-93 ve Cs-140 olarak çizildi (genel örnek), bozunma izleri temsilîdir; peletlerin turuncu tonu ısıyı gösterir, sıcaklık ölçeği değildir. Bölüm 3 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
-
----
-
 ## 2. reaktordeki-zehir-ne.mp4 (52,90 sn)
 
 **YouTube başlığı:** Reaktörün içindeki zehir ne? #Shorts
