@@ -7,35 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. isinan-su-reaktoru-nasil-frenler.mp4 (46,83 sn)
-
-**YouTube başlığı:** Reaktörün suyu ısınırsa ne olur? #Shorts
-
-**YouTube açıklaması:**
-60 saniyede: Basınçlı su reaktöründe çekirdekteki su iki iş yapar: ısıyı taşır ve nötronları yavaşlatır. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre U-235 bir nötronu yutmaya zaten yatkındır, nötron yavaş hareket ediyorsa bu olasılık daha da artar. Soğutma suyunun sıcaklığı artarsa su daha az yoğun olur, nötronları yavaşlatmada daha az etkili hale gelir ve daha çok nötron çekirdekten kaçar; böylece güç düşer. Su soğursa daha iyi bir yavaşlatıcı olur ve bölünmeye hazır nötron sayısı artar. NRC sözlüğü buna yavaşlatıcının (suyun) eksi sıcaklık katsayısı der ve bunun reaktörün çalışmasını kararlı tuttuğunu belirtir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Moderator temperature coefficient of reactivity": https://www.nrc.gov/reading-rm/basic-ref/glossary/moderator-temperature-coefficient-of-reactivity.html
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-60 saniyede: Reaktörün suyu ısınırsa ne olur? Reaktör kendini frenler. Isınan su seyrekleşir, nötronları daha az yavaşlatır, daha çok nötron çekirdekten kaçar ve güç düşer. Su soğursa tersi olur. Buna eksi sıcaklık katsayısı denir ve reaktörün kararlı çalışmasını sağlar. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Glossary: Moderator temperature coefficient of reactivity; Reactor Concepts Manual, bölüm 2). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC Glossary, Moderator temperature coefficient of reactivity: "As the moderator (water) increases in temperature, it becomes less dense and slows down fewer neutrons, which results in a negative change of reactivity. This negative temperature coefficient acts to stabilize atomic power reactor operations."
-- NRC Reactor Concepts Manual, bölüm 2: "U-235 does have a high probability of absorbing a neutron. However, the probability increases even more if the neutron is moving slower."
-- Aynı bölüm: "First, the water carries the heat from the reactor core to produce the steam used in the turbine. ... Second, the water is used to control the fission process by slowing the neutrons down and by acting as a reflector to bounce back any high energy neutrons that try to escape."
-- Aynı bölüm: "If the reactor coolant temperature increases, the water becomes less dense. This means that the water becomes less effective at slowing the neutrons down and more will leak out of the core. Conversely, if the coolant temperature decreases, the water becomes a better moderator, and the number of neutrons available for fission will increase." Tablo: Moderator Temperature ↑, Moderator Density ↓, Neutron Leakage ↑, Power Output ↓.
-- Görsel not: su molekülleri ve nötronlar atom ölçeğinde temsilîdir (sıcak suda moleküller aralanır ve titreşir); demet ve çekirdek görüntüleri genel PWR biçimidir. Bölüm 3 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
-
----
-
 ## 2. reaktor-durunca-isi-biter-mi.mp4 (51,40 sn)
 
 **YouTube başlığı:** Reaktör durunca ısı da biter mi? #Shorts
