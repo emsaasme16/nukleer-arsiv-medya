@@ -36,6 +36,35 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 2. reaktor-durunca-isi-biter-mi.mp4 (51,40 sn)
+
+**YouTube başlığı:** Reaktör durunca ısı da biter mi? #Shorts
+
+**YouTube açıklaması:**
+Mit mi, gerçek mi? "Reaktör durunca ısı da biter." ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre acil durdurmada (scram) kontrol çubukları iki ila dört saniyede çekirdeğe girer; zincirleme tepkime kırılır ve güç birkaç saniyede büyük ölçüde düşer, ama çekirdekteki bölünmelerin hepsi durmaz. Bölünmeden doğan parçalar, yani fisyon ürünleri, genellikle çok radyoaktiftir: bozunurken enerji ya da parçacık salar ve bu da yakıt peletlerinin içinde ısı üretir. Buna bozunma ısısı denir. Bu ısı alınmazsa yakıt peletlerine zarar verebilir; bu yüzden santrallerde reaktör durduktan sonra da ısıyı alan sistemler (örneğin artık ısı tahliye sistemi) vardır. Sonuç: Mit. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Decay heat": https://www.nrc.gov/reading-rm/basic-ref/glossary/decay-heat.html
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Mit mi, gerçek mi? Reaktör durunca ısı da biter. Mit! Kontrol çubukları 2-4 saniyede çekirdeğe girer ve güç hızla düşer; ama radyoaktif fisyon ürünleri bozunmaya devam eder ve yakıtın içinde ısı üretir: bozunma ısısı. Bu yüzden reaktör durduktan sonra da ısıyı alan sistemler çalışır. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2; NRC Glossary: Decay heat). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC Reactor Concepts Manual, bölüm 2: "A reactor "scram" (or "trip") is the rapid (two to four seconds) insertion of the control rods into the core to stop the fission chain reaction. Even though all of the fissioning in the core is not stopped, the chain reaction is broken down, which causes a significant decrease in reactor power in just a few seconds."
+- Aynı bölüm: "The fission products are usually very highly radioactive."
+- Aynı bölüm: "Another problem with the fission products is the generation of decay heat. When an atom decays, it gives off energy or particles to become more stable. The energy or particles then interact with the surroundings to generate heat. This heat will be collected inside the fuel pellet area. If this heat (decay heat) is not removed, it could possibly cause damage to the fuel pellets or other parts of the "barrier" system. Therefore, we have systems designed to remove this heat after the plant is shut down (residual heat removal system, for example)."
+- NRC Glossary, Decay heat: "The heat produced by the decay of radioactive fission products after a reactor has been shut down."
+- Görsel not: fisyon ürünleri Rb-93 ve Cs-140 olarak çizildi (genel örnek), bozunma izleri temsilîdir; peletlerin turuncu tonu ısıyı gösterir, sıcaklık ölçeği değildir. Bölüm 3 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -104,3 +133,12 @@ Takip et · Kaydet 🔖
   - Tempo: 23 plan, en uzun ≈ 2,6 sn; kelime kelime altyazı ("Kurulu'na", "U-235"; son kartta gizli) karelerde kontrol edildi. Çevre: dış planlarda `cevre_doldur` (santral sahnesi); su altı ve atom ölçeğinde çevre yok.
   - Render: 3.040 kare, 4 süreç, 17.301 sn (süreç başına kare ≈ 22,8 sn; su altı demet ≈ 40-45 sn, dış plan ≈ 50 sn, atom ölçeği ≈ 6-8 sn) + düzeltme 254 kare ≈ 28 dk.
   - Kredi: 669 ses + 109 + 99 kapanış varyantı + 244 dinleme kontrolü + 43 kapanış transkripti = 1.164. Kalan ElevenLabs karakteri (hesap): 208.979 (264.176 limit).
+- 2026-11-30 (aynı çalışma, 2. video): **Reaktör durunca ısı da biter mi?** (`reaktor-durunca-isi-biter-mi.mp4`, 51,40 sn, 1080×1920, 60 fps, KALITE=2, libx264 slow crf 17, 44,5 MB). Ses: Can Seçkin, `eleven_v4`, flow n2sGxK1WOsuVDjl1T38V (generation ZAkjrKkBBA0TngExpAe1), ham ses 49,36 sn (kapanış eklendikten sonra 49,48), AAC sonrası -13,9 LUFS / tepe -2,3 dBFS. Metin `pipeline/stil_3d/metinler/reaktor-durunca-isi-biter-mi.txt`, kod `pipeline/stil_3d/render_reaktor_durunca_3d.py`, birleşik ses `pipeline/stil_3d/sesler/reaktor-durunca-isi-biter-mi.birlesik.mp3`. Format: Mit mi, gerçek mi (Bölüm 3; son kartta yalnız "DEVAMI KANALDA"). Kaynak: NRC Reactor Concepts Manual bölüm 2; NRC Glossary "Decay heat".
+  - Açılış cümlesi adayları: (j) "Çubuklar dört saniye içinde iner. Peki ısı da biter mi?" 2+2+2+2+2 = **10 (seçildi; ilk video (e) kalıbıydı)**; (b) "Mit mi, gerçek mi? Reaktör durunca ısı da biter." 2+2+1+2+2 = 9; (h) "Sence bir reaktör kapanınca soğumaya başlar mı?" 2+2+1+2+2 = 9; (c) "Reaktör kapandı, çubuklar içeride. Peletler hâlâ ısınıyor." 2+1+2+2+1 = 8 (cevabı veriyor); (f) "Zincir durdu, ama reaktör ısınmaya devam ediyor." 2+1+1+2+2 = 8. İlk karede "ÇUBUKLAR / 4 SANİYEDE İNER".
+  - Okunuş taraması: eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (IqkCSPbNppqBjq4437or) dosya olarak yüklendi, `eleven_scribe_v1` o düğümden; etiket yok, "A-Be-De" → "ABD" (bağımsız); yanlış okunan kısaltma/sayı/ad yok. Kulakla doğrulanmalı: "bozunurken" → "bozulurken".
+  - Kapanış ton kontrolü (anlatım 138,0 Hz, aralık 13,02 yt): ilk kayıt 98,4 Hz (−%28,7), 8,86 yt (%68) → tutmadı. Bağlamlı kapanış 2 kez: V1 "[curious] Yani reaktör durur, ama ısı hemen bitmez. Bu bir mit. [calm] Devamı kanalda. Takip et, kaçırma." (AoAwRJUADUNShnR5jRQ9) 112,7 Hz (−%18,3), 11,73 yt (%90); V2 aynı metin "bitmez!" ile (YQDoc6REspEgC9ZMaIXq) 115,3 Hz (−%16,4), 11,46 yt (%88). İkisi de ±%8'i tutmadı; en yakın V2 seçildi, ana sese 46,58 sn'de (sessiz aralık; V2'de 4,14) 30 ms geçişle eklendi, RMS eşitlendi (−2,05 dB). Kulakla doğrulanmalı.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde dış plan ↔ su altı/atom geçişlerinde sıçrama %172,5 → `HEDEF` + `esitle`; yazısız ölçüm: ≥245 en çok %0,07, sıçrama en çok %18,3; yeniden çizilen bölümde en çok %12,4. Finalde (yazılar dahil) ≥245 en çok %1,61, sıçrama en çok %20,7 (yazı kartı değişimi; yazısız %<20).
+  - Analiz: still aşamasında (1) pelet planları aşırı yakındı (tek çubuk kadrajın yarısı, düz turuncu) → kamera ~2 kat uzaklaştırıldı, ışıma yarıya indirildi, komşu çubuklar geriye alındı; (2) çekirdek üstü geniş planlar boş su gösteriyordu → demet + komşu kümeler planlarıyla değiştirildi. Tam render analizinde (3) 24-31 sn fisyon ürünü/bozunma planları neredeyse boştu (küçük çekirdekler, zor seçilen izler) → çekirdekler 1,7 kat büyütüldü, yerleşim dikey kadraja sıkıştırıldı, kamera yaklaştırıldı; kareler 1414-1928 KALITE=2 ile 8 parçada yeniden çizildi (≈ 29 dk). Kapanış kartı ≈ 3,8 sn (video 51,4 sn'de kesildi, ses 0,8 sn'de söner). Kalanlar: kesitli çubuğun açık kılıfı uzaktan pek seçilmiyor (peletler görünüyor); "MİT" damgası yalnız ≈ 0,7 sn tam görünür.
+  - Tempo: 24 plan, en uzun ≈ 2,9 sn. Çevre: dış planlarda `cevre_doldur`; su altı ve atom ölçeğinde yok.
+  - Render: 3.084 kare, 4 süreç, 19.486 sn (süreç başına kare ≈ 25,3 sn; su altı demet ≈ 40-50 sn, pelet ≈ 15-25 sn, atom ≈ 6-8 sn) + düzeltme 514 kare ≈ 29 dk.
+  - Kredi: 767 ses + 105 + 105 kapanış varyantı + 271 dinleme kontrolü = 1.248. Kalan ElevenLabs karakteri (hesap): 207.731 (264.176 limit).
