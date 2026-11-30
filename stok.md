@@ -36,6 +36,36 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 3. reaktordeki-zehir-ne.mp4 (52,90 sn)
+
+**YouTube başlığı:** Reaktörün içindeki zehir ne? #Shorts
+
+**YouTube açıklaması:**
+60 saniyede: Nötron zehiri, nötron yutan ama bölünmeyen maddedir. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre kontrol çubukları ve basınçlı su reaktöründe soğutma suyunda çözünmüş bor, operatörün ayarlayabildiği nötron zehirleridir: operatör çubukların konumunu ve bor miktarını değiştirerek toplam zehri ayarlar. Bazı zehirler ise operatörün kontrolünde değildir: uranyum-238 hızlı bir nötronu yutunca bazen bölünür, bölünmediğinde zehir gibi davranır; ksenon-135 ve samaryum-149 gibi fisyon ürünleri, reaktör kabı, yapı parçaları ve soğutma suyu da nötron yutar. Reaktör, bu kayıplara rağmen dengeyi koruyacak kadar nötron üretmelidir. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Poison, neutron": https://www.nrc.gov/reading-rm/basic-ref/glossary/poison-neutron.html
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+60 saniyede: Reaktörün içinde zehir var ve operatör onu bilerek ekler. Bu zehir insanlar için değil, nötronlar için: nötron yutup bölünmeyen her madde. Kontrol çubukları ve suda çözünmüş bor ayarlanabilir; U-238, ksenon-135, samaryum-149, reaktör kabı ve su ise operatörün kontrolünde değildir. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2; NRC Glossary: Poison, neutron). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC Reactor Concepts Manual, bölüm 2: "The neutrons that are lost to the fission process either "leak out" of the fuel area (escape) or are absorbed by materials that do not fission. The materials that absorbed neutrons and do not fission are called "neutron poisons.""
+- Aynı bölüm: "Neutron Poisons: Control Rods, Soluble Boron, Fission Products, Uranium-238, Structural Components" / "Any material that absorbs neutrons and does not fission is a "poison" to the fission process. The reactor vessel, structural components, and the reactor coolant all absorb neutrons. Several fission products ... absorb neutrons (for example, xenon-135 and samarium-149). Uranium-238 will sometimes fission after absorbing a fast neutron. When it does not, it acts as a neutron poison. These neutron poisons are uncontrollable by the operator."
+- Aynı bölüm: "Reactor operators can manipulate the total amount of poisons in the reactor by adjusting the position of the control rods. Also, in a pressurized water reactor, the operator can adjust the amount of boron that is dissolved in the reactor coolant. The control rods and the soluble boron are called controllable neutron poisons."
+- Aynı bölüm: "enough neutrons must be produced to overcome the losses and to maintain the "critical" balance needed for a constant power level."
+- NRC Glossary, Poison, neutron: "In reactor physics, a substance (other than fissionable material) that has a large capacity for absorbing neutrons in the vicinity of the reactor core."
+- Görsel not: çözünmüş bor, su molekülleri arasında yeşil atomlar olarak temsilîdir; çekirdekler gerçek nükleon sayılarıyla (B-10, U-238, Xe-135, Sm-149) çizildi. Bölüm 3 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -113,3 +143,13 @@ Takip et · Kaydet 🔖
   - Tempo: 24 plan, en uzun ≈ 2,9 sn. Çevre: dış planlarda `cevre_doldur`; su altı ve atom ölçeğinde yok.
   - Render: 3.084 kare, 4 süreç, 19.486 sn (süreç başına kare ≈ 25,3 sn; su altı demet ≈ 40-50 sn, pelet ≈ 15-25 sn, atom ≈ 6-8 sn) + düzeltme 514 kare ≈ 29 dk.
   - Kredi: 767 ses + 105 + 105 kapanış varyantı + 271 dinleme kontrolü = 1.248. Kalan ElevenLabs karakteri (hesap): 207.731 (264.176 limit).
+- 2026-11-30 (aynı çalışma, 3. video): **Reaktörün içindeki zehir ne?** (`reaktordeki-zehir-ne.mp4`, 52,90 sn, 1080×1920, 60 fps, KALITE=2, libx264 slow crf 17, 48,5 MB). Ses: Can Seçkin, `eleven_v4`, flow TPeOrtNt9p9ihrQAozjG (generation aXRVE9qE9zwkUr8Sp3Ne), ham ses 50,72 sn (kapanış eklendikten sonra 51,02), AAC sonrası -14,0 LUFS / tepe -2,4 dBFS. Metin `pipeline/stil_3d/metinler/reaktordeki-zehir-ne.txt`, kod `pipeline/stil_3d/render_zehir_3d.py`, birleşik ses `pipeline/stil_3d/sesler/reaktordeki-zehir-ne.birlesik.mp3`. Format: 60 saniyede (Bölüm 3; son kartta yalnız "DEVAMI KANALDA"). Kaynak: NRC Reactor Concepts Manual bölüm 2; NRC Glossary "Poison, neutron".
+  - Açılış cümlesi adayları: (f) "Bir reaktörün içinde zehir var ve operatör onu bilerek ekler." 2+2+1+2+2 = **9 (seçildi; günün diğer kalıpları (e) ve (j))**; (i) "Operatör reaktörü zehirleyerek yönetir." 2+2+1+2+1 = 8 (abartıya yakın); (h) "Sence bir reaktöre neden zehir konur?" 2+2+1+2+2 = 9 (cevabı yönlendiriyor, eşitlikte (f) daha somut); (c) "Suya karışmış bir avuç bor, reaktörün gücünü değiştirir." 2+1+2+1+2 = 8 ("bir avuç" kaynakta yok); (a) "Ksenon yüz otuz beş: reaktörün sessiz frenlerinden biri." 1+2+2+2+1 = 8. İlk karede "REAKTÖRÜN İÇİNDE / ZEHİR VAR".
+  - Okunuş taraması: eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (fjDds9CmyidliBkRxjhq) dosya olarak yüklendi, `eleven_scribe_v1` o düğümden; etiket yok, "A-Be-De" → "ABD", sayılar rakamla (bağımsız); yanlış okuma yok.
+  - Kapanış ton kontrolü (anlatım 138,5 Hz, aralık 12,41 yt): ilk kayıt 96,9 Hz (−%30,1), 9,11 yt (%73) → tutmadı. Bağlamlı kapanış 2 kez: V1 "[curious] Yani reaktör, bu zehirlere rağmen yetecek kadar nötron üreterek dengede kalır! [calm] Devamı kanalda. Takip et, kaçırma." (xTCYtH6UD2W5CqnWBp2f) 104,9 Hz (−%24,3), 11,90 yt; V2 "[curious] Yani reaktör, bu zehirlere rağmen dengede kalır! [calm] …" (DFixEHMQMkaSVujcd9J9) 113,4 Hz (−%18,1), 10,84 yt (%87). İkisi de ±%8'i tutmadı; en yakın V2 seçildi, ana sese 48,08 sn'de (V2'de 3,54) 30 ms geçişle eklendi, RMS eşitlendi (−1,19 dB). Kulakla doğrulanmalı.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde sıçrama %196,7 → `HEDEF` + `esitle`; yazısız ölçüm: ≥245 en çok %0,03, sıçrama en çok %19,5; eklenen planlarda en çok %14,6. Finalde (yazılar dahil) ≥245 en çok %1,73, sıçrama en çok %22,1 (26,5 sn'de yazı kartı değişimi; yazısız %<20).
+  - Analiz: still aşamasında (1) kelime zamanı hatası ("ama"/"operatör" kelimelerinin yanlış geçişi seçilmişti; plan sırası bozuk, 13-28 sn yanlış sahne) → doğru geçişler seçildi. Tam render analizinde (2) açılış planı 5,0 sn ve (3) 8-13 sn U-238 planı 4,9 sn sürüyordu (tempo sınırı 4 sn) → ikisine ikinci kamera açısı eklendi, kareler 132-794 KALITE=2 ile 8 parçada yeniden çizildi (≈ 88 dk). Kapanış kartı ≈ 3,8 sn. Kalanlar: 22-26 sn bor/su planı 3,4 sn (hareketli, bor sayısı artar); çözünmüş bor atom ölçeğinde temsilî yeşil atomlar.
+  - Tempo: 23 plan, en uzun ≈ 3,4 sn. Çevre: dış planda `cevre_doldur`; su altı ve atom ölçeğinde yok.
+  - Render: 3.174 kare, 4 süreç, ≈ 14.700 sn (süreç başına kare ≈ 18,5 sn) + düzeltme 662 kare ≈ 88 dk.
+  - Kredi: 812 ses + 130 + 100 kapanış varyantı + 279 dinleme kontrolü = 1.321. Kalan ElevenLabs karakteri (hesap): 206.410 (264.176 limit).
+- 2026-11-30 bu çalışmanın toplamı: 3 video, 3.733 kredi (hesap sayacı 54.033 → 57.766). Haftalık ders dosyası (analiz/haftalik-ders.md) depoda yok, uygulanmadı.
