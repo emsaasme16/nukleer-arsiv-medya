@@ -2,7 +2,7 @@
 
 Bu dosya yükleme yapmaz; yükleme kullanıcının bilgisayarındaki görev tarafından yapılır.
 
-- **Video:** bolum-03/video/parcalar.txt içindeki parçalar (birleştirme rutini yazar)
+- **Video:** bolum-03/video/parcalar.txt (parçalar sırayla birleştirilir)
 - **Biçim:** 2560×1440, 60 fps, KALITE=2; süre 9:52,8 (35.566 kare). Çizim planı: `bolum-03/cizim/plan.json` (8 dilim); ses: `bolum-03/cizim/mix.wav`.
 - **Küçük resim:** `bolum-03/kucuk-resim-1.png` (birincil: "k = 1"), `bolum-03/kucuk-resim-2.png` (alternatif: "GEÇ KALAN NÖTRONLAR")
 - **Altyazı:** `bolum-03/altyazi-tr.srt` (Türkçe)

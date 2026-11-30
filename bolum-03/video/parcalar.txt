@@ -1,0 +1,8 @@
+dosya: bolum-03-zincirleme-tepkime.mp4
+boyut: 436492590
+sha256: 6fe7691ac5593534779054416ded7d1bf5c21a4562a7aded91846f849fb84871
+parca-00
+parca-01
+parca-02
+parca-03
+parca-04
