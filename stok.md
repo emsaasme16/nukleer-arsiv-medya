@@ -7,6 +7,35 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
+## 1. isinan-su-reaktoru-nasil-frenler.mp4 (46,83 sn)
+
+**YouTube başlığı:** Reaktörün suyu ısınırsa ne olur? #Shorts
+
+**YouTube açıklaması:**
+60 saniyede: Basınçlı su reaktöründe çekirdekteki su iki iş yapar: ısıyı taşır ve nötronları yavaşlatır. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre U-235 bir nötronu yutmaya zaten yatkındır, nötron yavaş hareket ediyorsa bu olasılık daha da artar. Soğutma suyunun sıcaklığı artarsa su daha az yoğun olur, nötronları yavaşlatmada daha az etkili hale gelir ve daha çok nötron çekirdekten kaçar; böylece güç düşer. Su soğursa daha iyi bir yavaşlatıcı olur ve bölünmeye hazır nötron sayısı artar. NRC sözlüğü buna yavaşlatıcının (suyun) eksi sıcaklık katsayısı der ve bunun reaktörün çalışmasını kararlı tuttuğunu belirtir. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Moderator temperature coefficient of reactivity": https://www.nrc.gov/reading-rm/basic-ref/glossary/moderator-temperature-coefficient-of-reactivity.html
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+60 saniyede: Reaktörün suyu ısınırsa ne olur? Reaktör kendini frenler. Isınan su seyrekleşir, nötronları daha az yavaşlatır, daha çok nötron çekirdekten kaçar ve güç düşer. Su soğursa tersi olur. Buna eksi sıcaklık katsayısı denir ve reaktörün kararlı çalışmasını sağlar. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Glossary: Moderator temperature coefficient of reactivity; Reactor Concepts Manual, bölüm 2). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC Glossary, Moderator temperature coefficient of reactivity: "As the moderator (water) increases in temperature, it becomes less dense and slows down fewer neutrons, which results in a negative change of reactivity. This negative temperature coefficient acts to stabilize atomic power reactor operations."
+- NRC Reactor Concepts Manual, bölüm 2: "U-235 does have a high probability of absorbing a neutron. However, the probability increases even more if the neutron is moving slower."
+- Aynı bölüm: "First, the water carries the heat from the reactor core to produce the steam used in the turbine. ... Second, the water is used to control the fission process by slowing the neutrons down and by acting as a reflector to bounce back any high energy neutrons that try to escape."
+- Aynı bölüm: "If the reactor coolant temperature increases, the water becomes less dense. This means that the water becomes less effective at slowing the neutrons down and more will leak out of the core. Conversely, if the coolant temperature decreases, the water becomes a better moderator, and the number of neutrons available for fission will increase." Tablo: Moderator Temperature ↑, Moderator Density ↓, Neutron Leakage ↑, Power Output ↓.
+- Görsel not: su molekülleri ve nötronlar atom ölçeğinde temsilîdir (sıcak suda moleküller aralanır ve titreşir); demet ve çekirdek görüntüleri genel PWR biçimidir. Bölüm 3 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -66,3 +95,12 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
   - Render: 3.466 kare, 4 süreç, 24.148 sn (süreç başına kare ≈ 28 sn; su altı demet ≈ 40 sn, çekirdek üstü ≈ 32 sn, dış plan ≈ 52 sn, atom ölçeği ≈ 6 sn) + 2 dilim tekrarı ≈ 52 dk. İlk denemede komşu demetlerin tam çubuk ormanı kare başına ~80 sn sürüyordu; komşular üst başlık + kılavuz tüp uçlarıyla çizildi (KALITE=2 ayarları değişmedi).
   - Kredi: 804 ses + 2 × 100 kapanış varyantı + 285 dinleme kontrolü + 37 kapanış transkripti = 1.326.
   - Bu çalışmanın toplamı: 3 video, 3.747 kredi (araç fiyatı; hesap sayacı üretim sırasında 36.532 → 40.279). Kalan ElevenLabs karakteri (hesap, 10:56 UTC): 211.381 (264.176 limit; sayaç bu arada başka bir kullanımla 52.795'e çıktı).
+- 2026-11-30 (günlük Shorts görevi, 1 video; kilit 2026-11-29T20:20Z): **Reaktörün suyu ısınırsa ne olur?** (`isinan-su-reaktoru-nasil-frenler.mp4`, 46,83 sn, 1080×1920, 60 fps, KALITE=2, libx264 slow crf 17, 52,3 MB). Ses: ElevenLabs `eleven_v4`, Can Seçkin (`rSuyucEH95GpZEfLV0AM`), flow yJ6Oz0nvFNNFy6eHxuna (generation LAXNTXUlyBXBCO81zWqF), ham ses 44,43 sn (kapanış eklendikten sonra 44,67), AAC sonrası -14,0 LUFS / tepe -2,3 dBFS (`alimiter=limit=0.75`; ilk kodlamada tepe -0,6 çıktı, düzeltildi). Metin `pipeline/stil_3d/metinler/isinan-su-reaktoru-nasil-frenler.txt`, kod `pipeline/stil_3d/render_isinan_su_3d.py`, birleşik ses `pipeline/stil_3d/sesler/isinan-su-reaktoru-nasil-frenler.birlesik.mp3`. Format: 60 saniyede (Bölüm 3). Kaynak: NRC Glossary "Moderator temperature coefficient of reactivity"; NRC Reactor Concepts Manual bölüm 2. Son kartta yalnız "DEVAMI KANALDA" (Bölüm 3 yayında değil).
+  - Açılış cümlesi adayları (0-2 × 5 ölçüt): (e) "Reaktörün suyu ısınırsa ne olur?" 2+2+2+2+2 = **10 (seçildi)**; (c) "Reaktörün suyu birkaç derece ısındı. Şimdi ne olacak?" 2+2+2+1+2 = 9 ("birkaç derece" kaynakta yok); (f) "Reaktör ısındıkça kendi gücünü düşürür." 2+1+1+2+2 = 8 (cevabı veriyor); (i) "Bir reaktörün en iyi freni, onu soğutan suyun kendisidir." 2+1+1+2+2 = 8; (d) "Isınan bir motor hızlanır, ısınan bir reaktör yavaşlar." 2+1+2+0+2 = 7 (motor iddiası kaynaksız). İlk karede "REAKTÖRÜN SUYU / ISINIRSA / NE OLUR?".
+  - Okunuş taraması: eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (3aoc6vDWjJABNpbjvw6H) dosya olarak yüklendi, `eleven_scribe_v1` o düğümden çalıştı; transkriptte etiket yok, "A-Be-De" → "ABD", "uranyum iki yüz otuz beş" → "Uranyum 235" (bağımsız); yanlış okuma yok.
+  - Kapanış ton kontrolü (Praat otokorelasyon F0; anlatım cümle ortalaması 135,4 Hz, aralık 13,32 yt): ilk kayıt kapanışı 96,0 Hz (−%29,1), aralık 9,63 yt (%72) → tutmadı. Bağlamlı kapanış 2 kez: V1 "[curious] Yani güç artınca su ısınır, ısınan su da gücü geri çeker. [calm] Devamı kanalda. Takip et, kaçırma." (generation nztxVdxJ2suJjRGWxfB0) 108,7 Hz (−%19,7), 9,71 yt (%73); V2 aynı metin baştaki etiketsiz (vAtXG9HjzQGcqCDkhuz3) 98,3 Hz (−%27,4), 8,10 yt. İkisi de ±%8'i tutmadı; en yakın V1 seçildi, "Devamı"ndan önceki sessiz aralıkta (ana 41,72 / V1 4,81 sn) 30 ms geçişle eklendi, RMS eşitlendi (−1,57 dB). V1 bağımsız transkripti metinle aynı. Kulakla doğrulanmalı.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde dış plan ↔ atom ölçeği geçişinde sıçrama %96,5 → `HEDEF` + `esitle`; yazısız ölçüm (0,5 sn): ≥245 en çok %0,05, sıçrama en çok %19,4; değiştirilen planda en çok %12,5. Finalde (yazılar dahil, 2 kare/sn) ≥245 en çok %1,84 (açılış yazısı), sıçrama en çok %21,8 (yazı kartı değişimi; yazısız %<20).
+  - Analiz: (1) 36,4-38,2 sn çekirdek üstü planı anlaşılmıyordu (kadrajın çoğu boş su, üstte kırpık çubuk şeridi) → plan "dengede zincir" atom sahnesiyle değiştirildi (kararlı çalışma), kareler 2153-2407 KALITE=2 ile 8 parçada yeniden çizildi; (2) kapanış kartı 7,8 sn'ydi → video 46,8 sn'de kesildi (kart ≈ 4 sn, ses 0,8 sn'de söner); (3) sıcak su sahnelerinde molekül titreşimi hareket bulanıklığıyla lekeleniyordu → still aşamasında titreşim hızı/genliği azaltıldı. Kalanlar: 4,2 sn'deki çekirdek üstü genel planın alt yarısı sade su yüzeyi (anlaşılır, düzeltilmedi); seslendirme 44,4 sn (45-55 hedefinin 0,6 sn altında).
+  - Tempo: 23 plan, en uzun ≈ 2,6 sn; kelime kelime altyazı ("Kurulu'na", "U-235"; son kartta gizli) karelerde kontrol edildi. Çevre: dış planlarda `cevre_doldur` (santral sahnesi); su altı ve atom ölçeğinde çevre yok.
+  - Render: 3.040 kare, 4 süreç, 17.301 sn (süreç başına kare ≈ 22,8 sn; su altı demet ≈ 40-45 sn, dış plan ≈ 50 sn, atom ölçeği ≈ 6-8 sn) + düzeltme 254 kare ≈ 28 dk.
+  - Kredi: 669 ses + 109 + 99 kapanış varyantı + 244 dinleme kontrolü + 43 kapanış transkripti = 1.164. Kalan ElevenLabs karakteri (hesap): 208.979 (264.176 limit).
