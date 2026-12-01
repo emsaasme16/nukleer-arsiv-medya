@@ -7,39 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. radyoaktif-maddeyi-sadece-kubbe-mi-tutar.mp4 (55,60 sn)
-
-**YouTube başlığı:** Radyoaktif maddeyi sadece kubbe mi tutar? #Shorts
-
-**YouTube açıklaması:**
-Mit mi, gerçek mi? "Santralde radyoaktif maddeyi sadece beton kubbe tutar." ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre bölünmeden doğan fisyon ürünleri genellikle çok radyoaktiftir ve santralin içinde tutulmalıdır; bunun için bir bariyerler sistemi geliştirilmiştir: yakıt peleti ve kılıf, reaktör soğutma sisteminin basınç sınırı ve koruma kabı. Kılıf, yakıt çubuğunun dış ceketini oluşturan ince duvarlı metal borudur ve fisyon ürünlerinin soğutma suyuna geçmesini önler. Reaktör soğutma sistemi (reaktör kabı, buhar üreteçleri, pompalar, basınçlandırıcı ve bağlantı boruları) yakıttan kaçan fisyon ürünlerini de içeride tutar. Koruma kabı gaz sızdırmaz bir kabuktur; genellikle kubbe biçimlidir ve çelik donatılı betondan yapılır. Bu yaklaşım "derinlemesine savunma" fikrine dayanır: hiçbir katmana, ne kadar sağlam olursa olsun, tek başına güvenilmez. Sonuç: Mit; kubbe tek duvar değil, son katmandır. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 4: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Cladding": https://www.nrc.gov/reading-rm/basic-ref/glossary/cladding.html
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Containment structure": https://www.nrc.gov/reading-rm/basic-ref/glossary/containment-structure.html
-- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Defense in depth": https://www.nrc.gov/reading-rm/basic-ref/glossary/defense-in-depth.html
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Mit mi, gerçek mi? Radyoaktif maddeyi sadece beton kubbe tutar. Fisyon ürünlerini üç bariyer içeride tutar: yakıt peleti ve kılıf, reaktör soğutma sisteminin basınç sınırı (reaktör kabı ve borular) ve koruma kabı. Derinlemesine savunma: hiçbir katmana tek başına güvenilmez. Yani kubbe son katman. Mit! Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2 ve 4; NRC Glossary: Cladding, Containment structure, Defense in depth). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC Reactor Concepts Manual, bölüm 2: "The fission products are usually very highly radioactive. They emit a large amount of radiation, and therefore, must be contained within the plant. A system of "barriers" has been developed to prevent these atoms from escaping into the environment. These barriers are the fuel pellet and cladding, the reactor coolant system pressure boundary, and the containment."
-- Aynı el kitabı, bölüm 4: "The primary system (also called the Reactor Coolant System) consists of the reactor vessel, the steam generators, the reactor coolant pumps, a pressurizer, and the connecting piping. ... The primary function of the reactor coolant system is to transfer the heat from the fuel to the steam generators. A second function is to contain any fission products that escape the fuel."
-- NRC Glossary, Cladding: "The thin-walled metal tube that forms the outer jacket of a nuclear fuel rod. It prevents corrosion of the fuel by the coolant and the release of fission products into the coolant. Aluminum, stainless steel, and zirconium alloys are common cladding materials."
-- NRC Glossary, Containment structure: "A gas-tight shell or other enclosure around a nuclear reactor to confine fission products that otherwise might be released to the atmosphere in the event of an accident. Such enclosures are usually dome-shaped and made of steel-reinforced concrete."
-- NRC Glossary, Defense in depth: "The key is creating multiple independent and redundant layers of defense to compensate for potential human and mechanical failures so that no single layer, no matter how robust, is exclusively relied upon."
-- Görsel not: koruma kabı içindeki reaktör kabı, biyolojik kalkan ve dört bacak borusu sade tipik oranlarla çizildi (buhar üreteci ve pompalar gösterilmedi). Konu Bölüm 8'e (güvenlik katmanları) ait; Bölüm 8 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
-
----
-
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
