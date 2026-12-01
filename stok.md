@@ -7,34 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. pelet-ortasi-kac-derece.mp4 (52,85 sn)
-
-**YouTube başlığı:** Yakıt peletinin ortası kaç derece? #Shorts
-
-**YouTube açıklaması:**
-Suyun içinde duruyor, ama ortası yaklaşık 930 °C. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre tam güçte çalışan bir reaktörde yakıt peletinin merkezi yaklaşık 1700 °F (≈ 930 °C), pelet yüzeyi yaklaşık 750 °F (≈ 400 °C), kılıf yaklaşık 650 °F (≈ 340 °C), etrafındaki soğutma suyu yaklaşık 600 °F (≈ 315 °C). Isı peletin içinde doğar ve dışarı doğru akarken düşer. Seramik yakıtın erime sıcaklığı yaklaşık 5200 °F (≈ 2.870 °C); kılıf ise 1800 °F'ın (≈ 980 °C) üstünde hasar görebilir. Bu yüzden santral sistemleri yakıtı bu sınırların altında tutacak şekilde tasarlanır; sınıra yaklaşılırsa koruma sistemi kontrol çubuklarını hızla indirir. Santigrat değerleri kaynaktaki Fahrenhayt değerlerinden yuvarlanarak çevrilmiştir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Suyun içinde duruyor, ama ortası yaklaşık 930 °C. Tam güçte yakıt peletinin merkezi ≈ 930 °C, yüzeyi ≈ 400 °C, kılıfı ≈ 340 °C, etrafındaki su ≈ 315 °C. Yakıt ≈ 2.870 °C'de erir, kılıf ≈ 980 °C'nin üstünde hasar görebilir; sistemler yakıtı bu sınırların altında tutar. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC Reactor Concepts Manual, bölüm 2, "Fuel Rod and Coolant Temperatures" şekli: "1700°F Fuel Centerline", "750°F Pellet Surface", "650°F Cladding", "600°F Coolant".
-- Aynı sayfa: "When a reactor is operating at full power, the approximate temperatures of the fuel centerline, pellet surface, cladding surface, and coolant are shown above. The average fuel pellet temperature under normal operating conditions is about 1400°F. The melting temperature of the ceramic fuel is approximately 5200°F. The fuel cladding can be damaged by temperatures in excess of 1800°F."
-- Aynı sayfa: "The plant systems, both normal operating and emergency, must be designed to maintain the fuel temperature low enough to prevent fuel damage. For example, if conditions approach an operating limit, the reactor protection system will rapidly insert the control rods to shut down the fission chain, which removes a major heat production source."
-- Çevirme: °C = (°F − 32) × 5/9 → 927 (≈ 930), 399 (≈ 400), 343 (≈ 340), 316 (≈ 315), 2871 (≈ 2.870), 982 (≈ 980).
-- Görsel not: kesit yüzündeki renk halkaları merkezden kenara sıcaklık düşüşünü gösterir; ekranda yalnız kaynaktaki dört değer yazar. Konu Bölüm 4'e (yakıt) ait; Bölüm 4 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
-
----
-
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
