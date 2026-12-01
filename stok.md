@@ -7,6 +7,34 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
+## 1. pelet-ortasi-kac-derece.mp4 (52,85 sn)
+
+**YouTube başlığı:** Yakıt peletinin ortası kaç derece? #Shorts
+
+**YouTube açıklaması:**
+Suyun içinde duruyor, ama ortası yaklaşık 930 °C. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre tam güçte çalışan bir reaktörde yakıt peletinin merkezi yaklaşık 1700 °F (≈ 930 °C), pelet yüzeyi yaklaşık 750 °F (≈ 400 °C), kılıf yaklaşık 650 °F (≈ 340 °C), etrafındaki soğutma suyu yaklaşık 600 °F (≈ 315 °C). Isı peletin içinde doğar ve dışarı doğru akarken düşer. Seramik yakıtın erime sıcaklığı yaklaşık 5200 °F (≈ 2.870 °C); kılıf ise 1800 °F'ın (≈ 980 °C) üstünde hasar görebilir. Bu yüzden santral sistemleri yakıtı bu sınırların altında tutacak şekilde tasarlanır; sınıra yaklaşılırsa koruma sistemi kontrol çubuklarını hızla indirir. Santigrat değerleri kaynaktaki Fahrenhayt değerlerinden yuvarlanarak çevrilmiştir. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Suyun içinde duruyor, ama ortası yaklaşık 930 °C. Tam güçte yakıt peletinin merkezi ≈ 930 °C, yüzeyi ≈ 400 °C, kılıfı ≈ 340 °C, etrafındaki su ≈ 315 °C. Yakıt ≈ 2.870 °C'de erir, kılıf ≈ 980 °C'nin üstünde hasar görebilir; sistemler yakıtı bu sınırların altında tutar. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC Reactor Concepts Manual, bölüm 2, "Fuel Rod and Coolant Temperatures" şekli: "1700°F Fuel Centerline", "750°F Pellet Surface", "650°F Cladding", "600°F Coolant".
+- Aynı sayfa: "When a reactor is operating at full power, the approximate temperatures of the fuel centerline, pellet surface, cladding surface, and coolant are shown above. The average fuel pellet temperature under normal operating conditions is about 1400°F. The melting temperature of the ceramic fuel is approximately 5200°F. The fuel cladding can be damaged by temperatures in excess of 1800°F."
+- Aynı sayfa: "The plant systems, both normal operating and emergency, must be designed to maintain the fuel temperature low enough to prevent fuel damage. For example, if conditions approach an operating limit, the reactor protection system will rapidly insert the control rods to shut down the fission chain, which removes a major heat production source."
+- Çevirme: °C = (°F − 32) × 5/9 → 927 (≈ 930), 399 (≈ 400), 343 (≈ 340), 316 (≈ 315), 2871 (≈ 2.870), 982 (≈ 980).
+- Görsel not: kesit yüzündeki renk halkaları merkezden kenara sıcaklık düşüşünü gösterir; ekranda yalnız kaynaktaki dört değer yazar. Konu Bölüm 4'e (yakıt) ait; Bölüm 4 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -94,3 +122,14 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
   - Render: 3.174 kare, 4 süreç, ≈ 14.700 sn (süreç başına kare ≈ 18,5 sn) + düzeltme 662 kare ≈ 88 dk.
   - Kredi: 812 ses + 130 + 100 kapanış varyantı + 279 dinleme kontrolü = 1.321. Kalan ElevenLabs karakteri (hesap): 206.410 (264.176 limit).
 - 2026-11-30 bu çalışmanın toplamı: 3 video, 3.733 kredi (hesap sayacı 54.033 → 57.766). Haftalık ders dosyası (analiz/haftalik-ders.md) depoda yok, uygulanmadı.
+- 2026-11-30 akşam (günlük Shorts görevi, kilit 2026-11-30T18:06Z; 1. video): **Yakıt peletinin ortası kaç derece?** (`pelet-ortasi-kac-derece.mp4`, 52,85 sn, 1080×1920, 60 fps, KALITE=2, libx264 slow crf 17, 44,5 MB). Ses: ElevenLabs `eleven_v4`, Can Seçkin (`rSuyucEH95GpZEfLV0AM`), flow 9My30nzcFWcNk8SfMUdV (generation Vjx1rt8CuxsnSHrcaI9B), ham ses 50,56 sn (kapanış eklendikten sonra 50,62), AAC sonrası -14,0 LUFS / tepe -2,3 dBFS. Metin `pipeline/stil_3d/metinler/pelet-ortasi-kac-derece.txt`, kod `pipeline/stil_3d/render_pelet_sicaklik_3d.py`, birleşik ses `pipeline/stil_3d/sesler/pelet-ortasi-kac-derece.birlesik.mp3`. Format: 60 saniyede (Bölüm 4 konusu; plan belgesinde Bölüm 4+ için Shorts listesi olmadığından bölüm tablosundan seçildi). Kaynak: NRC Reactor Concepts Manual bölüm 2 (sıcaklık şekli ve metni); °F → °C yuvarlanarak çevrildi.
+  - Açılış cümlesi adayları (0-2 × 5 ölçüt): (f) "Suyun içinde duruyor, ama ortası yaklaşık 930 derece." 2+2+2+2+2 = **10 (seçildi)**; (h) "Sence çalışan bir reaktörde yakıtın ortası kaç derece?" 2+2+1+2+2 = 9; (c) "Bu küçük seramik pelet, şu an bir reaktörün içinde çalışıyor." 2+1+2+2+2 = 9; (a) "930 derece: çalışan bir reaktörde yakıtın tam ortası." 2+1+2+2+1 = 8; (e) "Yakıt peleti erirse ne olur?" 2+2+1+1+2 = 8 (kaynak cevaplamıyor). İlk karede "SUYUN İÇİNDE / ORTASI / ≈ 930 °C".
+  - Haftalık ders (hüküm geç): bu video Mit formatında değil; açılış somut sahneyle (suyun içindeki pelet) yapıldı, rakamın açıklaması ortada.
+  - Okunuş taraması: eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (Km7ERE3oyw3x0aQAJ4II) dosya olarak yüklendi, `eleven_scribe_v1` o düğümden; etiket yok, sayılar rakamla ("930", "2.870", "980") → bağımsız; yanlış okuma yok.
+  - Okunuş düzeltmesi (kullanıcı kararı 2026-11-30, `pipeline/okunus-sozlugu.md`: seste "A-Be-De" yasak, "Amerikan" kullanılır; karar bu üretim sırasında depoya geldi): ABD'li cümle "Amerikan Nükleer Düzenleme Kurulu'na göre, tam güçte peletin tam ortası yaklaşık dokuz yüz otuz santigrat derece." olarak BİR KEZ yeniden üretildi (generation YIpIjHgpXBSrAKXYGzk8, 123 kredi), bağımsız transkripti (ayrı yükleme, 38 kredi) "Amerikan Nükleer Düzenleme Kurulu'na göre … 930 santigrat derece" → doğru. Ana seste eski cümlenin yerine kondu (6,86-13,50 sn; önceki/sonraki duraklamalar ≈ 0,3 sn, toplam süre aynı, RMS eşitlendi −0,81 dB); bu aralığın kareleri (390-876) yeni kelime zamanlarıyla KALITE=2'de yeniden çizildi (`kismi_render.py`). Kapanış sonrası ölçüm: anlatım 133,7 Hz, kapanış 116,4 Hz (−%12,9), aralık %87. Ekranda ve altyazıda "ABD" kalır.
+  - Kapanış ton kontrolü (Praat otokorelasyon F0; anlatım cümle ortalaması 132,3 Hz, aralık 16,85 yt): ilk kayıt kapanışı 93,1 Hz (−%29,6), 11,60 yt (%69) → tutmadı. Bağlamlı kapanış 2 kez: V1 "[curious] Yani reaktörün en sıcak yeri, suyun değil, peletin tam ortasıdır. [calm] Devamı kanalda. Takip et, kaçırma." (tuW4TxsPggPIXvi6JQ1W) 112,7 Hz (−%14,8), 14,77 yt (%88); V2 "… peletin tam ortası! [calm] …" (diFRK4OzQOvHu1Xk7QmH) 116,5 Hz (−%11,9), 15,03 yt (%89). İkisi de ±%8'i tutmadı; en yakın V2 seçildi, ana sese 47,78 sn'de (V2'de 4,36) 30 ms geçişle eklendi, RMS eşitlendi (−0,43 dB). Kulakla doğrulanmalı.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde (yazısız, 0,5 sn) ≥245 en çok %0,35, sıçrama %187,8 (kesit ↔ dış plan) → `HEDEF` + `esitle`. Finalde (yazılar dahil, 2 kare/sn) ≥245 en çok %1,96 (açılış yazısı), sıçrama en çok %23,5 (28,0 sn grafik kutusunun gelişi) ve %21,1 (36,0 sn grafik kutusunun gidişi + dış plan); ikisi de yazı kutusu kaynaklı.
+  - Analiz: still aşamasında (1) dikey kesik pelet yüzü düz turuncu bir sütun gibi okunuyordu → kesit yatay yapıldı (üstten bakılan, merkezi sarı-kenarı kızıl halkalı pelet yüzü, kılıf halkası, su); (2) komşu çubuklar kesiti kapatıyordu → kesit yüzünün altına alındı; (3) 31-35 sn planlarında kesit yüzü yazı kutusunun arkasında kalıyordu → kameralar değiştirildi; (4) 980 çizgisi yazıların üstünden geçiyordu → yalnız erime çubuğunda; (5) skram geniş planı 0,7 sn'ydi → 1,2 sn öne alındı. Tam render analizinde (her 2 sn, 7 tabaka) kural ihlali bulunmadı; yeniden çizim yapılmadı. Kalan: 28-30 sn'de sıcaklık grafiği kutusu tek satırken altı boş görünüyor (okunaklı); kesit yüzündeki renk geçişi halkalı (24 kademe).
+  - Tempo: 23 plan, en uzun ≈ 3,3 sn (su planı). Kelime kelime altyazı karelerde kontrol edildi ("Kurulu'na", "930", "2.870"; son kartta gizli). Son kart ≈ 4,0 sn, yalnız "DEVAMI KANALDA" (Bölüm 4 yayında değil). Çevre: dış planlarda `cevre_doldur`; su altı ve kesitte yok.
+  - Render: 3.171 kare, 4 süreç, 18:23-22:06 UTC (≈ 3,7 saat; 19:10'da araç süre sınırı için süreç yeniden başlatıldı, bitmiş dilimler korundu) + okunuş düzeltmesi için 486 kare (12 parça) ≈ 1 saat (oturum yeniden başlatması arada); süreç başına kare ≈ 9-12 sn (kesit/pelet), su altı demet ≈ 45 sn.
+  - Kredi: 837 ses + 117 + 113 kapanış varyantı + 278 dinleme kontrolü + 123 okunuş düzeltmesi + 38 transkript = 1.506. Kalan ElevenLabs karakteri (hesap, video 2-3 sesleri dahil): 202.222 (264.176 limit).
