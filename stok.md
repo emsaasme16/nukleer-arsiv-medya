@@ -7,6 +7,39 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
+## 1. radyoaktif-maddeyi-sadece-kubbe-mi-tutar.mp4 (55,60 sn)
+
+**YouTube başlığı:** Radyoaktif maddeyi sadece kubbe mi tutar? #Shorts
+
+**YouTube açıklaması:**
+Mit mi, gerçek mi? "Santralde radyoaktif maddeyi sadece beton kubbe tutar." ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre bölünmeden doğan fisyon ürünleri genellikle çok radyoaktiftir ve santralin içinde tutulmalıdır; bunun için bir bariyerler sistemi geliştirilmiştir: yakıt peleti ve kılıf, reaktör soğutma sisteminin basınç sınırı ve koruma kabı. Kılıf, yakıt çubuğunun dış ceketini oluşturan ince duvarlı metal borudur ve fisyon ürünlerinin soğutma suyuna geçmesini önler. Reaktör soğutma sistemi (reaktör kabı, buhar üreteçleri, pompalar, basınçlandırıcı ve bağlantı boruları) yakıttan kaçan fisyon ürünlerini de içeride tutar. Koruma kabı gaz sızdırmaz bir kabuktur; genellikle kubbe biçimlidir ve çelik donatılı betondan yapılır. Bu yaklaşım "derinlemesine savunma" fikrine dayanır: hiçbir katmana, ne kadar sağlam olursa olsun, tek başına güvenilmez. Sonuç: Mit; kubbe tek duvar değil, son katmandır. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 2: The Fission Process and Heat Production": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/02.pdf
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 4: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Cladding": https://www.nrc.gov/reading-rm/basic-ref/glossary/cladding.html
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Containment structure": https://www.nrc.gov/reading-rm/basic-ref/glossary/containment-structure.html
+- ABD Nükleer Düzenleme Kurulu (NRC), "Glossary: Defense in depth": https://www.nrc.gov/reading-rm/basic-ref/glossary/defense-in-depth.html
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Mit mi, gerçek mi? Radyoaktif maddeyi sadece beton kubbe tutar. Fisyon ürünlerini üç bariyer içeride tutar: yakıt peleti ve kılıf, reaktör soğutma sisteminin basınç sınırı (reaktör kabı ve borular) ve koruma kabı. Derinlemesine savunma: hiçbir katmana tek başına güvenilmez. Yani kubbe son katman. Mit! Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 2 ve 4; NRC Glossary: Cladding, Containment structure, Defense in depth). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC Reactor Concepts Manual, bölüm 2: "The fission products are usually very highly radioactive. They emit a large amount of radiation, and therefore, must be contained within the plant. A system of "barriers" has been developed to prevent these atoms from escaping into the environment. These barriers are the fuel pellet and cladding, the reactor coolant system pressure boundary, and the containment."
+- Aynı el kitabı, bölüm 4: "The primary system (also called the Reactor Coolant System) consists of the reactor vessel, the steam generators, the reactor coolant pumps, a pressurizer, and the connecting piping. ... The primary function of the reactor coolant system is to transfer the heat from the fuel to the steam generators. A second function is to contain any fission products that escape the fuel."
+- NRC Glossary, Cladding: "The thin-walled metal tube that forms the outer jacket of a nuclear fuel rod. It prevents corrosion of the fuel by the coolant and the release of fission products into the coolant. Aluminum, stainless steel, and zirconium alloys are common cladding materials."
+- NRC Glossary, Containment structure: "A gas-tight shell or other enclosure around a nuclear reactor to confine fission products that otherwise might be released to the atmosphere in the event of an accident. Such enclosures are usually dome-shaped and made of steel-reinforced concrete."
+- NRC Glossary, Defense in depth: "The key is creating multiple independent and redundant layers of defense to compensate for potential human and mechanical failures so that no single layer, no matter how robust, is exclusively relied upon."
+- Görsel not: koruma kabı içindeki reaktör kabı, biyolojik kalkan ve dört bacak borusu sade tipik oranlarla çizildi (buhar üreteci ve pompalar gösterilmedi). Konu Bölüm 8'e (güvenlik katmanları) ait; Bölüm 8 henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -105,3 +138,13 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
   - Tempo: 23 plan, en uzun ≈ 3,3 sn (su planı). Kelime kelime altyazı karelerde kontrol edildi ("Kurulu'na", "930", "2.870"; son kartta gizli). Son kart ≈ 4,0 sn, yalnız "DEVAMI KANALDA" (Bölüm 4 yayında değil). Çevre: dış planlarda `cevre_doldur`; su altı ve kesitte yok.
   - Render: 3.171 kare, 4 süreç, 18:23-22:06 UTC (≈ 3,7 saat; 19:10'da araç süre sınırı için süreç yeniden başlatıldı, bitmiş dilimler korundu) + okunuş düzeltmesi için 486 kare (12 parça) ≈ 1 saat (oturum yeniden başlatması arada); süreç başına kare ≈ 9-12 sn (kesit/pelet), su altı demet ≈ 45 sn.
   - Kredi: 837 ses + 117 + 113 kapanış varyantı + 278 dinleme kontrolü + 123 okunuş düzeltmesi + 38 transkript = 1.506. Kalan ElevenLabs karakteri (hesap, video 2-3 sesleri dahil): 202.222 (264.176 limit).
+- 2026-12-01 (aynı çalışma, 2. video): **Radyoaktif maddeyi sadece kubbe mi tutar?** (`radyoaktif-maddeyi-sadece-kubbe-mi-tutar.mp4`, 55,60 sn, 1080×1920, 60 fps, KALITE=2, libx264 slow crf 17, 54,2 MB). Ses: Can Seçkin, `eleven_v4`, flow muZ9suKSHH9xSn5AJWgO (generation 9sYxjbswzdG590lg1Viv), ham ses 53,44 sn (kapanış ve okunuş düzeltmesiyle 53,74), AAC sonrası -14,2 LUFS / tepe -2,4 dBFS. Metin `pipeline/stil_3d/metinler/radyoaktif-maddeyi-sadece-kubbe-mi-tutar.txt`, kod `pipeline/stil_3d/render_bariyer_3d.py`, birleşik ses `pipeline/stil_3d/sesler/radyoaktif-maddeyi-sadece-kubbe-mi-tutar.birlesik.mp3`. Format: Mit mi, gerçek mi (Bölüm 8 konusu; son kartta yalnız "DEVAMI KANALDA"). Kaynak: NRC Reactor Concepts Manual bölüm 2 ve 4; NRC Glossary "Cladding", "Containment structure", "Defense in depth".
+  - Açılış cümlesi adayları: (c) "Bir nükleer santralin önündesin. Radyoaktif maddeyi içeride tutan, sadece şu beton kubbe mi?" 2+2+2+2+2 = **10 (seçildi; 1. video (f) kalıbıydı)**; (b) "Mit mi, gerçek mi? Santrali yalnızca beton kubbe korur." 2+2+1+2+2 = 9; (h) "Sence radyoaktif maddeyi içeride kaç duvar tutar?" 2+2+1+2+2 = 9; (e) "Kubbe olmasaydı ne olurdu?" 2+2+1+1+2 = 8 (kaynak cevaplamıyor); (a) "Üç ayrı bariyer, tek bir amaç." 2+1+1+2+1 = 7. İlk karede "RADYOAKTİF MADDEYİ / SADECE KUBBE Mİ / TUTAR?".
+  - Haftalık ders (hüküm geç): "Mit mi, gerçek mi?" açılışta (7 sn), kanıt sırasıyla gösterildi (fisyon ürünleri → 3 bariyer → derinlemesine savunma), hüküm "Bu bir mit." yalnız 51 sn'de, kapanıştan hemen önce; "MİT" damgası da o anda.
+  - Okunuş taraması: eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (IMmBad02LQlZUN0QLzU4) yüklendi, `eleven_scribe_v1`: etiket yok, bağımsız; yanlış okuma yok. Okunuş düzeltmesi (kullanıcı kararı 2026-11-30, "A-Be-De" yasak): ABD'li cümle "Amerikan Nükleer Düzenleme Kurulu'na göre, …" olarak bir kez yeniden üretildi (ETo9ApmtdfUQ1QwVqzQd, 139 kredi), bağımsız transkripti (43 kredi) doğru; ana sese 7,92-15,34 sn'ye kondu, sonrası +0,24 sn kaydı (render bu sesle yapıldı).
+  - Kapanış ton kontrolü (anlatım 123,3 Hz, aralık 17,39 yt): ilk kayıt 96,4 Hz (−%21,9), 9,34 yt (%54) → tutmadı. Bağlamlı kapanış: V1 "[curious] Yani kubbe tek duvar değil, son katmandır. Bu bir mit! [calm] Devamı kanalda. Takip et, kaçırma." (L7F2anUnI5CuVXAw2OU3) 117,9 Hz (−%4,4), 14,06 yt (%81) → **tuttu**; V2 "[curious] Bu bir mit! [calm] …" (JN99zMjsCuE1TYWl1S9k) 116,8 Hz (−%5,3), %80. V1 seçildi, ana sese 50,58 sn'de (V1'de 3,88) 30 ms geçişle eklendi (−2,16 dB). Son ölçüm (birleşik ses): kapanış 118,1 Hz (−%4,2), aralık %81.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde ≥245 en çok %0,57, sıçrama %124 (atom/su altı ↔ dış plan) → `HEDEF` + `esitle` (okunuş düzeltmesindeki +0,24 sn kaymaya göre yeniden örneklendi). Finalde (yazılar dahil, 2 kare/sn) ≥245 en çok %1,49 (açılış yazısı), sıçrama en çok %20,7 (42,5 sn özet kutusunun gelişi) ve %20,2 (52,5 sn son kart karartması).
+  - Analiz: still aşamasında (1) reaktör kabı sahnelerinde kamera koruma kabı iç duvarının dışında kalıyordu, sahne beyaz-gri ve soluktu, borular kadrajı kapatıyordu → kameralar boru eksenleri arasına ve duvarın içine alındı, ışık ve pozlama düşürüldü, işletme katı kaldırıldı (kab ve kalkan görünür); (2) beton duvar yakın çekimi anlaşılmıyordu → kubbe + duvar + bina görünen orta plan. Tam render analizinde (her 2 sn, 7 tabaka) son kart 4,2 sn çıktı → video 55,6 sn'de kesildi (kart ≈ 3,9 sn, ses 0,6 sn'de söner, yeniden kodlandı). Kalan: 33-35 sn "yakıttan kaçanı da tutar" planı çekirdek üstü (çubuklar yukarıda) uzun çubuk demetleriyle kalabalık görünüyor; kesik kabın içindeki çekirdek koyu.
+  - Tempo: 26 plan, en uzun ≈ 2,9 sn. Kelime kelime altyazı karelerde kontrol edildi ("Kurulu'na"; son kartta gizli). Çevre: dış planlarda `cevre_doldur`; atom, su altı ve koruma kabı içinde yok.
+  - Render: 3.351 kare, 4 süreç, 04:53-10:25 UTC (≈ 5,5 saat; dış planlar ≈ 50 sn/kare/süreç, reaktör kabı ≈ 30 sn); oturum yeniden başlaması nedeniyle 21:52'deki ilk deneme durduruldu.
+  - Kredi: 827 ses + 106 + 63 kapanış varyantı + 294 dinleme kontrolü + 139 okunuş düzeltmesi + 43 transkript = 1.472. Kalan ElevenLabs karakteri (hesap): 201.691 (264.176 limit).
