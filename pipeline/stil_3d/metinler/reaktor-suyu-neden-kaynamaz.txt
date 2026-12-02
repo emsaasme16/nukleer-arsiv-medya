@@ -1,0 +1,10 @@
+[curious] Bu borulardaki su, üç yüz santigrat dereceyi geçiyor. Ama kaynamıyor. [pause] Neden?
+Burası basınçlı su reaktörü. Su, yakıt çubuklarının arasından geçip ısıyı taşır.
+Sırrı, basınç.
+Amerikan Nükleer Düzenleme Kurulu'na göre bu su, inç kare başına iki bin iki yüz libreden fazla basınç altında. Yani yaklaşık yüz elli bar.
+Bu basınçta su, üç yüz dereceyi geçse bile kaynamaz.
+Basıncı, basınçlandırıcı denen uzun bir tank tutar. İçinde su ile buhar dengede durur.
+Basınç düşerse elektrikli ısıtıcılar çalışır. Biraz su buhara döner, basınç yükselir.
+Basınç artarsa tepeden soğuk su püskürtülür. Buhar yoğuşur, basınç düşer.
+Yani bu suyu kaynamaktan koruyan şey, üstündeki dev basınç.
+[calm] Devamı kanalda. Takip et, kaçırma.
