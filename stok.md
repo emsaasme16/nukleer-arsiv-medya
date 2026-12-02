@@ -7,6 +7,33 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
+## 1. reaktor-suyu-neden-kaynamaz.mp4 (49,10 sn)
+
+**YouTube başlığı:** Reaktörün suyu 300 °C'de neden kaynamaz? #Shorts
+
+**YouTube açıklaması:**
+Basınçlı su reaktöründe soğutma suyu 300 santigrat dereceyi geçer ama kaynamaz. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre basınçlandırıcı, reaktör kabından akan suyu çok yüksek basınç altında tutar (inç kare başına 2.200 libreden fazla, yaklaşık 150 bar); böylece su 600 °F'i (yaklaşık 315 °C) aşan çalışma sıcaklıklarında bile kaynamaz. Basınçlandırıcının içinde su ile buhar dengede durur: basınç düşerse elektrikli ısıtıcılar devreye girip biraz daha suyu buhara çevirir ve basıncı yükseltir; basınç artarsa tepeden görece soğuk su püskürtülür, buhar yoğuşur ve basınç düşer. Bu video, Instagram'da bir izleyicimizin sorusu üzerine hazırlandı. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 1: Nuclear Power for Electrical Generation": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/01.pdf
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 4: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu borulardaki su 300 °C'yi geçiyor ama kaynamıyor. Sırrı basınç: 2.200 psi'den fazla, yaklaşık 150 bar. Basıncı basınçlandırıcı tutar; içinde su ile buhar dengededir. Basınç düşerse ısıtıcılar çalışır, artarsa tepeden soğuk su püskürtülür. Sorunuz için teşekkürler! Kaynak: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 1 ve 4). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC Reactor Concepts Manual, bölüm 1: "The pressurizer keeps the water that is flowing through the reactor vessel under very high pressure (more than 2,200 pounds per square inch) to prevent it from boiling, even at operating temperatures of more than 600°F."
+- Aynı el kitabı, bölüm 4 (s. 4-17): "The pressurizer operates with a mixture of steam and water in equilibrium." / "if pressure starts to increase above the desired setpoint, the spray line will allow relatively cold water from the discharge of the reactor coolant pump to be sprayed into the steam space. The cold water will condense the steam into water, which will reduce pressure" / "If pressure starts to decrease, the electrical heaters will be energized to boil more water into steam, and therefore increase pressure."
+- Çeviri: 600 °F = 315,6 °C ("300 °C'yi geçiyor"); 2.200 psi = 151,7 bar ("yaklaşık 150 bar"). Basınçlandırıcının boyutu ve ısıtıcı sayısı kaynakta yok; sade, tipik oranlarla çizildi. İzleyici önerisi 1 (izleyici-konu-onerileri.md); konu basınçlı su reaktörü sistemlerine ait; ilgili bölüm henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -115,3 +142,12 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
   - Tempo: 26 plan, en uzun ≈ 2,9 sn. Kelime kelime altyazı karelerde kontrol edildi ("Kurulu'na"; son kartta gizli). Çevre: dış planlarda `cevre_doldur`; atom, su altı ve koruma kabı içinde yok.
   - Render: 3.351 kare, 4 süreç, 04:53-10:25 UTC (≈ 5,5 saat; dış planlar ≈ 50 sn/kare/süreç, reaktör kabı ≈ 30 sn); oturum yeniden başlaması nedeniyle 21:52'deki ilk deneme durduruldu.
   - Kredi: 827 ses + 106 + 63 kapanış varyantı + 294 dinleme kontrolü + 139 okunuş düzeltmesi + 43 transkript = 1.472. Kalan ElevenLabs karakteri (hesap): 201.691 (264.176 limit).
+- 2026-12-02 (günlük Shorts görevi, seri üretim; kilit 2026-12-02T02:20Z; stokta 0 video vardı): **Reaktörün suyu 300 °C'de neden kaynamaz?** (`reaktor-suyu-neden-kaynamaz.mp4`, 49,10 sn, 1080×1920, 60 fps, KALITE=2, libx264 slow crf 17, 42,8 MB). İzleyici önerisi 1 (Instagram, basınç sorusu). Ses: ElevenLabs `eleven_v4`, Can Seçkin (`rSuyucEH95GpZEfLV0AM`), flow fYDSwGt0ucc73ePs5nSM (generation WVtRsVpi5tESvFi2BvQN), ham ses 46,96 sn (kapanış eklendikten sonra 46,97), AAC sonrası -14,1 LUFS / tepe -2,5 dBFS. Metin `pipeline/stil_3d/metinler/reaktor-suyu-neden-kaynamaz.txt`, kod `pipeline/stil_3d/render_basinc_kaynama_3d.py` (yeni basınçlandırıcı modeli: kesitli tank, ısıtıcılar, püskürtme), birleşik ses `pipeline/stil_3d/sesler/reaktor-suyu-neden-kaynamaz.birlesik.mp3`.
+  - Açılış cümlesi adayları (0-2 × 5 ölçüt: anlaşılır / merak / somut / doğrulanabilir / doğal Türkçe): (f) "Bu borulardaki su 300 dereceyi geçiyor. Ama kaynamıyor." 2+2+2+2+2 = **10 (seçildi)**; (h) "Su 300 derecede neden kaynamaz?" 2+2+1+2+2 = 9; (e) "Reaktörün basıncı bir anda gitse ne olurdu?" 2+2+1+1+2 = 8 (sonuç kaynakta yok); (d) "Bir düdüklü tencere ile bir reaktör" 2+2+2+0+2 = 8 (tencere kaynakta yok); (a) "Reaktörün suyu 2.200 psi'den fazla basınç altında." 1+1+2+2+1 = 7.
+  - Okunuş taraması (UTF-8, etiketler hariç): eşleşme yok. Dinleme kontrolü: mp3 ayrı flow'a (D5oJ56Mt6e8EqloQY86a) dosya olarak yüklendi, `eleven_scribe_v1` o düğümden; etiket yok, sayılar normal yazıma döndü ("üç yüz" → "300", "iki bin iki yüz" → "2200", "yüz elli" → "150") → bağımsız; yanlış okuma yok ("santigrat", "inç kare", "libre", "bar", "basınçlandırıcı" doğru).
+  - Kapanış ton kontrolü (Praat otokorelasyon F0; anlatım cümle ortalaması 130,7 Hz, aralık 11,96 yt): ilk kayıt kapanışı 101,7 Hz (−%22,2) → tutmadı. Bağlamlı kapanış ("[curious] Yani bu suyu kaynamaktan koruyan şey, üstündeki dev basınç. [calm] Devamı kanalda. Takip et, kaçırma."): V1 MaVXQlc35irzJhDBCTo0 115,7 Hz (−%11,5); V2 eScUUyD6FDBwZoLjwMGf 123,5 Hz (−%5,5), aralık %88 → **geçti**, V2 eklendi (30 ms geçiş, RMS −1,9 dB). Birleşik seste kapanış 130,7 Hz (+%0,3), aralık %70.
+  - Parlama kontrolü: düzeltildi → geçti. Ham ölçümde dış plan ↔ atom ölçeği geçişlerinde sıçrama %78,9 → `HEDEF` + `esitle`, son kart karartması 3 sn. Final videoda (2 kare/sn, yazı bantları hariç): ≥245 en çok %0,15, sıçrama en çok %19,8.
+  - Analiz (her 2 sn'de kare, 4'lü tabakalar): (1) 13,7-16,9 sn geniş planında kamera koruma kabı duvarının dışında kalıp boş gri kare veriyordu (still kontrolünde yakalandı) → kamera içeri alındı; (2) final analizde 41-45 sn'deki iki plan yarı saydam/karışık görünüyordu ve 43 sn'de %26 parlaklık sıçraması vardı → basınçlandırıcı tam boy + reaktör kabı planlarıyla değiştirildi, 3 dilim KALITE=2 ile yeniden çizildi, analiz tekrarlandı: kalan eksik yok. Altyazı ("2.200", "300 °C'yi", "Kurulu'na") ve son kart (≈ 3,9 sn, yalnız "DEVAMI KANALDA"; ilgili bölüm yayınlanmadı) kontrol edildi. Gerçek marka/logo yok; atom ölçeğinde çevre yok, dış planda `cevre_doldur`.
+  - Tempo: 18 plan, en uzun ≈ 3 sn; ilk karede açılış yazısı büyük. Haftalık ders: cevap ("Sırrı, basınç") 12. sn'de, açılış somut sahne (borular) + gizli çelişki.
+  - Render: 2.946 kare, 4 süreç; ilk deneme duvar dışı kamera ve eski süreçlerin dilim çakışması yüzünden yeniden başlatıldı; temiz render 03:43-06:59 UTC (süreç başına kare ≈ 16 sn; dış plan ≈ 50 sn, su altı demet ≈ 40 sn, atom ölçeği ≈ 6 sn) + düzeltme 3 dilim ≈ 28 dk.
+  - Kredi: 732 ses + 111 + 111 kapanış varyantı + 258 dinleme kontrolü = 1.212.
