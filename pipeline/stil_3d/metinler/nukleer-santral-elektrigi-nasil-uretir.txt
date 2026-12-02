@@ -1,0 +1,7 @@
+[curious] Atomun enerjisi, evindeki prize nasıl ulaşır? [pause]
+Amerikan Nükleer Düzenleme Kurulu'na göre işin büyük kısmı, kömür ya da doğal gaz santraliyle aynıdır.
+Fosil yakıtlı santralde yanan yakıt suyu kaynatır. Buhar türbine gider, kanatların arasından geçer ve elektrik jeneratörünü döndürür.
+Türbinden çıkan buhar yoğuşturucuda yeniden suya döner, pompalarla kazana geri gönderilir.
+Nükleer santralde de parçaların çoğu aynıdır. Tek fark, buhar kazanının yerini nükleer buhar üretim sisteminin almasıdır: yani reaktör ve yüksek basınçlı buhar üreten bileşenler.
+Yani nükleer santral da elektrik için su kaynatır. Fark, enerjinin yanmadan değil, yakıt atomlarının bölünmesinden gelmesidir.
+[calm] Devamı kanalda. Takip et, kaçırma.

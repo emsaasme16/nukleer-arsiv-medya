@@ -1,0 +1,9 @@
+[curious] Reaktörden yeni çıkan bir yakıt demeti, havayı hiç görmeden suya iner. Neden? [pause]
+Her on iki ila on sekiz ayda bir, reaktördeki yakıtın dörtte biri ile üçte biri çıkarılır, yerine taze yakıt konur.
+Çıkan demetler, su dolu kanalların dibinden kullanılmış yakıt havuzuna taşınır.
+Amerikan Nükleer Düzenleme Kurulu'na göre bunun iki nedeni var.
+Birincisi ısı. Fisyon ürünleri bozunurken ısı üretmeye devam eder. Su bu ısıyı alır.
+İkincisi radyasyon. Demetler en az yirmi fit, yani altı metreden derin suyun altında durur. Bu su, havuzun yanındaki herkes için yeterli bir kalkandır.
+En az bir yıl havuzda soğuyan yakıt, sonra çelik kuru depolama kaplarına alınabilir.
+Yani su, kullanılmış yakıtın hem soğutucusu hem de kalkanıdır.
+[calm] Devamı kanalda. Takip et, kaçırma.
