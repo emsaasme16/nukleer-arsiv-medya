@@ -378,12 +378,12 @@ def sh_g2(u, t):        # buhar yogusur, basinc duser
                     puskurt=1.0 - sm(clamp01((u - 1.8) / 0.6)), buhar_k=1.6 - 1.0 * sm(u / 2.0))
 
 
-def sh_h1(u, t):        # yani: basinclandirici ve reaktor kabi birlikte, genis
-    return pz_sahne(t, kcam(u, (-0.5, 18.5, 15.5), (0.2, 18.0, 15.0), (-6.5, 3.5, 0.5), (-6.4, 3.6, 0.5), 52), kesit=0.0)
+def sh_h1(u, t):        # yani: basinclandirici tam boy (2. analiz duzeltmesi: eski genis plan yari saydam gorunuyordu)
+    return pz_sahne(t, kcam(u, (-2.6, 4.2, 18.0), (-3.8, 4.6, 16.8), pc(0, 5.4, 0), pc(0, 5.6, 0), 46), kesit=0.0)
 
 
-def sh_h2(u, t):        # dev basinc: borular, alttan
-    return pz_sahne(t, kcam(u, (-9.0, 3.0, 12.0), (-8.4, 3.2, 11.0), (-4.0, 7.5, 4.0), (-3.8, 7.4, 4.2), 50), kesit=0.0)
+def sh_h2(u, t):        # dev basinc: reaktor kabi ve borular (acilis plani gibi)
+    return pz_sahne(t, kcam(u, (2.2, 11.8, 14.2), (1.6, 11.2, 13.2), (-1.0, 6.2, 1.0), (-1.0, 6.4, 1.0), 48), kesit=0.0)
 
 
 def sh_son1(u, t):
