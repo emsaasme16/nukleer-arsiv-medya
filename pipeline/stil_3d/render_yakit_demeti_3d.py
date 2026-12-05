@@ -338,7 +338,7 @@ def koyu_kutu(img, x0, y0, x1, y1, a):
 def yazilar(img, t):
     a = 1.0 - fade(t, Z["once"] - 0.3, Z["once"])
     lines(img, [("REAKTÖRÜN KALBİNDE", WHITE), ("KAÇ YAKIT DEMETİ", AMBER), ("VAR?", AMBER)], 400, a * fade(t, -0.2, 0.15), 92)
-    lines(img, [("ÖNCE", WHITE), ("TEK BİR ÇUBUK", AMBER)], 420, win(t, Z["once"] + 0.1, Z["borunun"] - 0.1, 0.25), 92)
+    lines(img, [("ÖNCE", WHITE), ("TEK BİR ÇUBUK", AMBER)], 420, win(t, Z["once"] + 0.1, Z["seramik"] - 0.05, 0.25), 92)
     cardl(img, ["Seramik peletler"], 540, 470, win2(t, Z["seramik"] + 0.1, Z["bu"] - 0.1, 0.3, 0.3), 60, amber=True)
     cardl(img, ["Zirkonyum alaşımı boru"], 540, 600, win2(t, Z["borunun"], Z["bu"] - 0.1, 0.3, 0.3), 56)
     cardl(img, ["12 fit", "3,5 m'den uzun"], 540, 520, win2(t, Z["fit"] - 0.3, Z["ici"] - 0.1, 0.3, 0.3), 68, amber=True)
