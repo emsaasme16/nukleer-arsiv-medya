@@ -7,33 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. reaktor-suyu-neden-kaynamaz.mp4 (49,10 sn)
-
-**YouTube başlığı:** Reaktörün suyu 300 °C'de neden kaynamaz? #Shorts
-
-**YouTube açıklaması:**
-Basınçlı su reaktöründe soğutma suyu 300 santigrat dereceyi geçer ama kaynamaz. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre basınçlandırıcı, reaktör kabından akan suyu çok yüksek basınç altında tutar (inç kare başına 2.200 libreden fazla, yaklaşık 150 bar); böylece su 600 °F'i (yaklaşık 315 °C) aşan çalışma sıcaklıklarında bile kaynamaz. Basınçlandırıcının içinde su ile buhar dengede durur: basınç düşerse elektrikli ısıtıcılar devreye girip biraz daha suyu buhara çevirir ve basıncı yükseltir; basınç artarsa tepeden görece soğuk su püskürtülür, buhar yoğuşur ve basınç düşer. Bu video, Instagram'da bir izleyicimizin sorusu üzerine hazırlandı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 1: Nuclear Power for Electrical Generation": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/01.pdf
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 4: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu borulardaki su 300 °C'yi geçiyor ama kaynamıyor. Sırrı basınç: 2.200 psi'den fazla, yaklaşık 150 bar. Basıncı basınçlandırıcı tutar; içinde su ile buhar dengededir. Basınç düşerse ısıtıcılar çalışır, artarsa tepeden soğuk su püskürtülür. Sorunuz için teşekkürler! Kaynak: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 1 ve 4). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC Reactor Concepts Manual, bölüm 1: "The pressurizer keeps the water that is flowing through the reactor vessel under very high pressure (more than 2,200 pounds per square inch) to prevent it from boiling, even at operating temperatures of more than 600°F."
-- Aynı el kitabı, bölüm 4 (s. 4-17): "The pressurizer operates with a mixture of steam and water in equilibrium." / "if pressure starts to increase above the desired setpoint, the spray line will allow relatively cold water from the discharge of the reactor coolant pump to be sprayed into the steam space. The cold water will condense the steam into water, which will reduce pressure" / "If pressure starts to decrease, the electrical heaters will be energized to boil more water into steam, and therefore increase pressure."
-- Çeviri: 600 °F = 315,6 °C ("300 °C'yi geçiyor"); 2.200 psi = 151,7 bar ("yaklaşık 150 bar"). Basınçlandırıcının boyutu ve ısıtıcı sayısı kaynakta yok; sade, tipik oranlarla çizildi. İzleyici önerisi 1 (izleyici-konu-onerileri.md); konu basınçlı su reaktörü sistemlerine ait; ilgili bölüm henüz yayınlanmadığı için son kartta yalnız "DEVAMI KANALDA" yazar.
-
----
-
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
