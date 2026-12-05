@@ -9,5 +9,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Reaktörün kalbinde kaç yakıt demeti var? (Bölüm 5) -> reaktorun-kalbinde-kac-yakit-demeti-var.mp4 (1. üretici, 2026-12-02T02:35Z; 2026-12-05 render sürüyor)
 - STOKTA: Mit mi, gerçek mi? Reaktörün suyu asla kaynamaz (Bölüm 10, kaynar su reaktörü) -> reaktorun-suyu-asla-kaynamaz-mi.mp4 (1. üretici, 2026-12-02T03:00Z)
 - STOKTA: Kullanılmış yakıt neden suda bekler? (Bölüm 9) -> kullanilmis-yakit-neden-suda-bekler.mp4 (1. üretici, 2026-12-02T04:20Z)
-- ÜRETİLİYOR: Atomun enerjisi prize nasıl ulaşır? (Bölüm 6) -> nukleer-santral-elektrigi-nasil-uretir.mp4 (1. üretici, 2026-12-02T04:35Z)
+- STOKTA: Atomun enerjisi prize nasıl ulaşır? (Bölüm 6) -> nukleer-santral-elektrigi-nasil-uretir.mp4 (1. üretici, 2026-12-02T04:35Z)
 - ÜRETİLİYOR: Santralin çevresindeki iki daire ne? (izleyici önerisi 2, acil durum bölgeleri) -> santral-cevresindeki-iki-daire-ne.mp4 (bulut oturumu, 2026-12-05T06:25Z; KALITE=2 render 16:22Z'de başladı, sürüyor; yerelde tekrar üretmeyin)
