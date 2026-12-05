@@ -673,7 +673,7 @@ def yazilar(img, t):
 
 
 def kapanis(img, t):
-    ec = clamp01((t - END0) / 3.0)
+    ec = clamp01((t - END0) / 3.6)          # 3,0 sn'de 54,0 sn'de %20,3 parlaklik sicramasi olculdu
     if ec <= 0:
         return img
     dark = (img.astype(np.float32) * 0.45 + np.array([6, 12, 30], np.float32) * 0.55).astype(np.uint8)

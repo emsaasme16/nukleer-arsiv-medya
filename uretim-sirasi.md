@@ -10,5 +10,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Mit mi, gerçek mi? Reaktörün suyu asla kaynamaz (Bölüm 10, kaynar su reaktörü) -> reaktorun-suyu-asla-kaynamaz-mi.mp4 (1. üretici, 2026-12-02T03:00Z)
 - STOKTA: Kullanılmış yakıt neden suda bekler? (Bölüm 9) -> kullanilmis-yakit-neden-suda-bekler.mp4 (1. üretici, 2026-12-02T04:20Z)
 - STOKTA: Atomun enerjisi prize nasıl ulaşır? (Bölüm 6) -> nukleer-santral-elektrigi-nasil-uretir.mp4 (1. üretici, 2026-12-02T04:35Z)
-- ÜRETİLİYOR: Santralin çevresindeki iki daire ne? (izleyici önerisi 2, acil durum bölgeleri) -> santral-cevresindeki-iki-daire-ne.mp4 (bulut oturumu, 2026-12-05T06:25Z; KALITE=2 render 16:22Z'de başladı, sürüyor; yerelde tekrar üretmeyin)
+- ÜRETİLİYOR: Santralin çevresindeki iki daire ne? (izleyici önerisi 2, acil durum bölgeleri) -> santral-cevresindeki-iki-daire-ne.mp4 (bulut oturumu, 2026-12-05T06:25Z; bulut render'ı bitmedi; yerel üretici devraldı 2026-12-05T23:06:20Z)
 - STOKTA: Bir nükleer reaktör kamyona sığar mı? (Bölüm 10, mikroreaktör) -> nukleer-reaktor-kamyona-sigar-mi.mp4 (yerel üretici, 2026-12-05T18:31Z)
