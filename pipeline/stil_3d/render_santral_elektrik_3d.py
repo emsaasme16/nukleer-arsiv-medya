@@ -117,24 +117,32 @@ def ocak_sahne(t, cam, alev=1.0, kaynama=1.0):
     S.exposure = 0.75
     S.bloom, S.bloom_th = 0.5, 1.6
     S.shadow = False
-    tube = Mat(srgb((92, 84, 78)), 0.55, 0.8, pat="fircali", scale=0.5)
+    tube = Mat(srgb((70, 66, 62)), 0.6, 0.7, pat="fircali", scale=0.5)
+    zar = Mat(srgb((38, 34, 32)), 0.85, 0.3, pat="beton", scale=0.6)
+    S.add(BOX, TRS((0, 6.0, -2.14), s=(6.6, 14.0, 0.06)), zar)                       # boru arasi membran (arka)
+    S.add(BOX, TRS((-3.34, 6.0, 0.2), s=(0.06, 14.0, 4.8)), zar)                     # membran (yan)
     for i in range(-14, 15):                                  # arka su borulu duvar
         S.add(CYL_LO, TRS((i * 0.22, 6.0, -2.0), s=(0.1, 14.0, 0.1)), tube)
     for i in range(-10, 11):                                  # yan duvar
         S.add(CYL_LO, TRS((-3.2, 6.0, -2.0 + (i + 10) * 0.22), s=(0.1, 14.0, 0.1)), tube)
+    S.add(CYL, TRS((0, 12.6, -1.7), rz(math.pi / 2), (0.5, 6.6, 0.5)), santral.CELIK_KOYU)   # ust kollektor
     S.add(BOX, TRS((0, -0.6, 0), s=(8, 1.0, 8)), Mat(srgb((60, 50, 44)), 0.95, 0.0, pat="beton", scale=0.4))
+    S.add(BOX, TRS((0, 1.4, -1.98), s=(5.4, 1.3, 0.1)), Mat(srgb((96, 70, 56)), 0.95, 0.0, pat="beton", scale=0.5))  # refrakter
     for b in range(3):                                        # brulor agizlari
         S.add(CYL, TRS((-1.6 + b * 1.6, 1.4, -1.85), rx(math.pi / 2), (0.32, 0.2, 0.32)), santral.CELIK_KOYU)
-    if alev > 0:
+        if alev > 0:                                          # alev koku (kucuk kor halka)
+            S.add(CYL, TRS((-1.6 + b * 1.6, 1.4, -1.74), rx(math.pi / 2), (0.2, 0.04, 0.2)),
+                  Mat((0.9, 0.5, 0.2), 0.6, emi=(3.0 * alev, 1.5 * alev, 0.4 * alev)))
+    if alev > 0:                                              # alev: cok sayida kucuk, yumusak, dusuk opakliklik
         rng = np.random.default_rng(3)
-        for k in range(220):
+        for k in range(900):
             b = k % 3
-            f = (t * rng.uniform(0.9, 1.5) + rng.uniform()) % 1.0
-            x = -1.6 + b * 1.6 + rng.normal(0, 0.15) * (1 + 2 * f)
-            y = 1.4 + rng.normal(0, 0.12) + f * 2.4
-            z = -1.6 + f * 1.8 + rng.normal(0, 0.15)
-            c = (1.0, 0.45 + 0.35 * (1 - f), 0.12 * (1 - f), 0.2 * alev * (1 - f) ** 1.2)
-            S.particle((x, y, z), 0.35 + 0.6 * f, c, kind=1, seed=k, add=True)
+            f = (t * rng.uniform(0.9, 1.6) + rng.uniform()) % 1.0
+            x = -1.6 + b * 1.6 + rng.normal(0, 0.10) * (1 + 2.5 * f)
+            y = 1.4 + rng.normal(0, 0.08) + f * 2.6 + 0.6 * f * f
+            z = -1.75 + f * 1.6 + rng.normal(0, 0.10) * (1 + f)
+            c = (1.0, 0.32 + 0.4 * (1 - f) ** 2, 0.08 * (1 - f) ** 2, 0.16 * alev * (1 - f) ** 1.3)
+            S.particle((x, y, z), 0.14 + 0.42 * f, c, kind=1, seed=k, add=True)
         for b in range(3):
             S.light((-1.6 + b * 1.6, 2.2, -0.8), 6.0, (1.0, 0.55, 0.2), 2.2 * alev)
     if kaynama > 0:                                           # borularin ustunde yukselen buhar (ust bolge)
@@ -158,7 +166,11 @@ def sh_a2(u, t):        # iletim hatti, alttan
 
 
 def sh_f1(u, t):        # komur ya da dogal gaz santrali gibi: ocak
-    return ocak_sahne(t, kcam(u, (2.6, 2.2, 5.2), (2.2, 2.6, 4.6), (-0.5, 2.6, -1.8), (-0.5, 3.2, -1.8), 50))
+    return ocak_sahne(t, kcam(u, (1.0, 1.6, 7.6), (0.7, 1.8, 7.0), (0.0, 2.3, -1.8), (0.0, 2.6, -1.8), 50))
+
+
+def sh_f1b(u, t):       # kazan: ocak, ters aci (tempo)
+    return ocak_sahne(t, kcam(u, (-2.2, 1.4, 6.6), (-1.8, 1.6, 6.2), (0.4, 2.3, -1.8), (0.4, 2.6, -1.8), 50))
 
 
 def sh_f2(u, t):        # yanan yakit suyu kaynatir: borular yakin
@@ -166,19 +178,19 @@ def sh_f2(u, t):        # yanan yakit suyu kaynatir: borular yakin
 
 
 def sh_t1(u, t):        # buhar turbine gider
-    return ks.turbin_sahne(t, kcam(u, (-2.0, 9.0, 16.0), (-3.0, 8.4, 15.0), (-6.0, 3.0, 0), (-5.0, 3.0, 0), 46))
+    return ks.turbin_sahne(t, kcam(u, (-21.0, 9.5, 14.0), (-19.5, 9.0, 14.5), (-8.0, 3.5, 0), (-7.0, 3.5, 0), 50))
 
 
 def sh_t2(u, t):        # jeneratoru dondurur
-    return ks.turbin_sahne(t, kcam(u, (2.4, 4.2, 6.5), (1.8, 4.0, 6.0), (1.6, 2.7, 0), (1.8, 2.7, 0), 44))
+    return ks.turbin_sahne(t, kcam(u, (15.0, 7.5, 12.0), (14.0, 7.0, 11.0), (2.5, 3.0, 0), (3.5, 3.0, 0), 48))
 
 
 def sh_y1(u, t):        # yogusturucu ve pompa
-    return ks.turbin_sahne(t, kcam(u, (-4.0, 4.5, 15.0), (-6.0, 4.2, 14.0), (-9.0, 0.5, 1.0), (-12.0, 1.0, 2.0), 50), yogus=1.0)
+    return ks.turbin_sahne(t, kcam(u, (7.0, -3.9, 15.0), (5.5, -3.9, 14.5), (-3.0, -1.2, 0), (-4.0, -1.0, 0), 52), yogus=1.0)
 
 
 def sh_y2(u, t):
-    return ks.turbin_sahne(t, kcam(u, (-10.0, 3.5, 11.0), (-11.0, 3.2, 10.2), (-14.0, 1.6, 3.6), (-14.4, 1.8, 3.8), 46), yogus=1.0)
+    return ks.turbin_sahne(t, kcam(u, (-3.0, -2.0, 13.0), (-4.0, -2.2, 12.5), (-10.0, -3.6, 5.5), (-10.5, -3.0, 5.0), 48), yogus=1.0)
 
 
 def sh_n1(u, t):        # nukleer santralde de parcalarin cogu ayni: dis plan
@@ -186,7 +198,7 @@ def sh_n1(u, t):        # nukleer santralde de parcalarin cogu ayni: dis plan
 
 
 def sh_n2(u, t):        # buhar kazaninin yerini NSSS alir: ocak -> reaktor
-    return ocak_sahne(t, kcam(u, (2.0, 3.0, 6.0), (2.6, 3.4, 7.0), (-0.5, 2.6, -1.8), (-0.5, 2.8, -1.8), 50),
+    return ocak_sahne(t, kcam(u, (1.0, 1.6, 7.6), (1.4, 1.9, 8.4), (0.0, 2.3, -1.8), (0.0, 2.6, -1.8), 50),
                       alev=1.0 - sm(clamp01(u / 1.6)))
 
 
@@ -217,7 +229,7 @@ def sh_son1(u, t):
     return rk.zincir_sahne(t, t - T_F, "denge", lambda ev, uu: rk.zcam(ev, uu, 150, 1.0 + 0.05 * u, 0.3, 48))
 
 
-SHOTS = [(-1.0, sh_a1), (2.3, sh_a2), (Z["amerikan"] + 0.6, sh_f1), (Z["yanan"] - 0.6, sh_f2), (Z["buhar"] - 0.1, sh_t1),
+SHOTS = [(-1.0, sh_a1), (2.3, sh_a2), (Z["amerikan"] + 0.6, sh_f1), (Z["komur"] - 0.1, sh_f1b), (Z["yanan"] - 0.6, sh_f2), (Z["buhar"] - 0.1, sh_t1),
          (Z["elektrik"] - 0.6, sh_t2), (Z["turbinden"] - 0.1, sh_y1), (Z["pompalarla"] - 0.2, sh_y2),
          (Z["nukleer2"] - 0.1, sh_n1), (Z["tek"] - 0.1, sh_n2), (Z["nukleer3"] - 0.1, sh_n3), (Z["yani"] - 0.1, sh_n4),
          (Z["yani2"] - 0.1, sh_k1), (Z["fark2"] - 0.1, sh_z1), (Z["yakit2"] - 0.2, sh_z2), (END0, sh_son1)]
@@ -267,7 +279,7 @@ def kapanis(img, t):
 
 
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = [205.0, 205.0, 205.2, 205.3, 194.5, 170.6, 161.8, 162.2, 157.0, 147.2, 137.8, 129.1, 113.2, 106.3, 100.0, 94.0, 91.2, 92.3, 90.6, 91.2, 91.4, 92.0, 91.5, 93.6, 87.6, 76.9, 76.9, 77.3, 81.0, 92.4, 104.2, 111.2, 118.8, 126.9, 137.7, 149.7, 149.3, 147.7, 146.0, 142.6, 125.1, 125.0, 125.3, 124.5, 124.0, 123.4, 119.8, 119.5, 119.0, 118.5, 117.9, 110.9, 110.9, 110.9, 109.4, 102.4, 89.8, 80.5, 70.6, 61.9, 64.0, 71.8, 71.9, 72.0, 72.0, 71.4, 62.7, 62.5, 62.5, 64.5, 68.8, 73.5, 78.5, 89.4, 95.7, 95.7, 95.7, 95.7, 95.7, 84.0, 73.6, 71.0, 65.0, 62.8, 56.9, 53.6, 52.2, 50.9, 53.8, 52.2, 49.2, 46.1, 43.7, 44.3, 39.7, 35.8, 35.6]   # 2026-12-02 ham olcum (NORM=0 olc, KALITE'siz)
+HEDEF = [205.0, 205.1, 205.2, 205.3, 192.5, 168.9, 158.7, 152.1, 142.7, 133.7, 125.3, 117.3, 102.9, 96.5, 90.3, 84.6, 79.4, 75.9, 75.5, 75.8, 75.6, 75.8, 75.5, 75.7, 74.6, 66.2, 68.1, 70.5, 72.9, 83.1, 93.6, 99.7, 106.1, 113.1, 120.7, 124.6, 122.8, 115.3, 108.4, 100.9, 88.5, 82.8, 77.6, 72.6, 73.3, 78.3, 89.2, 95.3, 98.0, 98.0, 98.1, 111.8, 111.5, 107.0, 100.0, 93.6, 82.1, 72.0, 63.2, 60.1, 62.5, 71.2, 71.9, 71.9, 72.0, 71.4, 62.6, 62.5, 62.5, 62.5, 64.6, 69.0, 73.7, 84.0, 95.7, 95.7, 95.7, 93.5, 87.5, 76.8, 67.4, 64.9, 59.4, 57.5, 52.0, 52.5, 52.2, 51.0, 53.9, 52.3, 49.2, 46.1, 43.7, 44.3, 39.7, 35.8, 35.6]   # 2026-12-05 ham olcum (turbin salonu + ocak duzeltmesinden sonra; NORM=0 olc)
 
 
 def esitle(img, t):
