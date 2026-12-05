@@ -230,7 +230,7 @@ def sh_r1(u, t):        # 12 fit: cubuk ve insan, genis
 
 
 def sh_r2(u, t):        # cubuk boyunca kayan kamera
-    return cubuk_boy(t, demet_cam(u, (-1.9, 1.15, 0.5), (0.4, 1.15, 0.55), (-1.4, 1.0, 0), (0.9, 1.0, 0), 44, ap=0.02))
+    return cubuk_boy(t, demet_cam(u, (-1.7, 1.35, 1.7), (0.2, 1.35, 1.8), (-1.3, 1.0, 0), (0.6, 1.0, 0), 44, ap=0.02))
 
 
 def sh_w1(u, t):        # helyum + kaynak: uc tapasi yakin
