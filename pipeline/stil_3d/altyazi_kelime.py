@@ -111,7 +111,8 @@ class Altyazi:
                 if i + n <= len(ws) and all(_norm(ws[i + k]["text"]) == _norm(seq[k]) for k in range(n)):
                     son = ws[i + n - 1]["text"]
                     m = re.search(r"[.,;:!?]+$", son)
-                    out.append(dict(text=rep + (m.group(0) if m else ""), s=ws[i]["s"], e=ws[i + n - 1]["e"]))
+                    ek = m.group(0) if m and not re.search(r"[.,;:!?]$", rep) else ""   # "mikroreaktör." + "." olmasın
+                    out.append(dict(text=rep + ek, s=ws[i]["s"], e=ws[i + n - 1]["e"]))
                     i += n
                     break
             else:
