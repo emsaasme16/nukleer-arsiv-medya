@@ -58,7 +58,7 @@ END0 = Z["devami"] - 0.15
 
 VURGU = ["suya", "", ("12", "18"), "kanalların", "iki", "ısı", "ısı", "ısıyı", "radyasyon", "6 metreden", "kalkandır",
          "kaplarına", "kalkanıdır", "kanalda", "takip"]
-AY = Altyazi(WORDS, O, VURGU, {("Kuruluna",): "Kurulu'na", ("altı", "metreden"): "6 metreden", ("20", "fit,"): "20 fit"},
+AY = Altyazi(WORDS, O, VURGU, {("Kuruluna",): "Kurulu'na", ("bozulurken",): "bozunurken", ("altı", "metreden"): "6 metreden", ("20", "fit,"): "20 fit"},
              son=END0)
 
 # ----------------------------------------------------------------- su alti cekirdek: demetler kaldirilir
