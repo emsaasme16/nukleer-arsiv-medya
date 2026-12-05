@@ -1,5 +1,5 @@
 # Render işi: nukleer-reaktor-kamyona-sigar-mi.mp4
-- durum: render ediliyor (yerel GPU, 2026-12-05T21:36:55Z)
+- durum: render ediliyor (yerel GPU, 2026-12-05T22:53:34Z)
 - hazırlandı: 2026-12-05T21:36:55Z
 - modul: render_mikroreaktor_3d
 - ses: pipeline/stil_3d/sesler/nukleer-reaktor-kamyona-sigar-mi.birlesik.mp3
