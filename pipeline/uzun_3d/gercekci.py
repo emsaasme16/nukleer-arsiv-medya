@@ -1118,7 +1118,12 @@ class Renderer:
     def __init__(self, samples=4):
         import moderngl
         self.mgl = moderngl
-        ctx = moderngl.create_standalone_context(backend="egl")
+        if os.name == "nt":  # Windows: WGL ile gercek ekran karti (NVIDIA)
+            ctx = moderngl.create_standalone_context(require=330)
+        else:
+            ctx = moderngl.create_standalone_context(backend="egl")
+        if os.environ.get("GL_BILGI"):
+            print("GL:", ctx.info.get("GL_RENDERER"), flush=True)
         self.ctx = ctx
         if Q2:
             self.p_main = ctx.program(vertex_shader=VS_MAIN, fragment_shader=_fs_main_q2())

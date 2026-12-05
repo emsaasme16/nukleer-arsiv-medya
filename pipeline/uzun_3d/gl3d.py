@@ -309,7 +309,10 @@ _R = None
 class GL3D:
     def __init__(self, samples=4):
         import moderngl
-        self.ctx = moderngl.create_standalone_context(backend="egl")
+        if os.name == "nt":  # Windows: WGL ile gercek ekran karti (NVIDIA)
+            self.ctx = moderngl.create_standalone_context(require=330)
+        else:
+            self.ctx = moderngl.create_standalone_context(backend="egl")
         ctx = self.ctx
         self.prog = ctx.program(vertex_shader=VS, fragment_shader=FS)
         self.samples = samples

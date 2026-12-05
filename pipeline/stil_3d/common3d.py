@@ -26,6 +26,8 @@ F_B = os.path.join(FD, "Poppins-Bold.ttf")
 F_SB = os.path.join(FD, "Poppins-SemiBold.ttf")
 F_M = os.path.join(FD, "Poppins-Medium.ttf")
 F_GR = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+if not os.path.exists(F_GR):  # Windows: ~/.fonts altina kopyalandi
+    F_GR = os.path.join(FD, "DejaVuSans-Bold.ttf")
 
 NAVY0 = (4, 8, 26)
 NAVY1 = (12, 28, 74)
