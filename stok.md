@@ -7,6 +7,33 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
+## 1. reaktorun-kalbinde-kac-yakit-demeti-var.mp4 (49,4 sn)
+
+**YouTube başlığı:** Bir reaktörün kalbinde kaç yakıt demeti var? #Shorts
+
+**YouTube açıklaması:**
+Basınçlı su reaktöründe yakıt, seramik peletler halinde yaklaşık 12 fit (≈ 3,7 m) uzunluğundaki zirkonyum alaşımı borulara dizilir; boru helyumla basınçlandırılır ve uçları kaynakla kapatılır. Bu yakıt çubukları 17 × 17'lik kare bir düzende, aralık ızgaralarıyla bir arada tutulur ve soğutma suyu aralarından akar: buna yakıt demeti denir. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre dört döngülü büyük santrallerin her birinde 193 yakıt demeti, iç çapı 173 inç (≈ 4,4 m) olan bir reaktör kabının içinde durur. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 1: Nuclear Power for Electrical Generation": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/01.pdf
+- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 4: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bir reaktörün kalbinde kaç yakıt demeti var? Seramik peletler 3,7 metrelik borulara dizilir, boru helyumla doldurulup kaynakla kapatılır. Çubuklar 17 × 17 düzende demet olur. Büyük santrallerde kalpte tam 193 demet var. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 1 ve 4). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler (bolum-02/kaynaklar.md):**
+- NRC Reactor Concepts Manual, bölüm 1: "The pellets are stacked into 12-foot long, slender metal tubes, generally made of a zirconium alloy. ... When a tube is filled with the uranium pellets, it is pressurized with helium gas, and plugs are installed and welded to seal the tube." / "These rods are arranged in a square matrix ranging from 17 x 17 for pressurized water reactors ..."
+- Aynı el kitabı, bölüm 4: "Each of these plants has 193 fuel assemblies arranged inside a reactor vessel that has an internal diameter of 173 inches ..."
+
+**Üretim:** yerel GPU (RTX 4060), KALITE=2, 1080×1920, 60 fps, libx264 slow crf 17, 71,5 MB, render 66,6 dk (2026-12-05, GPU son işleme öncesi). Ses: `pipeline/stil_3d/sesler/reaktorun-kalbinde-kac-yakit-demeti-var.birlesik.mp3`, -14,1 LUFS / tepe -2,5 dBFS. Parlama: ≥245 en çok %1,63, sıçrama en çok %16,6. Analiz: 9 kare tabakası incelendi, sorun yok.
+
+---
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).

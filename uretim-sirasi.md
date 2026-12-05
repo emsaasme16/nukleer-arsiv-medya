@@ -6,7 +6,7 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - TERK EDİLDİ (2. üretici limitte durdu): Kullanılmış yakıt neden suda bekler? (Bölüm 9) -> kullanilmis-yakit-neden-suda-bekler.mp4 (2. üretici, 2026-12-01T20:33Z)
 - TERK EDİLDİ (2. üretici limitte durdu): Mit mi, gerçek mi? Nükleer santral elektriği doğrudan atomdan mı üretir? (Bölüm 6) -> nukleer-santral-elektrigi-nasil-uretir.mp4 (2. üretici, 2026-12-01T20:47Z)
 - STOKTA: Reaktör suyu 300 °C'de neden kaynamaz? (izleyici önerisi 1, basınç) -> reaktor-suyu-neden-kaynamaz.mp4 (1. üretici, 2026-12-02T02:25Z)
-- ÜRETİLİYOR: Reaktörün kalbinde kaç yakıt demeti var? (Bölüm 5) -> reaktorun-kalbinde-kac-yakit-demeti-var.mp4 (1. üretici, 2026-12-02T02:35Z; 2026-12-05 render sürüyor)
+- STOKTA: Reaktörün kalbinde kaç yakıt demeti var? (Bölüm 5) -> reaktorun-kalbinde-kac-yakit-demeti-var.mp4 (1. üretici, 2026-12-02T02:35Z; 2026-12-05 render sürüyor)
 - ÜRETİLİYOR: Mit mi, gerçek mi? Reaktörün suyu asla kaynamaz (Bölüm 10, kaynar su reaktörü) -> reaktorun-suyu-asla-kaynamaz-mi.mp4 (1. üretici, 2026-12-02T03:00Z)
 - ÜRETİLİYOR: Kullanılmış yakıt neden suda bekler? (Bölüm 9) -> kullanilmis-yakit-neden-suda-bekler.mp4 (1. üretici, 2026-12-02T04:20Z)
 - ÜRETİLİYOR: Atomun enerjisi prize nasıl ulaşır? (Bölüm 6) -> nukleer-santral-elektrigi-nasil-uretir.mp4 (1. üretici, 2026-12-02T04:35Z)
