@@ -124,12 +124,23 @@ def raflar(S, sicak=0.0, nx=34, nz=22):
     x0, z0 = -nx * CELL / 2 + CELL / 2, -nz * CELL / 2 + CELL / 2
     S.add(BOX, TRS((0, RACK_H / 2 - PD, 0), s=(nx * CELL, RACK_H, nz * CELL)),
           Mat(srgb((120, 124, 128)), 0.7, 0.6, pat="kafes", scale=1 / CELL))
+    # raf hucre duvarlari: ince paslanmaz levhalar demet ustlerinden 0,25 m yukari cikar (kare hucre izgarasi)
+    LEV = Mat(srgb((104, 110, 114)), 0.6, 0.6, pat="fircali", scale=0.6)
+    yt = RACK_H - PD
+    for i in range(nx + 1):
+        S.add(BOX, TRS((x0 - CELL / 2 + i * CELL, yt - 0.05, 0), s=(0.018, 0.3, nz * CELL)), LEV)
+    for j in range(nz + 1):
+        S.add(BOX, TRS((0, yt - 0.05, z0 - CELL / 2 + j * CELL), s=(nx * CELL, 0.3, 0.018)), LEV)
     rng = np.random.default_rng(4)
+    UST = yakit.PASLANMAZ.but(pat="kafes", scale=1 / 0.2, rough=0.6)
     for i in range(nx):
         for j in range(nz):
-            if rng.uniform() < 0.82:
-                S.add(BOX, TRS((x0 + i * CELL, RACK_H - PD + 0.05, z0 + j * CELL), s=(0.2, 0.1, 0.2)),
-                      yakit.PASLANMAZ.but(pat="kafes", scale=1 / 0.2))
+            x, z = x0 + i * CELL, z0 + j * CELL
+            if rng.uniform() < 0.82:          # demet ust basligi (hucre icinde, duvarlardan asagida) + tutma kulpu
+                S.add(BOX, TRS((x, yt - 0.06, z), s=(0.22, 0.12, 0.22)), UST)
+                S.add(BOX, TRS((x, yt + 0.02, z), s=(0.16, 0.04, 0.035)), santral.CELIK_KOYU)
+            else:                             # bos hucre: koyu acik
+                S.add(BOX, TRS((x, yt - 0.3, z), s=(0.24, 0.05, 0.24)), Mat(srgb((14, 22, 28)), 0.9, 0.0))
 
 
 def havuz_sahne(t, cam, insan=True, ust=True, sicak=0.0, su_ustu=True):
@@ -165,10 +176,18 @@ def havuz_sahne(t, cam, insan=True, ust=True, sicak=0.0, su_ustu=True):
     # kopru vinci
     if ust:
         xb = -2.0 + 1.5 * math.sin(t * 0.15)
-        S.add(BOX, TRS((xb, 1.4, 0), s=(1.2, 0.5, PW + 3.0)), Mat(srgb((200, 160, 40)), 0.6, 0.2, pat="boya", scale=0.5))
-        for s in (-1, 1):
-            S.add(BOX, TRS((xb, 0.6, s * (PW / 2 + 1.4)), s=(1.0, 1.2, 0.5)), santral.CELIK_KOYU)
-        S.add(BOX, TRS((xb, -1.5, 0.8), s=(0.25, 5.0, 0.25)), santral.CELIK)
+        SARI_V = Mat(srgb((200, 160, 40)), 0.6, 0.2, pat="boya", scale=0.5)
+        for s in (-1, 1):                     # yan raylar (havuz boyunca) ve kopru tekerlek kutulari
+            S.add(BOX, TRS((0, 0.12, s * (PW / 2 + 1.4)), s=(PL + 4.0, 0.24, 0.3)), santral.CELIK_KOYU)
+            S.add(BOX, TRS((xb, 0.6, s * (PW / 2 + 1.4)), s=(1.6, 0.7, 0.6)), SARI_V)
+            S.add(BOX, TRS((xb + s * 0.55, 1.35, 0), s=(0.28, 0.75, PW + 3.0)), SARI_V)          # iki ana kiris
+            S.add(BOX, TRS((xb + s * 0.55, 2.05, 0), s=(0.04, 0.04, PW + 3.0)), santral.CELIK)   # korkuluk
+            for k in range(7):
+                S.add(BOX, TRS((xb + s * 0.55, 1.88, -PW / 2 - 1.2 + k * (PW + 2.4) / 6), s=(0.04, 0.34, 0.04)), santral.CELIK)
+        S.add(BOX, TRS((xb, 1.02, 0), s=(0.9, 0.04, PW + 3.0)), yakit.PASLANMAZ.but(pat="kafes", scale=6.0))  # yurume izgarasi
+        S.add(BOX, TRS((xb, 1.95, 0.8), s=(1.3, 0.6, 1.2)), santral.CELIK_KOYU)                 # vinc arabasi
+        S.add(BOX, TRS((xb, -1.5, 0.8), s=(0.22, 6.0, 0.22)), santral.CELIK)                    # kaldirma diregi
+        S.add(BOX, TRS((xb, -4.55, 0.8), s=(0.34, 0.2, 0.34)), santral.CELIK_KOYU)              # tutucu
     if insan:
         santral.human(S, TRS((2.4, 0, PW / 2 + 1.6), ry(math.pi + 0.3)), col=srgb((230, 232, 236)))
         santral.human(S, TRS((-3.0, 0, PW / 2 + 2.4), ry(math.pi - 0.2)), col=srgb((40, 90, 160)))
@@ -275,7 +294,7 @@ def sh_b1(u, t):        # her 12-18 ayda dortte biri - ucte biri cikarilir: ceki
 
 
 def sh_b2(u, t):
-    return cekirdek_kaldir(t, kc.ccam(u, (1.4, 7.0, 2.6), (1.0, 6.8, 2.9), (0, 4.4, 0), (0, 4.4, 0), 46, ap=0.03),
+    return cekirdek_kaldir(t, kc.ccam(u, (2.6, 9.4, 4.4), (2.2, 9.0, 4.8), (0, 4.6, 0), (0, 4.4, 0), 46, ap=0.02),
                            lift_b(t), vinc=False)
 
 
@@ -308,7 +327,7 @@ def sh_r2(u, t):        # en az 20 fit su: alcak yan bakis (derinlik olcegi 2D)
 
 
 def sh_r3(u, t):        # havuzun yanindaki herkes: insanlar ve havuz
-    return havuz_sahne(t, kcam(u, (7.0, 2.6, 10.0), (6.2, 2.4, 9.6), (0.0, 0.0, 4.0), (-0.4, -0.3, 3.8), 50), sicak=0.2)
+    return havuz_sahne(t, kcam(u, (8.6, 3.4, 12.6), (7.8, 3.2, 12.0), (0.0, -0.4, 3.6), (-0.4, -0.6, 3.4), 50), sicak=0.2)
 
 
 def sh_d1(u, t):        # kuru depolama kaplari
@@ -331,7 +350,18 @@ def sh_son1(u, t):
     return havuz_sahne(t, kcam(u, (-9.0, 8.0, 11.0), (-8.6, 8.2, 10.6), (0.5, -2.0, 0), (0.5, -2.0, 0), 50, dur=4.0), sicak=0.3)
 
 
-SHOTS = [(-1.0, sh_a1), (2.4, sh_a2), (Z["her"] - 0.1, sh_b1), (Z["her"] + 2.7, sh_b2), (Z["cikan"] - 0.1, sh_k1),
+def sh_a3(u, t):        # neden? genis su alti bakis: kaldirilan demet ve cekirdek
+    x, z = yakit.core_positions()[SEC[0]]
+    return cekirdek_kaldir(t, kc.ccam(u, (x - 2.2, 6.6, z + 3.0), (x - 2.0, 6.9, z + 2.6), (x, 4.6, z), (x, 5.0, z), 46,
+                                      ap=0.03), lift_a(t))
+
+
+def sh_b3(u, t):        # taze yakit yerine konur: ters aci
+    return cekirdek_kaldir(t, kc.ccam(u, (-2.8, 8.8, 3.4), (-2.4, 8.6, 3.0), (0, 4.4, 0), (0, 4.2, 0), 46, ap=0.02),
+                           lift_b(t), vinc=False)
+
+
+SHOTS = [(-1.0, sh_a1), (2.4, sh_a2), (Z["neden"] - 0.1, sh_a3), (Z["her"] - 0.1, sh_b1), (Z["her"] + 2.7, sh_b2), (Z["yerine"] - 0.1, sh_b3), (Z["cikan"] - 0.1, sh_k1),
          (Z["kanallarin"] + 1.4, sh_k2), (Z["amerikan"] - 0.1, sh_h1), (Z["birincisi"] - 0.1, sh_i1),
          (Z["fisyon"] + 2.0, sh_i2), (Z["ikincisi"] - 0.1, sh_r1), (Z["demetler"] + 0.6, sh_r2), (Z["bu"] - 0.1, sh_r3),
          (Z["en"] - 0.1, sh_d1), (Z["celik"] - 0.3, sh_d2), (Z["yani"] - 0.1, sh_y1), (Z["yani"] + 2.3, sh_y2),
@@ -407,7 +437,7 @@ def kapanis(img, t):
 
 
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = [66.6, 65.0, 63.5, 62.1, 61.3, 66.7, 58.5, 51.3, 45.0, 41.1, 40.8, 43.5, 46.5, 49.5, 56.4, 60.4, 64.5, 68.4, 69.9, 67.7, 60.2, 52.8, 46.3, 41.5, 42.2, 45.0, 48.1, 54.9, 62.6, 71.3, 76.2, 81.3, 86.7, 89.0, 82.8, 87.1, 91.3, 98.9, 112.7, 120.0, 119.7, 111.9, 104.7, 98.0, 91.7, 80.4, 76.3, 69.5, 64.1, 60.4, 60.0, 60.7, 55.6, 57.0, 61.3, 64.0, 68.7, 73.7, 84.1, 90.0, 96.3, 103.2, 110.4, 120.6, 128.8, 136.4, 136.7, 137.2, 137.4, 137.6, 136.4, 125.5, 125.4, 125.2, 124.8, 124.4, 124.1, 130.3, 148.6, 158.3, 158.6, 159.2, 160.5, 152.8, 153.2, 154.1, 155.0, 151.7, 133.1, 117.4, 109.9, 103.0, 96.5, 84.7, 84.7, 84.7, 84.7, 96.5, 101.5, 99.6, 91.5, 81.8, 71.7, 62.9]   # 2026-12-02 ham olcum (NORM=0 olc, KALITE'siz)
+HEDEF = [66.9, 65.3, 63.7, 62.4, 61.6, 67.4, 59.2, 51.9, 45.5, 41.5, 43.1, 49.2, 56.1, 60.9, 69.4, 70.3, 70.2, 69.4, 70.0, 63.8, 56.0, 54.2, 52.4, 50.1, 49.8, 51.0, 55.2, 59.1, 67.4, 76.8, 82.0, 87.5, 89.9, 89.3, 83.0, 87.4, 90.5, 97.0, 110.6, 115.1, 111.5, 104.3, 97.6, 91.3, 85.5, 75.0, 71.5, 65.6, 60.7, 57.5, 57.0, 57.7, 54.0, 56.8, 61.1, 64.1, 69.1, 74.0, 84.3, 90.3, 96.7, 103.5, 110.8, 120.5, 128.8, 134.6, 135.0, 135.4, 135.6, 135.8, 134.2, 120.5, 120.3, 119.9, 119.5, 119.2, 121.8, 129.9, 148.1, 157.6, 167.4, 160.3, 161.5, 164.0, 162.2, 162.7, 163.2, 154.3, 135.3, 118.7, 106.0, 99.3, 93.0, 81.6, 81.6, 81.6, 81.6, 93.0, 98.1, 97.3, 89.6, 80.2, 70.3, 61.7]   # 2026-12-05 ham olcum (raf/vinc/plan duzeltmesinden sonra; NORM=0 olc)
 
 
 def esitle(img, t):
