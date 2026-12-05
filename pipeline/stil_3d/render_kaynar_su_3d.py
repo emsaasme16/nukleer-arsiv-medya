@@ -193,64 +193,131 @@ def kaynayan_demet(t, cam):
 
 
 # ----------------------------------------------------------------- turbin salonu
-BOYA_T = Mat(srgb((70, 98, 120)), 0.55, 0.2, pat="boya", scale=0.4)
-BOYA_J = Mat(srgb((150, 140, 110)), 0.55, 0.2, pat="boya", scale=0.4)
+BOYA_T = Mat(srgb((86, 106, 116)), 0.6, 0.15, pat="boya", scale=0.4)
+BOYA_J = Mat(srgb((122, 128, 116)), 0.6, 0.15, pat="boya", scale=0.4)
+BETON_T = Mat(srgb((128, 126, 120)), 0.92, 0.0, pat="beton", scale=0.3)
+SARI = Mat(srgb((196, 160, 40)), 0.6, 0.1, pat="boya", scale=0.5)
+SY = 3.0                       # mil yuksekligi (turbin guvertesi ustu 1.2)
+
+
+def _govde(S, key, x, r, l, mat):
+    """yatay bolunmus turbin kaplamasi: kesik konik govde + yatay flans + civata sirasi + yatak kutulari."""
+    S.add((key, lambda: m_lathe([(r * 0.55, -0.5), (r * 0.85, -0.38), (r, -0.2), (r, 0.2), (r * 0.85, 0.38),
+                                 (r * 0.55, 0.5)], 64, cap0=True, cap1=True)),
+          TRS((x, SY, 0), rz(math.pi / 2), (1, l, 1)), mat)
+    S.add(BOX, TRS((x, SY, 0), s=(l * 0.82, 0.16, 2 * r + 0.3)), mat.but(col=tuple(c * 0.8 for c in mat.col)))
+    for k in range(int(l * 2)):
+        xx = x - l * 0.38 + k * (l * 0.76) / max(1, int(l * 2) - 1)
+        for s in (-1, 1):
+            S.add(CYL_LO, TRS((xx, SY + 0.12, s * (r + 0.08)), s=(0.06, 0.1, 0.06)), santral.CELIK_KOYU)
+    S.add(BOX, TRS((x, 1.2 + (SY - 1.2) * 0.45, 0), s=(l * 0.7, (SY - 1.2) * 0.9, 2 * r * 0.75)), mat)
+    for s in (-1, 1):
+        S.add(BOX, TRS((x + s * (l / 2 + 0.45), 1.2 + (SY - 1.2 + 0.5) / 2, 0), s=(0.8, SY - 1.2 + 0.5, 1.5)), santral.CELIK_KOYU)
 
 
 def turbin_sahne(t, cam, buhar_k=1.0, yogus=0.0):
-    """buhar hatti -> turbin govdesi -> donen kaplin -> jenerator; altta yogusturucu ve pompa."""
+    """turbin salonu: buhar hatti -> yuksek basinc turbini -> iki alcak basinc turbini -> donen kaplin -> jenerator;
+    guverte altinda yogusturucu (kondenser), alt katta pompa ve reaktore donus hatti."""
     S = Sahne()
     ic_mekan(S, warm=False)
     S.bg = (0.02, 0.025, 0.032)
     S.sky_zen, S.sky_hor, S.gnd = (0.3, 0.32, 0.36), (0.36, 0.38, 0.42), (0.1, 0.1, 0.11)
     S.sun_dir = norm((-0.3, 0.8, 0.5))
-    S.sun_col = (1.4, 1.4, 1.45)
-    S.amb, S.env = 0.5, 0.6
+    S.sun_col = (1.2, 1.2, 1.25)
+    S.amb, S.env = 0.45, 0.55
     S.exposure = 0.8
-    S.shadow_box = ((0, 3, 0), 16.0)
-    S.add(BOX, TRS((0, -0.05, 0), s=(80, 0.1, 40)), ZEMIN_MAT)
-    S.add(BOX, TRS((0, 0.6, 0), s=(30, 1.2, 6)), Mat(srgb((120, 118, 112)), 0.92, 0.0, pat="beton", scale=0.3))
-    # turbin: govde (kesik konik kaplama), yatak kutulari
-    for i, (x, r, l) in enumerate([(-9.0, 2.0, 5.0), (-3.6, 2.6, 5.0)]):
-        S.add(("turb_%d" % i, lambda r=r: m_lathe([(r * 0.7, -0.5), (r, -0.2), (r, 0.2), (r * 0.7, 0.5)], 64, cap0=True, cap1=True)),
-              TRS((x, 1.2 + r * 0.6, 0), rz(math.pi / 2), (1, l, 1)), BOYA_T)
-        S.add(BOX, TRS((x, 1.2 + r * 0.3, 0), s=(l * 0.9, r * 0.6, r * 1.6)), BOYA_T)
-    for x in (-12, -6.3, -0.8, 1.6, 9.4):
-        S.add(BOX, TRS((x, 1.9, 0), s=(0.8, 1.4, 1.6)), santral.CELIK_KOYU)
-    # mil ve donen kaplin (civatali flans), jenerator
-    S.add(CYL, TRS((0.4, 2.6, 0), rz(math.pi / 2), (0.25, 2.6, 0.25)), santral.CELIK)
-    rot = rx(t * 6.0 * buhar_k)
-    S.add(CYL, TRS((0.4, 2.6, 0), rot @ rz(math.pi / 2), (0.7, 0.3, 0.7)), santral.CELIK)
-    for k in range(8):
-        a = k * math.pi / 4 + t * 6.0 * buhar_k
-        S.add(CYL_LO, TRS((0.4, 2.6 + 0.55 * math.cos(a), 0.55 * math.sin(a)), rz(math.pi / 2), (0.06, 0.4, 0.06)),
-              santral.CELIK_KOYU)
-    S.add(CYL, TRS((5.4, 2.8, 0), rz(math.pi / 2), (1.9, 7.0, 1.9)), BOYA_J)
-    S.add(BOX, TRS((5.4, 1.6, 0), s=(7.4, 1.2, 3.6)), BOYA_J)
-    for k in range(6):
-        S.add(BOX, TRS((2.6 + k * 1.1, 2.8, 1.95), s=(0.08, 2.6, 0.06)), santral.CELIK_KOYU)
-    # buhar hatti: yukaridan turbine iner
-    path = np.array([(-14, 9.0, -4.0), (-11, 9.0, -4.0), (-9.5, 8.0, -2.0), (-9.0, 5.0, -0.5), (-9.0, 4.0, 0.0)])
+    S.shadow_box = ((-2, 1, 0), 20.0)
+    # alt kat zemini, guverte (beton tabla) ve kolonlar
+    S.add(BOX, TRS((0, -5.05, 0), s=(90, 0.1, 50)), ZEMIN_MAT)
+    S.add(BOX, TRS((-2.5, 0.6, 0), s=(31, 1.2, 8.4)), BETON_T)
+    for x in range(-16, 13, 4):
+        for z in (-3.7, 3.7):
+            if z > 0 and -14 < x < 6:              # on sirada yogusturucu ve pompa onu acik (kiris tasir)
+                continue
+            S.add(BOX, TRS((x, -2.5, z), s=(0.9, 5.0, 0.9)), BETON_T)
+    S.add(BOX, TRS((-4.0, -0.35, 3.7), s=(24.0, 0.9, 0.9)), BETON_T)
+    # guverte kenari korkuluklari (sari)
+    for z in (-4.15, 4.15):
+        S.add(BOX, TRS((-2.5, 2.3, z), s=(30.5, 0.07, 0.07)), SARI)
+        S.add(BOX, TRS((-2.5, 1.75, z), s=(30.5, 0.05, 0.05)), SARI)
+        for x in np.arange(-17.5, 12.6, 1.5):
+            S.add(BOX, TRS((x, 1.75, z), s=(0.06, 1.1, 0.06)), SARI)
+    # turbin dizisi
+    _govde(S, "turb_hp", -11.0, 1.7, 4.2, BOYA_T)
+    _govde(S, "turb_lp1", -5.0, 2.5, 4.8, BOYA_T)
+    _govde(S, "turb_lp2", 0.8, 2.5, 4.8, BOYA_T)
+    # capraz borular: yuksek basinctan alcak basinc turbinlerine (ustten)
+    for i, xl in enumerate((-5.0, 0.8)):
+        for s in (-1, 1):
+            p = np.array([(-11.0, SY + 1.5, s * 0.8), (-11.0, SY + 2.9, s * 0.8), (-9.0, SY + 3.6, s * 1.1),
+                          (xl - 1.0, SY + 3.6, s * 1.1), (xl, SY + 3.0, s * 1.0), (xl, SY + 2.3, s * 1.0)])
+            S.add(("turb_cap_%d_%d" % (i, s), lambda p=p: m_tube(p, 0.38, 14)), np.eye(4), bk.BORU)
+    # mil, donen kaplinler (civatali flans)
+    S.add(CYL, TRS((-1.5, SY, 0), rz(math.pi / 2), (0.22, 19.0, 0.22)), santral.CELIK)
+    rot_a = t * 6.0 * buhar_k
+    for xc in (-8.1, -2.1, 3.9):
+        S.add(CYL, TRS((xc, SY, 0), rx(rot_a) @ rz(math.pi / 2), (0.62, 0.3, 0.62)), santral.CELIK)
+        for k in range(8):
+            a = k * math.pi / 4 + rot_a
+            S.add(CYL_LO, TRS((xc, SY + 0.48 * math.cos(a), 0.48 * math.sin(a)), rz(math.pi / 2), (0.05, 0.38, 0.05)),
+                  santral.CELIK_KOYU)
+    # jenerator: govde, uc kapaklari, uyarici (exciter), kablo kanali
+    S.add(CYL, TRS((7.6, SY, 0), rz(math.pi / 2), (1.9, 6.4, 1.9)), BOYA_J)
+    for s in (-1, 1):
+        S.add(("jen_kapak", lambda: m_lathe([(1.9, -0.5), (1.6, 0.0), (0.9, 0.5)], 48, cap1=True)),
+              TRS((7.6 + s * 3.45, SY, 0), rz(-s * math.pi / 2), (1, 0.5, 1)), BOYA_J)
+    S.add(BOX, TRS((7.6, 1.2 + (SY - 1.2) * 0.4, 0), s=(6.8, (SY - 1.2) * 0.8, 3.4)), BOYA_J)
+    for k in range(7):
+        S.add(BOX, TRS((5.0 + k * 0.85, SY, 1.93), s=(0.06, 2.2, 0.05)), santral.CELIK_KOYU)
+    S.add(CYL, TRS((12.0, SY - 0.2, 0), rz(math.pi / 2), (0.9, 1.6, 0.9)), santral.CELIK_KOYU)
+    S.add(BOX, TRS((7.6, SY + 2.2, -1.2), s=(1.0, 0.5, 0.6)), santral.CELIK_KOYU)
+    S.add(BOX, TRS((7.6, SY + 6.0, -1.2), s=(0.5, 7.5, 0.5)), santral.CELIK_KOYU)
+    # buhar hatti: yukaridan yuksek basinc turbinine iner
+    path = np.array([(-22, 10.0, -5.0), (-15, 10.0, -5.0), (-12.5, 9.0, -3.0), (-11.6, 6.5, -1.2), (-11.4, SY + 1.4, -0.6)])
     S.add(("turb_hat", lambda: m_tube(path, 0.45, 16)), np.eye(4), bk.BORU)
-    # yogusturucu (altta, kutu) ve pompa
-    S.add(BOX, TRS((-6, -2.2, 0), s=(12, 3.2, 5.0)), Mat(srgb((92, 104, 112)), 0.6, 0.3, pat="boya", scale=0.4))
-    S.add(CYL, TRS((-14.5, 0.9, 4.0), s=(0.6, 1.8, 0.6)), BOYA_T)
-    S.add(CYL, TRS((-14.5, 2.2, 4.0), s=(0.45, 0.9, 0.45)), santral.CELIK_KOYU)
-    path2 = np.array([(-12, -1.0, 2.6), (-14.5, -1.0, 3.6), (-14.5, 0.2, 4.0)])
-    S.add(("turb_kond", lambda: m_tube(path2, 0.25, 12)), np.eye(4), bk.BORU)
-    path3 = np.array([(-14.5, 2.6, 4.0), (-14.5, 4.0, 4.0), (-14.5, 6.0, 0.0), (-20, 6.0, -2.0)])
-    S.add(("turb_don", lambda: m_tube(path3, 0.25, 12)), np.eye(4), bk.BORU)
-    if buhar_k > 0:                                   # hattaki hafif sizinti degil: turbin giris ustunde ince buhar
-        rng = np.random.default_rng(31)
-        for k in range(12):
-            f = (t * 0.3 + rng.uniform()) % 1.0
-            S.particle((-9.0 + rng.uniform(-1, 1), 4.6 + f * 2.0, rng.uniform(-0.5, 0.5)), 0.8,
-                       (0.9, 0.9, 0.92, 0.05 * buhar_k * math.sin(f * math.pi)), kind=1, seed=k)
+    S.add(BOX, TRS((-15.5, 10.0, -5.0), s=(0.5, 1.4, 1.4)), santral.CELIK_KOYU)          # vana govdesi
+    # yogusturucu: alcak basinc turbinlerinin altinda, guverte altinda (boyun + govde + su kutulari)
+    KOND = Mat(srgb((66, 90, 92)), 0.65, 0.25, pat="boya", scale=0.4)
+    for xl in (-5.0, 0.8):
+        S.add(BOX, TRS((xl, -0.6, 0), s=(4.0, 1.8, 4.6)), KOND)
+    S.add(BOX, TRS((-2.1, -3.2, 0), s=(11.0, 3.4, 5.4)), KOND)
     for k in range(5):
-        p = (-12 + k * 6, 14, 2)
+        S.add(BOX, TRS((-7.0 + k * 2.45, -3.2, 2.72), s=(0.12, 3.3, 0.08)), santral.CELIK_KOYU)
+    for s in (-1, 1):
+        S.add(CYL, TRS((-2.1 + s * 5.9, -3.2, 0), rz(math.pi / 2), (1.3, 0.9, 1.3)), KOND)
+        S.add(BOX, TRS((-2.1, -3.2 + s * 1.2, 2.74), s=(11.0, 0.14, 0.1)), santral.CELIK_KOYU)      # yatay kusaklar
+        S.add(CYL, TRS((-8.3, -4.3, s * 0.7), s=(0.42, 1.5, 0.42)), bk.BORU)                         # sogutma suyu
+    # kondensat pompasi (alt kat): motor + govde; yogusturucudan pompaya, pompadan reaktore donus hatti
+    PX, PZ = -10.0, 6.0
+    S.add(CYL, TRS((PX, -4.3, PZ), s=(0.7, 1.4, 0.7)), BOYA_T)
+    S.add(CYL, TRS((PX, -3.0, PZ), s=(0.55, 1.3, 0.55)), santral.CELIK_KOYU)
+    S.add(CYL, TRS((PX, -2.25, PZ), s=(0.62, 0.2, 0.62)), santral.CELIK)
+    path2 = np.array([(-7.4, -4.4, 2.6), (-8.4, -4.6, 4.4), (-9.4, -4.6, PZ)])
+    S.add(("turb_kond", lambda: m_tube(path2, 0.28, 12)), np.eye(4), bk.BORU)
+    path3 = np.array([(PX - 0.6, -4.4, PZ), (-12.5, -4.4, PZ), (-14.2, -3.5, 5.0), (-14.2, 6.0, 0.0), (-15.0, 7.0, -2.5),
+                      (-24, 7.0, -4.0)])
+    S.add(("turb_don", lambda: m_tube(path3, 0.28, 14)), np.eye(4), bk.BORU)
+    if buhar_k > 0:                                   # turbin girisi ustunde ince buhar
+        rng = np.random.default_rng(31)
+        for k in range(10):
+            f = (t * 0.3 + rng.uniform()) % 1.0
+            S.particle((-11.4 + rng.uniform(-0.8, 0.8), SY + 1.8 + f * 2.0, rng.uniform(-0.6, 0.4)), 0.7,
+                       (0.9, 0.9, 0.92, 0.04 * buhar_k * math.sin(f * math.pi)), kind=1, seed=k)
+    # salon: arka duvar ve kolonlari, tavan vinci kirisleri, lambalar
+    S.add(BOX, TRS((0, 6, -10), s=(90, 24, 0.4)), santral.PANEL.but(rough=0.85))
+    for x in range(-24, 25, 6):
+        S.add(BOX, TRS((x, 6, -9.5), s=(0.7, 24, 0.7)), santral.CELIK_KOYU)
+    for z in (-9.0, 9.0):
+        S.add(BOX, TRS((0, 14.0, z), s=(90, 0.6, 0.5)), santral.CELIK_KOYU)
+    S.add(BOX, TRS((-6.0, 14.5, 0), s=(1.0, 0.9, 18.0)), SARI)
+    S.add(BOX, TRS((-6.0, 13.6, 1.5), s=(1.6, 0.9, 1.4)), santral.CELIK_KOYU)
+    for k in range(5):
+        p = (-14 + k * 6, 16, 2)
         S.add(BOX, TRS(p, s=(2.0, 0.1, 0.4)), Mat((0.9, 0.9, 0.9), 0.5, emi=(2.4, 2.4, 2.3)))
-        S.light(p, 16.0, (1.0, 1.0, 0.97), 0.8)
-    S.add(BOX, TRS((0, 8, -9), s=(80, 16, 0.4)), santral.PANEL.but(rough=0.85))
+        S.light(p, 18.0, (1.0, 1.0, 0.97), 0.8)
+    for k in range(3):
+        p = (-8 + k * 6, -1.3, 1.0)                    # guverte alti lambalari
+        S.light(p, 9.0, (1.0, 0.98, 0.94), 0.5)
     return ciz(S, cam, t)
 
 
@@ -301,19 +368,19 @@ def sh_s2(u, t):        # su damlaciklari ayrilir: kurutucu yakin
 
 
 def sh_t1(u, t):        # buhar dogrudan turbine gider: buhar hatti ve turbin
-    return turbin_sahne(t, kcam(u, (-2.0, 9.0, 16.0), (-3.0, 8.4, 15.0), (-6.0, 3.0, 0), (-5.0, 3.0, 0), 46))
+    return turbin_sahne(t, kcam(u, (-21.0, 9.5, 14.0), (-19.5, 9.0, 14.5), (-8.0, 3.5, 0), (-7.0, 3.5, 0), 50))
 
 
 def sh_t2(u, t):        # jeneratoru dondurur: donen kaplin yakin
-    return turbin_sahne(t, kcam(u, (2.4, 4.2, 6.5), (1.8, 4.0, 6.0), (1.6, 2.7, 0), (1.8, 2.7, 0), 44))
+    return turbin_sahne(t, kcam(u, (15.0, 7.5, 12.0), (14.0, 7.0, 11.0), (2.5, 3.0, 0), (3.5, 3.0, 0), 48))
 
 
 def sh_y1(u, t):        # yogusturucuda suya doner, pompalar geri gonderir
-    return turbin_sahne(t, kcam(u, (-4.0, 4.5, 15.0), (-6.0, 4.2, 14.0), (-9.0, 0.5, 1.0), (-12.0, 1.0, 2.0), 50), yogus=1.0)
+    return turbin_sahne(t, kcam(u, (7.0, -3.9, 15.0), (5.5, -3.9, 14.5), (-3.0, -1.2, 0), (-4.0, -1.0, 0), 52), yogus=1.0)
 
 
 def sh_y2(u, t):
-    return turbin_sahne(t, kcam(u, (-10.0, 3.5, 11.0), (-11.0, 3.2, 10.2), (-14.0, 1.6, 3.6), (-14.4, 1.8, 3.8), 46), yogus=1.0)
+    return turbin_sahne(t, kcam(u, (-3.0, -2.0, 13.0), (-4.0, -2.2, 12.5), (-10.0, -3.6, 5.5), (-10.5, -3.0, 5.0), 48), yogus=1.0)
 
 
 def sh_v1(u, t):        # yani bu bir mit: kaynayan cekirdek, genis kesit
@@ -343,7 +410,9 @@ def yazilar(img, t):
     lines(img, [("REAKTÖRÜN SUYU", WHITE), ("ASLA KAYNAMAZ", AMBER)], 480, a * fade(t, Z["reaktorun"] - 0.2, Z["reaktorun"] + 0.2), 92)
     lines(img, [("ABD'DE ≈ 2/3", AMBER), ("BASINÇLI SU REAKTÖRÜ", WHITE)], 420, win(t, Z["amerika"] + 0.2, Z["onlarda"] - 0.1, 0.25), 80)
     lines(img, [("BUHAR AYRI BİR", WHITE), ("BUHAR ÜRETECİNDE", CYAN)], 420, win(t, Z["buhar1"] - 0.1, Z["ama"] - 0.1, 0.25), 80)
-    lines(img, [("≈ 1/3", AMBER), ("KAYNAR SU REAKTÖRÜ", WHITE)], 420, win(t, Z["ama"] + 0.4, Z["amerikan"] - 0.1, 0.25), 84)
+    ka3 = win(t, Z["ama"] + 0.4, Z["amerikan"] - 0.1, 0.25)
+    rb.koyu_kutu(img, 60, 330, 1020, 560, ka3)
+    lines(img, [("≈ 1/3", AMBER), ("KAYNAR SU REAKTÖRÜ", WHITE)], 420, ka3, 84)
     lines(img, [("ABD NÜKLEER DÜZENLEME", CYAN), ("KURULU (NRC):", CYAN)], 370, win2(t, Z["amerikan"], Z["reaktor"] - 0.1, 0.3, 0.3), 50)
     cardl(img, ["Çok saf su çekirdekte", "yukarı akar ve kaynar"], 540, 540, win2(t, Z["cekirdegin"] - 0.2, Z["reaktor"] - 0.1, 0.3, 0.3), 54, amber=True)
     lines(img, [("SU + BUHAR", WHITE), ("KARIŞIMI", AMBER)], 420, win(t, Z["reaktor"] + 0.1, Z["bu"] - 0.1, 0.25), 96)
@@ -381,7 +450,7 @@ def kapanis(img, t):
 
 # ----------------------------------------------------------------- parlaklik esitleme (PARLAMA YOK kurali)
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = [71.9, 72.0, 72.0, 72.1, 72.1, 69.4, 68.4, 68.7, 69.2, 69.3, 69.8, 68.0, 62.5, 62.5, 62.5, 62.4, 62.4, 62.4, 62.4, 62.4, 66.6, 67.5, 69.1, 70.3, 71.9, 73.3, 74.0, 74.7, 75.5, 81.9, 83.2, 83.3, 83.8, 84.0, 79.1, 74.0, 69.4, 60.9, 56.9, 53.2, 49.5, 47.9, 47.1, 46.6, 46.2, 45.7, 49.7, 49.3, 49.3, 56.2, 56.4, 55.8, 55.3, 54.8, 54.9, 62.6, 63.6, 65.0, 67.6, 69.6, 75.2, 85.7, 93.6, 100.7, 114.7, 130.2, 139.0, 141.0, 150.8, 149.6, 144.8, 127.0, 124.9, 125.3, 124.6, 122.9, 119.7, 114.7, 107.2, 100.2, 87.9, 77.1, 71.0, 62.3, 58.6, 55.4, 54.5, 57.9, 62.7, 71.5, 73.2, 70.3, 68.6, 61.2, 53.7, 50.6]   # 2026-12-02 ham olcum (NORM=0 olc, KALITE'siz)
+HEDEF = [71.9, 71.9, 72.0, 72.0, 72.1, 69.0, 67.9, 68.2, 68.6, 68.8, 69.2, 67.6, 62.5, 62.5, 62.5, 62.5, 62.4, 62.4, 62.4, 62.4, 66.0, 66.9, 68.5, 69.6, 71.2, 72.6, 73.2, 73.8, 74.6, 80.8, 82.1, 82.2, 82.7, 82.9, 78.8, 73.8, 69.1, 60.6, 56.7, 53.0, 49.5, 48.4, 47.6, 47.1, 46.7, 46.3, 49.3, 48.8, 49.2, 56.1, 56.6, 56.0, 55.4, 55.0, 54.9, 62.6, 63.5, 64.9, 67.4, 69.2, 74.7, 85.2, 90.7, 96.3, 109.8, 122.8, 125.4, 122.5, 114.7, 107.6, 101.1, 88.7, 83.0, 77.7, 74.9, 81.9, 93.4, 98.0, 98.0, 91.8, 81.6, 76.0, 71.2, 62.5, 58.8, 55.6, 54.5, 58.2, 62.9, 71.7, 73.5, 69.7, 68.1, 60.8, 53.3, 50.3]   # 2026-12-05 ham olcum (turbin salonu yenilendikten sonra; NORM=0 olc)
 
 
 def esitle(img, t):
