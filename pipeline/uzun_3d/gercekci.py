@@ -1146,7 +1146,9 @@ class Renderer:
         self.RW, self.RH = RW, RH
         self.ms = ctx.framebuffer(color_attachments=[ctx.renderbuffer((RW, RH), 4, samples=samples, dtype="f2")],
                                   depth_attachment=ctx.depth_renderbuffer((RW, RH), samples=samples))
-        self.res = ctx.framebuffer(color_attachments=[ctx.renderbuffer((RW, RH), 4, dtype="f2")])
+        self.res_tex = ctx.texture((RW, RH), 4, dtype="f2")     # doku: GPU son isleme dogrudan okur
+        self.res = ctx.framebuffer(color_attachments=[self.res_tex])
+        self.gpost = None
         self.shadow_tex = ctx.depth_texture((SHADOW, SHADOW))
         self.shadow_tex.compare_func = "<="
         self.shadow_tex.repeat_x = self.shadow_tex.repeat_y = False
@@ -1246,8 +1248,10 @@ class Renderer:
             vao.release()
             ibo.release()
 
-    def render(self, S, cam):
+    def render(self, S, cam, gpu=False):
+        """gpu=True: kareler ekran kartinda kalir (okuma yok); sonra gpu_son() cagrilir."""
         ctx, mgl = self.ctx, self.mgl
+        self._ao_ok = False
         opaque = [it for it in S.items if it[3].alpha >= 0.999 and not it[3].add]
         trans = [it for it in S.items if not (it[3].alpha >= 0.999 and not it[3].add)]
         # --- golge
@@ -1278,7 +1282,7 @@ class Renderer:
         pl = np.array([VPm[3] + VPm[0], VPm[3] - VPm[0], VPm[3] + VPm[1], VPm[3] - VPm[1], VPm[3] + VPm[2], VPm[3] - VPm[2]])
         pl = pl / np.linalg.norm(pl[:, :3], axis=1, keepdims=True)
         self._draw(self.p_geo, opaque, full=False, fmt_main=True, planes=pl)
-        geo = np.frombuffer(self.geo_tex.read(), np.float32).reshape(self.gh, self.gw, 4)[::-1].copy()
+        geo = None if gpu else np.frombuffer(self.geo_tex.read(), np.float32).reshape(self.gh, self.gw, 4)[::-1].copy()
         ao = None
         if S.ssao > 0 and opaque:
             self.ao_fbo.use()
@@ -1288,7 +1292,9 @@ class Renderer:
             self._set(self.p_ssao, "P", cam.P)
             self._set(self.p_ssao, "radius", float(S.ssao_r))
             self.vao_ssao.render(mgl.TRIANGLES, vertices=3)
-            ao = np.frombuffer(self.ao_tex.read(), np.uint8).reshape(self.gh, self.gw, 4)[::-1, :, 0].astype(np.float32) / 255.0
+            self._ao_ok = True
+            if not gpu:
+                ao = np.frombuffer(self.ao_tex.read(), np.uint8).reshape(self.gh, self.gw, 4)[::-1, :, 0].astype(np.float32) / 255.0
         # --- ana gecis
         if Q2:
             self._env(S)
@@ -1371,6 +1377,10 @@ class Renderer:
             ctx.depth_mask = True
             ctx.blend_func = (mgl.ONE, mgl.ONE_MINUS_SRC_ALPHA)
         ctx.copy_framebuffer(self.res, self.ms)
+        if gpu:
+            if Q2:
+                self.shadow_raw.clear(2)
+            return None, None, None
         img = np.frombuffer(self.res.read(components=4, dtype="f2"), np.float16).reshape(self.RH, self.RW, 4)[::-1, :, :3].astype(np.float32)
         if Q2:
             self.shadow_raw.clear(2)
@@ -1563,8 +1573,29 @@ def _post(S, cam, img, geo, ao, t=0.0, u8=True):
 def ciz(S, cam, t=0.0):
     S.time = t
     R = renderer()
+    if _gpu_son_uygun(R):
+        R.render(S, cam, gpu=True)
+        if R.gpost is None:
+            from gpu_post import GpuPost
+            R.gpost = GpuPost(R.ctx)
+        return R.gpost.run(S, cam, R.res_tex, R.geo_tex, R.ao_tex, R._ao_ok, W, H)
     img, geo, ao = R.render(S, cam)
     return post(S, cam, img, geo, ao, t)
+
+
+def _gpu_son_uygun(R):
+    """GPU son isleme yalniz KALITE=2, SS = 1 (ic cozunurluk = cikis) ve 4'e bolunen boyutta (gpu_post.py)."""
+    """Varsayilan: gercek ekran kartinda acik, yazilim GL'de (llvmpipe vb., bulut) kapali; GPU_SONISLEME=1/0 zorlar."""
+    sec = os.environ.get("GPU_SONISLEME", "")
+    if sec == "0" or not Q2:
+        return False
+    if sec != "1":
+        if not hasattr(R, "_donanim"):
+            ad = str(R.ctx.info.get("GL_RENDERER", "")).lower()
+            R._donanim = not any(k in ad for k in ("llvmpipe", "softpipe", "swiftshader", "software"))
+        if not R._donanim:
+            return False
+    return R.RW == W and R.RH == H and W % 4 == 0 and H % 4 == 0
 
 
 # ----------------------------------------------------------------- KALITE=2: zaman icinde birikim
@@ -1587,6 +1618,9 @@ def birikim(fn, t, fps=30, n=None, grain=0.9):
     n = ALT if n is None else n
     if not Q2 or n <= 1:
         return fn(t)
+    R = renderer()
+    if _gpu_son_uygun(R):
+        return _birikim_gpu(R, fn, t, fps, n, grain)
     acc = None
     try:
         for k in range(n):
@@ -1610,6 +1644,41 @@ def birikim(fn, t, fps=30, n=None, grain=0.9):
                                      interpolation=cv2.INTER_CUBIC) for _ in range(8)]
         out += _GRN2[key][int(round(t * fps)) % 8][..., None] * grain
     return np.clip(out, 0, 255).astype(np.uint8)
+
+
+def _grn2(h, w):
+    key = (h, w)
+    if key not in _GRN2:
+        rg = np.random.default_rng(11)
+        _GRN2[key] = [cv2.resize(rg.normal(0, 1.0, (h // 2, w // 2)).astype(np.float32), (w, h),
+                                 interpolation=cv2.INTER_CUBIC) for _ in range(8)]
+    return _GRN2[key]
+
+
+def _birikim_gpu(R, fn, t, fps, n, grain):
+    """birikim() ile ayni hesap; dogrusallastirma, toplama, ters donusum ve gren ekran kartinda (gpu_post.py)."""
+    if R.gpost is None:
+        from gpu_post import GpuPost
+        R.gpost = GpuPost(R.ctx)
+    gp = R.gpost
+    basladi = False
+    try:
+        for k in range(n):
+            _JIT[0], _JIT[1] = _halton(k + 1, 2) - 0.5, _halton(k + 1, 3) - 0.5
+            _SEED[0] = (k * 7.13 + t * 3.1) % 97.0
+            dt = ((k + 0.5) / n - 0.5) / fps
+            im = np.ascontiguousarray(fn(t + dt))
+            if not basladi:
+                h, w = im.shape[:2]
+                gp.bir_basla(w, h)
+                basladi = True
+            gp.bir_ekle(im)
+    finally:
+        _JIT[0] = _JIT[1] = 0.0
+        _SEED[0] = 0.0
+    gi = int(round(t * fps)) % 8
+    garr = _grn2(h, w)[gi] if grain > 0 else None
+    return gp.bir_bitir(n, garr, (h, w, gi), grain)
 
 
 def _to_srgb(lin):
