@@ -1,16 +1,16 @@
-# Haftalık ders (2026-11-30)
+# Haftalık ders (2026-12-06)
 
 ## Bu hafta için TEK düzeltme
 
-- "Mit mi, gerçek mi?" videolarında hükmü ("Mit." / "Gerçek.") ilk 10 saniyede söyleme. Açılış sorusundan sonra önce somut bir nesne ya da sahneyle kanıtı göster; hükmü kapanıştan hemen önce söyle. (Başlık ve "Mit mi, gerçek mi?" ifadesi açılışta kalabilir; değişen yalnız cevabın yeri.)
+- Açılış cümlesini "somut nesne + kaynaklı sayı + ama" çelişkisiyle kur: önce gözle görülen bir nesne, sonra kaynaktaki sayı, sonra beklentiyi bozan "ama" (örnek: "Bu borulardaki su 300 dereceyi geçiyor. Ama kaynamıyor." / "Suyun içinde duruyor, ama ortası yaklaşık 930 derece."). Genel "X olursa ne olur?" sorusuyla ya da soyut bir iddiayla açma. Sayı yalnız videonun kaynağında geçen sayı olsun.
 
 ## Gerekçe
 
-- YouTube tutma eğrisinde altı Short'un hepsinde en sert erken düşüş 4,5-8. saniyede; metni olan iki Mit videosunda bu an tam cevabın söylendiği yer (Ay: "… gerçek." sonrası 5-16 sn'de izleyici oranı 1,01 → 0,46; Uranyumun hepsi: "Mit." sonrası 4,5-8 sn'de 1,03 → 0,71).
-- 23-29 Kasım ortalama izlenme yüzdesi: Mit videoları (Muz, Uranyumun hepsi, Ay) %47,8; cevabı başta vermeyen diğer Shorts (Çekirdek, Uranyum-kömür, Kayıp kütle, Nötron, Fisyon) %65,9.
-- Ay bir stadyuma sığar mı? 1.216 izlenmeyle çok gösterildi ama ortalama izlenme %40,7 ile haftanın en düşüğü; izleyicinin yarısından fazlası 16. saniyeden önce çıktı.
+- Bu kalıpla açılan iki video haftanın açık ara en iyileri: Pelet 930 °C toplam 16.125 izlenme (IG 9.925, TikTok 5.110, YT 1.090), Su 300 °C 5.959 (TikTok 2.410); diğer yedi Short 2.249-3.696 arasında, TikTok'ta 126-277'de kaldı.
+- YouTube'da kaydırmadan izlemeye devam edenlerin payı (engaged/izlenme) bu iki videoda %61 ve %55; "Reaktörün suyu ısınırsa ne olur?" açılışında %31 (YT 260 izlenme), "Bir reaktörün içinde zehir var…" açılışında %41 (YT 289).
+- Açılış puanı ayırt etmedi (10 puanlı açılışlar hem en iyi hem en kötü videolarda); ayıran kalıp. Geçen haftanın "… olursa ne olur?" önerisi bu hafta en düşük videoyu verdi; somut nesne önerisi sayıyla birleşince işe yaradı.
 
 ## Konu/format önerisi
 
-- 21:00 slotuna en güçlü konuyu koyma: YouTube ömür boyu izlenme ortalaması 12:10 ≈ 1.188, 18:10 ≈ 976, 21:00 ≈ 600 (iki günlük 21:00 videoları bile 807 ve 705'te kaldı). Instagram ve TikTok'ta saat farkı yok.
-- Açılışta sayı yerine somut sahne ya da gündelik nesne: haftanın en hızlı başlayanı "Uçak kalkıyor…" (1 günde YouTube 1.135), sayıyla açılan "Bin nötrondan…" 603'te kaldı; nişte de yüksek izlenen başlıklar "… olursa ne olur?" senaryo sorusu ve gündelik nesne kalıbında. Az veri; gelecek hafta tutma eğrisiyle doğrulanacak.
+- Başlıkta sayı ya da ölçü kullan ("kaç derece", "300 °C"): sayı başlıklı iki video ortalama ≈ 11.040 toplam izlenme; "Mit mi, gerçek mi?" ≈ 3.110, "60 saniyede" ≈ 2.700.
+- Yayın arası verme: 3-4 Aralık'ta Short yokken YouTube günlük kanal izlenmesi 1.734'ten 303'e indi. Saat (12/15/18) farkı bu hafta içerik farkından ayrılamadı.
