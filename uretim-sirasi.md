@@ -13,3 +13,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Santralin çevresindeki iki daire ne? (izleyici önerisi 2, acil durum bölgeleri) -> santral-cevresindeki-iki-daire-ne.mp4 (bulut oturumu, 2026-12-05T06:25Z; bulut render'ı bitmedi; yerel üretici devraldı 2026-12-05T23:06:20Z)
 - STOKTA: Bir nükleer reaktör kamyona sığar mı? (Bölüm 10, mikroreaktör) -> nukleer-reaktor-kamyona-sigar-mi.mp4 (yerel üretici, 2026-12-05T18:31Z)
 - STOKTA: Sarı pasta nedir? (uranyum değirmeni, yellowcake) -> sari-pasta-nedir.mp4 (yerel üretici, 2026-12-05T23:22:21Z)
+- ÜRETİLİYOR: Yüzde 1 farkla uranyum nasıl ayrılır? (Bölüm 4, gaz santrifüjü) -> santrifuj-uranyumu-nasil-ayirir.mp4 (yerel üretici, 2026-12-06T18:31Z)
