@@ -162,7 +162,7 @@ def difuzyon_sahne(t, cam, n=26):
     """eski gaz difuzyonu: cok uzun salonda art arda hantal kademe birimleri (zar kutulari), aralarinda kalin borular."""
     S = Sahne()
     ic_ortam(S, 0.95)
-    S.fog = (0.035, 0.0, -100, 0.75)
+    S.fog = (0.018, 0.0, -100, 0.6)
     dz = 5.0
     Lz = n * dz + 20
     S.shadow_box = ((0, 2, -20), 30)
@@ -196,11 +196,11 @@ lcam, gcam = ryk.lcam, ryk.gcam
 
 
 def sh_k1(u, t):        # acilis: kesitli santrifuj, karisik gaz doner
-    return ryk.kesit_sahne(t, u, lcam(u, (1.5, 2.3, 2.7), (1.3, 2.25, 2.35), (0, 1.9, 0), (0, 1.95, 0), 44, ap=0.1, near=0.02))
+    return ryk.kesit_sahne(t, u, lcam(u, (1.9, 2.4, 3.3), (1.7, 2.35, 3.0), (0, 1.9, 0), (0, 1.95, 0), 44, ap=0.1, near=0.02))
 
 
 def sh_k1b(u, t):       # iki uranyum turu: kesit, yakin, ust kisim
-    return ryk.kesit_sahne(t, u, lcam(u, (0.55, 3.0, 0.8), (0.5, 2.9, 0.72), (0, 2.6, 0), (0, 2.55, 0), 40, ap=0.15, near=0.02),
+    return ryk.kesit_sahne(t, u, lcam(u, (0.95, 3.0, 1.4), (0.88, 2.95, 1.28), (0, 2.6, 0), (0, 2.55, 0), 40, ap=0.15, near=0.02),
                            ayris=0.25 * sm(u / 2.0))
 
 
@@ -245,11 +245,11 @@ def sh_s3(u, t):        # uranyum gaz halinde: salon, boru hatlarinda gaz
 
 
 def sh_k2(u, t):        # santrifujde cok yuksek hizla doner
-    return ryk.kesit_sahne(t, u, lcam(u, (0.9, 1.9, 1.5), (0.78, 1.95, 1.32), (0, 1.9, 0), (0, 1.95, 0), 44, ap=0.1, near=0.02))
+    return ryk.kesit_sahne(t, u, lcam(u, (1.3, 2.0, 2.2), (1.15, 2.0, 1.95), (0, 1.9, 0), (0, 1.95, 0), 44, ap=0.1, near=0.02))
 
 
 def sh_k3(u, t):        # agir molekuller duvara
-    return ryk.kesit_sahne(t, u, lcam(u, (0.5, 2.3, 0.75), (0.45, 2.25, 0.68), (0, 2.1, 0), (0, 2.05, 0), 40, ap=0.15, near=0.02),
+    return ryk.kesit_sahne(t, u, lcam(u, (0.85, 2.3, 1.3), (0.78, 2.25, 1.18), (0, 2.1, 0), (0, 2.05, 0), 40, ap=0.15, near=0.02),
                            ayris=sm((t - Z["agir"]) / 1.0), hafif=sm((t - Z["hafif"]) / 1.0))
 
 
@@ -373,10 +373,10 @@ def kapanis(img, t):
     for _ in range(2):
         koyu_kutu(img, 60, 380, 1020, 760, fade(t, END0 - 1.4, END0 + 1.8))
         koyu_kutu(img, 250, 1615, 830, 1705, fade(t, Z["devami"] - 0.1, Z["devami"] + 0.3))
-    label(img, "KAYNAKLAR", 540, 430, fade(t, END0 + 0.1, END0 + 0.6), 50, CYAN, F_B)
+    label(img, "KAYNAKLAR", 540, 430, fade(t, END0 + 0.1, END0 + 0.45), 50, CYAN, F_B)
     rows = ["ABD Nükleer Düzenleme Kurulu (NRC),", "Uranium Enrichment", "ABD Enerji Bakanlığı (DOE),", "Nuclear Fuel Cycle"]
     for i, r in enumerate(rows):
-        label(img, r, 540, 520 + i * 56, fade(t, END0 + 0.2 + 0.1 * i, END0 + 0.8 + 0.1 * i), 36,
+        label(img, r, 540, 520 + i * 56, fade(t, END0 + 0.2 + 0.08 * i, END0 + 0.55 + 0.08 * i), 36,
               WHITE if i % 2 == 0 else MUTED, F_SB if i % 2 == 0 else F_M, 990)
     k = fade(t, Z["takip"] - 0.3, Z["takip"] + 0.1)
     pulse = 1.0 + 0.04 * math.sin(max(0.0, t - Z["takip"]) * 4.0)
@@ -389,7 +389,7 @@ def kapanis(img, t):
 
 # ----------------------------------------------------------------- parlaklik esitleme (PARLAMA YOK kurali)
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = [87.9, 88.1, 88.5, 88.7, 89.7, 96.2, 96.4, 97.1, 95.3, 94.5, 95.3, 92.5, 81.2, 77.2, 76.5, 87.2, 88.9, 84.0, 79.5, 72.2, 63.3, 62.8, 66.2, 75.5, 77.3, 78.0, 76.4, 67.0, 62.3, 60.3, 62.3, 71.0, 80.9, 87.6, 94.3, 95.5, 99.8, 101.6, 101.8, 91.9, 92.0, 92.3, 92.5, 92.7, 93.3, 97.0, 97.2, 96.8, 88.8, 88.8, 88.6, 89.2, 89.5, 86.2, 86.4, 89.2, 101.7, 105.9, 106.9, 106.6, 107.8, 107.1, 101.6, 101.1, 95.1, 89.4, 78.4, 68.8, 64.3, 60.2, 58.9, 59.2, 59.1, 58.8, 58.0, 55.1, 55.7, 56.6, 53.3, 53.4, 53.5, 55.7, 63.5, 70.5, 80.4, 90.9, 95.1, 94.9, 95.3, 87.5, 78.7, 72.6, 63.7, 59.7, 55.1, 51.6]   # 2026-12-06 ham olcum (NORM=0 olc)
+HEDEF = [86.2, 86.4, 86.6, 86.8, 87.2, 89.5, 89.7, 90.2, 92.1, 94.5, 95.3, 92.5, 81.2, 77.2, 76.5, 87.2, 88.9, 84.0, 79.5, 72.2, 63.3, 62.8, 66.2, 75.5, 77.3, 78.0, 76.4, 67.0, 62.3, 60.3, 62.3, 71.0, 80.9, 87.6, 94.3, 95.5, 99.8, 101.6, 101.8, 89.6, 89.7, 90.0, 90.2, 90.5, 90.8, 91.0, 91.4, 91.3, 88.8, 88.8, 88.6, 89.2, 89.5, 86.2, 86.4, 89.2, 101.7, 105.9, 106.9, 106.6, 107.8, 107.1, 101.6, 101.1, 95.1, 89.4, 78.4, 68.8, 64.3, 60.2, 58.9, 59.2, 59.1, 58.8, 57.9, 54.9, 55.6, 56.6, 53.8, 53.9, 54.0, 56.0, 63.8, 70.5, 80.4, 90.9, 95.1, 94.9, 95.3, 87.5, 79.2, 72.6, 63.7, 59.7, 55.1, 51.6]   # 2026-12-06 ham olcum (NORM=0 olc, analiz turu 1 sonrasi)
 
 
 def esitle(img, t):
