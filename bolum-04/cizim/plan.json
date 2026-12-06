@@ -1,0 +1,12 @@
+{
+ "bolum": 4,
+ "ad": "yakit",
+ "betik": "pipeline/uzun_3d/bolum04.py",
+ "fps": 60,
+ "kare": 35858,
+ "env": {
+  "KALITE": "2",
+  "KALITE_CIKIS": "1440"
+ },
+ "venc": "-c:v libx264 -preset slow -crf 18 -maxrate 10M -bufsize 20M -profile:v high -pix_fmt yuv420p -g 120"
+}

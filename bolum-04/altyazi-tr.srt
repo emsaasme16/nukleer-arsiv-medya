@@ -1,0 +1,753 @@
+1
+00:00:01,100 --> 00:00:06,147
+Bir masanın üzerinde, bir dikiş yüksüğünün
+yanında küçük, koyu gri bir silindir
+
+2
+00:00:06,197 --> 00:00:06,670
+duruyor.
+
+3
+00:00:06,720 --> 00:00:08,630
+Boyu yüksükten büyük değil.
+
+4
+00:00:08,680 --> 00:00:10,570
+Bu bir uranyum yakıt peleti.
+
+5
+00:00:10,620 --> 00:00:15,213
+ABD Enerji Bakanlığı'na göre yüksük
+büyüklüğündeki tek bir pelet, bir ton
+
+6
+00:00:15,263 --> 00:00:16,890
+kömür kadar enerji içerir.
+
+7
+00:00:16,940 --> 00:00:21,892
+Geçen bölümün sonunda bir soru sormuştuk:
+madenden çıkan uranyum, reaktöre giren bu
+
+8
+00:00:21,942 --> 00:00:24,210
+küçük seramik peletlere nasıl dönüşür?
+
+9
+00:00:24,260 --> 00:00:26,310
+Bu yolculuk bir taşla başlıyor.
+
+10
+00:00:26,360 --> 00:00:31,751
+Enerji Bakanlığı yolun bu ilk yarısını beş
+adımda sayar: madencilik, öğütme,
+
+11
+00:00:31,801 --> 00:00:34,870
+dönüştürme, zenginleştirme ve yakıt
+üretimi.
+
+12
+00:00:34,920 --> 00:00:40,696
+Her adımda uranyum başka bir biçime girer:
+taş, sarı bir toz, bir gaz, yeniden bir
+
+13
+00:00:40,746 --> 00:00:42,350
+toz ve sonunda seramik.
+
+14
+00:00:42,400 --> 00:00:46,290
+En zor adım ise bir mutfak işine benziyor:
+pirinç ayıklamaya.
+
+15
+00:00:46,340 --> 00:00:47,730
+Bir tepsi pirinci düşün.
+
+16
+00:00:47,780 --> 00:00:49,930
+Tanelerin neredeyse hepsi aynı.
+
+17
+00:00:49,980 --> 00:00:52,490
+Ama işine yarayacak olanlar binde yedi.
+
+18
+00:00:52,540 --> 00:00:56,150
+Senin görevin, bu az sayıdaki taneyi
+tepside çoğaltmak.
+
+19
+00:00:56,200 --> 00:01:00,555
+Bugün o tepsiye nasıl ulaşıldığını ve
+tanelerin nasıl ayıklandığını adım adım
+
+20
+00:01:00,605 --> 00:01:01,250
+izleyeceğiz.
+
+21
+00:01:02,340 --> 00:01:05,890
+Kurak bir vadide basamak basamak inen dev
+bir çukur.
+
+22
+00:01:05,940 --> 00:01:09,650
+Kenarlarında damperli kamyonlar ağır ağır
+tırmanıyor.
+
+23
+00:01:09,700 --> 00:01:15,202
+Enerji Bakanlığı'na göre uranyum cevheri
+üç yolla çıkarılır: açık ocak, yeraltı
+
+24
+00:01:15,252 --> 00:01:16,910
+madeni ve yerinde çözme.
+
+25
+00:01:16,960 --> 00:01:22,050
+Cevher yüzeye yakınsa üstündeki kaya
+kaldırılır ve geriye bu açık ocak kalır.
+
+26
+00:01:22,100 --> 00:01:25,210
+Cevher derindeyse yeraltına galeriler
+kazılır.
+
+27
+00:01:25,260 --> 00:01:29,643
+Bu yolda yüzey daha az bozulur ve cevhere
+ulaşmak için çok daha az malzeme
+
+28
+00:01:29,693 --> 00:01:30,250
+çıkarılır.
+
+29
+00:01:30,300 --> 00:01:33,170
+Ama yeraltı madenlerinde özel bir önlem
+gerekir.
+
+30
+00:01:33,220 --> 00:01:36,450
+Havadaki radon gazına karşı havalandırma
+güçlendirilir.
+
+31
+00:01:36,500 --> 00:01:38,970
+Üçüncü yolda ise hiç kaya çıkarılmaz.
+
+32
+00:01:39,020 --> 00:01:42,630
+Bakanlığa göre bu yöntem artık dünyada
+daha sık kullanılıyor.
+
+33
+00:01:42,680 --> 00:01:47,228
+Oksijenle zenginleştirilmiş yeraltı suyu,
+çok gözenekli bir cevher katmanının
+
+34
+00:01:47,278 --> 00:01:49,890
+içinden dolaştırılır ve uranyum oksidi
+çözer.
+
+35
+00:01:49,940 --> 00:01:52,630
+Sonra bu su yüzeydeki tesise pompalanır.
+
+36
+00:01:52,680 --> 00:01:57,424
+Nükleer Düzenleme Kurulu'na göre bu
+çözelti bir dizi kuyudan cevhere basılır,
+
+37
+00:01:57,474 --> 00:02:01,650
+başka kuyulardan toplanır ve işleme
+tesisinde uranyum sudan ayrılır.
+
+38
+00:02:01,700 --> 00:02:05,490
+Kurula göre ABD'de bu türden yaklaşık 14
+tesis bulunuyor.
+
+39
+00:02:05,540 --> 00:02:08,510
+Bakanlığa göre bu yöntem toprağı daha az
+bozar.
+
+40
+00:02:08,560 --> 00:02:12,650
+Hangi yol seçilirse seçilsin, elde edilen
+şey henüz yakıt değildir.
+
+41
+00:02:12,700 --> 00:02:15,470
+Önce uranyumu taşın geri kalanından
+ayırmak gerekir.
+
+42
+00:02:16,620 --> 00:02:19,230
+Kamyonlar cevheri değirmene getirir.
+
+43
+00:02:19,280 --> 00:02:24,059
+Nükleer Düzenleme Kurulu, geleneksel bir
+uranyum değirmenini kimyasal bir tesis
+
+44
+00:02:24,109 --> 00:02:25,050
+olarak tanımlar.
+
+45
+00:02:25,100 --> 00:02:30,065
+Bu değirmenler genellikle nüfusun seyrek
+olduğu yerlerde kurulur ve yaklaşık 160
+
+46
+00:02:30,115 --> 00:02:33,430
+kilometrelik bir çevredeki madenlerin
+cevherini işler.
+
+47
+00:02:33,480 --> 00:02:35,770
+Önce cevher küçük parçalara kırılır.
+
+48
+00:02:35,820 --> 00:02:40,170
+Sonra uranyum, çoğunlukla sülfürik asitle
+çözülerek kayadan alınır.
+
+49
+00:02:40,220 --> 00:02:45,090
+Kurula göre bu işlem cevherdeki uranyumun
+%90 ile %95'ini çıkarır.
+
+50
+00:02:45,140 --> 00:02:50,516
+Asit, uranyumla birlikte molibden,
+vanadyum, demir ve kurşun gibi başka ağır
+
+51
+00:02:50,566 --> 00:02:51,890
+metalleri de çözer.
+
+52
+00:02:51,940 --> 00:02:56,890
+Çözeltideki uranyum oksit çöktürülür,
+kurutulur ve genellikle ısıtılır.
+
+53
+00:02:56,940 --> 00:02:59,850
+Ortaya çıkan toz sarımsı bir renktedir.
+
+54
+00:02:59,900 --> 00:03:02,430
+Bu yüzden ona sarı pasta denir.
+
+55
+00:03:02,480 --> 00:03:06,230
+Kurula göre sarı pasta 55 galonluk
+varillere doldurulur.
+
+56
+00:03:06,280 --> 00:03:09,010
+Bu da yaklaşık 208 litre eder.
+
+57
+00:03:09,060 --> 00:03:11,550
+Peki taşın geri kalanı ne olur?
+
+58
+00:03:11,600 --> 00:03:16,230
+Enerji Bakanlığı'na göre kaya malzemesinin
+neredeyse tamamı atık olarak kalır.
+
+59
+00:03:16,280 --> 00:03:20,830
+Bu atık, düşük yoğunlukta uzun ömürlü
+radyoaktif maddeler ve ağır metaller
+
+60
+00:03:20,880 --> 00:03:22,910
+içerdiği için çevreden yalıtılır.
+
+61
+00:03:22,960 --> 00:03:27,230
+Kurula göre atığın içinde kalan radyum
+bozunarak radon gazı üretir.
+
+62
+00:03:27,280 --> 00:03:32,609
+Bu yüzden atık, toprağa açılmış ve plastik
+bir astarla kaplanmış bir havuza konur,
+
+63
+00:03:32,659 --> 00:03:35,930
+sonra üstü bir toprak tabakasıyla ve suyla
+örtülür.
+
+64
+00:03:35,980 --> 00:03:38,230
+Variller artık yola çıkmaya hazır.
+
+65
+00:03:38,280 --> 00:03:40,250
+Sıradaki durak, dönüştürme tesisi.
+
+66
+00:03:41,460 --> 00:03:43,790
+Variller dönüştürme tesisine varır.
+
+67
+00:03:43,840 --> 00:03:49,464
+Enerji Bakanlığı'na göre Rusya ve Çin
+dışında yalnızca üç dönüştürme tesisi var:
+
+68
+00:03:49,514 --> 00:03:51,690
+ABD'de, Kanada'da ve Fransa'da.
+
+69
+00:03:51,740 --> 00:03:56,514
+Burada sarı pasta, flor ile tepkimeye
+sokularak uranyum hekzaflorüre
+
+70
+00:03:56,564 --> 00:03:57,450
+dönüştürülür.
+
+71
+00:03:57,500 --> 00:03:58,830
+Neden bu madde?
+
+72
+00:03:58,880 --> 00:04:01,450
+Nükleer Düzenleme Kurulu iki neden sayar.
+
+73
+00:04:01,500 --> 00:04:05,130
+Birincisi, florun doğada yalnızca bir
+izotopu vardır.
+
+74
+00:04:05,180 --> 00:04:09,370
+Böylece iki uranyum türünü ayırırken flor
+ağırlık farkına karışmaz.
+
+75
+00:04:09,420 --> 00:04:12,728
+İkincisi, UF6 uygun bir işletme
+sıcaklığında gaz hâlindedir.
+
+76
+00:04:12,778 --> 00:04:16,690
+Sıradaki adım da gazla çalışır.
+
+77
+00:04:16,740 --> 00:04:22,613
+Kurula göre UF6 süreçten gaz olarak çıkar,
+soğutularak sıvılaştırılır ve 14 tonluk
+
+78
+00:04:22,663 --> 00:04:25,830
+depolama ve taşıma silindirlerine
+boşaltılır.
+
+79
+00:04:25,880 --> 00:04:29,790
+Beş gün boyunca soğurken sıvıdan katıya
+geçer.
+
+80
+00:04:29,840 --> 00:04:34,070
+Silindir, içindeki katı yükle
+zenginleştirme tesisine gönderilir.
+
+81
+00:04:34,120 --> 00:04:39,108
+Kurula göre bu tesislerde başlıca risk
+radyolojik değil kimyasaldır: flor,
+
+82
+00:04:39,158 --> 00:04:43,110
+hidroflorik asit gibi uçucu kimyasallar
+soluma riski taşır.
+
+83
+00:04:43,160 --> 00:04:48,063
+Kritiklik ise burada bir tehlike değildir,
+çünkü süreç boyunca uranyum doğal
+
+84
+00:04:48,113 --> 00:04:48,790
+hâlindedir.
+
+85
+00:04:48,840 --> 00:04:52,910
+Ama bu doğal uranyumla bir basınçlı su
+reaktörünün yakıtını yapamazsın.
+
+86
+00:04:52,960 --> 00:04:55,930
+Önce tepsideki o az sayıdaki taneyi
+çoğaltmak gerekir.
+
+87
+00:04:57,180 --> 00:04:59,190
+Şimdi pirinç tepsisine dönelim.
+
+88
+00:04:59,240 --> 00:05:07,990
+Nükleer Düzenleme Kurulu'na göre madenden
+çıkan uranyumun yaklaşık %99,3'ü U-238,
+
+89
+00:05:08,040 --> 00:05:09,970
+%0,7'si U-235'tir.
+
+90
+00:05:10,020 --> 00:05:13,750
+1.000 tanelik bir tepside bu, yalnızca 7
+tane demek.
+
+91
+00:05:13,800 --> 00:05:16,130
+İki tanenin farkı çekirdektedir.
+
+92
+00:05:16,180 --> 00:05:17,940
+İkisinde de 92 proton vardır.
+
+93
+00:05:17,990 --> 00:05:24,290
+Ama U-238'de 146, U-235'te 143 nötron
+bulunur.
+
+94
+00:05:24,340 --> 00:05:26,370
+Aradaki fark üç nötron.
+
+95
+00:05:26,420 --> 00:05:31,930
+Kurula göre ticari yakıt için U-235'in
+oranı %3 ile 5'e çıkarılır.
+
+96
+00:05:31,980 --> 00:05:35,750
+Yani 1.000 tanede 7'den, 30 ile 50 taneye.
+
+97
+00:05:35,800 --> 00:05:38,130
+Ama bu tanelerin rengi farklı değil.
+
+98
+00:05:38,180 --> 00:05:43,230
+Enerji Bakanlığı'na göre iki izotop
+arasındaki kütle farkı yalnızca %1 kadar.
+
+99
+00:05:43,280 --> 00:05:46,990
+Ayıklama tek bir farka dayanıyor: hafif ve
+ağır.
+
+100
+00:05:47,040 --> 00:05:49,450
+İlk ticari yöntem gaz difüzyonuydu.
+
+101
+00:05:49,500 --> 00:05:54,590
+Gaz, gözenekli zarlardan geçirilirdi ve
+hafif moleküller biraz daha hızlı geçerdi.
+
+102
+00:05:54,640 --> 00:05:58,981
+Kurula göre yüzlerce zar art arda
+gerekirdi ve bu tesisler çok büyük
+
+103
+00:05:59,031 --> 00:06:00,750
+miktarda elektrik harcardı.
+
+104
+00:06:00,800 --> 00:06:03,130
+Bugün bu tesisler eskimiş sayılıyor.
+
+105
+00:06:03,180 --> 00:06:08,264
+Lazerle ayırma ise hâlâ geliştirilen bir
+yöntem; Kurula göre ABD'de çalışan bir
+
+106
+00:06:08,314 --> 00:06:10,370
+lazer zenginleştirme tesisi yok.
+
+107
+00:06:10,420 --> 00:06:11,391
+Bugünkü yöntem gaz santrifüjüdür.
+
+108
+00:06:11,441 --> 00:06:17,410
+UF6 gazı bir silindirin içinde çok yüksek
+hızla döndürülür.
+
+109
+00:06:17,460 --> 00:06:22,590
+Ağır moleküller duvara doğru itilir, hafif
+olanlar merkeze yakın toplanır.
+
+110
+00:06:22,640 --> 00:06:27,358
+Biraz zenginleşen akış bir üst kademeye,
+biraz fakirleşen akış bir alt kademeye
+
+111
+00:06:27,408 --> 00:06:28,030
+gönderilir.
+
+112
+00:06:28,080 --> 00:06:32,650
+Santrifüjler hem art arda hem yan yana
+bağlanarak kaskadlar oluşturur.
+
+113
+00:06:32,700 --> 00:06:38,212
+Bakanlığa göre santrifüj yönteminde 10 ile
+20 kademe yeterli olabilir; difüzyonda bu
+
+114
+00:06:38,262 --> 00:06:40,290
+sayı 1.000 ya da daha fazlaydı.
+
+115
+00:06:40,340 --> 00:06:44,726
+Aynı miktarda ürün için difüzyonun
+harcadığı elektriğin yalnızca %5'i
+
+116
+00:06:44,776 --> 00:06:45,770
+kadarını harcar.
+
+117
+00:06:45,820 --> 00:06:48,570
+Ayıklamadan sonra tepside iki yığın kalır.
+
+118
+00:06:48,620 --> 00:06:53,435
+Bir yanda zenginleştirilmiş uranyum, öbür
+yanda U-235'i azalmış olan
+
+119
+00:06:53,485 --> 00:06:55,250
+fakirleştirilmiş uranyum.
+
+120
+00:06:55,300 --> 00:07:00,606
+Kurula göre zenginleştirme tesislerindeki
+iki başlıca tehlike, UF6 sızıntısının
+
+121
+00:07:00,656 --> 00:07:05,070
+kimyasal etkisi ve zenginleştirilmiş
+uranyumun kritiklik riskidir.
+
+122
+00:07:06,220 --> 00:07:11,850
+Zenginleştirilmiş UF6, silindirlerde katı
+hâlde yakıt üretim tesisine gelir.
+
+123
+00:07:11,900 --> 00:07:17,050
+Nükleer Düzenleme Kurulu'na göre burada
+yeniden ısıtılıp gaza çevrilir ve kimyasal
+
+124
+00:07:17,100 --> 00:07:19,810
+işlemle uranyum dioksit tozuna
+dönüştürülür.
+
+125
+00:07:19,860 --> 00:07:22,770
+Toz preslenerek peletler hâline getirilir.
+
+126
+00:07:22,820 --> 00:07:29,010
+Enerji Bakanlığı'na göre peletler 2.550
+°F'tan yüksek bir sıcaklıkta pişirilir.
+
+127
+00:07:29,060 --> 00:07:32,690
+Bu, yaklaşık 1.400 °C'nin üstü demek.
+
+128
+00:07:32,740 --> 00:07:35,930
+Pişen toz sert bir seramiğe dönüşür.
+
+129
+00:07:35,980 --> 00:07:40,785
+Bakanlığa göre peletlerin ve demetin diğer
+parçalarının ölçüleri hassas biçimde
+
+130
+00:07:40,835 --> 00:07:41,470
+denetlenir.
+
+131
+00:07:41,520 --> 00:07:44,290
+Böylece yakıtın özellikleri tutarlı olur.
+
+132
+00:07:44,340 --> 00:07:49,371
+Kurulun el kitabına göre peletler,
+yaklaşık 3,7 metre uzunluğundaki ince
+
+133
+00:07:49,421 --> 00:07:51,590
+metal tüplere üst üste dizilir.
+
+134
+00:07:51,640 --> 00:07:56,470
+Bu tüpler genellikle zirkonyum alaşımından
+yapılır ve yakıt kılıfı adını alır.
+
+135
+00:07:56,520 --> 00:08:01,627
+Tüp peletlerle dolunca helyum gazıyla
+basınçlandırılır, uçlarına tapalar takılıp
+
+136
+00:08:01,677 --> 00:08:02,410
+kaynaklanır.
+
+137
+00:08:02,460 --> 00:08:04,530
+Artık bu bir yakıt çubuğudur.
+
+138
+00:08:04,580 --> 00:08:08,110
+Çubuklar bir araya getirilerek yakıt
+demetleri oluşturulur.
+
+139
+00:08:08,160 --> 00:08:12,330
+Basınçlı su reaktörlerinde bu düzen 17 ×
+17'dir.
+
+140
+00:08:12,380 --> 00:08:17,104
+Ara ızgaralar, çubukları yaylı metal
+parçalarla birbirinden ayırır ve soğutma
+
+141
+00:08:17,154 --> 00:08:19,930
+suyunun aralarından serbestçe akmasını
+sağlar.
+
+142
+00:08:19,980 --> 00:08:24,490
+Kurula göre bir demette 264'e kadar yakıt
+çubuğu bulunabilir.
+
+143
+00:08:24,540 --> 00:08:31,375
+Böyle bir demetin kesiti yaklaşık 13 ile
+23 santimetre, boyu yaklaşık 3,7 ile 4,3
+
+144
+00:08:31,425 --> 00:08:32,150
+metredir.
+
+145
+00:08:32,200 --> 00:08:37,526
+Bakanlığa göre en yaygın reaktör olan
+basınçlı su reaktörü 150 ile 200 yakıt
+
+146
+00:08:37,576 --> 00:08:38,530
+demeti içerir.
+
+147
+00:08:38,580 --> 00:08:40,910
+Bu tesislerde de dikkat gerekir.
+
+148
+00:08:40,960 --> 00:08:46,116
+Bakanlığa göre kritikliği önlemek için
+işlem kaplarının boyutu ve biçimi özenle
+
+149
+00:08:46,166 --> 00:08:46,650
+seçilir.
+
+150
+00:08:46,700 --> 00:08:50,410
+Kurula göre bu tesislerin halk için riski
+genel olarak düşüktür.
+
+151
+00:08:51,520 --> 00:08:52,810
+Toparlayalım.
+
+152
+00:08:52,860 --> 00:08:58,475
+Bir: uranyum cevheri açık ocaktan, yeraltı
+madeninden ya da yerinde çözmeyle
+
+153
+00:08:58,525 --> 00:08:59,230
+çıkarılır.
+
+154
+00:08:59,280 --> 00:09:03,990
+İki: değirmende uranyum kayadan ayrılır ve
+sarı pastaya dönüşür.
+
+155
+00:09:04,040 --> 00:09:10,010
+Üç: sarı pasta, zenginleştirmenin istediği
+gaz için UF6'ya çevrilir.
+
+156
+00:09:10,060 --> 00:09:18,070
+Dört: santrifüj kaskadları, U-235'in
+oranını %0,7'den %3 ile 5'e çıkarır.
+
+157
+00:09:18,120 --> 00:09:24,719
+Beş: zenginleştirilmiş uranyum toza, toz
+pelete, pelet çubuğa, çubuk da demete
+
+158
+00:09:24,769 --> 00:09:25,410
+dönüşür.
+
+159
+00:09:25,460 --> 00:09:30,090
+Şimdi bu demetler reaktör kabının içinde,
+suyun altında yan yana duruyor.
+
+160
+00:09:30,140 --> 00:09:32,430
+Peki orada kim ne iş yapıyor?
+
+161
+00:09:32,480 --> 00:09:36,050
+Su, kontrol çubukları ve pompalar nasıl
+birlikte çalışıyor?
+
+162
+00:09:36,100 --> 00:09:39,270
+Bir sonraki bölümün konusu bu: reaktörün
+içi.
+
+163
+00:09:39,320 --> 00:09:42,730
+Sence pirinç tepsisinde ayıklamanın en zor
+yanı ne olurdu?
+
+164
+00:09:42,780 --> 00:09:43,430
+Yorumlara yaz.
+
