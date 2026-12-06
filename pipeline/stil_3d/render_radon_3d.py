@@ -64,7 +64,7 @@ AY = Altyazi(WORDS, O, VURGU, {("üç",): "3"}, son=END0)
 # ----------------------------------------------------------------- malzemeler (hepsi mat; parlama yok)
 TOPRAK = Mat(srgb((112, 86, 62)), 1.0, pat="toprak", scale=0.5)
 KIL = Mat(srgb((138, 104, 72)), 1.0, pat="toprak", scale=0.6)
-KAYA = Mat(srgb((122, 116, 108)), 0.95, pat="beton", scale=0.7)
+KAYA = Mat(srgb((112, 106, 98)), 0.97, pat="toprak", scale=0.35)
 TAS = Mat(srgb((84, 80, 76)), 0.95, pat="toprak", scale=1.0)
 CIM = mr.CIM_MAT
 BETON = Mat(srgb((150, 148, 142)), 0.95, pat="beton", scale=0.6)
@@ -168,7 +168,7 @@ def ev(S, T, kesik=False, ic=True, t=0.0, renk=SIVA, cati=KIREMIT):
         S.add(BOX, T @ TRS((-1.6, 0.85, -2.85), s=(2.4, 0.6, 0.25)), KANEPE)
         S.add(BOX, T @ TRS((-1.4, 0.45, -0.9), s=(1.2, 0.06, 0.7)), MASA)
         for x in (-2.2, -1.0):
-            santral.human(S, T @ TRS((x, 0.2, -2.1), ry(0.0)) @ TRS((0, -0.45, 0)), col=(0.55, 0.3, 0.25), helmet=(0.16, 0.11, 0.08))
+            santral.human(S, T @ TRS((x, 0.2, -1.5), ry(0.0)), col=(0.55, 0.3, 0.25), helmet=(0.16, 0.11, 0.08))
         S.add(CYL_LO, T @ TRS((2.6, 1.0, -2.6), s=(0.04, 1.6, 0.04)), FAN)
         S.add(CYL_LO, T @ TRS((2.6, 1.9, -2.6), s=(0.25, 0.3, 0.25)), Mat((1, 0.95, 0.85), 0.5, emi=(1.6, 1.4, 1.0), cast=False))
         S.light((2.6, 1.9, -2.4), 4.0, (1.0, 0.9, 0.75), 0.9)
@@ -509,11 +509,11 @@ def yazilar(img, t):
     kutu_satir(img, t, Z["bunu"], Z["ajansa2"] - 0.1, [("TEK YOL:", WHITE), ("ÖLÇMEK", AMBER)], 104)
     kutu_satir(img, t, Z["ajansa2"], Z["seviye"] - 0.1, [("ÖLÇÜM:", WHITE), ("UCUZ VE KOLAY", AMBER)], 92)
     kutu_satir(img, t, Z["seviye"], Z["gorunmeyen"] - 0.1, [("YÜKSEKSE:", WHITE), ("AZALTMA SİSTEMİ", AMBER)], 84)
-    kutu_satir(img, t, Z["gorunmeyen"], END0, [("GÖRÜNMEYEN GAZ", WHITE), ("ÖLÇÜLÜNCE GÖRÜNÜR", AMBER)], 76)
+    kutu_satir(img, t, Z["gorunmeyen"], END0 - 0.15, [("GÖRÜNMEYEN GAZ", WHITE), ("ÖLÇÜLÜNCE GÖRÜNÜR", AMBER)], 76, r=0.2)
 
 
 def kapanis(img, t):
-    ec = clamp01((t - END0) / 4.2)
+    ec = clamp01((t - END0) / 4.8)
     if ec <= 0:
         return img
     dark = (img.astype(np.float32) * 0.40 + np.array([6, 12, 30], np.float32) * 0.60).astype(np.uint8)
@@ -523,23 +523,23 @@ def kapanis(img, t):
     for _ in range(2):
         koyu_kutu(img, 60, 380, 1020, 760, fade(t, END0 - 1.4, END0 + 1.8))
         koyu_kutu(img, 250, 1615, 830, 1705, fade(t, Z["devami"] - 0.1, Z["devami"] + 0.3))
-    label(img, "KAYNAKLAR", 540, 430, fade(t, END0 + 0.1, END0 + 0.45), 50, CYAN, F_B)
+    label(img, "KAYNAKLAR", 540, 430, fade(t, END0 - 0.2, END0 + 0.1), 50, CYAN, F_B)
     rows = ["ABD Çevre Koruma Ajansı (EPA),", "Radionuclides: Radon", "EPA,", "Health Risk of Radon"]
     for i, r in enumerate(rows):
-        label(img, r, 540, 520 + i * 56, fade(t, END0 + 0.2 + 0.08 * i, END0 + 0.55 + 0.08 * i), 36,
+        label(img, r, 540, 520 + i * 56, fade(t, END0 - 0.1 + 0.08 * i, END0 + 0.25 + 0.08 * i), 36,
               WHITE if i % 2 == 0 else MUTED, F_SB if i % 2 == 0 else F_M, 990)
     k = fade(t, Z["takip"] - 0.3, Z["takip"] + 0.1)
     pulse = 1.0 + 0.04 * math.sin(max(0.0, t - Z["takip"]) * 4.0)
     blit(img, pill("TAKİP ET", F_XB, 120, NAVYTXT, AMBER, padx=70, pady=30, fill=AMBER, fill_a=1.0), 540, 1040,
          op=k, scale=pulse * (1.0 + 0.25 * (1 - k)))
     # Bolum 7 henuz yayinlanmadi (yayin-kaydi.md): yalniz 'DEVAMI KANALDA'
-    label(img, "DEVAMI KANALDA", 540, 1660, fade(t, Z["devami"], Z["devami"] + 0.5), 56, AMBER, F_B, 900)
+    label(img, "DEVAMI KANALDA", 540, 1660, fade(t, Z["devami"], Z["devami"] + 0.3), 56, AMBER, F_B, 900)
     return img
 
 
 # ----------------------------------------------------------------- parlaklik esitleme (PARLAMA YOK kurali)
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = [129.6, 129.6, 129.8, 130.4, 131.1, 131.5, 132.8, 132.7, 132.6, 132.4, 132.2, 131.8, 127.8, 127.3, 126.6, 125.8, 125.0, 125.2, 126.4, 127.2, 128.1, 129.0, 129.9, 115.5, 115.9, 116.3, 119.5, 119.8, 120.3, 120.8, 121.4, 121.8, 129.0, 129.0, 129.1, 129.3, 128.5, 128.5, 131.9, 150.4, 150.9, 140.6, 123.4, 115.2, 115.0, 120.1, 126.2, 125.8, 125.2, 128.2, 135.3, 136.6, 131.4, 131.1, 131.1, 131.1, 119.6, 120.1, 120.8, 121.8, 129.4, 129.9, 129.6, 118.1, 117.8, 117.5, 117.2, 128.0, 134.8, 136.2, 138.1, 137.3, 138.6, 140.5, 142.8, 135.5, 137.1, 139.6, 136.2, 131.7, 122.7, 122.7, 122.7, 122.6, 115.6, 101.4, 101.4, 115.6, 127.6, 133.5, 133.3, 131.1, 131.4, 132.3, 133.6, 142.2, 142.0, 141.5, 130.2, 116.0, 103.7, 91.0, 82.5, 76.0, 69.9]   # 2026-12-06 ham olcum (NORM=0 olc)
+HEDEF = [129.6, 129.6, 129.8, 130.4, 131.1, 131.5, 131.0, 130.9, 130.7, 130.5, 130.3, 129.9, 126.8, 126.3, 125.6, 124.8, 124.0, 124.6, 126.4, 127.2, 128.1, 129.0, 127.9, 112.2, 110.7, 111.0, 113.8, 114.0, 114.4, 114.9, 115.3, 115.6, 125.1, 125.2, 125.5, 125.9, 125.1, 125.1, 130.4, 148.7, 150.9, 140.6, 123.4, 115.2, 115.0, 120.1, 126.2, 125.8, 125.2, 127.7, 134.0, 135.3, 129.6, 129.2, 129.2, 129.1, 119.6, 120.1, 120.8, 121.8, 128.7, 129.1, 128.7, 116.4, 116.1, 115.8, 115.5, 127.4, 134.8, 136.2, 138.1, 137.5, 138.8, 140.7, 142.9, 135.5, 137.1, 139.6, 136.2, 131.8, 123.0, 123.0, 122.9, 122.8, 114.9, 100.8, 100.8, 114.9, 126.7, 131.3, 131.2, 131.0, 131.4, 132.3, 133.6, 142.2, 142.0, 141.5, 130.5, 117.3, 106.2, 93.1, 85.7, 80.0, 74.6]   # 2026-12-06 ham olcum (NORM=0 olc, analiz turu 1 sonrasi)
 
 
 def esitle(img, t):

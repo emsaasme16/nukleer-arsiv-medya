@@ -14,4 +14,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Bir nükleer reaktör kamyona sığar mı? (Bölüm 10, mikroreaktör) -> nukleer-reaktor-kamyona-sigar-mi.mp4 (yerel üretici, 2026-12-05T18:31Z)
 - STOKTA: Sarı pasta nedir? (uranyum değirmeni, yellowcake) -> sari-pasta-nedir.mp4 (yerel üretici, 2026-12-05T23:22:21Z)
 - STOKTA: Yüzde 1 farkla uranyum nasıl ayrılır? (Bölüm 4, gaz santrifüjü) -> santrifuj-uranyumu-nasil-ayirir.mp4 (yerel üretici, 2026-12-06T18:31Z)
-- ÜRETİLİYOR: Evdeki radon neden dışarıdakinin 3 katı? (Bölüm 7, radon) -> evdeki-radon-neden-3-kati.mp4 (yerel üretici, 2026-12-06T18:45Z)
+- STOKTA: Evdeki radon neden dışarıdakinin 3 katı? (Bölüm 7, radon) -> evdeki-radon-neden-3-kati.mp4 (yerel üretici, 2026-12-06T18:45Z)
+- ÜRETİLİYOR: Nükleer santral yılın yüzde kaçında çalışır? (Bölüm 6, kapasite faktörü) -> santral-yilin-yuzde-kacinda-calisir.mp4 (yerel üretici, 2026-12-06T18:57Z)
