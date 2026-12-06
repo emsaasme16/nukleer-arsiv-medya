@@ -7,33 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. reaktorun-suyu-asla-kaynamaz-mi.mp4 (48,2 sn)
-
-**YouTube başlığı:** Mit mi, gerçek mi? Reaktörün suyu asla kaynamaz #Shorts
-
-**YouTube açıklaması:**
-ABD'deki güç reaktörlerinin yaklaşık üçte ikisi basınçlı su reaktörüdür: basınçlandırıcı suyu çok yüksek basınç altında tutarak kaynamasını önler, buhar ayrı bir buhar üretecinde oluşur. Ama geri kalan yaklaşık üçte bir, kaynar su reaktörüdür. ABD Nükleer Düzenleme Kurulu'nun (NRC) Reactor Concepts Manual'ına göre burada çok saf su, çekirdeğin içinden yukarı akarken ısıyı emer ve reaktör kabının içinde su-buhar karışımı oluşur. Karışım iki kademe nem ayırıcıdan geçer, su damlacıkları ayrılır; buhar doğrudan ana türbine gider ve jeneratörü döndürür. Kullanılmayan buhar yoğuşturucuda yeniden suya döner ve pompalarla reaktör kabına geri gönderilir. Yani "reaktörün suyu asla kaynamaz" bir mit: kaynar su reaktörü suyu bilerek kaynatır. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual, Chapter 1: Nuclear Power for Electrical Generation": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/01.pdf
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Mit mi, gerçek mi? Reaktörün suyu asla kaynamaz. ABD'deki reaktörlerin yaklaşık üçte ikisinde basınç suyu sıvı tutar; ama kalan üçte birde, kaynar su reaktöründe, su çekirdekte bilerek kaynatılır. Buhar nem ayırıcılardan geçip doğrudan türbine gider. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC Reactor Concepts Manual, bölüm 1). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler (NRC Reactor Concepts Manual bölüm 1, 2026-12-05'te yeniden açılıp okundu):**
-- "Inside the reactor vessel, a steam/water mixture is produced when very pure water (reactor coolant) moves upward through the core absorbing heat."
-- "The steam/water mixture leaves the top of the core and enters two stages of moisture separation, where water droplets are removed before the steam is allowed to enter the steam line. The steam line, in turn, directs the steam to the main turbine, causing it to turn the turbine and the attached electrical generator. The unused steam is exhausted to the condenser where it is condensed into water. The resulting water (condensate) is pumped out of the condenser with a series of pumps and back to the reactor vessel."
-- "Boiling water reactors comprise about one-third of the power reactors in the United States."
-- "The pressurized water reactor (PWR) differs from the boiling water reactor in that steam is produced in the steam generator rather than in the reactor vessel. The pressurizer keeps the water that is flowing through the reactor vessel under very high pressure (more than 2,200 pounds per square inch) to prevent it from boiling ... Pressurized water reactors make up about two-thirds of the power reactors in the United States."
-
----
-
 ## 2. kullanilmis-yakit-neden-suda-bekler.mp4 (52,4 sn)
 
 **YouTube başlığı:** Kullanılmış yakıt neden suda bekler? #Shorts
