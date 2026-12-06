@@ -1,0 +1,9 @@
+dosya: bolum-04-yakit.mp4
+boyut: 514351799
+sha256: 03e757ddb3fc9b8f63e2b9e1c3e99fa96fa48ea19f0ac02c942a825ba3315645
+parca-00
+parca-01
+parca-02
+parca-03
+parca-04
+parca-05
