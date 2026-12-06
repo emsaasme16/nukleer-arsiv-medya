@@ -149,7 +149,8 @@ def sh_k1(u, t):        # nukleer santraller elektrik uretir: turbin salonu
 
 
 def sh_h1(u, t):        # %92: iletim hatti
-    return se.hat_sahne(t, cam_at((-10 + 2 * u, 3.0, 24), (2, 24, -70), 50))
+    img = se.hat_sahne(t, cam_at((-10 + 2 * u, 3.0, 24), (2, 24, -70), 50))
+    return (img.astype(np.float32) * 0.84).astype(np.uint8)          # turbin salonundan gecis: parlaklik sicramasi < %20
 
 
 def sh_d2(u, t):
@@ -178,6 +179,10 @@ def sh_y3(u, t):        # yakit degistirmeden uzun sure: cekirdek, demetler yeri
                               lambda k: 0.0, vinc=False)
 
 
+def sh_d3(u, t):        # uzun sure calisma: kondenser binasindan kuleye
+    return sk.dis_sahne(t, cam_at((140 - 20 * sm(u / 2), 70, 60), (-30, 40, -170), 46))
+
+
 def sh_y4(u, t):        # yakit 1,5-2 yilda bir yenilenir: demet kaldirilir
     x, z = yakit.core_positions()[yh.SEC[0]]
     return yh.cekirdek_kaldir(t, kc.ccam(u, (x + 1.0, 4.8, z + 1.4), (x + 0.9, 5.4, z + 1.2), (x, 4.0, z), (x, 4.8, z), 44, ap=0.06),
@@ -190,7 +195,7 @@ def sh_y5(u, t):
 
 
 def sh_t1(u, t):        # tipik reaktor 1 GW: santral, alcak
-    return sk.dis_sahne(t, cam_at((140 - 20 * sm(u / 2), 70, 60), (-30, 40, -170), 46))
+    return sk.dis_sahne(t, cam_at((60 - 25 * sm(u / 2.6), 26, 120), (-20, 70, -120), 50), poz=0.8)
 
 
 def sh_t2(u, t):        # elektrik: hat
@@ -223,7 +228,7 @@ def sh_son(u, t):
 
 SHOTS = [(-1.0, sh_a1), (2.4, sh_a2), (4.2, sh_a3), (Z["ama"] - 0.1, sh_y1), (8.2, sh_y2), (Z["amerikan"] - 0.1, sh_d1),
          (Z["nukleer"] - 0.1, sh_k1), (Z["y92b"] - 0.4, sh_h1), (16.4, sh_d2), (Z["bu2"] - 0.1, sh_g1), (20.0, sh_g2),
-         (Z["neden"] - 0.1, sh_n1), (Z["bakim"] - 1.0, sh_k2), (Z["yakit"] - 0.1, sh_y3), (Z["yakit2"] - 0.1, sh_y4),
+         (Z["neden"] - 0.1, sh_n1), (Z["bakim"] - 1.0, sh_k2), (Z["yakit"] - 0.1, sh_y3), (Z["yakit"] + 1.7, sh_d3), (Z["yakit2"] - 0.1, sh_y4),
          (Z["yakit2"] + 1.8, sh_y5), (Z["tipik"] - 0.1, sh_t1), (Z["gw"] - 0.3, sh_t2), (Z["bak3"] - 0.1, sh_c1),
          (Z["sebeke"] + 0.9, sh_c2), (Z["iki3"] - 0.1, sh_c3), (Z["aradaki"] - 0.1, sh_z1), (Z["zamanda"] - 0.4, sh_z2),
          (END0 + 1.6, sh_son)]
@@ -303,7 +308,7 @@ def kapanis(img, t):
 
 # ----------------------------------------------------------------- parlaklik esitleme (PARLAMA YOK kurali)
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = [141.3, 142.2, 143.4, 144.4, 144.9, 146.8, 146.5, 139.3, 129.9, 120.3, 112.6, 98.8, 86.7, 80.4, 74.5, 69.6, 69.7, 77.3, 82.9, 89.0, 101.5, 115.7, 123.5, 125.5, 114.7, 114.7, 114.6, 114.5, 120.2, 137.1, 144.3, 144.3, 144.2, 139.3, 139.2, 139.1, 129.7, 129.9, 130.1, 130.3, 119.5, 119.3, 125.5, 143.0, 142.5, 133.5, 125.0, 109.6, 96.2, 87.7, 76.9, 67.5, 63.2, 59.1, 55.4, 53.1, 55.7, 59.5, 67.8, 72.7, 79.1, 85.7, 82.5, 85.2, 91.5, 104.3, 118.9, 126.9, 135.3, 145.6, 154.5, 153.8, 149.6, 137.8, 137.9, 138.0, 138.1, 138.2, 127.0, 127.1, 127.3, 127.6, 127.8, 139.0, 139.0, 139.0, 139.0, 135.3, 135.5, 135.9, 150.5, 150.7, 150.6, 136.5, 122.8, 112.1, 99.9, 92.6, 84.9, 77.8]   # 2026-12-06 ham olcum (NORM=0 olc)
+HEDEF = [141.3, 142.2, 143.4, 144.4, 145.1, 146.8, 146.5, 139.3, 129.1, 120.3, 112.6, 98.8, 86.7, 80.4, 74.5, 69.6, 71.0, 77.3, 82.9, 89.0, 101.5, 115.7, 123.5, 125.5, 114.7, 114.7, 114.6, 114.5, 114.5, 120.4, 120.7, 120.7, 122.6, 139.4, 139.2, 138.1, 129.7, 129.9, 130.1, 130.3, 119.5, 121.1, 138.1, 157.0, 158.9, 154.0, 139.3, 122.2, 108.8, 102.2, 89.7, 89.7, 89.7, 89.7, 102.2, 102.2, 102.2, 102.2, 89.7, 84.3, 82.8, 78.5, 76.5, 82.1, 88.1, 100.5, 114.2, 121.9, 132.4, 145.6, 154.5, 153.8, 143.4, 137.8, 137.9, 138.0, 138.1, 137.4, 127.0, 127.1, 127.3, 127.6, 128.2, 139.0, 139.0, 139.0, 139.0, 135.3, 135.5, 135.9, 150.7, 150.7, 150.6, 136.5, 122.8, 112.0, 99.9, 92.6, 84.9, 77.8]   # 2026-12-06 ham olcum (NORM=0 olc, analiz turu 2 sonrasi)
 
 
 def esitle(img, t):
@@ -315,7 +320,7 @@ def esitle(img, t):
 
 def frame(t, yazi=None):
     yazi = (not NOTXT) if yazi is None else yazi
-    img = esitle(shots(t, SHOTS, xf=0.3), t)
+    img = esitle(shots(t, SHOTS, xf=0.5), t)
     if not yazi:
         return kapanis(img, t)
     yazilar(img, t)
