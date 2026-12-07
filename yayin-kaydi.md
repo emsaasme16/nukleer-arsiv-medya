@@ -129,3 +129,12 @@ Beş videonun görüntüsü `pipeline/stil_3d/` ile 3D olarak yeniden üretildi;
 - Oynatma listesi: Nükleer Arşiv · Sezon 1.
 - Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 2. Bölüm 2'nin bitiş ekranındaki video öğesi Bölüm 1'den Bölüm 3'e çevrildi.
 - Soru yorumu: "Sence bir araçta gecikmeli nötronların karşılığı ne olurdu? Yaz 👇 Bir sonraki bölümde neyi açıklayalım?" yazıldı ve sabitlendi.
+
+## Bölüm 4 uzun video (2026-12-07)
+
+- YouTube: https://youtu.be/flyTVwZ1fUc · "Nükleer Yakıt Nasıl Yapılır? Madenden Pelete Uranyumun Yolculuğu | Nükleer Arşiv Bölüm 4" · Herkese açık, Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 28 etiket. 2026-12-07 17:25, zamanlanmış görev, Claude in Chrome ile YouTube Studio'dan yüklendi (üst kalite, 6 parça birleştirildi, 514.351.799 bayt; içerik kontrolü bitene kadar bekleyip yayınlandı). Açıklama bolum-04/yayin.md.
+- Küçük resim: kucuk-resim-1.png ("%0,7 → %5") yüklendi; Ayrıntılar sayfasında gözle doğrulandı.
+- Altyazı: bolum-04/altyazi-tr.srt normal yazımla geldi; 0,7 sn'den kısa 8 satır birleştirildi (164 → 156), Diller sayfasında "Manuel olarak yükle" → "Zamanlama ile" ile yüklendi, düzenleyicide ilk satırlar doğrulandı, "Türkçe altyazılar yayınlandı" bildirimi göründü.
+- Oynatma listesi: Nükleer Arşiv · Sezon 1.
+- Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 3. Bölüm 3'ün bitiş ekranındaki video öğesi Bölüm 2'den Bölüm 4'e çevrildi.
+- Soru yorumu: yazılmadı (kullanıcı kararı 2026-12-07: sorular yalnız YouTube topluluk/Gönderiler'de).
