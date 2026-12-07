@@ -7,35 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 6. sari-pasta-nedir.mp4 (46,5 sn)
-
-**YouTube başlığı:** Sarı pasta nedir? #Shorts
-
-**YouTube açıklaması:**
-Adı sarı pasta (yellowcake), ama ne pasta ne de her zaman sarı. ABD Nükleer Düzenleme Kurulu'na (NRC) göre klasik bir uranyum değirmeninde kamyonlar uranyum cevherini tesise taşır; cevher önce kırılarak küçük tanelere ayrılır, sonra çoğu zaman sülfürik asitle yıkanır (liç). Bu işlem cevherdeki uranyumun yüzde 90 ila 95'ini çözüp alır. Tesis çözeltideki uranyumu derişik hale getirir; ortaya çıkan katı uranyum oksit karışımına sarımsı rengi yüzünden sarı pasta denir. Ama renk, malzemenin kurutulduğu sıcaklığa bağlıdır: sarıdan turuncuya, hatta koyu yeşile (siyahımsı) kadar değişir; kurutma sıcaklığı arttıkça malzeme koyulaşır. Sarı pasta henüz yakıt değildir: önce uranyum dönüştürme tesisine gider, yakıt ancak yakıt çevriminin sonraki aşamalarında yapılır. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Conventional Uranium Mills": https://www.nrc.gov/materials/uranium-recovery/extraction-methods/conventional-mills
-- ABD Nükleer Düzenleme Kurulu (NRC), Sözlük, "Yellowcake": https://www.nrc.gov/education-regulatory-research/glossary/yellowcake
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Sarı pasta nedir? Uranyum cevheri kırılır, sülfürik asitle yıkanır; uranyumun %90-95'i çözülür. Derişip kuruyunca geriye katı bir uranyum oksit karışımı kalır. Rengi kurutma sıcaklığına göre sarıdan turuncuya, koyu yeşile kadar değişir. Ve henüz yakıt değildir: önce dönüştürme tesisine gider. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler (NRC, 2026-12-06'da yerel üreticide yeniden açılıp okundu):**
-- "Trucks deliver uranium ore to the mill, where it is crushed into smaller particles before being extracted (or leached). In most cases, sulfuric acid is the leaching agent, but alkaline solutions can also be used to leach the uranium from the ore."
-- "(In addition to extracting 90 to 95 percent of the uranium from the ore, the leaching agent also extracts several other "heavy metal" constituents ...)"
-- "The mill then concentrates the extracted uranium to produce a material, which is called "yellowcake" because of its yellowish color."
-- "Finally, the yellowcake is transported to a uranium conversion facility, where it is processed through the stages of the nuclear fuel cycle to produce fuel for use in nuclear power reactors."
-- Sözlük: "The solid form of mixed uranium oxide, which is produced from uranium ore in the uranium recovery (milling) process. The material is a mixture of uranium oxides, which can vary in proportion and color from yellow to orange to dark green (blackish) depending on the temperature at which the material is dried (which affects the level of hydration and impurities), with higher drying temperatures producing a darker and less soluble material."
-
----
-
 ## 7. santrifuj-uranyumu-nasil-ayirir.mp4 (48,4 sn)
 
 **YouTube başlığı:** Yüzde 1 farkla uranyum nasıl ayrılır? #Shorts
