@@ -7,35 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 5. santral-cevresindeki-iki-daire-ne.mp4 (56,7 sn)
-
-**YouTube başlığı:** Santralin çevresindeki iki daire ne? #Shorts
-
-**YouTube açıklaması:**
-Her nükleer santralin çevresine haritada iki daire çizilir: acil durum planlama bölgeleri. ABD Nükleer Düzenleme Kurulu'na (NRC) göre ilk daire yaklaşık 10 mil (≈ 16 km) yarıçaplıdır; buradaki başlıca kaygı, havaya karışan radyoaktif maddenin solunmasıdır. İkinci daire yaklaşık 50 mil (≈ 80 km) yarıçaplıdır; buradaki kaygı, radyoaktiviteyle kirlenmiş yiyecek ve suyun tüketilmesidir. Ciddi bir kazada sızıntı her yöne değil rüzgârla gider ve uzaklaştıkça genişleyip seyrelir. Bu yüzden en ağır alarmda (General Emergency) genellikle en az santralin çevresindeki 2 millik (≈ 3 km) halka ile rüzgâr yönündeki 5 millik (≈ 8 km) bölge boşaltılır; bu "anahtar deliği" biçimidir. 10 millik bölgenin geri kalanındakilere büyük olasılıkla içeride kalmaları söylenir. Her santral işletmecisi bu planı yerel yetkililerle en az iki yılda bir tatbikatta sınamak zorundadır. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Emergency Preparedness at Nuclear Power Plants": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-emergency-preparedness-at-nuclear-power-plants
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Santralin çevresindeki iki daire ne? İlk daire ≈ 16 km: havadaki maddeyi solumamak için. İkinci daire ≈ 80 km: kirlenmiş yiyecek ve su için. Ciddi bir kazada herkes gitmez; sızıntı rüzgârla gider, en az ≈ 3 km'lik halka ve rüzgâr yönünde ≈ 8 km boşaltılır: bir anahtar deliği. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler (NRC, "Backgrounder on Emergency Preparedness at Nuclear Power Plants", 2026-12-05'te yerel üreticide yeniden açılıp okundu):**
-- "The plume exposure pathway EPZ extends about 10 miles in radius around a plant." / "Its primary concern is the exposure of the public to, and the inhalation of, airborne radioactive contamination."
-- "The ingestion pathway EPZ extends about 50 miles in radius around a plant." / "Its primary concern is the ingestion of food and liquid that is contaminated by radioactivity."
-- "In most cases, the release of radioactive material from a plant during a major incident would move with the wind, not in all directions surrounding the plant. The release would also expand and become less concentrated as it travels away from a plant."
-- "Generally as a minimum, in the event of a General Emergency, a two-mile ring around the plant is evacuated, along with people living in the 5-mile zone directly downwind and slightly to either side of the projected path of the release. This "keyhole" pattern (Figure 1) helps account for potential wind shifts and fluctuations in the release path."
-- "Also in response to a General Emergency, people living in the remainder of the 10-mile zone will most likely be advised to go indoors to monitor Emergency Alert System broadcasts."
-- "Each plant operator is required to exercise its emergency plan with offsite authorities at least once every two years ..."
-
----
-
 ## 6. sari-pasta-nedir.mp4 (46,5 sn)
 
 **YouTube başlığı:** Sarı pasta nedir? #Shorts
