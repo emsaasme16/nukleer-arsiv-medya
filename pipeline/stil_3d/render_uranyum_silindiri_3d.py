@@ -286,7 +286,7 @@ def sh_a2(u, t):        # ama zincirleme tepkime imkansiz: sira boyunca yan kaym
 
 
 def sh_s1(u, t):        # sari pasta: tepsi yakin
-    return sp.kurutma_sahne(t, cam_at((16.0 - 0.6 * u, 3.8, 7.5), (8.5, 0.8, -0.5), 44), dolu=0.9)
+    return sp.kurutma_sahne(t, cam_at((9.4 - 0.4 * u, 4.6, 4.6), (5.4, 0.6, 0.0), 44), dolu=0.9)
 
 
 def sh_s2(u, t):        # variller tirla donusturme tesisine

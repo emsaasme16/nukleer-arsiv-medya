@@ -95,6 +95,30 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 10. uranyum-silindiri-patlar-mi.mp4 (52,4 sn)
+
+**YouTube başlığı:** 14 tonluk uranyum silindiri patlar mı? #Shorts
+
+**YouTube açıklaması:**
+Dönüştürme tesisinde uranyum, 14 tonluk çelik silindirlere doldurulur; ama burada zincirleme tepkime mümkün değildir. ABD Nükleer Düzenleme Kurulu'na (NRC) göre madenden gelen sarı pasta 55 galonluk varillerle dönüştürme tesisine gönderilir; burada flor ile tepkimeye sokularak uranyum hekzaflorüre (UF6) dönüştürülür. UF6 süreçten gaz olarak çıkar, soğutularak sıvılaştırılır ve 14 tonluk depolama ve taşıma silindirlerine boşaltılır; beş gün boyunca soğurken sıvıdan katıya geçer. Kurula göre bu tesislerdeki başlıca riskler radyolojik olmaktan çok kimyasaldır: flor, hidroflorik asit ve uranil florür bir sızıntıda solunursa zarar verebilir; süreçte kullanılan hidrojen gazı ise yanıcıdır ve patlama tehlikesi yaratabilir. Nükleer kritiklik ise bu tesislerde bir tehlike değildir, çünkü süreç boyunca uranyum doğal hâlindedir; Kurula göre kritiklik mümkün değildir. Tehlike atomda değil, kimyada. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Uranium Conversion": https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/uranium-conversion
+
+Devamı kanalda: Bölüm 4.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+14 tonluk uranyum silindiri patlar mı? Dönüştürme tesisinde sarı pasta flor ile tepkimeye girer, UF6 olur; gaz olarak çıkar, sıvılaştırılıp 14 tonluk silindirlere boşaltılır ve 5 günde katılaşır. ABD Nükleer Düzenleme Kurulu'na (NRC) göre riskler radyolojikten çok kimyasal: flor, hidroflorik asit, yanıcı hidrojen. Uranyum doğal olduğu için zincirleme tepkime (kritiklik) mümkün değil. Kaynak: NRC, Uranium Conversion. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC, "Uranium Conversion" (2026-12-07 açılıp okundu): "it is packaged in 55 gallon drums and sent to the uranium conversion plant"; "the yellow cake is processed and is then reacted with fluorine to create uranium hexafluoride (UF6)"; "The UF6 exits the process as a gas which is then cooled to a liquid and drained into 14-ton storage and transport cylinders. As the UF6 cools over the course of five days, it transitions from a liquid to a solid."; "the primary risks associated with conversion are more chemical than radiological"; "fluorine, hydrofluoric acid, and uranyl fluoride. These chemical forms contribute to risks associated with inhalation if a release occurred"; "hydrogen gas (a gas that is flammable and could create an explosion hazard)"; "Nuclear criticality is not a hazard at these facilities because the nuclear material consists of natural uranium throughout the process. Therefore, criticality is not possible."
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -277,3 +301,10 @@ Takip et · Kaydet 🔖
 - Still/parlama ön kontrolü (yerel, KALITE=2, 26 + 26 + 3 still): ilk turda "Bu" kelimesinin ilk geçişi alındığı için "EN YÜKSEK" yazısı açılışta çıkıyordu → ikinci geçiş; iki kömür santrali kadrajdan taşıyordu → santraller yaklaştırıldı, kamera geri çekildi. Otomatik ölçüm (yazısız, 0,5 sn): NORM=0 en kötü sıçrama %55,4 → HEDEF eklendi; NORM=1 en kötü ≥245 oranı %0,23, sıçrama %18,4 (geçti). Kapanış 3,9 sn, yalnız "DEVAMI KANALDA" (Bölüm 6 yayınlanmadı).
 - Kalan ElevenLabs karakteri (hesap, üç videodan sonra) ≈ 174.180 − 1.233 − 1.298 − 1.216 ≈ 170.430 / 264.176.
 - Render: yerel GPU (RTX 4060), 6,2 dk (2. tur 6,7 dk, 3. tur 6,6 dk), 6 işçi; 3.015 kare (60 fps), 55,8 MB; LUFS/tepe -14,1 / -2,5 dBFS; Analiz (25 kare, 2 sn arayla, 2 düzeltme turu): 1. tur → 14,5 sn'de türbin salonu → iletim hattı kesmesinde parlaklık sıçraması %21,4, 25-29 sn arası su altı çekirdek planı 3,6 sn ve neredeyse boş → plan ikiye bölündü (santral dış planı eklendi), geçişler 0,5 sn; 2. tur → sıçrama sürdü (%21,5) → iletim hattı planı %16 kısıldı, HEDEF yenilendi; tüm dilimler her turda yeniden çizildi; son: eksik yok / kalan: kömür santrali planları puslu, uzak; parlama kontrolü: düzeltildi (still ön ölçümü sıçrama %55,4 → HEDEF ile %18,4; final ≥245 en kötü %0,00 yazı bantları hariç, sıçrama %18,5).
+- uranyum-silindiri-patlar-mi.mp4 (2026-12-07, yerel üretici): ElevenLabs flow DL7JcL5IqwZS9W4NwNHX, ana generation Wlwm8NUjqTerTcNlBouw (eleven_v4, Can Seçkin rSuyucEH95GpZEfLV0AM, [curious] ... [calm] Devamı kanalda. Takip et, kaçırma.), kapanış varyantı VwpkAWinJX3Io7ocl87m; ham ses 50,24 sn, birleşik 50,41 sn. Harcanan kredi: 787 (ana) + 94 (kapanış) + 276 (bağımsız transkript) = 1.157.
+- Açılış cümlesi adayları (haftalık ders: somut nesne + kaynaklı sayı + "ama"): (c+f) "Bu çelik silindir 14 tonluk ve içi uranyumla dolu. Ama zincirleme tepkime imkânsız." 10/10 (SEÇİLDİ); (b) "Mit mi, gerçek mi? Uranyum fabrikası bomba gibi patlayabilir." 7/10 (somutluk 1, kaynak 1); (j) "Bu silindirdeki sıvı beş günde taşa dönüyor." 8/10 (doğallık 2, kaynak 1: 'taş' benzetmesi); (f) "Uranyum dolu bir tesiste asıl tehlike uranyum değil." 8/10 (somutluk 1, merak 2); (h) "14 tonluk uranyum silindirinin yanında durur muydun?" 7/10 (kaynak 1, doğallık 1). Aynı gün diğer Short'larla kalıp çakışması yok.
+- Okunuş taraması: temiz (eşleşme yok). Dinleme kontrolü: bağımsız (ayrı flow JfjDWTAvqxB4Cd3VCjoo'ya yüklenen mp3, eleven_scribe_v1; etiket yok, sayılar rakamla döndü); hata yok ('hekzaflorür' transkriptte 'heksaflorür' yazıldı, okunuş doğru). Kulakla doğrulanmalı: hekzaflorür.
+- Kapanış ton kontrolü (otokorelasyon F0; anlatım 147,1 Hz, aralık 13,12 yt): ana kayıtta kapanış 102,1 Hz (−%30,6), aralık %53 → tutmadı. Bağlamlı kapanış ("[curious] Yani burada tehlike atomda değil, kimyada. [calm] Devamı kanalda. Takip et, kaçırma.") V1: 140,5 Hz (−%4,4), aralık %67 → geçti (tek denemede). V1 eklendi (kapanis_ekle.py, kesim ana 47,56 / V1 3,55 sn, 30 ms geçiş, kazanç −1,52 dB).
+- Still/parlama ön kontrolü (22 kare): ok glifi (→) yazı tipinde yoktu → 'SIVILAŞTIRILIR'; sarı pasta yakın planı düz/oyuncak gibiydi → kurutucu + varil planı; molekül etiketi başlıkla çakışıyordu ve kamera yakındı → geri alındı; kondenser ve hidrojen tüpleri kadrajı dolduruyordu → kamera geri; sızıntı planında kamera duvar dışındaydı → düzeltildi. Ham sıçrama %66,7 → HEDEF eşitlemeyle ≥245 en kötü %0,31, sıçrama %17,9.
+- Kalan ElevenLabs karakteri: 169.276.
+- Render: yerel GPU (RTX 4060), 27,5 dk (+1 dk düzeltme turu), 6 işçi; 54,9 MB, 3.141 kare (60 fps); LUFS/tepe -14,1 / -2,3 dBFS; Analiz (27 kare, 2 sn arayla): 8. sn planında sarı pasta görünmüyordu (yalnız variller) → kamera toz yığınına çevrildi, 2 dilim (c003-c004) yeniden çizildi / kalanlar: insan figürleri sade (yüzsüz) model, kesitli silindirde sıvı-katı geçişi küçük ölçekte; parlama kontrolü: düzeltildi (still ön ölçümü sıçrama %66,7 → HEDEF eşitlemeyle; final ≥245 en kötü %1,42, sıçrama %18,2).
