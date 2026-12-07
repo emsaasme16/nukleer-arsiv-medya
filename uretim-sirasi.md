@@ -17,4 +17,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Evdeki radon neden dışarıdakinin 3 katı? (Bölüm 7, radon) -> evdeki-radon-neden-3-kati.mp4 (yerel üretici, 2026-12-06T18:45Z)
 - STOKTA: Nükleer santral yılın yüzde kaçında çalışır? (Bölüm 6, kapasite faktörü) -> santral-yilin-yuzde-kacinda-calisir.mp4 (yerel üretici, 2026-12-06T18:57Z)
 - STOKTA: 14 tonluk uranyum silindiri patlar mı? (Bölüm 4, dönüştürme / UF6) -> uranyum-silindiri-patlar-mi.mp4 (yerel üretici, 2026-12-07T18:42:49Z)
-- ÜRETİLİYOR: Yakıt peleti 1.400 °C'de nasıl pişirilir? (Bölüm 4, yakıt üretimi) -> yakit-peleti-nasil-pisirilir.mp4 (yerel üretici, 2026-12-07T19:17:17Z)
+- STOKTA: Yakıt peleti 1.400 °C'de nasıl pişirilir? (Bölüm 4, yakıt üretimi) -> yakit-peleti-nasil-pisirilir.mp4 (yerel üretici, 2026-12-07T19:17:17Z)
