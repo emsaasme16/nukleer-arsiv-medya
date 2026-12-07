@@ -7,35 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 4. nukleer-reaktor-kamyona-sigar-mi.mp4 (50,6 sn)
-
-**YouTube başlığı:** Bir nükleer reaktör kamyona sığar mı? #Shorts
-
-**YouTube açıklaması:** Santral deyince akla dev kuleler ve beton kubbeler gelir. Amerikan Enerji Bakanlığı ise çok daha küçük bir tasarımı anlatıyor: mikroreaktör. Kamyonla taşınacak kadar küçük tasarlanıyor; bütün parçaları fabrikada birleştiriliyor ve reaktörün tamamı kamyon, gemi, uçak ya da trenle sahaya gönderilebiliyor. Çoğu tasarım 1-20 megavat ısı üretiyor; bu ısı doğrudan kullanılabiliyor ya da elektriğe dönüştürülebiliyor. Yakıt eklenmeden 10 yıla kadar çalışabiliyor; uzak yerleşimlere, askeri üslere ve doğal afetten sonra elektriği kesilen bölgelere götürülebiliyor, işi bitince sökülüp yenisiyle değiştirilebiliyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), Nükleer Enerji Ofisi, "What is a Nuclear Microreactor?": https://www.energy.gov/ne/articles/what-nuclear-microreactor
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:** Bir nükleer reaktör kamyona sığar mı? 🚚⚛️ Mikroreaktörler fabrikada tek parça halinde birleştiriliyor; kamyon, gemi, uçak ya da trenle taşınabiliyor, 1-20 megavat ısı üretiyor ve yakıt eklenmeden 10 yıla kadar çalışabiliyor. Kaynak: ABD Enerji Bakanlığı (DOE), "What is a Nuclear Microreactor?". Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:** (ABD DOE, "What is a Nuclear Microreactor?", 2026-12-05 açıldı ve okundu)
-- "Microreactor designs vary, but most would be able to produce 1-20 megawatts of thermal energy that could be used directly as heat or converted to electric power."
-- "Microreactors are compact reactors that will be small enough to transport by truck ..."
-- "This would make it easy for vendors to ship the entire reactor by truck, shipping vessel, airplane or railcar."
-- "Factory fabricated: All components of a microreactor would be fully assembled in a factory and shipped out to location."
-- "A longer core life, operating for up to 10 years without refueling"
-- "... ranging from remote commercial or residential locations to military bases."
-- "Can be used for emergency response to help restore power to areas hit by natural disasters"
-- "Can be quickly removed from sites and exchanged for new ones"
-
----
-
 ## 5. santral-cevresindeki-iki-daire-ne.mp4 (56,7 sn)
 
 **YouTube başlığı:** Santralin çevresindeki iki daire ne? #Shorts
