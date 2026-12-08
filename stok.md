@@ -7,36 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 8. evdeki-radon-neden-3-kati.mp4 (52,8 sn)
-
-**YouTube başlığı:** Evdeki radon neden dışarıdakinin 3 katı? #Shorts
-
-**YouTube açıklaması:**
-Bir evin içindeki radon gazı, ortalamada dışarıdakinin 3 katından fazladır; ama ne kokusu var ne rengi. ABD Çevre Koruma Ajansı'na (EPA) göre radon, neredeyse tüm kaya ve topraklarda bulunan uranyum ve radyumun doğal bozunmasıyla oluşan radyoaktif bir gazdır. ABD'de dış havadaki ortalama radon 0,4 pCi/L (14,8 Bq/m³), iç havadaki ortalama ise 1,3 pCi/L'dir (48,1 Bq/m³). Radon topraktan yükselir; zemindeki çatlaklardan, boru çevresindeki boşluklardan ve duvar aralarından binaya girer ve içeride birikebilir. EPA'ya göre çoğu insan için çevreden alınan radyasyonun en büyük tek kaynağı radondur ve sigaradan sonra akciğer kanserinin ikinci önde gelen nedenidir. Bir evde ne kadar radon olduğunu bilmenin tek yolu ölçmektir; ölçüm ucuz ve kolaydır, seviye yüksek çıkarsa azaltma sistemleri işe yarar. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Çevre Koruma Ajansı (EPA), "Radionuclides" (Radon): https://www.epa.gov/radiation/radionuclides
-- ABD Çevre Koruma Ajansı (EPA), "Health Risk of Radon": https://www.epa.gov/radon/health-risk-radon
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Evdeki radon neden dışarıdakinin 3 katı? Radon, kaya ve topraktaki uranyum ve radyumdan doğal olarak oluşan, kokusuz ve renksiz radyoaktif bir gaz. Zemin çatlaklarından, boru boşluklarından ve duvar aralarından eve girip birikir. EPA'ya göre çoğu insan için çevreden alınan radyasyonun en büyük kaynağı; ölçmek ucuz ve kolay, yüksekse azaltma sistemleri işe yarar. Kaynak: ABD Çevre Koruma Ajansı (EPA). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler (2026-12-06'da yerel üreticide açılıp okundu):**
-- EPA, Radionuclides: "Radon (chemical symbol Rn) is an odorless, colorless, radioactive gas. It comes from the natural decay of uranium and radium found in nearly all rocks and soils. Radon can move up from the ground into buildings through openings in floors or walls that are in contact with the ground."
-- EPA, Radionuclides: "The national average for radon in outdoor air is 14.8 becquerel/m3 (Bq/m3), or 0.4 picocuries per liter (pCi/L), while the average for indoor air is 48.1 Bq/m3 (1.3 pCi/L)."
-- EPA, Radionuclides: "Radon gas can get into buildings through: Cracks in solid floors and walls / Construction joints / Gaps in suspended floors / Gaps around service pipes / Cavities inside walls / The water supply / Building materials"
-- EPA, Radionuclides: "Testing is the only way to know if your home has elevated radon levels." / "Testing is inexpensive and easy" / "If elevated levels are found, radon reduction systems work and they are cost effective."
-- EPA, Radionuclides: "Exposure to radon is the second leading cause of lung cancer after smoking." / "For most people, radon is the single greatest environmental source of radiation exposure."
-- EPA, Health Risk of Radon: "Overall, radon is the second leading cause of lung cancer."
-
----
-
 ## 9. santral-yilin-yuzde-kacinda-calisir.mp4 (50,2 sn)
 
 **YouTube başlığı:** Nükleer santral yılın yüzde kaçında tam güçte çalışır? #Shorts
