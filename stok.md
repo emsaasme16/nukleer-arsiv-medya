@@ -7,36 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 7. santrifuj-uranyumu-nasil-ayirir.mp4 (48,4 sn)
-
-**YouTube başlığı:** Yüzde 1 farkla uranyum nasıl ayrılır? #Shorts
-
-**YouTube açıklaması:**
-İki uranyum türünün ağırlık farkı yalnızca yüzde 1, ama ayrılıyorlar. ABD Nükleer Düzenleme Kurulu'na (NRC) göre madenden çıkan uranyumun yaklaşık %0,7'si U-235'tir; ticari reaktör yakıtı için bu oran %3-5'e çıkarılır. Bugünkü yöntem gaz santrifüjüdür: uranyum hekzaflorür (UF6) gazı bir silindirin içinde çok yüksek hızla döndürülür; U-238 içeren ağır moleküller duvara doğru itilir, U-235 içeren hafif moleküller merkeze yakın toplanır. Tek makine yetmez: biraz zenginleşen akış bir üst kademeye, biraz fakirleşen akış bir alt kademeye gönderilir; makineler uzun sıralar hâlinde seri ve paralel bağlanır. ABD Enerji Bakanlığı'na (DOE) göre bu yöntemde 10 ile 20 kademe yetebilir; eski gaz difüzyonunda bu sayı bin ya da daha fazlaydı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Uranium Enrichment": https://www.nrc.gov/materials/fuel-cycle-fac/ur-enrichment.html
-- ABD Enerji Bakanlığı (DOE), "Nuclear Fuel Cycle": https://www.energy.gov/ne/nuclear-fuel-cycle
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Yüzde 1 farkla uranyum nasıl ayrılır? Madenden çıkan uranyumun yalnızca %0,7'si U-235; yakıt için %3-5 gerekir. Santrifüjde dönen gazda ağır moleküller duvara, hafifler merkeze gider. Tek makine yetmez: kademe kademe, 10-20 adımda zenginleşir. Eski gaz difüzyonunda bu bin adımdan fazlaydı. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC), ABD Enerji Bakanlığı (DOE). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler (2026-12-06'da yerel üreticide açılıp okundu):**
-- NRC: "When uranium is mined, it consists of approximately 99.3% uranium-238 (U238), 0.7% uranium-235 (U235), and < 0.01% uranium-234 (U234)."
-- NRC: "Commercially, the U235 isotope is enriched to 3 to 5% (from the natural state of 0.7%) and is then further processed to create nuclear fuel."
-- NRC: "UF6 gas is placed in a gas centrifuge cylinder and rotated at a high speed. This rotation creates a strong centrifugal force so that the heavier gas molecules (UF6 containing U238 atoms) move towards the outside of the cylinder. The lighter gas molecules (containing U235) collect closer to the center. The stream that is slightly enriched in U235 is withdrawn and fed into the next centrifuge; the next higher stage. The slightly depleted stream (with a lower concentration of U235) is recycled back into the next lower stage."
-- NRC: "A gas centrifuge facility contains long lines of many rotating cylinders. These cylinders are connected in both series and parallel formations."
-- DOE: "This process uses the physical properties of molecules, specifically the 1 percent mass difference between the two uranium isotopes, to separate them."
-- DOE: "In the centrifuge process, the number of stages may only be 10 to 20, instead of a thousand or more for diffusion."
-
----
-
 ## 8. evdeki-radon-neden-3-kati.mp4 (52,8 sn)
 
 **YouTube başlığı:** Evdeki radon neden dışarıdakinin 3 katı? #Shorts
