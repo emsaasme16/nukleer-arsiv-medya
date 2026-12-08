@@ -7,34 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 9. santral-yilin-yuzde-kacinda-calisir.mp4 (50,2 sn)
-
-**YouTube başlığı:** Nükleer santral yılın yüzde kaçında tam güçte çalışır? #Shorts
-
-**YouTube açıklaması:**
-Bir nükleer santral yılın %92'sinden fazlasında tam güçte çalışır; ama yakıtı yalnızca 1,5 ya da 2 yılda bir değişir. ABD Enerji Bakanlığı'na (DOE) göre nükleer enerji, enerji kaynakları içinde en yüksek kapasite faktörüne sahiptir: nükleer santraller yılın %92'sinden fazlasında en yüksek güçlerinde elektrik üretir. Bakanlığa göre bunun nedeni, santrallerin daha az bakım istemesi ve yakıt değiştirmeden uzun süre çalışacak şekilde tasarlanmasıdır; yakıt genellikle 1,5 ya da 2 yılda bir yenilenir. Tipik bir reaktör yaklaşık 1 gigavat (GW) elektrik üretir; Bakanlığa göre aynı elektriği şebekeye vermek için her biri 1 GW'lık neredeyse iki kömür santrali gerekir. Aradaki fark güçte değil, zamanda. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), "Nuclear Power is the Most Reliable Energy Source and It's Not Even Close": https://www.energy.gov/ne/articles/nuclear-power-most-reliable-energy-source-and-its-not-even-close
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Nükleer santral yılın yüzde kaçında tam güçte çalışır? ABD Enerji Bakanlığı'na göre %92'sinden fazlasında. Daha az bakım isterler, yakıt genellikle 1,5-2 yılda bir değişir. Tipik bir reaktör yaklaşık 1 GW üretir; aynı elektrik için 1 GW'lık neredeyse iki kömür santrali gerekir. Fark güçte değil, zamanda. Kaynak: ABD Enerji Bakanlığı (DOE). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler (DOE, 2026-12-06'da yerel üreticide açılıp okundu):**
-- "Nuclear energy has the highest capacity factor of any energy source."
-- "This basically means nuclear power plants are producing maximum power more than 92% of the time during the year."
-- "Nuclear power plants are typically used more often because they require less maintenance and are designed to operate for longer stretches before refueling (typically every 1.5 or 2 years)."
-- "A typical nuclear reactor produces 1 gigawatt (GW) of electricity."
-- "Based on the capacity factors above, you would need almost two coal or three to four renewable plants (each of 1 GW size) to generate the same amount of electricity onto the grid."
-
----
-
 ## 10. uranyum-silindiri-patlar-mi.mp4 (52,4 sn)
 
 **YouTube başlığı:** 14 tonluk uranyum silindiri patlar mı? #Shorts
