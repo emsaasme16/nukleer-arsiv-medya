@@ -3,3 +3,4 @@
 Biçim: tarih · başlık · Instagram medya kimliği · soru · 3 şık · (Doğru: ... — kaynak) · durum
 
 - 2026-12-07 · Sarı pasta nedir? · Instagram BEKLİYOR (Windsor zaman aşımı) · Sarı pastanın rengi neye göre değişir? · Madenin derinliğine / Kurutma sıcaklığına / Asidin miktarına · (Doğru: Kurutma sıcaklığına — NRC Sözlük, "Yellowcake") · Instagram anketsiz · YouTube anketi açıldı
+- 2026-12-08 · Yüzde 1 farkla uranyum nasıl ayrılır? · 18024625844957207 · Santrifüj yönteminde kaç kademe yetebilir? · 10-20 kademe / Yaklaşık 100 kademe / Bin kademeden fazla · (Doğru: 10-20 kademe — ABD DOE, "Nuclear Fuel Cycle") · Instagram anketsiz · YouTube anketi açıldı
