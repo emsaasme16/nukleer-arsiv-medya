@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 11. yakit-peleti-nasil-pisirilir.mp4 (50,5 sn)
-
-**YouTube başlığı:** Yakıt peleti 1.400 °C'de nasıl pişirilir? #Shorts
-
-**YouTube açıklaması:**
-Reaktör yakıtı, fırında 1.400 °C'nin üstünde pişirilen bir tozdan doğar. ABD Nükleer Düzenleme Kurulu'na (NRC) göre zenginleştirilmiş uranyum hekzaflorür (UF6) yakıt üretim tesisine kaplarda katı hâlde gelir; ısıtılıp gaza çevrilir ve kimyasal işlemle uranyum dioksit (UO2) tozuna dönüştürülür. Toz preslenerek peletler hâline getirilir, seramik biçimde pişirilir (sinterlenir), zirkonyum alaşımı (Zircaloy) tüplere yüklenir ve yakıt demetlerine dönüştürülür; reaktör türüne göre bir demette 264'e kadar yakıt çubuğu bulunabilir. ABD Enerji Bakanlığı'na (DOE) göre peletler 2.550 °F'ın üstünde, yani yaklaşık 1.400 °C'nin üstünde pişirilir. Reaktörün yakıtı aslında bir metal çubuk değil, içi seramik peletlerle dolu bir tüptür. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Fuel Fabrication": https://www.nrc.gov/facilities-safety/fuel-cycle-facilities/fuel-fabrication
-- ABD Enerji Bakanlığı (DOE), "Nuclear Fuel Cycle": https://www.energy.gov/ne/nuclear-fuel-cycle
-
-Devamı kanalda: Bölüm 4.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Yakıt peleti 1.400 °C'de nasıl pişirilir? UF6 ısıtılıp gaza çevrilir, uranyum dioksit tozuna dönüşür; toz preslenir ve 2.550 °F'ın (≈ 1.400 °C) üstünde pişirilerek sert seramik olur. Peletler zirkonyum alaşımı tüplere dizilir; bir demette 264'e kadar çubuk bulunabilir. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC), ABD Enerji Bakanlığı (DOE). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Fuel Fabrication" (2026-12-07 açılıp okundu): "The UF6, in solid form in containers, is heated to gaseous form, and then the UF6 gas is chemically processed to form uranium dioxide (UO2) powder. This powder is then pressed into pellets, sintered into ceramic form, loaded into Zircaloy tubes, and constructed into fuel assemblies."; "a fuel assembly may contain up to 264 fuel rods".
-- DOE, "Nuclear Fuel Cycle" (2026-12-07 açılıp okundu): "The powder is pressed into ceramic pellets and sintered (baked) at a high temperature (over 2,550 F)." Hesap: (2.550 − 32) × 5/9 ≈ 1.399 °C ≈ 1.400 °C.
-
----
-
 ## 12. uranyum-atigi-nereye-gider.mp4 (52,3 sn)
 
 **YouTube başlığı:** Uranyumun %95'i alınan kum nereye gider? #Shorts
