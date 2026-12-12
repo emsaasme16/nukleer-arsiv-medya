@@ -224,6 +224,7 @@ def yazilar(img, t):
     lines(img, [("ABD ENERJİ", CYAN), ("BAKANLIĞI (DOE)", CYAN)], 400, win2(t, Z["bunu"], Z["peki"] - 0.1, 0.3, 0.3), 64)
     lines(img, [("SERAMİK PELET", WHITE), ("ÇUBUK · DEMET", AMBER)], 420, win(t, Z["kucuk"] + 0.1, Z["yakit2"] - 0.1, 0.25), 78)
     lines(img, [("KATI GİRER", WHITE), ("KATI ÇIKAR", AMBER)], 420, win(t, Z["yakit2"] + 0.1, Z["once"] - 0.1, 0.25), 92)
+    rb.koyu_kutu(img, 60, 340, 1020, 600, win(t, Z["once"] + 0.1, Z["oysa"] - 0.1, 0.25))
     lines(img, [("1 · ÇELİK KAPLI", WHITE), ("BETON HAVUZ", CYAN)], 420, win(t, Z["once"] + 0.1, Z["sonra"] - 0.1, 0.25), 84)
     lines(img, [("2 · ÇELİK + BETON", WHITE), ("KURU KAPLAR", AMBER)], 420, win(t, Z["sonra"] + 0.1, Z["oysa"] - 0.1, 0.25), 84)
     ka2 = win(t, Z["oysa"] + 0.1, Z["fransa"] - 0.1, 0.25)
@@ -231,6 +232,7 @@ def yazilar(img, t):
     lines(img, [("GERİ DÖNÜŞTÜRÜLÜP", WHITE), ("YENİ YAKIT OLABİLİR", AMBER)], 420, ka2, 76)
     cardl(img, ["FRANSA: geri dönüştürüyor"], 540, 560, win2(t, Z["fransa"], Z["amerika"] - 0.1, 0.3, 0.3), 54, amber=True)
     cardl(img, ["ABD: şu an dönüştürmüyor"], 540, 560, win2(t, Z["amerika"], Z["gelecekte"] - 0.1, 0.3, 0.3), 54)
+    rb.koyu_kutu(img, 40, 330, 1040, 700, win(t, Z["gelecekte"] + 0.1, Z["yani"] - 0.1, 0.25))
     lines(img, [("GELECEKTE BAZI", WHITE), ("YENİ REAKTÖRLER", CYAN), ("BU YAKITLA ÇALIŞABİLİR", CYAN)], 400,
           win(t, Z["gelecekte"] + 0.1, Z["yani"] - 0.1, 0.25), 70)
     ka3 = win(t, Z["yani"] + 0.2, END0, 0.25)
