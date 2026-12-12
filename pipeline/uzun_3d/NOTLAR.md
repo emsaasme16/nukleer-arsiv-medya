@@ -115,6 +115,34 @@ KALITE'siz render: Short 6 kare + iki başka Short 6 kare + Bölüm 2 iki kare, 
   Aralık render'ı: `kalite_test.py <modul> T0 T1 FPS <ses kaynağı mp4> <çıkış>` (KT_WORK, WORKERS, VENC).
 - Maliyet ve sonuçlar: `ornek/kalite-testi/RAPOR.md`.
 
+## KALITE=2 · 2. aşama: çevre doldurma (`modeller/cevre.py`, 2026-11-28)
+
+**Kural: Uzak/geniş planda yapı çevresi boş bırakılmaz; cevre_doldur kullanılır (kullanıcı kararı 2026-11-28).**
+
+```
+import cevre                                   # yalnız KALITE=2 yolunda; cevre.ACIK = Q2 ve KALITE_CEVRE != "0"
+cevre.cevre_doldur(S, merkez, yaricap, tohum, tur, goz=cam.eye, t=t, gol=(cx, cz, yari_x, yari_z),
+                   gorus=[(goz, hedef), ...], bos=[(x, z, r), ...], pompa=(x, z), su_mat=None)
+```
+
+- `merkez`: ana yapının taban merkezi; `yaricap` içinde arazi düz (saha), dışında 380 m'de tam genlikli hafif tepeler.
+  `tur`: `santral_gunduz|santral_gece` (tam saha altyapısı) ya da `kule_*|bina_*` (arazi + bitki + servis yolu).
+- Ekledikleri: arazi (ince iç ızgara ±1,5 km + kaba dış ±6 km), sisle solan 3 katman dağ silueti (3,3 / 4,5 / 6,2 km),
+  karolu (250 m) ve LOD'lu ağaç/çalı/çim, tarla lekeleri; santral türünde asfalt yollar + şerit çizgileri, otopark ve
+  park etmiş araçlar, çevre çiti + güvenlik kapısı (bariyer, sundurma), aydınlatma direkleri, şalt sahası (portal, kesici,
+  ayırıcı, izolatör, bara, kumanda binası), ana trafolar + yangın duvarı, iki yöne kafes direkli nakil hatları (sarkan
+  iletken, ağaçsız koridor), idari bina, güvenlik kulübesi, depolar, atölye, su tankları, boru köprüleri; `gol` verilirse
+  göl çukuru, su yüzeyi, kıyı kumu/taşları, su alma yapısı (+ `pompa` yoksa pompa evi). Canlılık: yolda yavaş 2 araç,
+  gündüz kuş sürüsü, karo başına rüzgâr salınımı, bayrak; gece lamba başları, pencereler, uzak kasaba ışıkları.
+- `gorus`: videodaki kamera bakış çizgileri; çizgiyi kesen ve alçak kameranın önündeki (300 m, ±38°) ağaçlar konmaz →
+  ana yapının önü kapanmaz. Soğutma kulesi betiği bu listeyi `_gorus()` ile plan fonksiyonlarını çizimsiz çalıştırıp toplar.
+- `S.shadow_box` dolu alanı kapsayacak biçimde değiştirilir (santral: merkez + (70, 0, -60), 560 m). Bölüm betiği
+  sonradan kendi gölge kutusunu yazıyorsa `santral._cevre_acik()` ile atlar (bkz. `bolum02.s1_dis`).
+- Zemin malzemeleri ZEMIN_MAT kuralında (koyu, pürüzlülük 1, metal yok); çizgiler parlak değil.
+- Bağlı yerler: `santral.plant_pwr(..., goz=, gorus=)` (KALITE=2'de düz çim/eski direkler yerine cevre),
+  `stil_3d/render_sogutma_kulesi_3d.py` `santral_sahne`. Yeni bir sahnede geniş plan varsa aynı çağrı eklenir.
+- `KALITE_CEVRE=0` → 1. aşama görünümü (karşılaştırma). KALITE'siz çıktı değişmez (piksel farkı 0 doğrulandı).
+
 ## KALITE=2 · 3. aşama: ağaç ve yeşil alan (2026-11-29)
 
 `cevre.cevre_doldur` KALITE=2'de artık dallı/kartlı ağaçlar (4 LOD), çok ölçekli çim/tarla zemini, yol kenarı geçişi,

@@ -95,6 +95,11 @@ KALITE=2 FPS=60 LP_NUM_THREADS=1 WORK=$WORK OUTMP4=cikis.mp4 \
 `VENC` verilirse `dikey_kit.render` kodlama ayarlarını ondan alır. `dikey_kit.shots` KALITE=2'de 3D katmanı
 `G.birikim` ile alt örneklerden toplar.
 
+- 2. aşama (2026-11-28, çevre doldurma): **Uzak/geniş planda yapı çevresi boş bırakılmaz; cevre_doldur kullanılır
+  (kullanıcı kararı 2026-11-28).** Santral/kule/bina gösteren Short'ta KALITE=2 yolunda
+  `cevre.cevre_doldur(S, merkez, yaricap, tohum, tur, goz=cam.eye, t=t, gorus=..., gol=...)` çağrılır (örnek:
+  `render_sogutma_kulesi_3d.py` → `santral_sahne`, `_gorus`). Kullanım ve parametreler: `../uzun_3d/NOTLAR.md` →
+  "2. aşama: çevre doldurma". Karşılaştırma için `KALITE_CEVRE=0`.
 - 3. aşama (2026-11-29, ağaç ve yeşil alan): `cevre_doldur` kullanan Short'lar (soğutma kulesi, reaktör kritik, uçak
   radyasyon) KALITE=2'de yeni ağaç/çim/kıyıyı kendiliğinden alır; betik değişikliği gerekmez. Eski görünüm:
   `KALITE_YESIL=0`. Ayrıntı: `../uzun_3d/NOTLAR.md`, `ornek/kalite-testi/RAPOR.md`.
