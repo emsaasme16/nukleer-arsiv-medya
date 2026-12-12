@@ -227,7 +227,7 @@ def sh_x1(u, t):        # santral dis plani
 
 
 def sh_son(u, t):
-    return rp.kabin(t, kcam(u, (4.0, 36.0, 17.0), (4.4, 35.6, 16.6), (-1.0, 6.0, -1.0), (-1.0, 6.0, -1.0), 56, dur=4.5))
+    return sk.dis_sahne(t, sk.orbit(u + 1.7, 0.95, 0.07, 520, 490, 30, 38, (0, 40, -60), 50, dur=6.0), poz=0.8)   # son kart: dis planin devami (parlaklik sicramasi yok)
 
 
 SHOTS = [(-1.0, sh_a1), (Z["ama"] - 0.1, sh_a2), (Z["burasi"] - 0.1, sh_k1), (Z["amerikan"] + 1.2, sh_k2),
