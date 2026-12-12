@@ -20,5 +20,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Yakıt peleti 1.400 °C'de nasıl pişirilir? (Bölüm 4, yakıt üretimi) -> yakit-peleti-nasil-pisirilir.mp4 (yerel üretici, 2026-12-07T19:17:17Z)
 - STOKTA: Uranyumun %95'i alınan kum nereye gider? (Bölüm 4, değirmen atığı) -> uranyum-atigi-nereye-gider.mp4 (yerel üretici, 2026-12-07T19:25:36Z)
 - STOKTA: Kullanılmış yakıtta enerjinin %90'ı kalır mı? (Bölüm 9, geri dönüşüm) -> kullanilmis-yakitta-yuzde-90-enerji-kalir-mi.mp4 (yerel üretici, 2026-12-12T10:14:57Z)
-- ÜRETİLİYOR: Kullanılmış yakıt taşıma kabı ateşe dayanır mı? (Bölüm 9, taşıma) -> yakit-tasima-kabi-ateste-dayanir-mi.mp4 (yerel üretici, 2026-12-12T10:29:24Z)
+- STOKTA: Kullanılmış yakıt taşıma kabı ateşe dayanır mı? (Bölüm 9, taşıma) -> yakit-tasima-kabi-ateste-dayanir-mi.mp4 (yerel üretici, 2026-12-12T10:29:24Z)
 - ÜRETİLİYOR: 70'ten fazla sahada bekleyen beton silindirler ne? (Bölüm 9, kuru depolama) -> beton-silindirlerin-icinde-ne-var.mp4 (yerel üretici, 2026-12-12T10:33:31Z)

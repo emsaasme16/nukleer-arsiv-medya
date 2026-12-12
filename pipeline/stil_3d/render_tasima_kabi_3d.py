@@ -345,7 +345,7 @@ def sh_s1(u, t):        # onay: test sahasi genis (kap blok ustunde)
 
 
 def sh_z1(u, t):        # delinme: zimba
-    return zimba_sahne(t, cam_at((6.0 - 0.3 * u, 2.6, 7.0), (0, 2.6, 0), 44), u)
+    return zimba_sahne(t, cam_at((13.0 - 0.4 * u, 5.0, 15.0), (0, 3.2, 0), 44), u)
 
 
 def sh_f3(u, t):        # ates (kisa)
@@ -353,7 +353,7 @@ def sh_f3(u, t):        # ates (kisa)
 
 
 def sh_w1(u, t):        # suya batirma
-    return su_sahne(t, kc.ccam(u, (4.6, 5.0, 8.5), (4.2, 4.6, 8.0), (0, 1.2, 0), (0, 1.1, 0), 50, ap=0.03))
+    return su_sahne(t, kc.ccam(u, (0.8, 6.5, 12.5), (0.6, 6.2, 11.8), (0, 1.2, 0), (0, 1.1, 0), 50, ap=0.03))
 
 
 def sh_d3(u, t):        # once 9 m: yukaridan asagi bakis, ikinci dusme
@@ -442,7 +442,9 @@ def yazilar(img, t):
     cardl(img, ["Araç kazalarının", "%99'undan fazlası"], 540, 560, win2(t, Z["arac"], Z["enerji"] - 0.1, 0.3, 0.3), 60, amber=True)
     lines(img, [("ABD ENERJİ BAKANLIĞI", CYAN), ("(DOE):", CYAN)], 370, win2(t, Z["enerji"], Z["elli"] - 0.1, 0.3, 0.3), 54)
     cardl(img, ["55 yılda", "2.500'den fazla sevkiyat"], 540, 560, win2(t, Z["elli"], END0, 0.3, 0.3), 58, amber=True)
-    lines(img, [("RADYOAKTİF SIZINTI: YOK", CYAN)], 820, win(t, Z["cevreye"] + 0.1, END0, 0.25), 60)
+    k6 = win(t, Z["cevreye"] + 0.1, END0, 0.25)
+    rb.koyu_kutu(img, 60, 660, 1020, 770, k6)
+    lines(img, [("RADYOAKTİF SIZINTI: YOK", CYAN)], 690, k6, 60)
 
 
 def kapanis(img, t):
