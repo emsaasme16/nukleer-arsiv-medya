@@ -1,5 +1,51 @@
 # Kalite testi raporu
 
+## Asıl görev: TEST 1 ve TEST 2 (istek 2026-11-28, videolar 2026-12-12)
+
+Bu bölüm 28 Kasım'daki "çözünürlük ve 3D animasyon, max performans" isteğinin iki test videosunu raporlar.
+1.-2. aşamanın kodu (`24592b2`) o gün yazıldı; render'lar oturum kesintileri yüzünden 12 Aralık'ta tamamlandı.
+Arada başka oturumlar 3.-4. aşamayı (aşağıda) ekledi. **Hiçbir platforma yayın yok**; `stok.md`, `yayin-kaydi.md`,
+`topluluk/` ve yayınlanmış mp4'lere dokunulmadı; ses üretilmedi (mevcut videolardan alındı).
+
+### Hangi yenilik çalıştı (KALITE=2, ayrıntı `pipeline/uzun_3d/NOTLAR.md` → "KALITE=2")
+
+| | Yenilik | Durum |
+|---|---|---|
+| a | Kenar yumuşatma | **Çalıştı**: kare içinde 4 alt örnek, kamera Halton(2,3) alt piksel kaydırma (TAA benzeri; 4x MSAA ile 16 konum). İnce kafes/çizgi titreşimi gitti; en çarpıcısı Bölüm 2'de 193 demetlik çekirdekteki moiré'nin tamamen kaybolması. 1,5x süper örnekleme `KALITE_SS=1.5` ile hazır ama testlerde kapalı (maliyet ×2,25, jitter birikimi aynı işi görüyor). |
+| b | Hareket bulanıklığı | **Çalıştı**: aynı 4 alt örnek t ± 0,5/fps aralığında, doğrusal ışıkta ortalama. Hızlı kamera, su yüzeyi ve buharda doğal iz. Yazılar birikimden sonra çizildiği için keskin. |
+| c | Gölge | **Çalıştı**: 4096 harita, PCSS (engelleyici arama + değişken yarıçaplı 16 örnek PCF). ZEMIN_MAT / shadow_box kuralı aynen. |
+| d | HDRI ortam ışığı | **Kısmen**: polyhaven.com / dl.polyhaven.org ağ vekilinde 403 → indirilemedi. Yedek plan çalıştı: prosedürel gökyüzünden (bulutlar dahil) 512×256 ön-filtrelenmiş ortam haritası (7 pürüzlülük seviyesi) + 9 katsayılı küresel harmonik ışınım; metal ve su yansımaları bunu kullanıyor. |
+| e | PBR doku setleri | **İndirme çalışmadı** (ambientCG ve polyhaven 403; `dokular/` ve `LISANS.md` bu yüzden oluşturulmadı — indirilen varlık yok). Yedek: prosedürel dokulara türev tabanlı normal haritası + mikro ayrıntı (beton kalıp izleri ve akıntı lekeleri, trapez sac, çim, asfalt, toprak, seramik, ikinci su dalgacığı). Fırçalı metal kabartması ince yakıt çubuklarında kumlanma yaptığı için geri alındı (yalnız pürüzlülük değişimi kaldı). |
+| f | Geometri + buhar | **Çalıştı**: kule 200×120 bölüm, saçak bileziği, taban kirişi, kafesli dış merdiven + sahanlıklar, uçak ikaz lambaları, iç püskürtme boruları; koruma kabı 192 bölüm + havalandırma bacası, ana buhar hatları, sahanlık/merdiven, kubbe korkuluğu; binalarda pah, parapet, çatı HVAC + fan, iniş boruları, kablo tavası, pencere kasası; tank kubbe/merdiven/korkuluk; yakıt demetinde 48 bölümlü çubuk, karıştırma kanatçıkları, üst başlık yaprak yayları. Buhar 2,4× parçacık, alan bükümlü gürültü, güneşe göre aydınlatma + ileri saçılma. |
+| g | Son işlem | **Çalıştı**: ACES aynı; kromatik sapma yok; keskinleştirme yok; gren birikimden sonra çok hafif. |
+
+**Üretim bozulmadı**: KALITE tanımsızken eski (`HEAD` öncesi çalışma ağacı) ve yeni kodla render: soğutma kulesi
+6 kare, reaktör kritik 3 kare, uranyumun hepsi bölünür mü 3 kare, Bölüm 2 iki kare — hepsinde **piksel farkı 0**.
+
+### TEST 1: soğutma kulesi Short (bitti)
+
+- Dosya: `sogutma-kulesi-kalite2.mp4` — 1080×1920, **60 fps**, 3169 kare, 52,85 sn, H.264 High (preset slow, crf 16,
+  yuv420p, +faststart), AAC 192k (ses `sogutma-kulesi-duman-mi.mp4`'ten; -14,1 LUFS, tepe -2,4 dBFS).
+  **53,2 MB**, toplam 8,06 Mb/s (video 7,85 Mb/s). Eski yayın dosyası: 36,9 MB, 5,58 Mb/s, 30 fps.
+- Kelime altyazısı, yazılar ve kapanış eskisiyle aynı zamanlarda (zaman çizelgesi saniye tabanlı). Bu Short'ta ayrı bir
+  parlaklık eşitleme adımı yok (eşitleme reaktör kritik betiğinde); eskisi gibi bırakıldı.
+- Karşılaştırma: `karsilastirma-short-1..4.png` (1 / 8 / 20 / 35 sn; sol ESKİ yayınlanmış video, sağ YENİ).
+- Not: video `24592b2` koduyla render edildi; sonradan eklenen çevre/ağaç aşamaları (3. aşama) bu videoda **yok**.
+- Kare süresi (tek süreç, tek iş parçacığı, aynı makine, 15 kare ortalaması): **eski 1,34 sn → yeni 12,66 sn (×9,4)**.
+  Yeni kare = 4 alt örnek; alt örnek başına ≈ 3,2-4,0 sn (eski 1,34 sn'nin ≈ 3 katı: PCSS, ortam haritası, normal
+  haritası, geometri ve parçacık payları %10-25 arası, tek bir darboğaz yok).
+- Toplam süre: 4 süreçte 3172 kare ≈ **3 sa 38 dk** (duvar saati ≈ 4,1 sn/kare; bir oturum kesintisi sonrası son dilim
+  tek süreçle 700 sn'de tamamlandı). Eski 30 fps render'ı aynı makinede yaklaşık 10-15 dk.
+
+### TEST 2: Bölüm 2, 2560×1440 (SÜRÜYOR — bitmedi)
+
+- Aralık: video 1,0-41,0 sn (gece santral dış planı + kule → kubbe saydamlaşır → 193 demetlik çekirdek → 17×17 demet).
+  Ses `bolum-02/bolum-02-fisyon.mp4`'ün aynı aralığı. Kodlama: preset slow, crf 17, yuv420p, AAC 192k.
+- Bu render dalın güncel koduyla (`867a189`, 3.-4. aşama dahil) yapılıyor.
+- Durum (2026-12-12 18:10 UTC): 24 dilimin 4'ü bitti; ilk deneme oturum duraklamasında durdu, kaldığı yerden devam ediyor.
+  Ölçülen: gece dış plan **≈ 37 sn/kare** (tek süreç, tek iş parçacığı). Demet yakın planı çok daha ağır
+  (4 iş parçacığıyla ≈ 45-55 sn/kare).
+
 (1. ve 2. aşamanın ayrıntısı `pipeline/uzun_3d/NOTLAR.md` → "KALITE=2" ve `cevre.py` açıklamasındadır; bu dosya 3. aşamayla başladı.)
 
 ## 3. aşama: ağaç ve yeşil alan (2026-11-29)
