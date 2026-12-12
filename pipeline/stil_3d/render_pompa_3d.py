@@ -263,7 +263,7 @@ def sh_k4(u, t):        # salyangoz hizi basinca cevirir: basma agzi tarafi
 
 
 def sh_d2(u, t):        # soguk bacak -> reaktor kabi
-    return kabin(t, kcam(u, (-7.0, 16.0, 13.0), (-6.2, 15.0, 12.0), (0.5, 7.0, 1.5), (0.2, 7.0, 1.0), 50))
+    return kabin(t, kcam(u, (-9.6, 19.0, 17.0), (-8.8, 18.0, 16.0), (0.5, 7.0, 1.5), (0.2, 7.0, 1.0), 50))
 
 
 def sh_b1(u, t):        # yakitin arasindan: su alti demet
@@ -271,7 +271,7 @@ def sh_b1(u, t):        # yakitin arasindan: su alti demet
 
 
 def sh_s1(u, t):        # pompa olmasa: duran pompa, akis yok
-    return kabin(t, kcam(u, (0.2, 12.5, 6.0), (-0.4, 12.0, 5.4), (-8.4, 9.2, 2.0), (-8.4, 9.2, 2.0), 46), akis_on=0.0)
+    return kabin(t, kcam(u, (3.6, 13.8, 7.6), (2.9, 13.4, 7.1), (-8.4, 9.2, 2.0), (-8.4, 9.2, 2.0), 46), akis_on=0.0)
 
 
 def sh_d3(u, t):        # dogal dolasim: yavas akis, genis

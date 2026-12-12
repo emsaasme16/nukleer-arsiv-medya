@@ -23,5 +23,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Kullanılmış yakıt taşıma kabı ateşe dayanır mı? (Bölüm 9, taşıma) -> yakit-tasima-kabi-ateste-dayanir-mi.mp4 (yerel üretici, 2026-12-12T10:29:24Z)
 - STOKTA: 70'ten fazla sahada bekleyen beton silindirler ne? (Bölüm 9, kuru depolama) -> beton-silindirlerin-icinde-ne-var.mp4 (yerel üretici, 2026-12-12T10:33:31Z)
 - STOKTA: Bir tomografi kaç göğüs röntgeni eder? (Bölüm 7, doz) -> tomografi-kac-rontgen-eder.mp4 (yerel üretici, 2026-12-12T13:42:02Z)
-- ÜRETİLİYOR: Bir reaktör pompası dakikada kaç litre su basar? (Bölüm 5, reaktör soğutma pompası) -> reaktor-pompasi-dakikada-kac-litre-basar.mp4 (yerel üretici, 2026-12-12T18:33:26Z)
+- STOKTA: Bir reaktör pompası dakikada kaç litre su basar? (Bölüm 5, reaktör soğutma pompası) -> reaktor-pompasi-dakikada-kac-litre-basar.mp4 (yerel üretici, 2026-12-12T18:33:26Z)
 - ÜRETİLİYOR: 100 kilo buharda ne kadar su kalır? (Bölüm 5, buhar üreteci) -> yuz-kilo-buharda-ne-kadar-su-kalir.mp4 (yerel üretici, 2026-12-12T18:44:53Z)
