@@ -175,7 +175,7 @@ def kapali_santral(u, t, eye, tgt, fov=48):
 
 # ----------------------------------------------------------------- planlar (her biri <= 3 sn)
 def sh_a1(u, t):        # acilis: dik beton kap, alcak aci
-    return hv.kuru_kap(t, kcam(u, (7.0, 1.6, 9.5), (6.2, 1.8, 8.8), (2.5, 4.0, 3.0), (2.5, 4.2, 3.0), 44))
+    return hv.kuru_kap(t, kcam(u, (13.0, 2.6, 17.0), (12.0, 2.8, 16.0), (2.5, 4.4, 3.0), (2.5, 4.6, 3.0), 46))
 
 
 def sh_a2(u, t):        # havuzda en az 1 yil: su alti raflar
@@ -183,7 +183,7 @@ def sh_a2(u, t):        # havuzda en az 1 yil: su alti raflar
 
 
 def sh_a3(u, t):        # ama icinde su yok: kesitli kap
-    return kesit_sahne(t, sk.cam_at((3.4 - 0.4 * u, 4.4, 6.4), (0, 2.6, 0), 44))
+    return kesit_sahne(t, sk.cam_at((6.0 - 0.4 * u, 5.6, 10.5), (0, 2.6, 0), 44))
 
 
 def sh_h1(u, t):        # NRC: havuz binasi
@@ -203,28 +203,28 @@ def sh_k1(u, t):        # kuru kaplar: saha genis
 
 
 def sh_y1(u, t):        # celik silindire konur: demet iner
-    return yukleme_sahne(t, sk.cam_at((3.6 - 0.3 * u, 6.8, 5.6), (0, 3.6, 0), 46), u + 0.3)
+    return yukleme_sahne(t, sk.cam_at((6.5 - 0.3 * u, 8.6, 9.5), (0, 3.2, 0), 46), u + 0.3)
 
 
 def sh_g1(u, t):        # soy gaz: kesit, ic silindir (dis yok)
-    return kesit_sahne(t, sk.cam_at((2.6, 3.6 - 0.2 * u, 4.6), (0, 2.6, 0), 42), dis=False, gaz=1.4)
+    return kesit_sahne(t, sk.cam_at((4.8, 4.4 - 0.2 * u, 8.6), (0, 2.6, 0), 44), dis=False, gaz=1.4)
 
 
 def sh_w1(u, t):        # kapak + kaynak
-    return yukleme_sahne(t, sk.cam_at((1.9 - 0.2 * u, 5.8, 2.4), (0, 4.9, 0), 40), 9.0, kapak=sm(clamp01(u / 0.6)),
+    return yukleme_sahne(t, sk.cam_at((4.0 - 0.2 * u, 8.0, 5.2), (0, 4.6, 0), 42), 9.0, kapak=sm(clamp01(u / 0.6)),
                          kaynak=clamp01((u - 0.6) / 0.3))
 
 
 def sh_w2(u, t):        # sizdirmaz: kapali ic silindir
-    return yukleme_sahne(t, sk.cam_at((4.4 - 0.4 * u, 3.4, 4.6), (0, 2.8, 0), 44), 9.0, kapak=1.0)
+    return yukleme_sahne(t, sk.cam_at((7.5 - 0.4 * u, 4.6, 8.5), (0, 2.6, 0), 44), 9.0, kapak=1.0)
 
 
 def sh_c1(u, t):        # disini saran celik ve beton: kesit tam
-    return kesit_sahne(t, sk.cam_at((4.6 - 0.4 * u, 5.0, 6.8), (0, 2.6, 0), 46), gaz=0.6)
+    return kesit_sahne(t, sk.cam_at((7.0 - 0.4 * u, 6.0, 10.5), (0, 2.6, 0), 46), gaz=0.6)
 
 
 def sh_c2(u, t):
-    return kesit_sahne(t, sk.cam_at((-0.6, 7.6 - 0.4 * u, 3.6), (0, 2.4, 0), 44), gaz=0.6)
+    return kesit_sahne(t, sk.cam_at((-1.0, 10.5 - 0.4 * u, 6.5), (0, 2.4, 0), 44), gaz=0.6)
 
 
 def sh_d1(u, t):        # dik durur
@@ -278,6 +278,7 @@ def yazilar(img, t):
     k2 = win(t, Z["kuru"] + 0.1, Z["kullanilmis"] - 0.1, 0.25)
     rb.koyu_kutu(img, 60, 340, 1020, 560, k2)
     lines(img, [("KURU KAPLAR", AMBER)], 420, k2, 100)
+    rb.koyu_kutu(img, 60, 340, 1020, 620, win(t, Z["kullanilmis"] + 0.1, Z["bazi"] - 0.1, 0.25))
     lines(img, [("ÇELİK SİLİNDİR", WHITE), ("+ SOY GAZ", CYAN)], 420, win(t, Z["kullanilmis"] + 0.1, Z["silindir"] - 0.1, 0.25), 84)
     lines(img, [("KAYNAK YA DA CIVATA", WHITE), ("SIZDIRMAZ", AMBER)], 420, win(t, Z["silindir"] + 0.1, Z["disini"] - 0.1, 0.25), 80)
     lines(img, [("ÇELİK + BETON", WHITE), ("= RADYASYON KALKANI", AMBER)], 420, win(t, Z["disini"] + 0.1, Z["bazi"] - 0.1, 0.25), 76)
@@ -318,7 +319,7 @@ def kapanis(img, t):
 
 
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = None
+HEDEF = [146.2, 136.1, 127.2, 119.5, 112.5, 98.7, 86.6, 86.3, 86.3, 86.3, 96.2, 109.6, 113.9, 114.2, 114.5, 114.8, 114.9, 114.7, 114.5, 114.1, 114.0, 126.1, 126.7, 127.3, 119.8, 112.5, 98.7, 98.7, 98.7, 98.7, 112.5, 123.4, 123.4, 123.4, 123.4, 108.3, 101.4, 95.3, 92.1, 92.3, 88.7, 87.2, 86.9, 87.3, 99.5, 105.7, 105.8, 105.8, 105.8, 105.7, 92.8, 92.9, 93.2, 103.1, 108.7, 109.1, 109.4, 118.9, 135.6, 141.2, 151.5, 161.8, 162.4, 163.6, 163.1, 161.9, 165.0, 171.2, 161.4, 142.4, 142.0, 143.5, 141.7, 140.6, 138.9, 139.0, 138.5, 138.7, 138.5, 138.5, 136.8, 142.0, 138.4, 144.2, 136.2, 141.9, 136.2, 137.9, 136.8, 151.8, 152.6, 152.1, 150.6, 149.2, 138.7, 138.6, 139.7, 159.2, 147.3, 131.6, 116.3, 102.5, 90.7, 79.6, 75.7]   # 2026-12-12 ham olcum (NORM=0 olc)
 
 
 def esitle(img, t):
