@@ -36,10 +36,14 @@ WORDS = os.path.join(HERE, "metinler", NAME + ".words.json")
 _W = json.load(open(WORDS, encoding="utf-8"))["words"]
 
 
+def _tr(x):
+    return x.replace("İ", "i").replace("I", "ı").lower()
+
+
 def zt(txt, n=1):
     k = 0
     for w in _W:
-        if w["text"].rstrip(".,;:!?").lower() == txt.lower():
+        if _tr(w["text"].rstrip(".,;:!?")) == _tr(txt):
             k += 1
             if k == n:
                 return w["start"] + O
@@ -125,11 +129,11 @@ def mx(t):
 
 # ----------------------------------------------------------------- planlar (her biri <= 3 sn)
 def sh_r1(u, t):        # acilis: gogus rontgeni, yan
-    return rontgen_sahne(t, kcam(u, (3.4, 1.7, 1.8), (3.1, 1.7, 1.5), (0.0, 1.3, -1.2), (0.0, 1.3, -1.3), 46), isin=win(t, 1.0, 1.6, 0.1))
+    return rontgen_sahne(t, kcam(u, (3.6, 2.1, 3.6), (3.3, 2.0, 3.3), (0.0, 1.3, -0.9), (0.0, 1.3, -1.0), 50), isin=win(t, 1.0, 1.6, 0.1))
 
 
 def sh_r2(u, t):
-    return rontgen_sahne(t, kcam(u, (-2.6, 1.9, 2.6), (-2.3, 1.8, 2.3), (0.0, 1.3, -1.6), (0.0, 1.3, -1.6), 46))
+    return rontgen_sahne(t, kcam(u, (-3.0, 2.2, 3.6), (-2.7, 2.1, 3.3), (0.0, 1.3, -1.0), (0.0, 1.3, -1.1), 50))
 
 
 def sh_c1(u, t):        # ama tum vucut BT: genis
@@ -141,7 +145,7 @@ def sh_c2(u, t):
 
 
 def sh_c3(u, t):        # yakin: halka ve masa
-    return bt_sahne(t, kcam(u, (1.8, 1.9, 2.6), (1.6, 1.8, 2.3), (0.0, 1.15, 0.0), (0.0, 1.15, 0.0), 46), mx(t))
+    return bt_sahne(t, kcam(u, (3.0, 2.2, 3.8), (2.7, 2.1, 3.5), (0.3, 1.1, 0.0), (0.3, 1.1, 0.0), 48), mx(t))
 
 
 def sh_e1(u, t):        # Amerika'da bir kisi: ev
@@ -173,7 +177,7 @@ def sh_son(u, t):
 
 
 SHOTS = [(-1.0, sh_r1), (2.0, sh_r2), (Z["ama"] - 0.1, sh_c1), (6.3, sh_c3), (Z["amerikan"] - 0.1, sh_e1), (10.2, sh_e2),
-         (Z["bunun"] - 0.1, sh_k1), (Z["en"] - 0.1, sh_k2), (Z["daha"] - 0.1, sh_g1), (Z["toprak"] - 0.4, sh_t1),
+         (Z["bunun"] - 0.1, sh_k1), (Z["en"] - 0.1, sh_k2), (Z["daha"] - 0.1, sh_g1), (Z["toprak"] - 0.4, sh_k1),
          (Z["diger"] - 0.1, sh_r2), (Z["insan"] - 0.1, sh_c1), (Z["y96"] + 1.2, sh_r1), (Z["kurulun"] - 0.1, sh_c2),
          (Z["gogus"] - 0.1, sh_c3), (Z["bas"] + 0.4, sh_c1), (Z["kurula"] - 0.1, sh_e1), (Z["y620b"] - 0.1, sh_k2),
          (Z["yani"] - 0.1, sh_r2), (Z["yani"] + 2.2, sh_c2), (END0, sh_son)]
@@ -197,7 +201,7 @@ def cubuklar(img, t):
         over = img.copy()
         cv2.rectangle(over, (x0, y + 34), (x0 + w, y + 74), AMBER if v >= 200 else CYAN, -1)
         cv2.addWeighted(over, k, img, 1 - k, 0, dst=img)
-        label(img, vs, min(x0 + w + 70, 990), y + 54, k, 38, WHITE, F_B)
+        label(img, vs, x0 + w - 70 if w > 760 else x0 + w + 70, y + 54, k, 38, NAVYTXT if w > 760 else WHITE, F_B)
 
 
 def bolunme(img, t):
@@ -241,7 +245,7 @@ def yazilar(img, t):
 
 
 def kapanis(img, t):
-    ec = clamp01((t - END0) / 3.0)
+    ec = clamp01((t - END0) / 4.0)
     if ec <= 0:
         return img
     dark = (img.astype(np.float32) * 0.40 + np.array([6, 12, 30], np.float32) * 0.60).astype(np.uint8)
@@ -263,7 +267,7 @@ def kapanis(img, t):
 
 
 NORM = os.environ.get("NORM", "1") == "1"
-HEDEF = None
+HEDEF = [167.9, 168.5, 169.1, 170.7, 165.0, 165.3, 165.9, 166.5, 169.2, 178.6, 178.9, 179.7, 180.7, 175.0, 164.1, 144.0, 134.8, 129.6, 129.7, 129.8, 128.7, 124.2, 124.8, 125.6, 126.5, 127.3, 127.9, 128.1, 130.6, 130.8, 130.7, 130.5, 130.2, 116.4, 117.8, 125.5, 143.1, 152.8, 146.5, 130.8, 137.6, 156.8, 165.5, 166.0, 166.7, 167.4, 180.5, 180.8, 181.1, 181.5, 181.8, 167.1, 167.4, 164.9, 144.7, 141.6, 140.8, 139.9, 140.8, 160.5, 181.4, 182.2, 181.9, 180.6, 180.6, 181.0, 181.4, 181.7, 181.9, 174.9, 161.3, 141.5, 132.5, 129.3, 129.3, 118.0, 116.5, 116.1, 115.8, 115.4, 115.1, 120.8, 130.3, 148.6, 158.8, 166.1, 165.9, 145.6, 141.8, 141.1, 146.1, 166.5, 164.0, 145.7, 129.1, 114.1, 100.0, 87.8, 84.1]   # 2026-12-12 ham olcum (NORM=0 olc)
 
 
 def esitle(img, t):
