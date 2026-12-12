@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 12. uranyum-atigi-nereye-gider.mp4 (52,3 sn)
-
-**YouTube başlığı:** Uranyumun %95'i alınan kum nereye gider? #Shorts
-
-**YouTube açıklaması:**
-Uranyum değirmeninde cevherden uranyumun %90-95'i alınır; ama geriye kalan kum yine de özel bir havuzda saklanır. ABD Nükleer Düzenleme Kurulu'na (NRC) göre cevher kırılır ve çoğu zaman sülfürik asitle çözülür; asit uranyumun %90-95'ini alırken molibden, vanadyum, selenyum, demir, kurşun ve arsenik gibi ağır metalleri de çözer. Geriye kalan ince, kumlu atık (değirmen atığı) çamur hâlinde bir havuza ya da yığına konur ve denetlenir; çünkü içinde ağır metaller ve uranyumun bozunmasıyla oluşan bir miktar radyum kalır. Radyum bozunarak çevreye yayılabilen radyoaktif radon gazını üretir. ABD Enerji Bakanlığı'na (DOE) göre cevherin geri kalanı, yani kaya malzemesinin neredeyse tamamı atık olur; atık sızıntıyı önlemek için plastik bir astarın üstündeki bir havuza konur, ardından üstü bir toprak katmanıyla ve sonra suyla örtülür. Uranyum gitti, ama taşın hikâyesi bitmedi. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Conventional Uranium Mills": https://www.nrc.gov/materials/uranium-recovery/extraction-methods/conventional-mills.html
-- ABD Enerji Bakanlığı (DOE), "Nuclear Fuel Cycle": https://www.energy.gov/ne/nuclear-fuel-cycle
-
-Devamı kanalda: Bölüm 4.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Uranyumun %95'i alınan kum nereye gider? Değirmende asit cevherdeki uranyumun %90-95'ini alır; geriye kalan neredeyse bütün taş ince, kumlu bir atık olur. İçinde ağır metaller ve bir miktar radyum kalır; radyum bozunarak radon gazı üretir. Bu yüzden atık plastik astarlı bir havuza konur, üstü toprak ve suyla örtülür. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC), ABD Enerji Bakanlığı (DOE). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Conventional Uranium Mills" (2026-12-07 açılıp okundu): "In most cases, sulfuric acid is the leaching agent"; "In addition to extracting 90 to 95 percent of the uranium from the ore, the leaching agent also extracts several other "heavy metal" constituents, including molybdenum, vanadium, selenium, iron, lead, and arsenic."; "Mill tailings are the fine-grained, sandy waste byproduct material that remains after the milling process"; "typically created in slurry form during processing, and are then deposited in an impoundment"; "the mill tailings contain the heavy metal ore constituents, as well as a residual amount of radium ... The radium, in turn, decays to produce a radioactive gas, known as radon, which may then be released to the environment."
-- DOE, "Nuclear Fuel Cycle" (2026-12-07 açılıp okundu): "The remainder of the ore, nearly all the rock material, becomes tailings"; "The tailings are placed into a pond in the ground on top of a plastic liner to prevent leakage. The waste is then covered with a layer of soil and then water."
-
----
-
 ## 13. kullanilmis-yakitta-yuzde-90-enerji-kalir-mi.mp4 (46,4 sn)
 
 **YouTube başlığı:** Kullanılmış yakıtta enerjinin %90'ı kalır mı? #Shorts
