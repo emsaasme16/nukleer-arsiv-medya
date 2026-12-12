@@ -22,4 +22,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Kullanılmış yakıtta enerjinin %90'ı kalır mı? (Bölüm 9, geri dönüşüm) -> kullanilmis-yakitta-yuzde-90-enerji-kalir-mi.mp4 (yerel üretici, 2026-12-12T10:14:57Z)
 - STOKTA: Kullanılmış yakıt taşıma kabı ateşe dayanır mı? (Bölüm 9, taşıma) -> yakit-tasima-kabi-ateste-dayanir-mi.mp4 (yerel üretici, 2026-12-12T10:29:24Z)
 - STOKTA: 70'ten fazla sahada bekleyen beton silindirler ne? (Bölüm 9, kuru depolama) -> beton-silindirlerin-icinde-ne-var.mp4 (yerel üretici, 2026-12-12T10:33:31Z)
-- ÜRETİLİYOR: Bir tomografi kaç göğüs röntgeni eder? (Bölüm 7, doz) -> tomografi-kac-rontgen-eder.mp4 (yerel üretici, 2026-12-12T13:42:02Z)
+- STOKTA: Bir tomografi kaç göğüs röntgeni eder? (Bölüm 7, doz) -> tomografi-kac-rontgen-eder.mp4 (yerel üretici, 2026-12-12T13:42:02Z)
