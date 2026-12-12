@@ -46,7 +46,90 @@ Arada başka oturumlar 3.-4. aşamayı (aşağıda) ekledi. **Hiçbir platforma 
   Ölçülen: gece dış plan **≈ 37 sn/kare** (tek süreç, tek iş parçacığı). Demet yakın planı çok daha ağır
   (4 iş parçacığıyla ≈ 45-55 sn/kare).
 
-(1. ve 2. aşamanın ayrıntısı `pipeline/uzun_3d/NOTLAR.md` → "KALITE=2" ve `cevre.py` açıklamasındadır; bu dosya 3. aşamayla başladı.)
+(1. aşamanın ayrıntısı `pipeline/uzun_3d/NOTLAR.md` → "KALITE=2" bölümünde, 2. aşamanınki aşağıdadır.)
+## 2. aşama: çevre doldurma (kod 2026-11-28, video ve ölçüm 2026-12-12)
+
+Kural (kullanıcı kararı 2026-11-28): uzak/geniş planda yapı çevresi boş bırakılmaz; `cevre_doldur` kullanılır.
+Kullanım: `pipeline/uzun_3d/NOTLAR.md` → "2. aşama: çevre doldurma".
+
+**Not:** 2. aşama 28 Kasım'da 1. aşamanın raporu beklenirken mevcut koda (motor commit'i `24592b2`) eklendi. O sırada
+Bölüm 2 aralığı belli değildi, bu yüzden 3 geniş plan PNG'si üretildi. 1. aşama raporu (yukarıda, 12 Aralık) aralığı
+**1,0-41,0 sn** olarak veriyor; bu aralık gece santral geniş planını içeriyor. TEST 2 render'ı dalın güncel koduyla
+yapıldığı için `plant_pwr` → `cevre_doldur` zaten açık: **o video çevre dolu Bölüm 2 videosunun kendisidir**. Aynı kodla
+ikinci bir `bolum02-1440p-kalite2-cevre.mp4` render edilmedi (saatlerce süren aynı iş olurdu). TEST 2 bittiğinde
+o dosya bu maddeyi karşılar; **şu an bitmedi**. Short videosu 3. aşamayla (ağaç ve yeşil alan, `cevre.py`
+üzerinde) birlikte render edildi.
+
+### Eklenenler (`pipeline/uzun_3d/modeller/cevre.py`, yalnız KALITE=2)
+- **Arazi**: saha yarıçapı içinde düz, dışında yumuşak tepeler (380 m'de tam genlik, uzakta 150 m'ye kadar). Sisle solan
+  3 katman dağ silueti (3,3 / 4,5 / 6,2 km). Tarla lekeleri (sonradan 3. aşamanın zemin deseni bunların yerini aldı).
+- **Bitki**: 250 m karolarda birleşik ağaç mesh'i (iğne yapraklı + yapraklı; boy, renk ve dönüş rastgele), LOD, karo
+  başına rüzgâr salınımı, orman kenarı ve çit boyunca çalılar, çim kümeleri. Ağaç modeli 3. aşamada dallı/kartlı modele geçti.
+- **Saha altyapısı**: asfalt yollar + kesikli orta çizgi ve kenar çizgileri, otopark (46 park yeri, ~28 araç),
+  çevre çiti (dikenli tel kollu) + güvenlik kapısı (bariyer, sundurma, kulübe), aydınlatma direkleri, şalt sahası
+  (4 fider: portal, kesici, ayırıcı, izolatör, bara, kumanda binası), 2 ana trafo + yangın duvarı, iki yöne giden kafes
+  direkli nakil hatları (330 m açıklık, sarkan iletkenler, ağaçsız koridor), idari bina, 2 depo, atölye, 3 su tankı,
+  3 boru köprüsü. Eski 4 sade direk (yanlış yönlü kollar) KALITE=2'de kaldırıldı.
+- **Su**: göl çukuru + kıyıya uyan su yüzeyi, kıyı kumu ve taşları, 3 hazneli su alma yapısı (ızgara, korkuluk,
+  pompa evine boru).
+- **Canlılık**: yolda yavaş giden 2 araç (gece farlı), gündüz 14 kuşluk V sürüsü (kanat çırpar), ağaç salınımı,
+  dalgalanan bayrak. Gece: lamba başı ışıkları, aydınlık pencereler, uzak kasaba ışıkları.
+- **Kurallar**: videodaki tüm kamera bakış çizgileri (`_gorus`, plan fonksiyonları çizimsiz çalıştırılarak toplanır)
+  ve alçak kameraların önündeki 300 m'lik alan ağaçsız kalır, ana yapının önü kapanmaz. Zemin malzemeleri ZEMIN_MAT
+  kuralında. `shadow_box` dolu sahayı kapsar (560 m). Genel tip PWR sahası, belirli bir santral taklit edilmedi.
+- **Bağlantı**: `render_sogutma_kulesi_3d.py` (`santral_sahne`), `santral.plant_pwr` → `bolum02.s1_dis`.
+  `KALITE_CEVRE=0` 1. aşama görünümünü verir.
+
+### Doğrulama
+- KALITE'siz: değişiklik öncesi ve sonrası Short 4 kare (1,0 / 9,0 / 30,5 / 46,0) + Bölüm 2 2 kare (2,0 / 13,0):
+  **piksel farkı 0** (2026-11-28). 3. ve 4. aşama da kendi doğrulamalarında aynı sonucu aldı.
+- Videoda ardışık kare farkı tarandı. Medyan 0,54. En büyük iki sıçrama (16,95 ve 18,53 sn) mevcut plan kesmeleri:
+  18,53'te yayınlanmış videoda da aynı büyüklükte fark var. Çevre kaynaklı LOD atlaması ya da titreşim görülmedi.
+
+### Çıktılar
+| Dosya | Ayrıntı |
+|---|---|
+| `sogutma-kulesi-kalite2-cevre.mp4` | 1080×1920, 60 fps, crf 16, 52,85 sn, **58,2 MB**, ses mevcut videodan (−14,1 LUFS, tepe −2,4) |
+| `bolum02-1440p-kalite2-cevre-1..3.png` | 2560×1440, Bölüm 2 gece geniş planları (t = 2 / 9 / 14 sn), yazılı |
+| `cevre-karsilastirma-1..6.png` | sol: `KALITE_CEVRE=0`, sağ: çevre dolu (2. aşama kodu, 3. aşamadan önce); yazısız 3D katman, t = 16 / 30,6 / 43,4 / 46,2 / 49,6 / 52,2 |
+
+**Yazı tipi uyarısı:** bu ortamda Poppins yoktu, indirme izni de verilmedi (lisansı CC0 değil, OFL). Videodaki ve PNG'lerdeki
+yazı ile altyazı **yer tutucu DejaVu Sans Bold** ile çizildi. Yayınlanan görünümle aynı değil; yalnız çevreyi
+değerlendirmek için.
+
+### Kare süresi (KALITE=2, 4 alt örnek, 1080×1920, 4 çekirdek, ısınmış, boş makinede sıralı, 2026-12-12)
+
+| t (sn) | 1. aşama (`KALITE_CEVRE=0`) | 2. aşama çevre (`KALITE_YESIL=0`) | oran | videodaki hâli (2.+3. aşama) | oran |
+|---|---|---|---|---|---|
+| 16,0 | 3,57 | 4,62 | 1,29 | 5,45 | 1,53 |
+| 30,6 | 3,90 | 5,41 | 1,39 | 7,80 | 2,00 |
+| 43,4 | 3,20 | 5,28 | **1,65** | 6,28 | 1,96 |
+| 46,2 | 3,67 | 5,34 | 1,45 | 6,32 | 1,72 |
+| 49,6 | 3,65 | 5,56 | 1,52 | 6,15 | 1,68 |
+| 52,2 | 3,90 | 5,64 | 1,45 | 6,16 | 1,58 |
+
+(1. aşama sütunu iki ölçümün ortalaması.) Video render'ı: 4 süreç × `LP_NUM_THREADS=1`, süreç başına ~23 sn/kare,
+3169 kare. Kesintisiz çalışmada ~5 saat sürer; oturum kesintileri yüzünden iki parça hâlinde render edildi
+(biten dilimler korundu, yarım kalanlar silindi).
+
+- 2. aşama tek başına 1,6 sınırını yalnız 43,4 sn'de (alçak kamera, ufka kadar orman) aşıyor: **1,65**.
+- Videodaki hâl, 3. aşamanın ağaç ve yakın çimi eklendiği için **sınırı belirgin biçimde aşıyor (1,53-2,0)**. Yoğunluk
+  düşürülmedi: 3. aşamanın onaylı görünümünü değiştirirdi ve video yeniden ~5 saat sürerdi. Gerekirse en ucuz yol uzak
+  LOD'da ağaç oranını azaltmak ve yakın çimi kapatmak (`KALITE_YAKINCIM=0`); 30,6 sn kaynaklı artışın çoğu yakın çimde.
+
+### Dürüst görsel değerlendirme
+- Geniş planlarda boş yeşil levha gitti: ufukta katmanlı dağ, ormanlar, tarlalar, yollar, otopark, şalt sahası,
+  nakil hatları, göl kıyısı. Saha "kullanılan bir tesis" gibi okunuyor.
+- Gece (Bölüm 2): dağ silueti ve saha ışıkları atmosfer katıyor. Uzak kasaba ışıkları yoğun gece sisi yüzünden çok zor seçiliyor.
+- Zayıf yanlar: dağ katmanları düz segmentli sırt çizgisi (yakından "kâğıt kesik"); kıyı taşları basit küreler;
+  park etmiş araçlar kutu biçimli; şalt sahası uzakta okunuyor ama yakın çekim için ayrıntısız; kuş sürüsü küçük
+  (birkaç piksel).
+
+### Eksik kalanlar
+- Kare süresi sınırı videodaki hâlde aşılıyor (yukarıda).
+- Gerçek yazı tipiyle render yapılmadı.
+- Bölüm 2 1440p video: ayrı render yok; çevre dolu hâli 1. aşamanın TEST 2 render'ı (bitmedi, yukarıya bak).
+- `kule_*` / `bina_*` türleri yazıldı ama şu an hiçbir sahne kullanmıyor (tek başına kule/bina gösteren başka sahne yok).
 
 ## 3. aşama: ağaç ve yeşil alan (2026-11-29)
 
