@@ -19,3 +19,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: 14 tonluk uranyum silindiri patlar mı? (Bölüm 4, dönüştürme / UF6) -> uranyum-silindiri-patlar-mi.mp4 (yerel üretici, 2026-12-07T18:42:49Z)
 - STOKTA: Yakıt peleti 1.400 °C'de nasıl pişirilir? (Bölüm 4, yakıt üretimi) -> yakit-peleti-nasil-pisirilir.mp4 (yerel üretici, 2026-12-07T19:17:17Z)
 - STOKTA: Uranyumun %95'i alınan kum nereye gider? (Bölüm 4, değirmen atığı) -> uranyum-atigi-nereye-gider.mp4 (yerel üretici, 2026-12-07T19:25:36Z)
+- ÜRETİLİYOR: Kullanılmış yakıtta enerjinin %90'ı kalır mı? (Bölüm 9, geri dönüşüm) -> kullanilmis-yakitta-yuzde-90-enerji-kalir-mi.mp4 (yerel üretici, 2026-12-12T10:14:57Z)
