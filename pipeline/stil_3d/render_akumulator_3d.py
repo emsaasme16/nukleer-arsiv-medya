@@ -572,7 +572,10 @@ def yazilar(img, t):
     k4 = win(t, Z["bor"], Z["bu_isi"] - 0.2, 0.3)
     kk(img, 60, 330, 1020, 640, k4)
     lines(img, [("BOR NÖTRON YUTAR", WHITE), ("REAKTÖR KAPALI KALIR", AMBER)], 400, k4, 68)
-    k5 = win(t, Z["bu_isi"], Z["pompali"] - 0.1, 0.3)
+    k5a = win(t, Z["bu_isi"], Z["yuksek"] - 0.1, 0.25)     # 1. analiz duzeltmesi: liste gelene kadar bos kutu kalmasin
+    kk(img, 60, 330, 1020, 640, k5a)
+    lines(img, [("BU İŞİ 4 SİSTEM", WHITE), ("PAYLAŞIR", AMBER)], 400, k5a, 76)
+    k5 = win(t, Z["yuksek"] - 0.1, Z["pompali"] - 0.1, 0.25)
     kk(img, 60, 330, 1020, 790, k5)
     rows = [("1 · YÜKSEK BASINÇ POMPALARI", WHITE), ("2 · ORTA BASINÇ POMPALARI", WHITE),
             ("3 · DÜŞÜK BASINÇ POMPALARI", WHITE), ("4 · AKÜMÜLATÖR TANKLARI", AMBER)]
