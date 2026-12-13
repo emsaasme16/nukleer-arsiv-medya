@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 13. kullanilmis-yakitta-yuzde-90-enerji-kalir-mi.mp4 (46,4 sn)
-
-**YouTube başlığı:** Kullanılmış yakıtta enerjinin %90'ı kalır mı? #Shorts
-
-**YouTube açıklaması:**
-Bir yakıt demeti reaktörde beş yıl çalışır; ama ABD Enerji Bakanlığı'na (DOE) göre çıktığında bile potansiyel enerjisinin %90'ından fazlası hâlâ içindedir. Bugünkü ticari reaktörlerin yakıtı, düşük zenginlikte uranyum oksitten yapılmış küçük seramik peletlerdir; peletler metal bir kılıfa dizilerek yakıt çubuğu olur, çubuklar da uzun yakıt demetlerinde bir araya gelir. Yakıt reaktöre katı girer, katı çıkar. Kullanılmış yakıt önce çelik kaplı beton havuzlarda suyun altında bekletilir, sonra çelik ve betondan yapılmış kuru depolama kaplarına alınır. Bakanlığa göre kullanılmış yakıt geri dönüştürülerek yeni yakıta ve yan ürünlere çevrilebilir; ABD şu an bunu yapmıyor, Fransa gibi ülkeler yapıyor. Geliştirilmekte olan bazı ileri reaktör tasarımları gelecekte kullanılmış yakıtı tüketebilir ya da onunla çalışabilir. Sektörde bazıları bu yüzden onu değerli bir kaynak sayıyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), "5 Fast Facts about Spent Nuclear Fuel": https://www.energy.gov/ne/articles/5-fast-facts-about-spent-nuclear-fuel
-
-Devamı kanalda: Bölüm 9.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Kullanılmış yakıtta enerjinin %90'ı kalır mı? ABD Enerji Bakanlığı'na göre reaktörde beş yıl çalışan yakıtta potansiyel enerjinin %90'ından fazlası hâlâ duruyor. Yakıt önce çelik kaplı beton havuzlarda suyun altında, sonra çelik ve betondan kuru kaplarda bekler. Geri dönüştürülüp yeni yakıta çevrilebilir: Fransa yapıyor, ABD şu an yapmıyor. Kaynak: ABD Enerji Bakanlığı (DOE). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- DOE, "5 Fast Facts about Spent Nuclear Fuel" (2026-12-12 açılıp okundu): "The fuel used in today's commercial reactors is made up of small ceramic pellets of low-enriched uranium oxide. The fuel pellets are stacked vertically and encased in a metallic cladding to form a fuel rod. These fuel rods are bundled together into tall fuel assemblies that are then placed into the reactor."; "The fuel is a solid when it goes into the reactor and a solid when it comes out."; "The nation's spent nuclear fuel is initially stored in steel-lined concrete pools surrounded by water. It's later removed from the pools and placed into dry storage casks that are made of steel and concrete or other materials used for protective shielding."; "Spent nuclear fuel can be recycled to make new fuel and byproducts. More than 90% of its potential energy still remains in the fuel, even after five years of operation in a reactor."; "The United States does not currently recycle spent nuclear fuel but foreign countries, such as France, do."; "There are also some advanced reactor designs in development that could consume or run on spent nuclear fuel in the future."; "some in the industry actually consider it a valuable resource."
-
----
-
 ## 14. yakit-tasima-kabi-ateste-dayanir-mi.mp4 (55,5 sn)
 
 **YouTube başlığı:** Kullanılmış yakıt kabı 9 metreden düşüp 800 °C'ye dayanır mı? #Shorts
