@@ -26,3 +26,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Bir reaktör pompası dakikada kaç litre su basar? (Bölüm 5, reaktör soğutma pompası) -> reaktor-pompasi-dakikada-kac-litre-basar.mp4 (yerel üretici, 2026-12-12T18:33:26Z)
 - STOKTA: 100 kilo buharda ne kadar su kalır? (Bölüm 5, buhar üreteci) -> yuz-kilo-buharda-ne-kadar-su-kalir.mp4 (yerel üretici, 2026-12-12T18:44:53Z)
 - STOKTA: Reaktörün 4 acil soğutma sisteminden hangisi elektriksiz çalışır? (Bölüm 8, acil kalp soğutma / akümülatör) -> hangi-acil-sogutma-sistemi-elektriksiz-calisir.mp4 (yerel üretici, 2026-12-13T18:47:56Z)
+- ÜRETİLİYOR: Reaktör binasında neden yağmur yağdırılır? (Bölüm 8, koruma kabı spreyi ve çelik astar) -> reaktor-binasinda-neden-yagmur-yagdirilir.mp4 (yerel üretici, 2026-12-13T19:02:00Z)
