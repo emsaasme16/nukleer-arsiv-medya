@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 15. beton-silindirlerin-icinde-ne-var.mp4 (52,5 sn)
-
-**YouTube başlığı:** 70'ten fazla sahada bekleyen beton silindirler ne? #Shorts
-
-**YouTube açıklaması:**
-Santrallerin yanındaki beton silindirlerin içinde, havuzda en az bir yıl soğumuş kullanılmış nükleer yakıt bekler; ama içinde su yoktur. ABD Nükleer Düzenleme Kurulu'na (NRC) göre 1970'lerin sonu ve 1980'lerin başında birçok santralde kullanılmış yakıt havuzları dolmaya başlayınca kuru depolama gibi seçenekler gündeme geldi. Kuru depolamada havuzda en az bir yıl soğutulmuş yakıt, kap denen bir kabın içinde soy gazla çevrilir. Kaplar genellikle kaynakla ya da cıvatayla kapatılan çelik silindirlerdir; çelik silindir yakıtı sızdırmaz biçimde tutar. Her silindirin çevresi, radyasyona karşı kalkan olan ek çelik, beton ya da başka malzemeyle sarılır. Bazı tasarımlarda silindirler beton bir mahfazada dik, bazılarında yatay durur. NRC ilk kuru depolama tesisine 1986'da izin verdi. ABD Enerji Bakanlığı'na (DOE) göre ticari reaktörlerin kullanılmış yakıtı bugün 35 eyalette 70'ten fazla sahada depolanıyor; bu sahaların yaklaşık dörtte birinde artık çalışan bir reaktör yok. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Dry Cask Storage": https://www.nrc.gov/facilities-safety/storage-of-spent-nuclear-fuel/dry-cask-storage
-- ABD Enerji Bakanlığı (DOE), "5 Fast Facts about Spent Nuclear Fuel": https://www.energy.gov/ne/articles/5-fast-facts-about-spent-nuclear-fuel
-
-Devamı kanalda: Bölüm 9.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-70'ten fazla sahada bekleyen beton silindirler ne? İçlerinde havuzda en az bir yıl soğumuş kullanılmış nükleer yakıt var; ama su yok. Yakıt, soy gazla doldurulup kaynakla ya da cıvatayla kapatılan sızdırmaz bir çelik silindirde durur; dışını saran çelik ve beton radyasyona karşı kalkandır. ABD'de 35 eyalette 70'ten fazla sahada bekliyor; bu sahaların yaklaşık dörtte birinde artık çalışan reaktör yok. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC), ABD Enerji Bakanlığı (DOE). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Dry Cask Storage" (2026-12-12 açılıp okundu): "In the late 1970s and early 1980s, the need for alternative storage began to grow when pools at many nuclear reactors began to fill up with stored spent fuel. Utilities began looking at options such as dry cask storage for increasing spent fuel storage capacity."; "Dry cask storage allows spent fuel that has already been cooled in the spent fuel pool for at least one year to be surrounded by inert gas inside a container called a cask. The casks are typically steel cylinders that are either welded or bolted closed. The steel cylinder provides a leak-tight confinement of the spent fuel. Each cylinder is surrounded by additional steel, concrete, or other material to provide radiation shielding to workers and members of the public."; "With some designs, the steel cylinders containing the fuel are placed vertically in a concrete vault; other designs orient the cylinders horizontally."; "The first dry storage installation was licensed by the NRC in 1986 at the Surry Nuclear Power Plant in Virginia."
-- DOE, "5 Fast Facts about Spent Nuclear Fuel" (2026-12-12 açılıp okundu): "Spent fuel from U.S. commercial nuclear power reactors is stored at more than 70 sites in 35 states"; "Roughly a quarter of these sites no longer have a reactor in operation."
-
----
-
 ## 16. tomografi-kac-rontgen-eder.mp4 (49,5 sn)
 
 **YouTube başlığı:** Bir tomografi kaç göğüs röntgeni eder? #Shorts
