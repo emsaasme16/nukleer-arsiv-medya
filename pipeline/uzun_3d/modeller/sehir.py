@@ -57,7 +57,8 @@ def cadde(S, x0=-80.0, x1=160.0, tumsekler=(), kavsak=None, lamba=1.0, seed=BINA
             if kavsak is not None and abs(x + w / 2 - kavsak) < w / 2 + 8:
                 x += w + 2
                 continue
-            col = srgb(tuple(int(c) for c in rng.uniform([120, 112, 100], [190, 180, 168])))
+            g = rng.uniform(105, 170)                      # notr gri-bej cephe (kanal bagimsiz renk pastel/oyuncak gorunuyordu)
+            col = srgb(tuple(int(c) for c in (g * rng.uniform(1.0, 1.06), g * rng.uniform(0.97, 1.02), g * rng.uniform(0.9, 0.97))))
             T = TRS((x + w / 2, 0.15, s * (YOL_W / 2 + 4.3 + 6.0)), ry(math.pi if s < 0 else 0.0))
             santral.building(S, T, w, h, 12.0, mat=Mat(col, 0.85, 0.0, pat="beton", scale=0.4), windows=int(w / 3.2), lit=0.9 * lamba)
             # alt kat pencereleri (sicak isik)

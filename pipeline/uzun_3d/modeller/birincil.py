@@ -21,13 +21,13 @@ def mesh(key, fn):
 
 
 # ----------------------------------------------------------------- malzemeler (genis yuzeyler mat: parlama yok)
-YALITIM = Mat(srgb((196, 198, 200)), 0.62, 0.35, pat="boya", scale=0.8)     # yansitici metal yalitim panelleri
+YALITIM = Mat(srgb((172, 174, 176)), 0.72, 0.25, pat="boya", scale=0.8)     # yansitici metal yalitim panelleri
 CELIK = Mat(srgb((128, 130, 134)), 0.6, 0.9, pat="fircali", scale=0.8)
 CELIK_IC = Mat(srgb((150, 152, 156)), 0.55, 0.9, pat="fircali", scale=1.2)    # paslanmaz kaplama (ic yuz)
 KESIT_M = Mat(srgb((172, 120, 78)), 0.7, 0.2)                                  # kesit yuzu
 MOTOR_BOYA = Mat(srgb((70, 96, 120)), 0.55, 0.25, pat="boya", scale=1.0)
 SARI_BOYA = Mat(srgb((206, 170, 52)), 0.6, 0.2, pat="boya", scale=1.5)
-BETON = Mat(srgb((150, 148, 142)), 0.93, 0.0, pat="beton", scale=0.35)
+BETON = Mat(srgb((126, 124, 118)), 0.95, 0.0, pat="beton", scale=0.35)
 BETON_KOYU = Mat(srgb((112, 110, 106)), 0.93, 0.0, pat="beton", scale=0.35)
 IZGARA = Mat(srgb((120, 122, 124)), 0.7, 0.6, pat="kafes", scale=4.0)
 TUP_M = Mat(srgb((186, 170, 150)), 0.45, 1.0, pat="fircali", scale=3.0)        # alasim 600/690 tupler (acik)
@@ -147,7 +147,7 @@ def fici(S, T, cut=0.0, y0=0.6, y1=7.9, alpha=1.0, numune=True, numune_kalk=0.0)
               T @ TRS((0, (y0 + y1) / 2, 0), ry(math.pi / 2 + cut * math.pi / 2), (1, y1 - y0, 1)), m)
     else:
         S.add(CYL_OPEN, T @ TRS((0, (y0 + y1) / 2, 0), s=(FICI_R, y1 - y0, FICI_R)), m)
-    S.add(("fici_flans", lambda: m_kabuk([(FICI_R + 0.25, 0), (FICI_R + 0.25, 0.25)], 0.3, 0, a1 if cut > 0 else 2 * math.pi, 64)),
+    S.add(("fici_flans_%d" % int(cut * 20), lambda: m_kabuk([(FICI_R + 0.25, 0), (FICI_R + 0.25, 0.25)], 0.3, 0, a1 if cut > 0 else 2 * math.pi, 64)),
           T @ TRS((0, y1 - 0.1, 0), ry(math.pi / 2 + cut * math.pi / 2) if cut > 0 else None), m)
     S.add(CYL, T @ TRS((0, ALT_PLAKA_Y, 0), s=(FICI_R - 0.04, 0.22, FICI_R - 0.04)), CELIK_IC.but(pat="kafes", scale=6.0, alpha=alpha))
     for k in range(8):                                     # alt destek kolonlari
@@ -157,7 +157,7 @@ def fici(S, T, cut=0.0, y0=0.6, y1=7.9, alpha=1.0, numune=True, numune_kalk=0.0)
         for k, a in enumerate((math.pi * 0.62, math.pi * 0.88, math.pi * 1.12, math.pi * 1.38, math.pi * 0.08, math.pi * 1.92)):
             if cut > 0 and math.sin(a) > 0.2:
                 continue
-            dy = numune_kalk if k == 1 else 0.0
+            dy = numune_kalk if k == 2 else 0.0
             p = (math.cos(a) * (FICI_R + 0.07), 3.6 + dy, math.sin(a) * (FICI_R + 0.07))
             S.add(BOX, T @ TRS(p, ry(-a), (0.07, 1.1, 0.16)), CELIK.but(alpha=alpha))
             S.add(BOX, T @ TRS((p[0], p[1] + 0.6, p[2]), ry(-a), (0.09, 0.08, 0.2)), CELIK.but(alpha=alpha))
@@ -267,7 +267,7 @@ def buhar_ureteci_kesit(S, T, t=0.0, akis=1.0, kaynama=1.0, ayirici_don=1.0, sic
     S.add(mesh("sg_ayna", lambda: m_kabuk([(1.6, -0.3), (1.6, 0.35)], 1.6, a0, a1, 40)), T, KESIT_M)
     S.add(BOX, T @ TRS((0, -0.75, -0.75), s=(0.05, 1.5, 1.5)), CELIK)
     # tup sargisi (wrapper) arka yarim
-    S.add(("sg_sargi", lambda: yakit.m_arc_tube(1.62, 1.6, 0, math.pi, 48)), T @ TRS((0, 5.3, 0), ry(0), (1, 10.0, 1)), CELIK_IC.but(alpha=0.9))
+    S.add(("sg_sargi", lambda: yakit.m_arc_tube(1.62, 1.6, 0, math.pi, 48)), T @ TRS((0, 5.3, 0), ry(math.pi), (1, 10.0, 1)), CELIK_IC.but(alpha=0.9))
     if alt:
         for k, rr in enumerate(SG_TUP_R):
             mk = mesh("sg_u_%d" % k, lambda rr=rr: m_u_tup(rr, 0.35, SG_TUP_UST, 0.018))
@@ -398,7 +398,7 @@ def basinclandirici_kesit(S, T, t=0.0, seviye=0.55, puskurtme=0.0, isitici=0.0, 
     H = 11.0
     yl = -0.6 + seviye * (H + 0.6)
     # su: arka yarim silindir (yari saydam) + duz yuzey
-    S.add(("pzr_su_g", lambda: yakit.m_arc_tube(1.0, 0.0, 0, math.pi, 40)), T @ TRS((0, (yl - 0.6) / 2, 0), ry(0), (1, yl + 0.6, 1)),
+    S.add(("pzr_su_g", lambda: yakit.m_arc_tube(1.0, 0.0, 0, math.pi, 40)), T @ TRS((0, (yl - 0.6) / 2, 0), ry(math.pi), (1, yl + 0.6, 1)),
           Mat(srgb((40, 96, 126)), 0.3, 0.0, alpha=0.42))
     S.add(mesh("pzr_su_y", lambda: m_kabuk([(1.0, -0.01), (1.0, 0.01)], 1.0, a0, a1, 40)), T @ TRS((0, yl, 0)),
           Mat(srgb((70, 130, 160)), 0.25, 0.0, pat="su", scale=1.5, alpha=0.7))
@@ -461,6 +461,14 @@ PMP_Y = 6.2
 NOZ_Y = 7.6
 PZR_A = DONGU_A[0] + math.pi / 4
 PZR_P = (math.cos(PZR_A) * 9.5, 6.4, math.sin(PZR_A) * 9.5)
+ZEMIN_Y = 2.7                                        # koruma kabi ici ana kat (capraz bacak dibi 2,8)
+TANK_P = np.array([math.cos(PZR_A + 0.35) * 14.5, ZEMIN_Y + 1.55, math.sin(PZR_A + 0.35) * 14.5])
+
+
+def tahliye_yolu():
+    """basinclandirici tepesinden tahliye tankina boru noktalari."""
+    top = np.array(PZR_P) + np.array([0, 12.3, 0])
+    return [top, top + np.array([0, 1.6, 0]), np.array([TANK_P[0], top[1] + 1.6, TANK_P[2]]), TANK_P + np.array([0, 1.2, 0])]
 
 
 def _r(a, d, y):
@@ -520,9 +528,8 @@ def birincil_devre(S, t=0.0, hl=None, pzr=True, kap=True, kab_cut=0.0):
         boru(S, "dalga", [np.array(PZR_P) + np.array([0, -1.6, 0]), np.array([PZR_P[0], 4.8, PZR_P[2]]),
                           np.array([mid[0], 4.8, mid[2]]), mid - np.array([0, 0.4, 0])], 0.16, CELIK, rr=0.6)
         top = np.array(PZR_P) + np.array([0, 12.3, 0])
-        tank_p = _r(PZR_A + 0.35, 14.5, 1.6)
-        boru(S, "tahliye", [top, top + np.array([0, 1.6, 0]), np.array([tank_p[0], top[1] + 1.6, tank_p[2]]), tank_p + np.array([0, 1.2, 0])],
-             0.1, CELIK, rr=0.5, flans=False)
+        tank_p = TANK_P
+        boru(S, "tahliye", tahliye_yolu(), 0.1, CELIK, rr=0.5, flans=False)
         tahliye_tanki(S, TRS(tuple(tank_p), ry(-(PZR_A + 0.35))))
         vana(S, TRS(tuple(top + np.array([0, 1.0, 0]) + norm(tank_p - top) * np.array([1, 0, 1]) * 1.2)), s=1.1, aktuator=True)
         for j in range(2):
@@ -532,7 +539,24 @@ def birincil_devre(S, t=0.0, hl=None, pzr=True, kap=True, kab_cut=0.0):
                               np.array([PZR_P[0], 21.0, PZR_P[2]]), top + np.array([0, -0.1, 0])], 0.07, CELIK, rr=0.5, flans=False)
 
 
-def kabin_ici_zemin(S, r_ic=5.4, r_dis=19.5, y=4.0, duvar=True):
+def kaideler(S, y=ZEMIN_Y):
+    """buhar ureteci ayaklari, pompa destek kolonlari ve basinclandirici etegi altina beton kaideler (kata oturur)."""
+    for k in range(4):
+        a = DONGU_A[k]
+        c = _r(a, SG_D, SG_Y)
+        for b in (0.0, math.pi / 2, math.pi, 1.5 * math.pi):
+            p = c + np.array([math.cos(b - a) * 1.1, 0, math.sin(b - a) * 1.1])
+            yy = SG_Y - 6.0
+            S.add(BOX, TRS((p[0], (y + yy) / 2 + 0.05, p[2]), s=(0.7, yy - y + 0.1, 0.7)), BETON_KOYU)
+        ap = a + PMP_DA
+        q = _r(ap, PMP_D, PMP_Y)
+        for b in (0.5, 2.6, 4.7):
+            S.add(CYL_LO, TRS((q[0] + math.cos(b) * 0.95, (y + PMP_Y - 0.7) / 2, q[2] + math.sin(b) * 0.95),
+                              s=(0.12, PMP_Y - 0.7 - y, 0.12)), CELIK)
+    S.add(CYL, TRS((PZR_P[0], (y + PZR_P[1] - 3.0) / 2, PZR_P[2]), s=(1.2, PZR_P[1] - 3.0 - y + 0.05, 1.2)), BETON_KOYU)
+
+
+def kabin_ici_zemin(S, r_ic=5.4, r_dis=19.5, y=ZEMIN_Y, duvar=True):
     """koruma kabi ici: operasyon katı (beton, kap boslugu acik), ic duvar."""
     S.add(mesh("zemin_halka", lambda: m_lathe([(r_ic, 0.0), (r_dis, 0.0)], 96, smooth=False)), TRS((0, y, 0)), BETON)
     S.add(mesh("zemin_halka_alt", lambda: m_lathe([(r_dis, -0.8), (r_ic, -0.8)], 96, smooth=False)), TRS((0, y, 0)), BETON_KOYU)

@@ -140,7 +140,7 @@ def core_positions(pitch=ASSY + 0.002):
     return out
 
 
-def vessel(S, T, cut=0.0, alpha=1.0, head=True, head_lift=0.0):
+def vessel(S, T, cut=0.0, alpha=1.0, head=True, head_lift=0.0, nozul_kes=False):
     """reaktor kabi: ic cap 4,39 m (173 in), duvar ~0,22 m; yari kure alt baslik, cikarilabilir ust kapak,
     kapak uzerinde kontrol cubugu surucu nozullari. cut>0: on yarisi kesik (ic gorunur)."""
     ri, ro, Hc = 2.197, 2.42, 9.0
@@ -164,6 +164,8 @@ def vessel(S, T, cut=0.0, alpha=1.0, head=True, head_lift=0.0):
                 S.add(CYL_LO, T @ TRS((x, h0 + 1.2, z), s=(0.07, 2.6, 0.07)), PASLANMAZ.but(alpha=alpha))
         for k in range(4):        # sicak/soguk bacak nozullari
             a = math.pi / 4 + k * math.pi / 2
+            if nozul_kes and cut > 0 and math.sin(a) > 0:       # Bolum 5: kesik yaridaki nozullar cizilmez
+                continue
             S.add(CYL, T @ TRS((math.cos(a) * (ro + 0.6), Hc - 1.4, math.sin(a) * (ro + 0.6)), ry(-a) @ rz(math.pi / 2), (0.45, 1.3, 0.45)), m)
 
 

@@ -1,0 +1,5 @@
+dosya: mix.wav
+boyut: 101839326
+sha256: f709bbce46464a76258298b3d8e2d70699dde80e1728b01751b4eb901ece0cc2
+parca-00
+parca-01
