@@ -1,0 +1,9 @@
+dosya: bolum-05-reaktorun-ici.mp4
+boyut: 485296120
+sha256: de0c2b0e0ea8362aa009f0edce14c0d6188525a8d84a31db089add248ba2eda1
+parca-00
+parca-01
+parca-02
+parca-03
+parca-04
+parca-05

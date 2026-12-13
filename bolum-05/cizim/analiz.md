@@ -31,3 +31,11 @@ sonu ve kamera hareketlerinin uçları), 2×2 tabakalar Read ile incelendi. Parl
 - İnsan figürü sade (ölçek için).
 
 Kontrol listesi: (1) gerçekçilik: düz mavi Dünya/bulut yok, sepya ton yok; (2) konu görüntüyle: nötron yavaşlaması, çubuk girişi, SCRAM, su yolu, pompa çarkı, U tüpler, püskürtme ve ısıtıcılar görüntüde; (3) tek model %60'ı aşmıyor (Sahne 3 tüp yakın planı bilinçli yakın çekim, etiketli); (4) yazılar koyu kutulu/kartlı, rakamlar kaynaklar.md ile aynı; (5) parlama yok; (6) 3 sn'den uzun hareketsiz bölüm yok (her planda dolly/animasyon); (7) bitiş kartı "BÖLÜM 6: ISIDAN ELEKTRİĞE · YAKINDA"; (8) ekran rakamları: 193, 173 inç ≈ 4,4 m, 121, 150-200, 200'den fazla, ≈ 75 galon/dk, 6.000-10.000 beygir, ≈ 100.000 galon/dk ≈ 380.000 L/dk, ≈ 90 psi ≈ 6 bar, 100 kg → < 0,25 kg, ≈ 6 kat.
+
+## Son analiz: bulunan → düzeltilen / kalan
+
+Tam render (2560x1440, 60 fps, 34639 kare, 577,32 s) birleştirildi: ses −14,1 LUFS, tepe −2,2 dBFS, görüntü/ses süre farkı < 0,01 s.
+
+- Parlama (2 kare/sn, 1155 kare, ≥245 piksel oranı, üst %20 hariç): %2'yi aşan kare 0.
+- 0,5 sn'de %20'den büyük parlaklık sıçraması: 29. 26'sı sahne geçişi, plan geçişi (1 sn çapraz geçiş), açılış/kapanış kararması ya da bitiş kartı kararması. Kalan 3'ü kare şeridiyle incelendi: 172,5 s yakından geçen farlı araç, 180,5 s fisyon ışıması (yumuşak, parlama değil), 509,5 s özet panelinin açılması. Hepsi içerikten; düzeltme gerekmedi.
+- 5 sn'de bir kare (115 kare, 29 tabaka) incelendi: yazı taşması, kesik etiket, boş kare, yanlış rakam bulunmadı. Yeni sorun yok; yukarıdaki "Kalan" maddeleri geçerli.
