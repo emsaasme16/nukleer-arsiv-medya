@@ -231,10 +231,9 @@ def sh_n1(u, t):        # NRC: kabin, ust aci
 
 
 def sh_l1(u, t):        # dakikada ~75 galon ana devreden ayrilir: ayirma hatti yakin
-    Q0 = letdown_yolu()
-    g = Q0[1] * 0.6 + Q0[2] * 0.4
-    a = math.atan2(g[2], g[0])
-    return kabin3(t, kcam(u, pol(a - 0.45, 17.4, 8.0), pol(a - 0.4, 17.2, 7.6), tuple(g), tuple(g), 50))
+    Q0 = letdown_yolu()                              # 1. analiz duzeltmesi: ayrilma noktasi (gecis bacagi) kadrajda
+    g = Q0[0] * 0.5 + Q0[1] * 0.5 + np.array([0, 0.8, 0])
+    return kabin3(t, kcam(u, pol(2.03, 17.2, 14.0), pol(2.08, 17.0, 13.4), tuple(g), tuple(g), 46))
 
 
 def sh_l2(u, t):        # yani ~280 litre: kontrol odasi genis
