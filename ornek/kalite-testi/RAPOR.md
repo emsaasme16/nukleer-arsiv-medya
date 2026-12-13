@@ -37,14 +37,62 @@ Arada başka oturumlar 3.-4. aşamayı (aşağıda) ekledi. **Hiçbir platforma 
 - Toplam süre: 4 süreçte 3172 kare ≈ **3 sa 38 dk** (duvar saati ≈ 4,1 sn/kare; bir oturum kesintisi sonrası son dilim
   tek süreçle 700 sn'de tamamlandı). Eski 30 fps render'ı aynı makinede yaklaşık 10-15 dk.
 
-### TEST 2: Bölüm 2, 2560×1440 (SÜRÜYOR — bitmedi)
+### TEST 2: Bölüm 2, 2560×1440 (bitti)
 
-- Aralık: video 1,0-41,0 sn (gece santral dış planı + kule → kubbe saydamlaşır → 193 demetlik çekirdek → 17×17 demet).
-  Ses `bolum-02/bolum-02-fisyon.mp4`'ün aynı aralığı. Kodlama: preset slow, crf 17, yuv420p, AAC 192k.
-- Bu render dalın güncel koduyla (`867a189`, 3.-4. aşama dahil) yapılıyor.
-- Durum (2026-12-12 18:10 UTC): 24 dilimin 4'ü bitti; ilk deneme oturum duraklamasında durdu, kaldığı yerden devam ediyor.
-  Ölçülen: gece dış plan **≈ 37 sn/kare** (tek süreç, tek iş parçacığı). Demet yakın planı çok daha ağır
-  (4 iş parçacığıyla ≈ 45-55 sn/kare).
+- Dosya: `bolum02-1440p-kalite2.mp4` — 2560×1440, 30 fps, 1200 kare, 40,0 sn (video 1,0-41,0 sn: gece santral dış
+  planı + kule → kubbe saydamlaşır → 193 demetlik çekirdek → 17×17 demet). Ses `bolum-02/bolum-02-fisyon.mp4`'ün aynı
+  aralığı, AAC 192k. Render dalın o anki koduyla (`867a189`, 3.-4. aşama çevre/ağaç dahil).
+- Boyut: crf 17 ile **109,6 MB (21,9 Mb/s) → 95 MB sınırını aştı**. Yeniden render ~6,5 saat süreceği için crf 17
+  ara dosyadan **crf 18** ile yeniden kodlandı: **91,4 MB, toplam 18,3 Mb/s** (video 18,1 Mb/s). Bu ikinci kodlama
+  olduğu için doğrudan crf 18 render'ına göre çok küçük bir ek kayıp var (gözle seçilmiyor).
+- Karşılaştırma: `karsilastirma-uzun-1..3.png` (8 / 24 / 36 sn; sol ESKİ yayınlanmış 1080p, sağ YENİ 1920'ye küçültülmüş).
+  En büyük fark 24 sn: 193 demetlik çekirdekte eskideki moiré/kumlanma tamamen gitti; ızgara ve kostik temiz.
+  8 sn: pahlı binalar, çatı üniteleri, havalandırma bacası, ikaz lambaları, çevre (tepeler, kıyı). 36 sn: çubuklar
+  titreşimsiz, yanlarda hareket bulanıklığı.
+- Kare süresi (tek süreç, tek iş parçacığı, 4 süreç paralel):
+
+| Plan | Eski (1080p, KALITE yok) | Yeni (1440p, KALITE=2) |
+|---|---|---|
+| Gece dış plan (0-17 sn) | 0,8-1,2 sn | 35-38 sn |
+| 193 demetlik çekirdek (17-30 sn) | 1,8-2,4 sn | 24-44 sn |
+| 17×17 demet yakın plan (30-41 sn) | 7-14 sn | 76-183 sn |
+| **Ortalama (1200 kare)** | ≈ 4-5 sn | **67,5 sn** |
+
+- Toplam: 4 süreçte ≈ **6,5 saat** duvar saati (ilk 4 dilim ≈ 35 dk, oturum duraklaması, kalan 20 dilim 5 sa 56 dk);
+  ≈ 19,5 sn/kare duvar saati.
+
+### 10 dakikalık bölüm, 1440p, KALITE=2, tek oturum (4 çekirdek, yazılım GL) tahmini
+
+- 10 dk = 18 000 kare. Bu testin ortalaması (67,5 sn/kare/süreç, 4 süreç): **≈ 84 saat (3,5 gün)**.
+  Yalnız dış plan/çekirdek gibi hafif sahnelerle ≈ 40-45 saat; çoğu yakın demet planıysa 200 saati aşar.
+  Yani bu makinede tek oturumda **bitmez**; oturumlar bu sürede birkaç kez kesildi (dilimler kaldığı yerden devam
+  ettiği için iş kaybolmaz ama takvim tutmaz).
+- Öneriler: (1) Uzun bölüm KALITE=2 render'ı yerel GPU'da (dalda `GPU_SONISLEME` ve "yerel GPU" render'ları var;
+  yazılım GL'ye göre kat kat hızlı). (2) Burada üretilecekse `KALITE_ALT=2` (alt örnek yarıya; tahmini ≈ %40-45 kısalır, ölçülmedi;
+  hareket bulanıklığı kabalaşır) ve ağır yakın planları kısa tutmak. (3) Shorts için 60 fps KALITE=2 ≈ 3,5-4 saat:
+  gece rutinine sığar, sabah 07:00 rutinine sığmaz.
+
+### 95 MB sınırı (uzun bölümler)
+
+- 1440p crf 18'de bu içerik ≈ 18 Mb/s → 10 dk ≈ **1,35 GB**. crf'yi artırarak 95 MB'a inmek (≈ 1,2 Mb/s) 1440p'nin
+  bütün kazancını siler; önerilmez.
+- Öneri: tam kaliteli mp4'ü depoya **90 MB'lık parçalar** halinde koymak, yerelde birleştirmek:
+  ```
+  split -b 90M -d -a 2 bolum-NN.mp4 bolum-NN.mp4.part     # -> bolum-NN.mp4.part00, part01, ...
+  sha256sum bolum-NN.mp4 > bolum-NN.mp4.sha256
+  # birleştirme (Linux/macOS):  cat bolum-NN.mp4.part* > bolum-NN.mp4 && sha256sum -c bolum-NN.mp4.sha256
+  # birleştirme (Windows):      copy /b bolum-NN.mp4.part00+bolum-NN.mp4.part01+... bolum-NN.mp4
+  ```
+  10 dk ≈ 15-16 parça. GitHub her itmede 50 MB üstü dosyada uyarı verir (bu testte de verdi), 100 MB'da reddeder;
+  90 MB parça sınırın altında kalır. Depo büyümesi hızlı olacağı için yalnız yayınlanan son sürüm parçalanmalı,
+  ara sürümler depoya konmamalı. Alternatif: YouTube'a yerelden 1440p yükleyip depoda 1080p crf 22 sürümünü tutmak.
+
+### Yarım kalan / yapılmayan
+
+- HDRI ve CC0 PBR doku indirme: ağ vekili engelledi (403), hiçbir varlık indirilmedi (`dokular/` yok).
+- TEST 1 videosu 3.-4. aşama (çevre/ağaç) öncesi kodla; TEST 2 sonrası kodla. İkisi aynı kod sürümünde değil.
+- Bölüm 2 1440p için yazılar 1920 düzeninden 4/3 ölçekleniyor; test aralığında doğrulandı, `proj()` kullanan diğer
+  sahneler 1440p video olarak denenmedi (yalnız still).
 
 (1. aşamanın ayrıntısı `pipeline/uzun_3d/NOTLAR.md` → "KALITE=2" bölümünde, 2. aşamanınki aşağıdadır.)
 ## 2. aşama: çevre doldurma (kod 2026-11-28, video ve ölçüm 2026-12-12)
@@ -57,7 +105,7 @@ Bölüm 2 aralığı belli değildi, bu yüzden 3 geniş plan PNG'si üretildi. 
 **1,0-41,0 sn** olarak veriyor; bu aralık gece santral geniş planını içeriyor. TEST 2 render'ı dalın güncel koduyla
 yapıldığı için `plant_pwr` → `cevre_doldur` zaten açık: **o video çevre dolu Bölüm 2 videosunun kendisidir**. Aynı kodla
 ikinci bir `bolum02-1440p-kalite2-cevre.mp4` render edilmedi (saatlerce süren aynı iş olurdu). TEST 2 bittiğinde
-o dosya bu maddeyi karşılar; **şu an bitmedi**. Short videosu 3. aşamayla (ağaç ve yeşil alan, `cevre.py`
+o dosya bu maddeyi karşılar; **bitti (12 Aralık, `bolum02-1440p-kalite2.mp4`)**. Short videosu 3. aşamayla (ağaç ve yeşil alan, `cevre.py`
 üzerinde) birlikte render edildi.
 
 ### Eklenenler (`pipeline/uzun_3d/modeller/cevre.py`, yalnız KALITE=2)
@@ -128,7 +176,7 @@ değerlendirmek için.
 ### Eksik kalanlar
 - Kare süresi sınırı videodaki hâlde aşılıyor (yukarıda).
 - Gerçek yazı tipiyle render yapılmadı.
-- Bölüm 2 1440p video: ayrı render yok; çevre dolu hâli 1. aşamanın TEST 2 render'ı (bitmedi, yukarıya bak).
+- Bölüm 2 1440p video: ayrı render yok; çevre dolu hâli 1. aşamanın TEST 2 render'ı (bitti: `bolum02-1440p-kalite2.mp4`, yukarıya bak).
 - `kule_*` / `bina_*` türleri yazıldı ama şu an hiçbir sahne kullanmıyor (tek başına kule/bina gösteren başka sahne yok).
 
 ## 3. aşama: ağaç ve yeşil alan (2026-11-29)

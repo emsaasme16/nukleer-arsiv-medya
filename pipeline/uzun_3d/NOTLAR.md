@@ -209,3 +209,8 @@ süreleri `ornek/kalite-testi/RAPOR.md` → "4. aşama".
 Kare süresi (KALITE=2, 4 alt örnek, 1080×1920, 4 çekirdek, önbellek dolu): Dünya 2,4-3,8 sn; kozmik kesit 3-3,7 sn;
 uçak gök fonunda 3,8 sn; bulut denizi + uçak 11-16 sn (bulut ray-marching kare süresinin ~%70'i); kalkış (cevre + bulut)
 ~15 sn. KALITE'siz (tek örnek): ucak-1 2,3 sn, kozmik 1,3 sn, Dünya 0,7 sn.
+
+KALITE=2 test sonuçları (2026-12-12, ayrıntı `ornek/kalite-testi/RAPOR.md`): Short 60 fps ≈ 12,7 sn/kare/süreç (eski 1,34),
+4 süreçte ≈ 3,6 saat; Bölüm 2 1440p ortalama 67,5 sn/kare/süreç (yakın demet 180 sn'ye kadar) → 10 dk bölüm bu makinede
+≈ 84 saat, tek oturumda bitmez (yerel GPU önerilir). 1440p crf 18 ≈ 18 Mb/s: uzun bölüm 95 MB'a sığmaz; tam kaliteli
+mp4 `split -b 90M -d -a 2 x.mp4 x.mp4.part` ile parçalanıp yerelde `cat x.mp4.part* > x.mp4` ile birleştirilir.
