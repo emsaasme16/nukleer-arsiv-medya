@@ -62,7 +62,7 @@ END0 = Z["devami"] - 0.15
 
 VURGU = ["yağmur", "buharla", "yükselir", "kendiliğinden", "halkalara", "soğuktur", "suya", "düşer",
          "boşalırsa", "dibinde", "kalkan", "çelikle", "sızamaz", "kanalda", "takip"]
-AY = Altyazi(WORDS, O, VURGU, {}, son=END0)
+AY = Altyazi(WORDS, O, VURGU, {("kurulumun",): "Kurulu'nun"}, son=END0)   # 1. analiz duzeltmesi: transkript yazimi ekrana cikmasin
 
 kcam = rb.kcam
 pol = ak.pol
@@ -238,7 +238,7 @@ def sh_c2(u, t):        # pompa buyuk tanktaki suyu: dis plan, buyuk su tanki
 
 
 def sh_c3(u, t):        # tepedeki halkalara: halka yakin, damlalar baslar
-    return kabin2(t, kcam(u, pol(0.3, 16.0, 26.5), pol(0.38, 15.6, 26.8), pol(0.9, 10.5, HALKA_Y - 1.0), pol(0.95, 10.5, HALKA_Y - 1.2), 52))
+    return kabin2(t, kcam(u, pol(-1.57, 16.0, 25.0), pol(-1.5, 15.8, 25.4), pol(-1.0, 10.0, HALKA_Y - 1.0), pol(-0.95, 10.0, HALKA_Y - 1.2), 52))   # 1. analiz duzeltmesi: basinclandirici kubbesi kadraji kapliyordu
 
 
 def sh_d1(u, t):        # damlalar buhardan soguk: damlalar, orta plan, buhar
