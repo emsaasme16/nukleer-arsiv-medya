@@ -1,5 +1,5 @@
 # Render işi: iki-milyar-yillik-dogal-reaktor.mp4
-- durum: render ediliyor (yerel GPU, 2026-12-14T18:45:26Z)
+- durum: render ediliyor (yerel GPU, 2026-12-14T20:02:38Z)
 - hazırlandı: 2026-12-14T18:45:26Z
 - modul: render_oklo_3d
 - ses: pipeline/stil_3d/sesler/iki-milyar-yillik-dogal-reaktor.birlesik.mp3
