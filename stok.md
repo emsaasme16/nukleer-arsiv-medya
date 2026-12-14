@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 18. yuz-kilo-buharda-ne-kadar-su-kalir.mp4 (53,1 sn)
-
-**YouTube başlığı:** 100 kilo buharda ne kadar su kalır? #Shorts
-
-**YouTube açıklaması:**
-Basınçlı su reaktörünün buhar üretecinde reaktörden gelen sıcak su çok sayıda tüpün içinden akar; besleme suyu tüplerin dışından geçer, ısıyı alır ve kaynar. ABD Nükleer Düzenleme Kurulu'nun (NRC) el kitabına göre iki su tüplerin duvarıyla birbirinden ayrıldığı için ikinci devrede radyoaktif madde ya hiç yoktur ya da çok azdır. Buhar türbine gitmeden iki aşamada kurutulur: önce karışım döndürülür ve su dışarı savrulur; sonra karışım ani yön değiştirmeye zorlanır, buhar döner ama su dönemez ve ayrılır. El kitabına göre bu o kadar etkilidir ki buhar üretecinden çıkan her 100 pound buharda 0,25 pound'dan az su kalır (aynı oran: 100 kg'da 0,25 kg'dan az). Amaç, türbin kanatlarını korumaktır. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
-
-Devamı kanalda: Bölüm 5.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-100 kilo buharda ne kadar su kalır? NRC'ye göre buhar üretecinden çıkan buharın her 100 birim kütlesinde 0,25'ten az su var. Sıcak reaktör suyu tüplerin içinde, besleme suyu dışında kaynar; iki su karışmaz. Buhar önce döndürülerek, sonra ani yön değişimiyle kurutulur: türbin kanatlarını korumak için. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC), Reactor Concepts Manual. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, Reactor Concepts Manual, "Pressurized Water Reactor Systems", s. 4-11 (2026-12-12 açılıp okundu): "Inside of the steam generator, the hot reactor coolant flows inside of the many tubes. The secondary coolant, or feedwater, flows around the outside of the tubes, where it picks up heat from the primary coolant. When the feedwater absorbs sufficient heat, it starts to boil and form steam."; "One stage causes the mixture to spin, which slings the water to the outside. The water is then drained back to be used to make more steam. The drier steam is routed to the second stage of separation. In this stage, the mixture is forced to make rapid changes in direction. Because of the steam's ability to change direction and the water's inability to change, the steam exits the steam generator, and the water is drained back for reuse."; "The two stage process of moisture removal is so efficient at removing the water that for every 100 pounds of steam that exits the steam generator, the water content is less than 0.25 pounds. It is important to maintain the moisture content of the steam as low as possible to prevent damage to the turbine blading."
-- Aynı el kitabı, s. 4-20: "Since the primary and secondary systems are physically separated from each other (by the steam generator tubes), the secondary system will contain little or no radioactive material."
-- Birim: oran olduğu için 100 pound'da 0,25 pound = 100 kg'da 0,25 kg (ekranda "100 kg BUHARDA < 0,25 kg SU").
-
----
-
 ## 19. hangi-acil-sogutma-sistemi-elektriksiz-calisir.mp4 (58,0 sn)
 
 **YouTube başlığı:** Reaktörün 4 acil soğutma sisteminden hangisi elektriksiz çalışır? #Shorts
