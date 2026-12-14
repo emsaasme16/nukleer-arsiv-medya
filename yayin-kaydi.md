@@ -162,3 +162,12 @@ Beş videonun görüntüsü `pipeline/stil_3d/` ile 3D olarak yeniden üretildi;
 - Oynatma listesi: Nükleer Arşiv · Sezon 1.
 - Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 3. Bölüm 3'ün bitiş ekranındaki video öğesi Bölüm 2'den Bölüm 4'e çevrildi.
 - Soru yorumu: yazılmadı (kullanıcı kararı 2026-12-07: sorular yalnız YouTube topluluk/Gönderiler'de).
+
+## Bölüm 5 uzun video (2026-12-14)
+
+- YouTube: https://youtu.be/BWF1zu-Ea6w · "Nükleer Reaktörün İçinde Ne Var? Çekirdekte Kim Ne İş Yapar | Nükleer Arşiv Bölüm 5" · Herkese açık, Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 26 etiket. 2026-12-14 17:16, zamanlanmış görev, Claude in Chrome ile YouTube Studio'dan yüklendi (üst kalite, 6 parça birleştirildi, 485.296.120 bayt; içerik kontrolü sorunsuz bittikten sonra yayınlandı). Açıklama bolum-05/yayin.md.
+- Küçük resim: kucuk-resim-1.png ("REAKTÖRÜN İÇİ") yüklendi; Ayrıntılar sayfasında gözle doğrulandı.
+- Altyazı: bolum-05/altyazi-tr.srt normal yazımla geldi; 0,7 sn'den kısa 11 satır birleştirildi (177 → 166), Diller sayfasında "Manuel olarak yükle" → "Zamanlama ile" ile yüklendi, düzenleyicide ilk satırlar doğrulandı ve yayınlandı; izleme sayfasında manuel Türkçe altyazı görünüyor.
+- Oynatma listesi: Nükleer Arşiv · Sezon 1.
+- Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 4; abone öğesi soldaki kaynak kartını kapatmasın diye sağ yarıya taşındı. Bölüm 4'ün bitiş ekranındaki video öğesi Bölüm 3'ten Bölüm 5'e çevrildi.
+- Soru yorumu: yazılmadı (kullanıcı kararı 2026-12-07: sorular yalnız YouTube topluluk/Gönderiler'de).
