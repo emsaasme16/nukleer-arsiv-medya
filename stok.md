@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 16. tomografi-kac-rontgen-eder.mp4 (49,5 sn)
-
-**YouTube başlığı:** Bir tomografi kaç göğüs röntgeni eder? #Shorts
-
-**YouTube açıklaması:**
-Bir göğüs röntgeni yaklaşık 10 milirem doz verir; tüm vücut tomografisi ise yaklaşık 1.000 milirem, yani 100 katı. ABD Nükleer Düzenleme Kurulu'na (NRC) göre ABD'de bir kişi yılda ortalama yaklaşık 620 milirem radyasyon dozu alır. Bunun yarısı doğal arka plan radyasyonudur; çoğu havadaki radondan, daha azı kozmik ışınlardan ve topraktan gelir. Diğer yarısı (310 milirem) tıbbi, ticari ve endüstriyel kaynaklar gibi insan yapımı kaynaklardandır; insan yapımı radyasyona maruz kalmanın neredeyse tamamı (%96) tıbbi işlemlerden gelir. Kurulun tablosunda diş röntgeni 1,5, göğüs röntgeni 10, baş tomografisi 200, tüm vücut tomografisi 1.000 milirem. Kurula göre genel olarak tüm kaynaklardan yılda 620 milirem dozun insanlara zarar verdiği gösterilmemiştir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Doses in Our Daily Lives": https://www.nrc.gov/facilities-safety/radiation-protection/radiation-all-around-us/doses-in-our-daily-lives
-
-Devamı kanalda: Bölüm 7.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bir tomografi kaç göğüs röntgeni eder? NRC'ye göre göğüs röntgeni yaklaşık 10, tüm vücut tomografisi 1.000 milirem: 100 katı. ABD'de bir kişi yılda ortalama 620 milirem alır; yarısı doğal (en çok radon), yarısı insan yapımı ve insan yapımı dozun %96'sı tıbbi işlemlerden gelir. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Doses in Our Daily Lives" (2026-12-12 açılıp okundu): "On average, Americans receive a radiation dose of about 0.62 rem (620 millirem) each year. Half of this dose comes from natural background radiation. Most of this background exposure comes from radon in the air, with smaller amounts from cosmic rays and the Earth itself."; "The other half (0.31 rem or 310 mrem) comes from man-made sources of radiation, including medical, commercial, and industrial sources. In general, a yearly dose of 620 millirem from all radiation sources has not been shown to cause humans any harm."; tablo (mrem): "Dental 1.5", "Chest 10", CT "Head 200", "Full body 1,000"; "Medical procedures account for nearly all (96%) human exposure to man-made radiation. For example, a chest x-ray typically gives a dose of about 0.01 rem (10 millirem) and a full-body CT gives a dose of 1 rem (1,000 mrem)".
-
----
-
 ## 17. reaktor-pompasi-dakikada-kac-litre-basar.mp4 (53,5 sn)
 
 **YouTube başlığı:** Bir reaktör pompası dakikada kaç litre su basar? #Shorts
