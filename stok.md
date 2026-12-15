@@ -112,6 +112,33 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 24. duman-dedektorunde-neden-radyoaktif-madde-var.mp4 (44,9 sn)
+
+**YouTube başlığı:** Duman dedektöründe neden radyoaktif madde var? #Shorts
+
+**YouTube açıklaması:**
+1930'ların sonunda İsviçreli fizikçi Walter Jaeger zehirli gazı algılayacak bir cihaz üzerinde çalışıyordu. ABD Nükleer Düzenleme Kurulu'na (NRC) göre cihaz az miktardaki gazı fark etmedi; canı sıkılan Jaeger bir sigara yaktı ve duman cihazın ibresini oynattı. Bu deney bugünkü duman dedektörlerinin yolunu açtı. Bugün en yaygın tür olan iyonlaşma odalı dedektörlerde çok az miktarda amerikyum-241 bulunur (çoğunda bir mikroküri ya da daha az). Amerikyumun saçtığı alfa parçacıkları odadaki havayı iyonlaştırır; iki yüklü plaka iyonları çeker ve küçük ama sürekli bir akım oluşur. Odaya duman girince akım bozulur ve alarm çalar. NRC'nin 2001 çalışmasına göre evinde bu dedektörlerden iki tane bulunan biri yılda 0,002 miliremden az doz alır; ABD'nin doğu kıyısında yaşayan biri doğal radyasyondan bu dozu yaklaşık 12 saatte alır. ABD Çevre Koruma Ajansı (EPA), dedektör hasarsız olduğu ve kurallara uygun kullanıldığı sürece sağlık riski olmadığını, ama dedektörün asla kurcalanmaması gerektiğini belirtir. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Smoke Detectors": https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html
+- ABD Çevre Koruma Ajansı (EPA), "Americium in Ionization Smoke Detectors": https://www.epa.gov/radtown/americium-ionization-smoke-detectors
+
+Devamı kanalda: Bölüm 7.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bir fizikçi zehirli gaz arıyordu, yanlışlıkla dumanı buldu. NRC'ye göre 1930'ların sonunda Walter Jaeger'in cihazı gazı fark etmedi ama sigara dumanı ibreyi oynattı. Bugün birçok duman dedektöründe çok az amerikyum-241 var: alfa parçacıkları havayı iyonlaştırır, iki plaka arasında akım oluşur, duman akımı bozunca alarm çalar. Evdeki iki dedektörün yıllık dozu, doğal radyasyondan yaklaşık 12 saatte alınan dozdan az. Yeter ki içini açma. Kaynaklar: ABD Nükleer Düzenleme Kurulu (NRC), ABD Çevre Koruma Ajansı (EPA). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC, "Backgrounder on Smoke Detectors" (2026-12-14 açılıp okundu): "In the late 1930s, a Swiss physicist was working on a sensor for detecting poison gas. Walter Jaeger's device failed to register small amounts of gas. Frustrated, he lit a cigarette—and the smoke moved the meter on his gadget. Jaeger's experiment helped pave the way for today's smoke detector."; "Most units sold today use one microcurie or less of americium-241. A 2001 NRC study found people with two of these units in their homes receive less than 0.002 millirems of radiation dose each year. That dose can be compared to the 'background radiation' that people receive from space and the earth. An East Coast resident receives that dose in about 12 hours, a Denver resident in three."; "Two electrodes, or charged plates, attract the ions, creating a small but steady current. Any smoke entering the chamber would interrupt the current and trigger the alarm."; "Am-241 and Ra-226 primarily emit alpha particles."
+- EPA RadTown, "Americium in Ionization Smoke Detectors" (2026-12-14 açılıp okundu): "Ionization smoke detectors use americium as a source of alpha particles. Alpha particles from the americium source ionize air molecules."; "There is no health threat from ionization smoke detectors as long as the detector is not damaged and used as directed."; "Never tamper with an ionization smoke detector."
+- Not: seste "doğadan yaklaşık on iki saatte alınan kadardır" (kaynak: ABD doğu kıyısı için yaklaşık 12 saat; yıllık doz 0,002 miliremden az); ekranda "≈ DOĞADAN 12 SAAT".
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -393,3 +420,10 @@ Takip et · Kaydet 🔖
 - Still/parlama ön kontrolü (18 + 3 + 4 kare, 3 tur): ekranda "GAZ DIŞARI ÇIKAR" kaynak ("could be released") ve sesle ("çıkabilir") uyumsuzdu → "GAZ ÇIKABİLİR"; elektrik kesilme planında iki kişi kameraya çok yakın ve oyuncak gibi duruyordu → 1,4 m geriye alındı; son kartta HEDEF eğrisi kapanış kararmasını iki kez sayıyordu → short_kit.py'de HEDEF ölçümü kapanışsız ham sahneden yapılıyor, son sahne koridor ışığı 0,12 → 0,3. Otomatik ölçüm (0,5 sn, 85 kare): ≥245 en çok %0,59; ham sıçrama %90,6 → HEDEF eğrisiyle %14,9.
 - Kalan ElevenLabs karakteri: 150.241 (264.176 sınır; bu çalıştırmada kredi harcanmadı).
 - Render: yerel GPU (RTX 4060), ilk render ve 1. düzeltme turu önceki çalıştırmada (00:37-00:44 UTC; kısa dilimli toplam ~1,1 dk), 2. düzeltme turu 0,6 dk, 6 işçi (uzun bölüm kilidi yok); LUFS/tepe -14,0 LUFS / -2,4 dBFS; 34,0 MB, 42,32 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 22 kare, 6 tabaka; 2026-12-15 yeniden): 1. tur (önceki çalıştırma) açılıştaki dönen tabela planı ve son kart düzeltildi (c000-c002, c021-c023); 2. tur: 22,5→23,0 sn karanlık koridordan aydınlık plana kesmede tüm karede %23 parlaklık sıçraması → HEDEF eğrisi bu aralıkta yumuşatıldı, yalnız c012-c014 KALITE=2 ile yeniden çizildi ve bölüm yeniden ölçüldü (tüm karede 0,25 sn adımla en çok %20,2; standart ölçüm analiz.py en çok %16,3) / kalanlar: insan figürleri sade (oyuncak görünümü), kırık tabela planında gaz parçacıkları kameraya yakın, iri ve bulanık; açılışın dönen tabela planından koridora geçişte yazı bölgesi hariç ölçümde sıçrama yüksek görünüyor (standart ölçümde %16,3); yazı, altyazı senkronu, rakam (10 yıl) kaynakla aynı, son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 7 yayınlanmadı); parlama kontrolü: düzeltildi (≥245 en çok %0,22).
+- duman-dedektorunde-neden-radyoaktif-madde-var.mp4 (Bölüm 7, günlük hayatta radyasyon): ElevenLabs flow RDvYgOkHYXmK7guL79ew, ana kayıt F3iGJajEzk5uEHQZRVsc (eleven_v4, Can Seçkin, 351 kredi); kapanış için yeni ses üretilmedi: 2026-12-13 tarihli V1 kapanış kaydı (qcpqpn4Rs7siHZw01GoR); dinleme kontrolü transkripti 235 kredi. Ses 42,79 sn (birleşik). Bu video toplam 586 kredi.
+- Açılış cümlesi adayları: (c/i, somut an + ters köşe) "Bir fizikçi zehirli gaz arıyordu. Yanlışlıkla dumanı buldu." 10/10 (9 kelime; SEÇİLDİ; aynı turun Oklo "sayı + ama" ve tabela "gizli çelişki" kalıplarından farklı); (h) "Tavandaki bu kutuda radyoaktif madde olabilir mi?" 8/10 (somut 1, merak 1); (b) "Mit mi, gerçek mi? Duman dedektörü radyasyon yayar." 8/10 (doğal 1, somut 1); (a) "Yılda 0,002 milirem: evdeki iki dedektörün dozu." 7/10 (anlaşılır 1, doğal 1, merak 1); (d) "Bir sigara ile bir duman dedektörü." 7/10 (anlaşılır 1, somut 1, merak 1). İlk karede "ZEHİRLİ GAZ / ARIYORDU".
+- Okunuş taraması (grep -nP): temiz ("Bin dokuz yüz otuzların", "on iki", "Amerikan Nükleer Düzenleme Kurulu"). Dinleme kontrolü: bağımsız transkript (ayrı flow OxzhLMcIs7n5n0MdYvin'e dosya olarak yüklenen mp3; etiket yok, "bin dokuz yüz otuzların" → "1930'ların"): "radyoaktif", "alfa parçacıkları", "Nükleer Düzenleme Kuruluna", "on iki saatte" doğru; "amerikyum" transkriptte İngilizce yazımla "americium" çıktı → ses dalgasında "k" kapanması (sessizlik + patlama, 4 kHz üstünde sürtünme yok) görüldü, "s" okunuşu yok. Kulakla doğrulanmalı: amerikyum.
+- Kapanış ton kontrolü (otokorelasyon F0; anlatım 143,6 Hz, aralık 14,32 yt): ana kayıtta kapanış 113,5 Hz (−%21,0) → tutmadı. V1 eklendi (kapanis_ekle.py, kesim ana 39,945 / V1 1,717 sn, 30 ms geçiş, kazanç −0,46 dB): 135,2 Hz (−%5,8), aralık %67 → geçti.
+- Still/parlama ön kontrolü (22 + 4 + 1 kare, 3 tur): yakın planlarda LED ışığı tavanı pembeye boyuyordu (ışık yarıçapı ve gücü küçültüldü); sigara dumanı tepede kalın beyaz sütun oluyordu (inceltildi); "dumanı buldu" planı göstergeyi kesiyordu (kamera geri alındı); evdeki iki dedektör seçilmiyordu (büyütüldü, "DEDEKTÖR 1/2" etiketi). Otomatik ölçüm (0,5 sn, 90 kare): ≥245 en çok %0,59 (son kart); ham sıçrama %39,8 → HEDEF eğrisiyle %16,9.
+- Kalan ElevenLabs karakteri: 150.241 (264.176 sınır; bu çalıştırmada kredi harcanmadı).
+- Render: yerel GPU (RTX 4060), 4,2 dk, 3 işçi (uzun bölüm kilidi 16 saatten yeni); LUFS/tepe -14,1 LUFS / -2,5 dBFS; 34,2 MB, 44,90 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 22 kare, 6 tabaka): eksik bulunmadı → düzeltme gerekmedi / kalanlar: kesit planlarında devre kartı ve plakalar sade (oyuncak görünümüne yakın), duman ve iyon parçacıkları tek karede yumuşak noktalar gibi görünüyor (videoda hareketle okunuyor); yazı, altyazı senkronu, rakamlar (2 dedektör, yaklaşık 12 saat) kaynakla aynı, son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 7 yayınlanmadı); parlama kontrolü: geçti (≥245 en çok %0,044, en büyük sıçrama %18,8).
