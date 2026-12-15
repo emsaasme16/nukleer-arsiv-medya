@@ -134,7 +134,7 @@ def lab(t, cam, ibre=0.06, gaz=0.0, sig=0.0, poz=0.95, kisi=True):
         u0, u1 = c + np.array([-0.55, 0.42, 0.15]), c + np.array([0.75, 0.40, -0.1])
         S.add(CYL, align(tuple(u0), tuple(u1), 0.075), Mat(srgb((214, 212, 204)), 0.9))
         S.add(SPH, TRS(tuple(u0), s=0.085), Mat(srgb((120, 60, 40)), 0.8, emi=(1.5, 0.42, 0.08)))
-        duman(S, u0 + (0, 0.1, 0), (-0.09, 0.92, -0.36), t, n=34, r0=0.10, r1=0.95, L=6.5, hiz=0.2, a=0.34 * sig, dal=0.35)
+        duman(S, u0 + (0, 0.1, 0), (-0.09, 0.92, -0.36), t, n=34, r0=0.08, r1=0.7, L=6.5, hiz=0.2, a=0.2 * sig, dal=0.35)
         duman(S, OD + (0.2, 1.2, 0.9), (-0.05, 0.6, -0.5), t, n=16, r0=0.35, r1=0.9, L=2.4, hiz=0.24, a=0.26 * sig, seed=3, dal=0.3)
     if gaz > 0:
         duman(S, g + (0, 1.8, 0), (-0.95, 0.25, 0.1), t, n=34, r0=0.22, r1=1.0, L=4.4, hiz=0.2, a=0.40 * gaz, col=(0.62, 0.78, 0.30), seed=7, dal=0.35)
@@ -279,7 +279,7 @@ def salon(t, cam, led=0.0, dmn=0.0, halka=0.0, yakin=False, poz=0.95):
             z += w
     dedektor(S, TRS(tuple(DP), s=0.01 if yakin else 0.014), t, led)
     if led > 0:
-        S.light(tuple(DP + (0.03, -0.12, 0.05)), 0.5, (1.0, 0.16, 0.1), 1.2 * led)
+        S.light(tuple(DP + (0.03, -0.045, 0.016)), 0.05, (1.0, 0.16, 0.1), 0.5 * led)
     if dmn > 0:
         duman(S, (0.25, 0.9 if not yakin else 2.2, 0.2), (-0.12, 1.0, 0.0), t, n=40, r0=0.05, r1=0.34 if not yakin else 0.10,
               L=1.65 if not yakin else 0.34, hiz=0.2, a=0.30 * dmn, col=(0.60, 0.62, 0.66), dal=0.12 if not yakin else 0.04)
@@ -336,7 +336,7 @@ EV_D = [(-1.2, rd.H1 - 0.06, -1.2), (0.9, 2 * rd.H1 - 0.06, -1.4)]
 def ev_kesit(t, cam):
     def fn(S, cam):
         for p in EV_D:
-            dedektor(S, TRS(p, s=0.045), t, 0.5 + 0.5 * math.sin(t * 3))
+            dedektor(S, TRS(p, s=0.075), t, 0.5 + 0.5 * math.sin(t * 3))
     return ekli(rd, fn, lambda: rd.kesit_sahne(t, cam, ic=0.0, dis=0.0, yer=0.0))
 
 
@@ -367,7 +367,7 @@ def sh_a1(u, t):        # acilis: 1930'lar laboratuvari, gaz algilayiciya akar
 
 
 def sh_a2(u, t):        # yanlislikla dumani buldu: ibre ve duman
-    return lab(t, lk(u, (0.6, 3.6, 11.0), (0.2, 3.5, 9.8), (0.2, 2.3, 0)), sig=1.0, ibre=0.08 + 0.6 * sm((u - 0.2) / 0.7))
+    return lab(t, lk(u, (1.4, 3.8, 13.2), (0.9, 3.6, 12.2), (-0.3, 2.4, 0.4)), sig=1.0, ibre=0.08 + 0.6 * sm((u - 0.2) / 0.7))
 
 
 def sh_b1(u, t):        # 1930'larin sonu: raf, cihaz, fizikci
@@ -430,8 +430,11 @@ def sh_i1(u, t):        # NRC: kesit, kaynak folyoda
     return kesit_sahne(t, lk(u, (-3.0, -5.4, 19.5), (-2.2, -5.0, 17.6), (0, -1.9, 0), fov=40))
 
 
+J1 = lambda u: rd.lc(u, (4.0, 4.0, 25), (3.2, 3.8, 22.5), (0, 2.6, 0), (0, 2.8, 0), 44)
+
+
 def sh_j1(u, t):        # evdeki iki dedektor
-    return ev_kesit(t, rd.lc(u, (4.0, 4.0, 25), (3.2, 3.8, 22.5), (0, 2.6, 0), (0, 2.8, 0), 44))
+    return ev_kesit(t, J1(u))
 
 
 def sh_k1(u, t):        # dogadan 12 saatte alinan
@@ -480,6 +483,11 @@ def yazilar(img, t):
     kutu(img, t, Z["nrc"], Z["ev"] - 0.1, [("ABD NÜKLEER DÜZENLEME", CYAN, 60, None), ("KURULU'NA (NRC) GÖRE", CYAN, 60, None)])
     kutu(img, t, Z["ev"], Z["yeter"] - 0.1, [("2 DEDEKTÖR · 1 YIL", WHITE, 80, None), ("≈ DOĞADAN 12 SAAT", AMBER, 80, Z["doga"])])
     kutu(img, t, Z["yeter"], END0, [("YETER Kİ", WHITE, 92, None), ("İÇİNİ AÇMA", AMBER, 104, None)])
+    a = win(t, Z["ev"] + 0.1, Z["doga"] - 0.2, 0.25)
+    if a > 0:
+        cam = J1(t - Z["ev"] + 0.1)
+        for i, p in enumerate(EV_D):
+            etiket(img, cam, p, "DEDEKTÖR %d" % (i + 1), a, AMBER, 36, dy=56)
     k = 1.0 - 0.85 * sm((t - Z["duman"] - 0.5) / 0.9) + 0.015 * math.sin(t * 9)
     akim_cubugu(img, t, win(t, Z["akim"] - 0.6, Z["alarm"] - 0.2, 0.25), k * sm((t - Z["akim"] + 0.6) / 0.6))
 
