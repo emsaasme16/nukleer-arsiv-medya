@@ -157,7 +157,8 @@ class Kisa:
             G.ALT = 1
         res, prev = [], None
         for t in [x * 0.5 for x in range(int(self.total / 0.5) + 1)]:
-            im = self.frame(t, yazi=False)
+            # HEDEF ham sahneden olculur (kapanis kararmasi sonra ayrica uygulandigi icin iki kez sayilmasin)
+            im = self.frame(t, yazi=False) if NORM else shots(t, self.SHOTS, xf=0.3)
             lum = 0.2126 * im[..., 0] + 0.7152 * im[..., 1] + 0.0722 * im[..., 2]
             oran, ort = float((lum >= 245).mean()), float(lum.mean())
             sic = abs(ort - prev) / max(prev, 1.0) if prev is not None else 0.0

@@ -402,7 +402,7 @@ def sh_g1(u, t):        # elektrik kesilir: isiklar soner
     g = 1.0 if t < Z["kes"] - 0.15 else 0.10 + 0.9 * (1 - sm((t - Z["kes"] + 0.15) / 0.18))
     if 0.18 < t - Z["kes"] < 0.28:
         g = 0.5
-    return koridor(t, lk(u, (0.9, 1.6, 3.2), (0.6, 1.6, 2.2), (0, 1.5, -6), fov=50), isik=g, yuru=-0.6 - 0.5 * u, kisi2=True)
+    return koridor(t, lk(u, (0.9, 1.6, 3.2), (0.6, 1.6, 2.2), (0, 1.5, -6), fov=50), isik=g, yuru=-2.0 - 0.5 * u, kisi2=True)
 
 
 def sh_g2(u, t):        # cikis yolu gorunur: insanlar kapiya yurur
@@ -434,7 +434,7 @@ def sh_k1(u, t):        # cope atilmaz
 
 
 def sh_son(u, t):
-    return koridor(t, lk(u, (0.5, 1.6, -2.1), (0.4, 1.65, -2.6), (0, 2.0, -6), fov=50, dur=4.5), isik=0.12)
+    return koridor(t, lk(u, (0.5, 1.6, -2.1), (0.4, 1.65, -2.6), (0, 2.0, -6), fov=50, dur=4.5), isik=0.3)
 
 
 SHOTS = [(-1.0, sh_a1), (Z["kablosu"] - 0.15, sh_a1b), (Z["ama"] - 0.05, sh_a2), (Z["sirri"] - 0.1, sh_b1), (Z["tup"] - 0.1, sh_c1), (Z["hid"] - 0.1, sh_d1),
@@ -459,7 +459,7 @@ def yazilar(img, t):
     kutu(img, t, Z["kablo"], Z["nrc"] - 0.1, [("KABLO ÇEKMENİN", WHITE, 78, None), ("ZOR OLDUĞU YERLERDE", AMBER, 70, None)])
     kutu(img, t, Z["nrc"], Z["isinim"] - 0.25, [("ABD NÜKLEER DÜZENLEME", CYAN, 60, None), ("KURULU'NA (NRC) GÖRE", CYAN, 60, None)])
     kutu(img, t, Z["isinim"] - 0.15, Z["ama2"] - 0.1, [("BETA IŞINIMI", CYAN, 84, None), ("KAĞIDI GEÇEMEZ", AMBER, 88, Z["kagit"])])
-    kutu(img, t, Z["ama2"], Z["dokun"] - 0.5, [("KIRILIRSA", WHITE, 92, None), ("GAZ DIŞARI ÇIKAR", AMBER, 80, Z["gaz"])])
+    kutu(img, t, Z["ama2"], Z["dokun"] - 0.5, [("KIRILIRSA", WHITE, 92, None), ("GAZ ÇIKABİLİR", AMBER, 88, Z["gaz"])])
     kutu(img, t, Z["dokun"] - 0.4, Z["eski"] - 0.1, [("DOKUNMA", WHITE, 100, None), ("UZAKLAŞ, HABER VER", AMBER, 74, Z["uzak"] - 0.3)])
     k = win(t, Z["eski"], END0, 0.25)
     kutu(img, t, Z["eski"], END0, [("ESKİ TABELA", WHITE, 92, None), ("ÇÖPE ATILMAZ", AMBER, 92, None)])
