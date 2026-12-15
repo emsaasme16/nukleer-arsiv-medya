@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 21. reaktor-suyu-dakikada-kac-litre-temizlenir.mp4 (48,7 sn)
-
-**YouTube başlığı:** Reaktör suyu dakikada kaç litre temizlenir? #Shorts
-
-**YouTube açıklaması:**
-Basınçlı su reaktöründe ana devredeki su hiç durmadan temizlenir. ABD Nükleer Düzenleme Kurulu'nun (NRC) el kitabına göre dakikada yaklaşık 75 galon su, yani yaklaşık 280 litre (75 galon × 3,785 L), reaktör soğutma devresinden sürekli olarak kimyasal ve hacim kontrol sistemine ayrılır. Bu, el kitabındaki tek bir reaktör soğutma pompasının bastığı yaklaşık 100.000 galonluk akışın binde birinden azdır. Ayrılan su ısı değiştiricilerde soğutulur, filtrelerden ve iyon değiştiricilerden (demineralizer) geçirilir; böylece suyun saflığı korunur ve sudaki radyoaktif madde miktarı en aza indirilir. Aynı sistem gerektiğinde suya bor ekler ya da sudan bor çıkarır ve basınçlandırıcıdaki su seviyesini ayarlar. Temizlenmiş suyun bir kısmı reaktör soğutma pompalarının contalarına gönderilir; contaları soğutur ve yağlar. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
-
-Devamı kanalda: Bölüm 5.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Reaktör suyu dakikada kaç litre temizlenir? NRC'ye göre dakikada yaklaşık 75 galon, yani yaklaşık 280 litre su ana devreden sürekli ayrılır; bu, tek bir soğutma pompasının bastığı suyun binde birinden az. Su soğutulur, filtrelerden ve iyon değiştiricilerden geçer; sudaki radyoaktif madde en aza iner. Aynı sistem bor ekler ya da çıkarır, basınçlandırıcı seviyesini ayarlar ve pompa contalarını soğutup yağlar. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC), Reactor Concepts Manual. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, Reactor Concepts Manual, "Pressurized Water Reactor Systems", s. 4-21 (2026-12-13 açılıp okundu): "The chemical and volume control system (CVCS) is a major support system for the reactor coolant system. Some of the functions of the system are to: Purify the reactor coolant system using filters and demineralizers, Add and remove boron as necessary, and Maintain the level of the pressurizer at the desired setpoint. A small amount of water (about 75 gpm) is continuously routed through the chemical and volume control system (called letdown). This provides a continuous cleanup of the reactor coolant system which maintains the purity of the coolant and helps to minimize the amount of radioactive material in the coolant."; "The reactor coolant pump seals prevent the leakage of primary coolant to the containment atmosphere. The chemical and volume control system provides seal injection to keep the seals cool and provide lubrication for the seals. This water has been cooled by the heat exchangers and cleaned by the filters and demineralizers."
-- Aynı el kitabı, s. 4-15: "This large amount of power is needed in order to provide the necessary flow of coolant for heat removal (approximately 100,000 gallons per minute per pump)."
-- Hesap: 75 galon × 3,785 L/galon = 283,9 L ≈ 280 L/dk; 75 / 100.000 = 0,00075 (binde birden az); 100.000 galon ≈ 380.000 L (ekranda "≈ 380.000 L/dk").
-
----
-
 ## 22. iki-milyar-yillik-dogal-reaktor.mp4 (47,8 sn)
 
 **YouTube başlığı:** 2 milyar yıl önce çalışan reaktörü kim yaptı? #Shorts
