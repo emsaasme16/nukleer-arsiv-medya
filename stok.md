@@ -111,6 +111,32 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 26. santral-isisinin-ne-kadari-elektrik-olur.mp4 (57,4 sn)
+
+**YouTube başlığı:** 3030 MW ısının ne kadarı elektrik olur? #Shorts
+
+**YouTube açıklaması:**
+Bir nükleer santralin reaktörü 3030 megavat ısı üretirken prize yalnızca 1000 megavat elektrik ulaşır. Rakamlar Uluslararası Atom Enerjisi Ajansı'nın (IAEA) soğutma suyu raporundaki tablodan: verimi %33 olan tipik bir 1000 MW santralde ısının yaklaşık üçte biri türbin ve jeneratörle elektriğe dönüşür, kalan yaklaşık 2030 MW ise türbin yoğuşturucusunda soğutma suyuna verilir; bu ısı deniz, nehir ya da soğutma kulesi yoluyla çevreye gider. Bu bir arıza değildir: rapora göre buharla çalışan her santralde, ısıyı mekanik enerjiye çevirmenin doğal sınırları yüzünden enerjinin yaklaşık üçte ikisi kaybolur. Modern reaktörler verimi %33'ten %36-39'a çıkarmıştır. IAEA'ya göre 70'ten fazla nükleer santral elektrikle birlikte ısı da üretir; bu ısı şehir ısıtmada, deniz suyundan tatlı su elde etmede ya da hidrojen üretiminde kullanılabilir. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Uluslararası Atom Enerjisi Ajansı (IAEA), "Efficient Water Management in Water Cooled Reactors" (2012): https://www-pub.iaea.org/MTCD/Publications/PDF/P1569_web.pdf
+- Uluslararası Atom Enerjisi Ajansı (IAEA), "Nuclear Power beyond Electricity: towards Greater Efficiency in Energy Production and Water Management": https://www.iaea.org/newscenter/news/nuclear-power-beyond-electricity-towards-greater-efficiency-in-energy-production-and-water-management
+
+Devamı kanalda: Bölüm 6.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Reaktör 3030 MW ısı üretiyor, prize yalnızca 1000 MW ulaşıyor. Verim yaklaşık %33: ısının üçte biri elektrik olur, kalan 2030 MW yoğuşturucuda soğutma suyuna verilir. Bu arıza değil; buharla çalışan her santralde enerjinin yaklaşık üçte ikisi kaybolur. Modern reaktörler verimi %36-39'a çıkardı, 70'ten fazla santral ısı da üretiyor. Kaynak: Uluslararası Atom Enerjisi Ajansı (IAEA). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- IAEA, "Efficient Water Management in Water Cooled Reactors", NP-T-2.6 (2012; PDF 2026-12-15 indirilip metni okundu): Table 3 "COMPARISON OF HEAT DISSIPATION FOR DIFFERENT EFFICIENCIES FOR A TYPICAL 1000 MW(e) POWER PLANT": Electrical output 1000 MW(e), Thermal power 3030 MW(th), Efficiency 33%, Dissipated heat via turbine condenser 2030 MW(th); "(In any steam cycle plant there is a loss of about two thirds of the energy due to the intrinsic limitations of turning heat into mechanical energy)."; "If the power plant is next to the sea, a big river or large inland water body the cooling may be achieved simply with a once-through cooling system"; "Modern reactors have moved from the 33% to 36–39% efficiency, with new designs aiming at even higher efficiencies"; "Older ones are often only 32–33% efficient (Table 3)."
+- IAEA haberi, "Nuclear Power beyond Electricity: towards Greater Efficiency in Energy Production and Water Management" (28 Haziran 2018; 2026-12-15 tarayıcıda okundu): "Currently there are more than 70 nuclear power plants operating in cogeneration mode"; "otherwise wasted heat from electricity generation is put to productive use in district heating, desalination or hydrogen production."
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -406,3 +432,10 @@ Takip et · Kaydet 🔖
 - Still/parlama ön kontrolü (18 + 16 + 8 + 4 kare, 4 tur): kelime zamanında "Mikrodalga" ve "Dalgalar" kelimelerinin önceki geçişleri seçiliyordu (sahne sırası bozuktu; doğru geçişler); fırın gövdesindeki boya deseni çizgili görünüyordu (düz boya); kapalı kapı yüzünden kase görünmüyordu (kesit planları, ışıklı kapı camı); ezik kapı modeli spiral gibi görünüyordu (sade çökük + çatlak); Poppins'te "→" yok (yazı "ISI ÜRETİR, YEMEK PİŞER"); taşan süt planında kamera duvara bakıyordu (kupa tezgaha alındı). Otomatik ölçüm (0,5 sn, 86 kare): ≥245 en çok %1,04; ham sıçrama %128 → HEDEF eğrisiyle %14,7.
 - Kalan ElevenLabs karakteri: ~149.690 (264.176 sınır; bu video 553 kredi).
 - Render: yerel GPU (RTX 4060), 3,1 dk, 3 işçi (uzun bölüm kilidi 16 saatten yeni); LUFS/tepe -14,1 LUFS / -2,5 dBFS; 36,3 MB, 42,57 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 21 kare, 6 tabaka): düzeltme gerektiren eksik bulunmadı / kalanlar: kesit planlarında mikrodalga dalgaları soluk ışık noktaları olarak seçiliyor; 'kapı açılınca' planında kapı kadraj dışına açıldığı için kabin içi seçilmiyor (ışığın sönmesi görülüyor); fırın ve kupa modelleri sade; yazı, altyazı senkronu doğru, videoda sayı yok, ifadeler kaynakla aynı, son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 7 yayınlanmadı); parlama kontrolü: geçti (≥245 en çok %0,73, en büyük sıçrama %18,0).
+- santral-isisinin-ne-kadari-elektrik-olur.mp4 (Bölüm 6, ısıdan elektriğe: enerji hesabı; haftalık ders: somut nesne + kaynaklı sayı + "ama", başlıkta sayı): ElevenLabs flow QoRL8GKywDmfULQ0ev14, ana kayıt MoLmFR8WZb2901TjYqQN (eleven_v4, Can Seçkin, 'tr', 464 kredi); kapanış için yeni ses üretilmedi: 2026-12-13 tarihli V1 kapanış kaydı (qcpqpn4Rs7siHZw01GoR); dinleme kontrolü transkripti 310 kredi. Ana kayıt 56,32 sn; 7 uzun duraklama (0,43-0,62 sn) 0,35 sn'ye kısaltıldı (−1,07 sn, hızlandırma yok); birleşik ses 55,27 sn. Bu video toplam 774 kredi.
+- Açılış cümlesi adayları (0-2 × 5 ölçüt: anlaşılır / merak / somut / doğrulanabilir / doğal Türkçe): (c+f, haftalık ders) "Bu santralin reaktörü üç bin otuz megavat ısı üretiyor. Ama prize yalnızca bin megavatı ulaşıyor." 2+2+2+2+2 = **10 (SEÇİLDİ)**; (h) "Sence bir santral ısısının ne kadarını elektriğe çevirir?" 2+2+1+2+2 = 9; (a) "Yüzde otuz üç: bir nükleer santralin verimi." 2+1+2+2+2 = 9; (i) "Santralin ürettiği ısının çoğu elektrik olmaz, suya gider." 2+1+1+2+2 = 8 (cevabı veriyor); (e) "Bir santral ısısının tamamını elektriğe çevirseydi ne olurdu?" 2+2+0+0+2 = 6 (kaynak cevaplamıyor). Aynı günün mikrodalga Short'u (b) kalıbıyla açıldı. İlk karede "3030 MW ISI / PRİZE YALNIZCA / 1000 MW".
+- Okunuş taraması (grep -nP, etiketler hariç): temiz (ses metninde rakam, simge, kısaltma yok). Dinleme kontrolü: bağımsız transkript (ayrı flow iFAxzxoxdPlwnY3CMWV8'e dosya olarak yüklenen mp3; etiket yok, "yüzde otuz üç" → "%33", "otuz dokuza" → "39'a"): "üç bin otuz megavat", "iki bin otuz megavat", "Uluslararası Atom Enerjisi Ajansı'nın", "yoğuşturucuda", "jeneratörü", "yetmişten" doğru; "bin megavatı" transkriptte "bin megavata" (tek ek, anlam aynı; altyazıda "1000 MW'ı"). Yeni kulakla doğrulanacak yazım yok.
+- Kapanış ton kontrolü (otokorelasyon F0; anlatım 144,6 Hz, aralık 12,86 yt): ana kayıtta kapanış 103,9 Hz (−%28,1) → tutmadı. V1 eklendi (kapanis_ekle.py, kesim ana 52,425 / V1 1,717 sn, 30 ms geçiş, kazanç +0,03 dB): 135,0 Hz (anlatım 144,3; −%6,4), aralık 9,46 / 12,83 yt (%74) → geçti.
+- Still/parlama ön kontrolü (27 + 3 kare, 2 tur): "→" oku Poppins'te yok (kutu çıkıyordu) → "ISIDAN HAREKETE", "%33 YERİNE %36-39"; "şehir ısıtma" planında iletim hattı yanıltıcıydı (ısı borularla gider) → kule bulutu planı. Enerji bölünmesi ekranda çubuklarla (3030 → 1000 + 2030 MW). Otomatik ölçüm (0,5 sn, 115 kare): ≥245 en çok %0,53; ham sıçrama %124 → HEDEF eğrisiyle %16,4.
+- Kalan ElevenLabs karakteri: ~140.010 (264.176 sınır; bu çalıştırmada 774 kredi).
+- Render: yerel GPU (RTX 4060), 8,2 dk + düzeltme turu 2,6 dk, 6 işçi (uzun bölüm kilidi yok); LUFS/tepe -14,0 LUFS / -2,6 dBFS; 48,8 MB, 57,38 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 29 kare, 8 tabaka): (1) 49,0 sn'de göl planından parlak bulut planına kesmede tüm karede %23 parlaklık sıçraması → bulut planı poz 0,8, 'modern reaktörler' dış planı poz 0,9, HEDEF yeniden ölçüldü; (2) 50-52,6 sn'de 'EN BÜYÜK ÇIKTI' kutusunda ~2 sn boş alan → iki kutuya bölündü ('EN BÜYÜK ÇIKTI?' / 'ELEKTRİK DEĞİL · ISI'); yalnız c015-c016 ve c020-c022 KALITE=2 ile yeniden çizildi ve bölümler yeniden incelendi / kalanlar: 48 sn'de geçişte altyazı kısa süre (<0,4 sn) yarı saydam; ekrandaki rakamlar (3030 / 1000 / 2030 MW, %33, %36-39, 70'ten fazla, ≈1/3, ≈2/3) kaynakla aynı; altyazı senkronu doğru; son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 6 yayınlanmadı); tempo: 27 plan, en uzun 3,6 sn (açılış); parlama kontrolü: düzeltildi (son videoda ≥245 en çok %0,28, en büyük sıçrama %18,7; yazı bölgeleri hariç %16,5).

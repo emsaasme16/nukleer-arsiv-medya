@@ -60,6 +60,14 @@ def sh_dongu3(u, t):
     return sk.sh_dongu3(u, t)
 
 
+def sh_bulut(u, t):     # bulutun tepesi, tele (sk.sh_a2 ile ayni; gol planindan parlaklik sicramasin diye poz 0,8)
+    return sk.dis_sahne(t, sk.orbit(u, 0.25, -0.05, 620, 590, 210, 230, sk.TOP + (40, 70, 0), 34), poz=0.8)
+
+
+def sh_son2(u, t):      # sk.sh_son2, poz 0,9 (turbin salonundan gecis)
+    return sk.dis_sahne(t, sk.orbit(u, 1.1, 0.06, 700, 680, 60, 70, (-40, 150, -230), 48), poz=0.9)
+
+
 SHOTS = [(-1.0, sh_ac1), (2.6, sh_ac2), (Z["ama"] - 0.15, se.sh_a1), (Z["bin"] + 0.2, se.sh_a2),
          (Z["rakam"] - 0.1, se.sh_n3), (Z["rakam"] + 2.1, se.sh_n4),
          (Z["verim"] - 0.1, sh_dongu1), (Z["isinin"] - 0.1, se.sh_t2), (Z["isinin"] + 2.2, se.sh_k1),
@@ -67,10 +75,10 @@ SHOTS = [(-1.0, sh_ac1), (2.6, sh_ac2), (Z["ama"] - 0.15, se.sh_a1), (Z["bin"] +
          (Z["oradan"] - 0.1, sk.sh_gol1), (Z["kule"] - 0.1, sk.sh_tepe1),
          (Z["bu2"] - 0.1, sk.sh_duman), (Z["rapora"] - 0.1, se.sh_f1), (Z["rapora"] + 2.4, se.sh_f1b),
          (Z["cunku"] - 0.1, se.sh_t1), (Z["cunku"] + 1.6, se.sh_t2),
-         (Z["modern"] - 0.1, sk.sh_son2), (Z["modern"] + 2.1, sk.sh_dongu2),
+         (Z["modern"] - 0.1, sh_son2), (Z["modern"] + 2.1, sk.sh_dongu2),
          (Z["ajansa"] - 0.1, sk.sh_nrc2), (Z["ajansa"] + 2.2, sh_dongu3),
          (Z["sehir"] - 0.5, sk.sh_nrc3), (Z["deniz"] - 0.1, sk.sh_gol2),
-         (Z["yani"] - 0.1, sk.sh_a2), (Z["yani"] + 2.1, sk.sh_son1), (END0, sk.sh_son3)]
+         (Z["yani"] - 0.1, sh_bulut), (Z["yani"] + 2.1, sk.sh_son1), (END0, sk.sh_son3)]
 
 
 def diyagram(img, t):
@@ -109,8 +117,8 @@ def yazilar(img, t):
     kutu(img, t, Z["modern"], Z["ajansa"] - 0.1, [("MODERN REAKTÖRLER", WHITE, 70, None), ("%33 YERİNE %36-39", AMBER, 92, None)])
     kutu(img, t, Z["ajansa"], Z["yani"] - 0.1, [("70'TEN FAZLA SANTRAL", AMBER, 72, None), ("ISI DA ÜRETİR", WHITE, 72, None),
                                                 ("ŞEHİR ISITMA · TATLI SU", CYAN, 54, Z["sehir"])])
-    kutu(img, t, Z["yani"], END0, [("EN BÜYÜK ÇIKTI", WHITE, 70, None), ("ELEKTRİK DEĞİL", WHITE, 70, Z["elektrik"]),
-                                   ("ISI", AMBER, 130, Z["isidir"])])
+    kutu(img, t, Z["yani"], Z["elektrik"] - 0.1, [("EN BÜYÜK ÇIKTI?", WHITE, 84, None)])
+    kutu(img, t, Z["elektrik"], END0, [("ELEKTRİK DEĞİL", WHITE, 74, None), ("ISI", AMBER, 130, Z["isidir"])])
 
 
 K.kur("render_santral_verim_3d", SHOTS, yazilar)

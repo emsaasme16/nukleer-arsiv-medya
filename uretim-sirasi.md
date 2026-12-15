@@ -32,4 +32,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Duman dedektöründe neden radyoaktif madde var? (Bölüm 7, günlük hayatta radyasyon) -> duman-dedektorunde-neden-radyoaktif-madde-var.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
 - STOKTA: Pilsiz çıkış tabelası 10 yıl nasıl yanar? (Bölüm 7, trityum) -> pilsiz-cikis-tabelasi-nasil-yanar.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
 - STOKTA: Mit mi, gerçek mi? Mikrodalga yemeği radyoaktif yapar mı? (Bölüm 7, iyonlaştırmayan ışınım) -> mikrodalga-yemegi-radyoaktif-yapar-mi.mp4 (yerel üretici, 2026-12-15T10:47:47Z)
-- ÜRETİLİYOR: 3030 MW ısının ne kadarı elektrik olur? (Bölüm 6, verim / enerji hesabı) -> santral-isisinin-ne-kadari-elektrik-olur.mp4 (yerel üretici, 2026-12-15T19:27:17Z)
+- STOKTA: 3030 MW ısının ne kadarı elektrik olur? (Bölüm 6, verim / enerji hesabı) -> santral-isisinin-ne-kadari-elektrik-olur.mp4 (yerel üretici, 2026-12-15T19:27:17Z)
