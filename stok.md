@@ -139,6 +139,30 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 25. mikrodalga-yemegi-radyoaktif-yapar-mi.mp4 (42,6 sn)
+
+**YouTube başlığı:** Mit mi, gerçek mi? Mikrodalga yemeği radyoaktif yapar mı? #Shorts
+
+**YouTube açıklaması:**
+Mikrodalga fırında ısıtılan yemek radyoaktif olur mu? Hayır, bu bir mit. ABD Çevre Koruma Ajansı'na (EPA) göre mikrodalga fırınlar, mikrodalga denen elektromanyetik dalgalar kullanır; bu dalgalar yemeğin içine girer, moleküllerini titreştirir ve oluşan ısı yemeği pişirir. Fırının kullandığı ışınım iyonlaştırmayan türdendir ve yemeği radyoaktif yapmaz. Mikrodalgalar yalnızca fırın çalışırken üretilir; güvenlik kilitleri kapı her açıldığında fırını kapatır. EPA, kapısı ezik ya da kırık görünen bir fırının hiç kullanılmamasını önerir. Mikrodalga fırınla ilgili yaralanmaların çoğu ise radyasyondan değil, aşırı ısınan yemek ve sıvıların yol açtığı yanıklardan kaynaklanır. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Çevre Koruma Ajansı (EPA), "Non-Ionizing Radiation Used in Microwave Ovens": https://www.epa.gov/radtown/non-ionizing-radiation-used-microwave-ovens
+
+Devamı kanalda: Bölüm 7.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Mit mi, gerçek mi? Mikrodalga yemeği radyoaktif yapar. Cevap: mit. EPA'ya göre mikrodalga dalgaları yemeğin moleküllerini titreştirir, oluşan ısı yemeği pişirir; bu iyonlaştırmayan ışınım yemeği radyoaktif yapmaz. Dalgalar yalnızca fırın çalışırken vardır, kapı açılınca güvenlik kilidi fırını kapatır. Kapısı hasarlı fırını kullanma. Kazaların çoğu aşırı ısınan yemek ve sıvı yanıklarıdır. Kaynak: ABD Çevre Koruma Ajansı (EPA). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- EPA RadTown, "Non-Ionizing Radiation Used in Microwave Ovens" (2026-12-15 açılıp okundu): "Microwaves do not make food radioactive."; "Microwave ovens use electromagnetic waves called microwaves that penetrate food, causing molecules in the food to vibrate and generate heat that cooks the food."; "The non-ionizing radiation used by a microwave oven does not make the food radioactive. Microwaves are only produced when the oven is operating."; "This includes safety interlocks which ensure that the oven turns off anytime the door is opened. Most injuries from microwave ovens are the result of heat related burns from overheated food or liquids."; "Never operate if the door appears dented or broken."
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -427,3 +451,10 @@ Takip et · Kaydet 🔖
 - Still/parlama ön kontrolü (22 + 4 + 1 kare, 3 tur): yakın planlarda LED ışığı tavanı pembeye boyuyordu (ışık yarıçapı ve gücü küçültüldü); sigara dumanı tepede kalın beyaz sütun oluyordu (inceltildi); "dumanı buldu" planı göstergeyi kesiyordu (kamera geri alındı); evdeki iki dedektör seçilmiyordu (büyütüldü, "DEDEKTÖR 1/2" etiketi). Otomatik ölçüm (0,5 sn, 90 kare): ≥245 en çok %0,59 (son kart); ham sıçrama %39,8 → HEDEF eğrisiyle %16,9.
 - Kalan ElevenLabs karakteri: 150.241 (264.176 sınır; bu çalıştırmada kredi harcanmadı).
 - Render: yerel GPU (RTX 4060), 4,2 dk, 3 işçi (uzun bölüm kilidi 16 saatten yeni); LUFS/tepe -14,1 LUFS / -2,5 dBFS; 34,2 MB, 44,90 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 22 kare, 6 tabaka): eksik bulunmadı → düzeltme gerekmedi / kalanlar: kesit planlarında devre kartı ve plakalar sade (oyuncak görünümüne yakın), duman ve iyon parçacıkları tek karede yumuşak noktalar gibi görünüyor (videoda hareketle okunuyor); yazı, altyazı senkronu, rakamlar (2 dedektör, yaklaşık 12 saat) kaynakla aynı, son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 7 yayınlanmadı); parlama kontrolü: geçti (≥245 en çok %0,044, en büyük sıçrama %18,8).
+- mikrodalga-yemegi-radyoaktif-yapar-mi.mp4 (Bölüm 7, iyonlaştırmayan ışınım; "Mit mi, gerçek mi?" biçimi): ElevenLabs flow 0W02KDgz7Q3u0lEftGPy, ana kayıt pHz6otaiCDucyFuq2UyF (eleven_v4, Can Seçkin, 331 kredi); kapanış için yeni ses üretilmedi: 2026-12-13 tarihli V1 kapanış kaydı (qcpqpn4Rs7siHZw01GoR); dinleme kontrolü transkripti 222 kredi. Ses 40,45 sn (birleşik). Bu video toplam 553 kredi.
+- Açılış cümlesi adayları: (b, yaygın inanışı sorgulama) "Mit mi, gerçek mi? Mikrodalga fırın yemeği radyoaktif yapar." 9/10 (9 kelime; somut 1: sayı yok; SEÇİLDİ; aynı turdaki "sayı + ama", "gizli çelişki" ve "somut an" kalıplarından farklı); (h) "Mikrodalgada ısıttığın çorba radyoaktif mi?" 9/10 (kaynak 1: "çorba" kaynakta yok); (c) "Mutfaktaki bu kutu yemeği dalgayla pişirir." 7/10 (merak 1, doğal 1, somut 1); (i) "Mikrodalgada asıl tehlike radyasyon değil, yanık." 8/10 (merak 1: cevabı hemen veriyor, somut 1); (d) "Bir mikrodalga ile bir röntgen cihazı." 6/10 (kaynak 0, anlaşılır 1, somut 1). İlk karede "MİT Mİ, GERÇEK Mİ? / MİKRODALGA YEMEĞİ / RADYOAKTİF YAPAR"; 'Cevap: mit' anında MİT damgası.
+- Okunuş taraması (grep -nP): temiz. Dinleme kontrolü: bağımsız transkript (ayrı flow OxzhLMcIs7n5n0MdYvin'e dosya olarak yüklenen mp3; etiket yok, noktalama metinden farklı): "Amerikan Çevre Koruma Ajansı'na", "elektromanyetik", "iyonlaştırmayan", "ışınımdır", "güvenlik kilidi", "kullanılmamalı" doğru. Yeni kulakla doğrulanacak yazım yok.
+- Kapanış ton kontrolü (otokorelasyon F0; anlatım 144,4 Hz, aralık 13,14 yt): ana kayıtta kapanış 107,5 Hz (−%25,6) → tutmadı. V1 eklendi (kapanis_ekle.py, kesim ana 37,61 / V1 1,717 sn, 30 ms geçiş, kazanç +0,43 dB): 135,1 Hz (−%6,4), aralık %72 → geçti.
+- Still/parlama ön kontrolü (18 + 16 + 8 + 4 kare, 4 tur): kelime zamanında "Mikrodalga" ve "Dalgalar" kelimelerinin önceki geçişleri seçiliyordu (sahne sırası bozuktu; doğru geçişler); fırın gövdesindeki boya deseni çizgili görünüyordu (düz boya); kapalı kapı yüzünden kase görünmüyordu (kesit planları, ışıklı kapı camı); ezik kapı modeli spiral gibi görünüyordu (sade çökük + çatlak); Poppins'te "→" yok (yazı "ISI ÜRETİR, YEMEK PİŞER"); taşan süt planında kamera duvara bakıyordu (kupa tezgaha alındı). Otomatik ölçüm (0,5 sn, 86 kare): ≥245 en çok %1,04; ham sıçrama %128 → HEDEF eğrisiyle %14,7.
+- Kalan ElevenLabs karakteri: ~149.690 (264.176 sınır; bu video 553 kredi).
+- Render: yerel GPU (RTX 4060), 3,1 dk, 3 işçi (uzun bölüm kilidi 16 saatten yeni); LUFS/tepe -14,1 LUFS / -2,5 dBFS; 36,3 MB, 42,57 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 21 kare, 6 tabaka): düzeltme gerektiren eksik bulunmadı / kalanlar: kesit planlarında mikrodalga dalgaları soluk ışık noktaları olarak seçiliyor; 'kapı açılınca' planında kapı kadraj dışına açıldığı için kabin içi seçilmiyor (ışığın sönmesi görülüyor); fırın ve kupa modelleri sade; yazı, altyazı senkronu doğru, videoda sayı yok, ifadeler kaynakla aynı, son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 7 yayınlanmadı); parlama kontrolü: geçti (≥245 en çok %0,73, en büyük sıçrama %18,0).
