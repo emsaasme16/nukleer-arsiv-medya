@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 19. hangi-acil-sogutma-sistemi-elektriksiz-calisir.mp4 (58,0 sn)
-
-**YouTube başlığı:** Reaktörün 4 acil soğutma sisteminden hangisi elektriksiz çalışır? #Shorts
-
-**YouTube açıklaması:**
-Basınçlı su reaktöründe büyük bir boru koparsa yakıtı soğutan su hızla kaçar. ABD Nükleer Düzenleme Kurulu'nun (NRC) el kitabına göre acil kalp soğutma sistemleri o an reaktöre büyük miktarda soğuk, bor katkılı su basar; su, yakıt değiştirme suyu depolama tankı denen büyük bir tanktan gelir. Bor ek nötron yutucu olarak reaktörün kapalı kalmasını sağlar. El kitabındaki tasarımda dört ayrı sistem vardır: yüksek basınçlı, orta basınçlı ve düşük basınçlı enjeksiyon sistemleri ile soğuk bacak akümülatörleri. Pompalı her sistemde iki pompa bulunur ve her biri tek başına yeterli akışı sağlar; normal elektrik kesilirse pompalar acil dizel jeneratörlerden beslenir. Akümülatörler ise elektrik gerektirmez: içlerinde bor katkılı su, tepelerinde basınçlı azot vardır; reaktör basıncı yeterince düşünce azot suyu tanktan reaktör devresine iter. Büyük tank boşalınca düşük basınç sistemi koruma kabının dibinde toplanan suyu alır, ısı değiştiricide soğutur ve yeniden reaktöre gönderir. (El kitabına göre her santralde orta basınç sistemi bulunmaz.) Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
-
-Devamı kanalda: Bölüm 8.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Reaktörün 4 acil soğutma sisteminden hangisi elektriksiz çalışır? NRC'ye göre büyük bir boru koparsa reaktöre soğuk, bor katkılı su basılır. Yüksek, orta ve düşük basınçlı pompaların her sisteminde iki pompa var; elektrik kesilirse acil dizel jeneratörler çalıştırır. Akümülatör tankları ise elektriksiz: basınç düşünce tepedeki azot suyu kendiliğinden içeri iter. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC), Reactor Concepts Manual. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, Reactor Concepts Manual, "Pressurized Water Reactor Systems", s. 4-24 (2026-12-13 açılıp okundu): "There are two purposes of the emergency core cooling systems (ECCS). The first is to provide core cooling to minimize fuel damage following a loss of coolant accident. This is accomplished by the injection of large amounts of cool, borated water into the reactor coolant system. The second is to provide extra neutron poisons to ensure the reactor remains shutdown following the cooldown associated with a main steam line rupture, which is accomplished by the use of the same borated water source. This water source is called the refueling water storage tank (RWST)."; "the emergency core cooling systems consist of four separate systems (page 4-25). In order of highest pressure to lowest pressure, these systems are: the high pressure injection (or charging) system, the intermediate pressure injection system, the cold leg accumulators, and the low pressure injection system (residual heat removal). Even though the diagram shows only one pump in each system, there are actually two, each of which is capable of providing sufficient flow. Also, these systems must be able to operate when the normal supply of power is lost to the plant. For this reason, these systems are powered from the plant emergency (diesel generators) power system."; "The cold leg accumulators do not require electrical power to operate. These tanks contain large amounts of borated water with a pressurized nitrogen gas bubble in the top. If the pressure of the primary system drops below low enough, the nitrogen will force the borated water out of the tank and into the reactor coolant system. These tanks are designed to provide water to the reactor coolant system during emergencies in which the pressure of the primary drops very rapidly, such as large primary breaks."; "In addition, the residual heat removal system has a feature that allows it to take water from the containment sump, pump it through the residual heat removal system heat exchanger for cooling, and then send the cooled water back to the reactor for core cooling. This is the method of cooling that will be used when the refueling water storage tank goes empty after a large primary system break."
-- Aynı el kitabı, s. 4-28: "For example, all plants are required to have emergency core cooling systems, but not all have an intermediate pressure injection system." (seste "Bu reaktörde dört ...", ekranda "4 ACİL SOĞUTMA SİSTEMİ" el kitabındaki tasarım için)
-
----
-
 ## 20. reaktor-binasinda-neden-yagmur-yagdirilir.mp4 (46,8 sn)
 
 **YouTube başlığı:** Reaktör binasında neden yağmur yağdırılır? #Shorts
