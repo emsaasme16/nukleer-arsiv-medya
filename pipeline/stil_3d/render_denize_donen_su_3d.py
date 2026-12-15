@@ -19,6 +19,8 @@ Gorsel: kiyi santrali ve desarj agzindan yayilan ilik su, turbin salonu, kesitli
 Kullanim: WORK=... KALITE=2 FPS=60 python3 render_denize_donen_su_3d.py still 0 5 ... | render | olc | bilgi
 """
 from short_kit import *
+# bolum06 sahne surelerini once $CUES, sonra $WORK/cues.json'dan okur; render WORK'unde bu Short'un tek sahnelik cues.json'u var
+os.environ["CUES"] = os.path.join(HERE, "..", "..", "bolum-06", "cizim", "cues.json")
 import bolum06 as b6
 
 NAME = "denize-donen-su-kac-derece-isinir"
@@ -153,9 +155,9 @@ def yazilar(img, t):
     stamp(img, "HAYIR", 540, 760, a, CYAN, 140, pop=0.3 * (1 - fade(t, Z["hayir"], Z["hayir"] + 0.35)))
     kutu(img, t, Z["ustelik"], Z["su"] - 0.1, [("YOĞUŞTURUCU VAKUMDA", WHITE, 64, None), ("SIZINTI OLURSA", WHITE, 64, Z["bir"]),
                                                ("SU İÇERİ AKAR", AMBER, 84, Z["bir"] + 1.2)])
-    kutu(img, t, Z["su"], Z["yani"] - 0.1, [("GİRİŞLE ÇIKIŞ ARASI", WHITE, 64, None), ("≈ 3-6 °C", AMBER, 120, Z["girisle"]),
-                                            ("(5-10 °F)", WHITE, 50, Z["girisle"])])
-    kutu(img, t, Z["yani"], END0, [("DENİZ ISIYI TAŞIR", WHITE, 70, None), ("BUHARA DOKUNMAZ", AMBER, 74, Z["yani"] + 1.8)])
+    kutu(img, t, Z["su"], Z["yani"] - 0.1, [("GİRİŞLE ÇIKIŞ ARASI", WHITE, 64, None), ("≈ 3-6 °C", AMBER, 120, None),
+                                            ("(5-10 °F)", WHITE, 50, None)])
+    kutu(img, t, Z["yani"], END0, [("DENİZ ISIYI TAŞIR", WHITE, 70, None), ("BUHARA DOKUNMAZ", AMBER, 74, None)])
 
 
 K.kur("render_denize_donen_su_3d", SHOTS, yazilar)
