@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 20. reaktor-binasinda-neden-yagmur-yagdirilir.mp4 (46,8 sn)
-
-**YouTube başlığı:** Reaktör binasında neden yağmur yağdırılır? #Shorts
-
-**YouTube açıklaması:**
-Basınçlı su reaktörünün koruma kabında bir buhar ya da reaktör suyu borusu koparsa kabın havası buharla dolar; basınç ve sıcaklık yükselir. ABD Nükleer Düzenleme Kurulu'nun (NRC) el kitabına göre bu durumda koruma kabı sprey sistemi kendiliğinden devreye girer: sprey pompası büyük bor katkılı su tankından (yakıt değiştirme suyu depolama tankı) su çeker ve kabın üst kısmındaki sprey halkalarına basar. Buhardan soğuk olan damlalar buharın ısısını alır ve onu yoğuşturur; böylece kabın basıncı da sıcaklığı da düşer. Tank boşalırsa sistem kabın dibindeki havuzcukta toplanan suyu çekip yeniden püskürtebilir. Ayrıca koruma kabının beton duvarının iç yüzü çelik bir astarla kaplıdır; el kitabına göre bu astar buhar geçirmez bir zar gibi çalışır ve betonda çatlak oluşsa bile gazın dışarı kaçmasını önler. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Reactor Concepts Manual: Pressurized Water Reactor Systems": https://www.nrc.gov/reading-rm/basic-ref/students/for-educators/04.pdf
-
-Devamı kanalda: Bölüm 8.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Reaktör binasında neden yağmur yağdırılır? NRC'ye göre koruma kabında bir boru koparsa kap buharla dolar. Sprey sistemi kendiliğinden çalışır, tanktaki bor katkılı suyu tepedeki halkalardan püskürtür; soğuk damlalar buharı yoğuşturur, basınç ve sıcaklık düşer. Tank boşalırsa kabın dibindeki su yeniden püskürtülür. Betonun iç yüzündeki çelik astar ise çatlak olsa bile gazın sızmasını önler. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC), Reactor Concepts Manual. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, Reactor Concepts Manual, "Pressurized Water Reactor Systems", s. 4-27 (2026-12-13 açılıp okundu): "Upon the occurrence of either a secondary break or primary break inside the containment building, the containment atmosphere would become filled with steam. To reduce the pressure and temperature of the building, the containment spray system is automatically started. The containment spray pump will take a suction from the refueling water storage tank and pump the water into spray rings located in the upper part of the containment. The water droplets, being cooler than the steam, will remove heat from the steam, which will cause the steam to condense. This will cause a reduction in the pressure of the building and will also reduce the temperature of the containment atmosphere (similar to the operation of the pressurizer). Like the residual heat removal system, the containment spray system has the capability to take water from the containment sump if the refueling water storage tank goes empty."
-- Aynı el kitabı, s. 4-26: "To limit the leakage out of containment following an accident, there is a steel liner that covers the inside surface of the containment building. This liner acts as a vapor proof membrane to prevent any gas from escaping through any cracks that may develop in the concrete."
-- Aynı el kitabı, s. 4-24 (tanktaki suyun borlu olduğu): "This is accomplished by the injection of large amounts of cool, borated water into the reactor coolant system. ... This water source is called the refueling water storage tank (RWST)."
-
----
-
 ## 21. reaktor-suyu-dakikada-kac-litre-temizlenir.mp4 (48,7 sn)
 
 **YouTube başlığı:** Reaktör suyu dakikada kaç litre temizlenir? #Shorts
