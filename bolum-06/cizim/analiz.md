@@ -24,3 +24,14 @@ Tur 1: 38 kare (her sahneden 4-7 kare, kamera hareketlerinin uçları dahil), 4'
 - Parlama: tam render sonrası otomatik ölçülür (son analiz).
 - Rakamlar kaynaklar.md ile aynı: %20, 5-10 °F ≈ 3-6 °C, 60 m, %33, 3030/1000/2030 MW, %32-33, %36-39, 70'ten fazla, 950-1250 MW.
 - Bitiş kartı: "BÖLÜM 7: RADYASYON VE DOZ · YAKINDA", kaynaklar NRC ve IAEA, sağ yarı boş.
+
+## Son analiz (tam render, 2560×1440, 60 fps) — bulunan → düzeltilen / kalan
+- Biçim: 2560×1440, 60 fps, 35.431 kare (plan ile aynı), video 590,517 sn / ses 590,520 sn (fark 0,003 sn); ses -14,1 LUFS, tepe -1,9 dBFS.
+- Parlama (2 fps, 1.181 kare): ≥245 parlaklıktaki piksel oranı en çok %0,21 (sınır %2). 0,5 sn'de %20'den büyük ortalama parlaklık sıçramalarının hepsi sahne içi çekim geçişleri (1 sn çapraz geçiş: mutfak→santral, gece santrali, alt kat, ısıtıcılar, deniz, şema karartması, verim, şehir, ölçek, mutfak) ve bitiş kartı kararmasına denk geliyor; titreyen parlaklık yok.
+- Her 5 sn'de bir kare (119 kare, 30 tabaka) Read ile incelendi:
+  - 82-85 sn: dört durak listesinin koyu kutusu sönünce yazılar açık duvar üstünde kalıyordu → yazılar kutuyla birlikte sönüyor (düzeltildi, dilim c005 yeniden çizildi).
+  - 265-287 sn: yoğuşturucu yakın planında kameraya yakın buhar parçacıkları bulanık yuvarlak lekeler gibi görünüyordu → bu çekimde buhar parçacıkları kapatıldı, damlalar ve soğutma suyu kaldı (düzeltildi, c016-c017).
+  - 397-408 sn ve 466-471 sn: açık gökyüzü üstünde kutusuz beyaz yazı (zayıf kontrast) → koyu kutulu etiket (düzeltildi, c024, c028).
+  - 446-449 sn: enerji tablosunun kutusu çubuklar gelmeden boş görünüyordu → çubuklar kutuyla birlikte açılıyor (düzeltildi, c027).
+  - 572 sn: bitiş kartı açılırken ayırıcı çizgi saydamlık yerine siyah çiziliyordu (Bölüm 5 kodundan gelen hata) → yarı saydam çizgi (düzeltildi, c034).
+  - Kalan: doğal çekişli kule kesiti yarım kabuk olarak okunuyor ama kum saati biçimi kesitte belirgin değil; cebri çekişli kulenin fanları yan açıdan görünmüyor (yalnız fan bacaları). Rakamlar ve yazımlar kaynaklar.md ile aynı; bitiş kartı "BÖLÜM 7: RADYASYON VE DOZ · YAKINDA" doğru.

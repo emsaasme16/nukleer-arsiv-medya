@@ -1,0 +1,10 @@
+dosya: bolum-06-isidan-elektrige.mp4
+boyut: 606133427
+sha256: fc99ea269fe6984b2c22a25ac5b70b46e922da7638227c0b392a81497f2ff767
+parca-00
+parca-01
+parca-02
+parca-03
+parca-04
+parca-05
+parca-06

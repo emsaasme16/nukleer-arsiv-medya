@@ -590,7 +590,7 @@ def liste(img, items, x, y0, dy, ts, u, size=40, w=760, kutu_a=None, y_kutu=None
         a0 = kutu_a
     kutu(img, x - w / 2 - 30, y0 - 60, x + w / 2 + 30, y0 + dy * (len(items) - 1) + 50, a0, op=0.62)
     for i, it in enumerate(items):
-        a = fade(u, ts[i] - 0.2, ts[i] + 0.5)
+        a = fade(u, ts[i] - 0.2, ts[i] + 0.5) * (a0 if kutu_a is not None else 1.0)
         h = win(u, ts[i] - 0.2, ts[i + 1] + 0.2) if i + 1 < len(ts) else fade(u, ts[i] - 0.2, ts[i] + 0.5)
         label(img, it, x, y0 + i * dy, a * (0.6 + 0.4 * h), size, AMBER if h > 0.5 else WHITE, F_B, w)
 
@@ -815,7 +815,7 @@ S4 = dict(el=at(3, "El kitabına göre yoğuşturucunun"), tuplerin=at(3, "Tüpl
           cay=at(3, "Çaydanlığın aksine"))
 
 
-def kond_parcaciklar(S, u, a=1.0, cx=6.0):
+def kond_parcaciklar(S, u, a=1.0, cx=6.0, buhar=1.0):
     """yogusturucu (2. LP) ustten giren buhar -> tup demetinde damla -> hotwell; tuplerin icinde sogutma suyu."""
     rng = np.random.default_rng(8)
     for k in range(110):
@@ -824,6 +824,8 @@ def kond_parcaciklar(S, u, a=1.0, cx=6.0):
         ph = (k / 110 + u * 0.18) % 1.0
         y = -5.2 - ph * 8.8
         if y > -8.6:
+            if buhar <= 0:
+                continue
             S.particle((x, y, z), 0.3, (0.92, 0.93, 0.96, 0.14 * a * (1 - ph)), kind=1, seed=k, rot=k)
         else:
             S.particle((x, y, z), 0.07, (*SU_C, 0.85 * a), add=True)
@@ -850,7 +852,7 @@ def s4_tup(v, u):
     cam = path(u, [(S4["buhar"] - 1, (12.5, -8.8, 12.0), (5.5, -11.2, 0.0), 42), (S4["yogusan"] + 1, (10.5, -9.2, 10.5), (4.5, -11.4, 0.0), 40)],
                far=200, aperture=0.06)
     S = salon_sahne(u, sh=((6, -10, 0), 8), kesit=1.0)
-    kond_parcaciklar(S, u)
+    kond_parcaciklar(S, u, buhar=0.0)
     img = ciz(S, cam, u)
     etiket(img, "Buhar ve soğutma suyu karışmaz", 960, 140, win(u, S4["buhar"] + 0.2, S4["vakum"]), 46)
     etiket(img, "Vakum: türbinden en çok enerji", 960, 140, win(u, S4["vakum"], S4["yarar"] + 0.2), 46)
@@ -975,8 +977,7 @@ def s5_bulut(v, u):
     S = santral_gun(u, cam, steam=0.05, aksam=0.6)
     img = ciz(S, cam, u)
     cardl(img, ["Ilık su buharı · radyoaktif değil"], 960, 140, win(u, S5["acik"] - 0.2, S5["icindeki"] + 0.5), 50, amber=True)
-    label(img, "Soğuk havanın tutamadığı su → görünür bulut", 960, 140, win(u, S5["icindeki"] + 0.5, S5["hatirla"] + 0.3), 42, WHITE,
-          F_B, 1500)
+    etiket(img, "Soğuk havanın tutamadığı su → görünür bulut", 960, 140, win(u, S5["icindeki"] + 0.5, S5["hatirla"] + 0.3), 42, maxw=1500)
     return img
 
 
@@ -1039,7 +1040,7 @@ def s6_saha(v, u):
         kutu(img, 360, 820, 1560, 1010, a, op=0.75)
         label(img, "Isı ≈ 3030 MW", 960, 850, a * fade(u, S6["reaktor"], S6["reaktor"] + 0.5), 38, WHITE, F_B, 1100)
         cubuk_grafik(img, 400, 885, 1120, 90, [1000, 2030], [(240, 200, 60), (120, 150, 200)],
-                     ["Elektrik 1000 MW", "Yoğuşturucuya ≈ 2030 MW"], a * fade(u, S6["isi"], S6["isi"] + 0.6))
+                     ["Elektrik 1000 MW", "Yoğuşturucuya ≈ 2030 MW"], a)
     return img
 
 
@@ -1049,7 +1050,7 @@ def s6_kule(v, u):
     S = santral_gun(u, cam, steam=0.05, aksam=0.3)
     img = ciz(S, cam, u)
     cardl(img, ["Her buhar santrali: ≈ 2/3 kayıp"], 960, 140, win(u, S6["rapora"] - 0.2, S6["muh"] + 0.3), 50, amber=True)
-    label(img, "Kömür ve gaz buhar santralleri de", 960, 235, win(u, S6["komur"], S6["muh"] + 0.3), 40, WHITE, F_B, 1400)
+    etiket(img, "Kömür ve gaz buhar santralleri de", 960, 245, win(u, S6["komur"], S6["muh"] + 0.3), 40, maxw=1400)
     return img
 
 
@@ -1153,7 +1154,7 @@ def end_card(img, u, t0):
     label(img, "BÖLÜM 7: RADYASYON VE DOZ", X, 285, a * fade(q, 0.3, 0.9), 54, AMBER, F_XB, 900)
     label(img, "YAKINDA", X, 350, a * fade(q, 0.3, 0.9), 54, AMBER, F_XB, 900)
     label(img, "Radyasyon ne zaman tehlikeli olur?", X, 425, a * fade(q, 0.5, 1.1), 36, WHITE, F_M, 900)
-    cv2.line(img, (int((X - 300) * OL), int(490 * OL)), (int((X + 300) * OL), int(490 * OL)), tuple(int(c * 0.5 * a) for c in CYAN), max(2, int(2 * OL)), cv2.LINE_AA)
+    cizgi(img, (X - 300, 490), (X + 300, 490), a * 0.5, CYAN, 2)
     label(img, "KAYNAKLAR", X, 555, a * fade(q, 0.8, 1.4), 38, CYAN, F_B)
     for i, r in enumerate(("ABD Nükleer Düzenleme Kurulu (NRC)", "Uluslararası Atom Enerjisi Ajansı (IAEA)")):
         label(img, r, X, 620 + i * 56, a * fade(q, 1.0 + 0.2 * i, 1.6 + 0.2 * i), 34, WHITE, F_M, 900)
