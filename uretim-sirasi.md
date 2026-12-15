@@ -28,6 +28,6 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Reaktörün 4 acil soğutma sisteminden hangisi elektriksiz çalışır? (Bölüm 8, acil kalp soğutma / akümülatör) -> hangi-acil-sogutma-sistemi-elektriksiz-calisir.mp4 (yerel üretici, 2026-12-13T18:47:56Z)
 - STOKTA: Reaktör binasında neden yağmur yağdırılır? (Bölüm 8, koruma kabı spreyi ve çelik astar) -> reaktor-binasinda-neden-yagmur-yagdirilir.mp4 (yerel üretici, 2026-12-13T19:02:00Z)
 - STOKTA: Reaktör suyu dakikada kaç litre temizlenir? (Bölüm 5, kimyasal ve hacim kontrol sistemi) -> reaktor-suyu-dakikada-kac-litre-temizlenir.mp4 (yerel üretici, 2026-12-13T19:19:04Z)
-- ÜRETİLİYOR: 2 milyar yıllık doğal reaktör (Oklo; Bölüm 3, zincirleme tepkime) -> iki-milyar-yillik-dogal-reaktor.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
+- STOKTA: 2 milyar yıllık doğal reaktör (Oklo; Bölüm 3, zincirleme tepkime) -> iki-milyar-yillik-dogal-reaktor.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
 - ÜRETİLİYOR: Duman dedektöründe neden radyoaktif madde var? (Bölüm 7, günlük hayatta radyasyon) -> duman-dedektorunde-neden-radyoaktif-madde-var.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
 - ÜRETİLİYOR: Pilsiz çıkış tabelası 10 yıl nasıl yanar? (Bölüm 7, trityum) -> pilsiz-cikis-tabelasi-nasil-yanar.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
