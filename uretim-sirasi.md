@@ -31,3 +31,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: 2 milyar yıllık doğal reaktör (Oklo; Bölüm 3, zincirleme tepkime) -> iki-milyar-yillik-dogal-reaktor.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
 - STOKTA: Duman dedektöründe neden radyoaktif madde var? (Bölüm 7, günlük hayatta radyasyon) -> duman-dedektorunde-neden-radyoaktif-madde-var.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
 - STOKTA: Pilsiz çıkış tabelası 10 yıl nasıl yanar? (Bölüm 7, trityum) -> pilsiz-cikis-tabelasi-nasil-yanar.mp4 (yerel üretici, 2026-12-14T18:33:53Z)
+- ÜRETİLİYOR: Mit mi, gerçek mi? Mikrodalga yemeği radyoaktif yapar mı? (Bölüm 7, iyonlaştırmayan ışınım) -> mikrodalga-yemegi-radyoaktif-yapar-mi.mp4 (yerel üretici, 2026-12-15T10:47:47Z)
