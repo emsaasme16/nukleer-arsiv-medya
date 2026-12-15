@@ -23,11 +23,11 @@
 
 **Seslendirme:**
 
-[curious] Bir mutfak. Ocakta bir çaydanlık kaynıyor. Ağzından ince, beyaz bir buhar yükseliyor. [pause] O buharın önüne küçük bir kâğıt fırıldak tutalım. Fırıldak dönmeye başlar. [pause] İşte bu bölümün bütün fikri bu kadar basit. Kaynayan su buhar olur, buhar bir pervaneyi döndürür. [pause] Nükleer Düzenleme Kurulu'nun öğretmen kılavuzu da bunu söyler. Güneş, rüzgâr ve barajlar dışındaki santrallerin hepsi, nükleer santraller de dahil, suyu buhara çevirir. Bu buhar, pervaneye benzeyen kanatları olan bir türbini döndürür. Türbin de bir jeneratörün milini çevirir. [pause] Kurulun el kitabı bir şeyin altını özellikle çizer. Bir nükleer santralin amacı nükleer güç üretmek değildir. Amacı elektrik üretmektir. [pause] Geçen bölümde reaktörün içini gezdik. Isı çekirdekte doğdu, birincil devrenin suyu onu buhar üretecine taşıdı. Kurulun kılavuzu bu devreyi düdüklü tencereye benzetir. Kapak sıkıca kapanınca basınç artar, suyun sıcaklığı da onunla birlikte yükselir. Basınçlı su reaktöründe su böylece kaynamadan ısınır. Orada ikinci devrenin suyu kaynayıp buhara dönüştü. [pause] Şimdi o buharın peşinden gidiyoruz. Sorumuz şu: ısı elektriğe nasıl dönüşür? [pause] [warmly] Yolumuzda dört durak var: türbin, jeneratör, yoğuşturucu ve soğutma kulesi. Sonunda da geçen bölümden kalan soruyu yanıtlayacağız: bu yolda ne kadar enerji kaybolur?
+[curious] Bir mutfak. Ocakta bir çaydanlık kaynıyor. Ağzından ince, beyaz bir buhar yükseliyor. [pause] O buharın önüne küçük bir kâğıt fırıldak tutalım. Fırıldak dönmeye başlar. [pause] İşte bu bölümün bütün fikri bu kadar basit. Kaynayan su buhar olur, buhar bir pervaneyi döndürür. [pause] Nükleer Düzenleme Kurulu'nun öğretmen kılavuzu da bunu söyler. Güneş, rüzgâr ve barajlar dışındaki santrallerin hepsi, nükleer santraller de dahil, suyu buhara çevirir. Bu buhar, pervaneye benzeyen kanatları olan bir türbini döndürür. Türbin de bir jeneratörün milini çevirir. [pause] Kurulun el kitabı bir şeyin altını özellikle çizer. Bir nükleer santralin amacı nükleer güç üretmek değildir. Amacı elektrik üretmektir. [pause] Geçen bölümde reaktörün içini gezdik. Isı çekirdekte doğdu, birincil devrenin suyu onu buhar üretecine taşıdı. Orada ikinci devrenin suyu kaynayıp buhara dönüştü. Birincil devrenin suyu ise kaynamaz. Kurulun kılavuzu bunu düdüklü tencereye benzetir. Kapak sıkıca kapanınca basınç artar, suyun sıcaklığı da onunla birlikte yükselir. Basınçlı su reaktöründe su böylece kaynamadan ısınır. [pause] Şimdi o buharın peşinden gidiyoruz. Sorumuz şu: ısı elektriğe nasıl dönüşür? [pause] [warmly] Yolumuzda dört durak var: türbin, jeneratör, yoğuşturucu ve soğutma kulesi. Sonunda da geçen bölümden kalan soruyu yanıtlayacağız: bu yolda ne kadar enerji kaybolur?
 
 **Altyazı metni:**
 
-Bir mutfak. Ocakta bir çaydanlık kaynıyor. Ağzından ince, beyaz bir buhar yükseliyor. O buharın önüne küçük bir kâğıt fırıldak tutalım. Fırıldak dönmeye başlar. İşte bu bölümün bütün fikri bu kadar basit. Kaynayan su buhar olur, buhar bir pervaneyi döndürür. Nükleer Düzenleme Kurulu'nun öğretmen kılavuzu da bunu söyler. Güneş, rüzgâr ve barajlar dışındaki santrallerin hepsi, nükleer santraller de dahil, suyu buhara çevirir. Bu buhar, pervaneye benzeyen kanatları olan bir türbini döndürür. Türbin de bir jeneratörün milini çevirir. Kurulun el kitabı bir şeyin altını özellikle çizer. Bir nükleer santralin amacı nükleer güç üretmek değildir. Amacı elektrik üretmektir. Geçen bölümde reaktörün içini gezdik. Isı çekirdekte doğdu, birincil devrenin suyu onu buhar üretecine taşıdı. Kurulun kılavuzu bu devreyi düdüklü tencereye benzetir. Kapak sıkıca kapanınca basınç artar, suyun sıcaklığı da onunla birlikte yükselir. Basınçlı su reaktöründe su böylece kaynamadan ısınır. Orada ikinci devrenin suyu kaynayıp buhara dönüştü. Şimdi o buharın peşinden gidiyoruz. Sorumuz şu: ısı elektriğe nasıl dönüşür? Yolumuzda dört durak var: türbin, jeneratör, yoğuşturucu ve soğutma kulesi. Sonunda da geçen bölümden kalan soruyu yanıtlayacağız: bu yolda ne kadar enerji kaybolur?
+Bir mutfak. Ocakta bir çaydanlık kaynıyor. Ağzından ince, beyaz bir buhar yükseliyor. O buharın önüne küçük bir kâğıt fırıldak tutalım. Fırıldak dönmeye başlar. İşte bu bölümün bütün fikri bu kadar basit. Kaynayan su buhar olur, buhar bir pervaneyi döndürür. Nükleer Düzenleme Kurulu'nun öğretmen kılavuzu da bunu söyler. Güneş, rüzgâr ve barajlar dışındaki santrallerin hepsi, nükleer santraller de dahil, suyu buhara çevirir. Bu buhar, pervaneye benzeyen kanatları olan bir türbini döndürür. Türbin de bir jeneratörün milini çevirir. Kurulun el kitabı bir şeyin altını özellikle çizer. Bir nükleer santralin amacı nükleer güç üretmek değildir. Amacı elektrik üretmektir. Geçen bölümde reaktörün içini gezdik. Isı çekirdekte doğdu, birincil devrenin suyu onu buhar üretecine taşıdı. Orada ikinci devrenin suyu kaynayıp buhara dönüştü. Birincil devrenin suyu ise kaynamaz. Kurulun kılavuzu bunu düdüklü tencereye benzetir. Kapak sıkıca kapanınca basınç artar, suyun sıcaklığı da onunla birlikte yükselir. Basınçlı su reaktöründe su böylece kaynamadan ısınır. Şimdi o buharın peşinden gidiyoruz. Sorumuz şu: ısı elektriğe nasıl dönüşür? Yolumuzda dört durak var: türbin, jeneratör, yoğuşturucu ve soğutma kulesi. Sonunda da geçen bölümden kalan soruyu yanıtlayacağız: bu yolda ne kadar enerji kaybolur?
 
 **3D görsel:**
 - +0:00 Akşamüstü mutfak: ocakta çelik çaydanlık, ağzından yükselen beyaz buhar; kamera tezgâh hizasında yavaşça yaklaşır.
@@ -74,11 +74,11 @@ Buhar üretecinin tepesinden çıkan buhar kalın bir boruya girer. Nükleer Dü
 
 **Seslendirme:**
 
-[curious] Türbin salonunun en ucunda jeneratör durur. [pause] Nükleer Düzenleme Kurulu'nun el kitabına göre büyük ölçekte elektrik üretmenin bilinen yolları arasında açık ara en pratik olanı, elektrik jeneratörüdür. [pause] Jeneratörün içinde bir mıknatıs vardır. Buna rotor denir. Rotor, sabit duran bir tel bobinin, yani statorun içinde döner. [pause] [slowly] Mıknatıs döndükçe telin içinde elektronlar akmaya başlar. İşte bu elektron akışına elektrik diyoruz. [pause] [warmly] Bu fikir yalnızca nükleer santrallere özgü değil. El kitabına göre rotoru döndürecek bir makine gerekir: bir rüzgâr türbini, bir su türbini, bir buhar türbini ya da bir dizel motor. Barajda bu işi düşen su yapar. Kömür, petrol ya da doğal gaz yakan santralde ise yine buhar. [pause] El kitabına göre nükleer santralin parçalarının çoğu fosil yakıtlı santraldekilere benzer. Fark, buhar kazanının yerini nükleer buhar besleme sisteminin almasıdır. Bu sistem, reaktörden ve yüksek basınçlı buhar üretmek için gereken bütün bileşenlerden oluşur. [pause] Üretilen elektrik iletim hatlarıyla şehirlere ulaşır. Kurula göre Amerika'daki elektriğin yaklaşık yüzde yirmisi nükleer enerjiden gelir. Kurulun deyişiyle bu, ülkedeki her beş evden birinin ışığını atomla yakması demektir.
+[curious] Salonun en ucunda, türbinlerin hemen yanında jeneratör durur. [pause] Nükleer Düzenleme Kurulu'nun el kitabına göre büyük ölçekte elektrik üretmenin bilinen yolları arasında açık ara en pratik olanı, elektrik jeneratörüdür. [pause] Jeneratörün içinde bir mıknatıs vardır. Buna rotor denir. Rotor, sabit duran bir tel bobinin, yani statorun içinde döner. [pause] [slowly] Mıknatıs döndükçe telin içinde elektronlar akmaya başlar. İşte bu elektron akışına elektrik diyoruz. [pause] [warmly] Bu fikir yalnızca nükleer santrallere özgü değil. El kitabına göre rotoru döndürecek bir makine gerekir: bir rüzgâr türbini, bir su türbini, bir buhar türbini ya da bir dizel motor. Barajda bu işi düşen su yapar. Kömür, petrol ya da doğal gaz yakan santralde ise yine buhar. [pause] El kitabına göre nükleer santralin parçalarının çoğu fosil yakıtlı santraldekilere benzer. Fark, buhar kazanının yerini nükleer buhar besleme sisteminin almasıdır. Bu sistem, reaktörden ve yüksek basınçlı buhar üretmek için gereken bütün bileşenlerden oluşur. [pause] Üretilen elektrik iletim hatlarıyla şehirlere ulaşır. Kurula göre Amerika'daki elektriğin yaklaşık yüzde yirmisi nükleer enerjiden gelir. Kurulun deyişiyle bu, ülkedeki her beş evden birinin ışığını atomla yakması demektir.
 
 **Altyazı metni:**
 
-Türbin salonunun en ucunda jeneratör durur. Nükleer Düzenleme Kurulu'nun el kitabına göre büyük ölçekte elektrik üretmenin bilinen yolları arasında açık ara en pratik olanı, elektrik jeneratörüdür. Jeneratörün içinde bir mıknatıs vardır. Buna rotor denir. Rotor, sabit duran bir tel bobinin, yani statorun içinde döner. Mıknatıs döndükçe telin içinde elektronlar akmaya başlar. İşte bu elektron akışına elektrik diyoruz. Bu fikir yalnızca nükleer santrallere özgü değil. El kitabına göre rotoru döndürecek bir makine gerekir: bir rüzgâr türbini, bir su türbini, bir buhar türbini ya da bir dizel motor. Barajda bu işi düşen su yapar. Kömür, petrol ya da doğal gaz yakan santralde ise yine buhar. El kitabına göre nükleer santralin parçalarının çoğu fosil yakıtlı santraldekilere benzer. Fark, buhar kazanının yerini nükleer buhar besleme sisteminin almasıdır. Bu sistem, reaktörden ve yüksek basınçlı buhar üretmek için gereken bütün bileşenlerden oluşur. Üretilen elektrik iletim hatlarıyla şehirlere ulaşır. Kurula göre ABD'deki elektriğin yaklaşık %20'si nükleer enerjiden gelir. Kurulun deyişiyle bu, ülkedeki her beş evden birinin ışığını atomla yakması demektir.
+Salonun en ucunda, türbinlerin hemen yanında jeneratör durur. Nükleer Düzenleme Kurulu'nun el kitabına göre büyük ölçekte elektrik üretmenin bilinen yolları arasında açık ara en pratik olanı, elektrik jeneratörüdür. Jeneratörün içinde bir mıknatıs vardır. Buna rotor denir. Rotor, sabit duran bir tel bobinin, yani statorun içinde döner. Mıknatıs döndükçe telin içinde elektronlar akmaya başlar. İşte bu elektron akışına elektrik diyoruz. Bu fikir yalnızca nükleer santrallere özgü değil. El kitabına göre rotoru döndürecek bir makine gerekir: bir rüzgâr türbini, bir su türbini, bir buhar türbini ya da bir dizel motor. Barajda bu işi düşen su yapar. Kömür, petrol ya da doğal gaz yakan santralde ise yine buhar. El kitabına göre nükleer santralin parçalarının çoğu fosil yakıtlı santraldekilere benzer. Fark, buhar kazanının yerini nükleer buhar besleme sisteminin almasıdır. Bu sistem, reaktörden ve yüksek basınçlı buhar üretmek için gereken bütün bileşenlerden oluşur. Üretilen elektrik iletim hatlarıyla şehirlere ulaşır. Kurula göre ABD'deki elektriğin yaklaşık %20'si nükleer enerjiden gelir. Kurulun deyişiyle bu, ülkedeki her beş evden birinin ışığını atomla yakması demektir.
 
 **3D görsel:**
 - +0:00 Jeneratör dış gövdesi, türbin milinin bağlandığı uç; kamera yaklaşır.
@@ -200,48 +200,13 @@ Sayım yedi "Seslendirme" bloğu üzerinden Python ile yapıldı (karakterler bo
 
 | Sahne | Kelime (etiketsiz) | Kelime (etiketli) | Karakter (etiketsiz) | Karakter (etiketli) | [pause] |
 |---|---:|---:|---:|---:|---:|
-| Sahne 1 · Çaydanlık ve fırıldak (yaklaşık 80 sn) | 176 | 185 | 1.270 | 1.345 | 7 |
+| Sahne 1 · Çaydanlık ve fırıldak (yaklaşık 80 sn) | 180 | 189 | 1.301 | 1.376 | 7 |
 | Sahne 2 · Buhar hattı ve türbin (yaklaşık 95 sn) | 170 | 179 | 1.199 | 1.274 | 7 |
-| Sahne 3 · Jeneratör: mıknatıs ve bobin (yaklaşık 90 sn) | 164 | 173 | 1.179 | 1.255 | 6 |
+| Sahne 3 · Jeneratör: mıknatıs ve bobin (yaklaşık 90 sn) | 166 | 175 | 1.197 | 1.273 | 6 |
 | Sahne 4 · Yoğuşturucu ve döngünün kapanması (yaklaşık 100 sn) | 190 | 198 | 1.379 | 1.446 | 6 |
 | Sahne 5 · Soğutma kulesi ve beyaz bulut (yaklaşık 95 sn) | 201 | 209 | 1.407 | 1.474 | 6 |
 | Sahne 6 · Enerji nereye gidiyor? (yaklaşık 95 sn) | 218 | 226 | 1.490 | 1.557 | 6 |
 | Sahne 7 · Yolculuğun özeti ve sıradaki soru (yaklaşık 70 sn) | 135 | 141 | 971 | 1.023 | 3 |
-| **Toplam** | **1254** | | **8.895** | **9.374** | **41** |
+| **Toplam** | **1260** | | **8.944** | **9.423** | **41** |
 
-ElevenLabs maliyeti ≈ etiketli karakter sayısı (C = 9374). Tarama (`grep -nP '\b[A-ZÇĞİÖŞÜ]{2,}\b|[%/=²³°≈×±]|\d[,.]\d|[A-Za-z]-?\d|[qwxQWX]'`, etiketler hariç): eşleşme yok; seslendirmede rakam da yok (sayılar yazıyla); tireli harf yazımı yok.
----
-## YouTube başlığı
-
-**Öneri 1 (birincil):** Nükleer Santral Elektriği Nasıl Üretir? Isıdan Elektriğe | Nükleer Arşiv Bölüm 6
-
-**Öneri 2:** Türbin, Jeneratör ve Soğutma Kulesi: Isının Sadece Üçte Biri Neden Elektrik Olur? | Nükleer Arşiv Bölüm 6
-
-## YouTube açıklaması (taslak)
-
-```
-Bir nükleer santral, ocakta kaynayan bir çaydanlık ve buharla dönen bir fırıldakla aynı fikirle çalışır. Nükleer Arşiv'in altıncı bölümünde buharın peşinden gidiyoruz: ana buhar hattı, yüksek ve alçak basınç türbinleri, mıknatısın bobin içinde döndüğü jeneratör, binlerce tüplü ve vakumla çalışan yoğuşturucu, besleme suyu ısıtıcıları ve pompalar, deniz suyu ve soğutma kuleleri. Kulenin tepesindeki beyaz bulut nedir? Ve reaktörde üretilen ısının neden yalnızca yaklaşık üçte biri elektriğe dönüşür? Benzetmemiz: kaynayan su ve pervane.
-
-Seslendirme yapay ses ile yapılmıştır.
-
-Bölümler: (zaman damgaları yayin.md'de)
-
-Kaynaklar: (yayin.md'de bağlantılarıyla)
-
-Sıradaki: Bölüm 7 · Radyasyon ve doz
-```
-
-## Etiketler
-
-nükleer arşiv, nükleer santral, elektrik üretimi, ısıdan elektriğe, buhar türbini, türbin, jeneratör, elektrik jeneratörü, yoğuşturucu, kondenser, soğutma kulesi, besleme suyu, verim, termik verim, basınçlı su reaktörü, PWR, kaynar su reaktörü, nükleer enerji, enerji dönüşümü, nükleer fizik, fizik, bilim, mühendislik, 3D animasyon, Türkçe bilim
-
-## Küçük resim önerileri
-
-1. **Büyük yazı: "ISIDAN ELEKTRİĞE"** (2 kelime). Görsel: kesitli türbin salonu, dönen kanat dizileri ve jeneratör, sıcak buhar ışığı.
-2. **Büyük yazı: "SADECE ÜÇTE BİR?"** (3 kelime). Görsel: gün batımında kum saati biçimli soğutma kulesi ve beyaz bulutu.
-
-## Bu bölümden 3 Shorts fikri
-
-1. **"Soğutma kulesinden çıkan duman radyoaktif mi?"** (yaklaşık 40 sn): ılık su buharı, radyoaktif değil; soğuk havanın tutamadığı su bulut olur (NRC Reactor Concepts Manual bölüm 1). Kanca: "O beyaz bulut duman değil."
-2. **"Santral ısının sadece üçte birini elektriğe çevirir"** (yaklaşık 45 sn): verim ≈ %33; 3030 MW ısı → 1000 MW elektrik + 2030 MW yoğuşturucuya; her buhar santralinde aynı sınır (IAEA NP-T-2.6). Kanca: "Üç birim ısıdan bir birim elektrik."
-3. **"Jeneratör nasıl elektrik üretir?"** (yaklaşık 40 sn): bobin içinde dönen mıknatıs, elektron akışı; rüzgâr, su, buhar ya da dizel aynı jeneratörü döndürür (NRC Reactor Concepts Manual bölüm 1). Kanca: "Her santralin kalbinde dönen bir mıknatıs var."
+ElevenLabs maliyeti ≈ etiketli karakter sayısı (C = 9423). Tarama (`grep -nP '\b[A-ZÇĞİÖŞÜ]{2,}\b|[%/=²³°≈×±]|\d[,.]\d|[A-Za-z]-?\d|[qwxQWX]'`, etiketler hariç): eşleşme yok; seslendirmede rakam da yok (sayılar yazıyla); tireli harf yazımı yok.
