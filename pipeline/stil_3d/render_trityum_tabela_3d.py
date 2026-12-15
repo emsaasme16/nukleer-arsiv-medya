@@ -208,7 +208,7 @@ def studyo(t, cam, aci, parlak=1.0):
     ic_mekan(S, warm=False)
     S.bg = (0.022, 0.036, 0.070)
     S.sun_dir = norm((-0.4, 0.6, 0.7))
-    S.sun_col = (1.5, 1.5, 1.55)
+    S.sun_col = (1.05, 1.05, 1.1)
     S.sky_zen, S.sky_hor, S.gnd = (0.30, 0.36, 0.46), (0.34, 0.40, 0.50), (0.12, 0.14, 0.18)
     S.amb, S.env, S.exposure = 0.7, 0.6, 0.95
     S.bloom, S.bloom_th = 0.22, 1.0
@@ -367,7 +367,7 @@ def sh_a1(u, t):        # acilis: karanlik koridorda isiyan tabela
 
 
 def sh_a1b(u, t):       # kablosu yok: tabela doner, arkasi duz
-    return studyo(t, lk(u, (0, 8, 92), (0, 6, 84), (0, 0, 0), fov=44), 2.4 + 1.1 * u)
+    return studyo(t, lk(u, (0, 12, 165), (0, 9, 150), (0, 0, 0), fov=44), 2.4 + 1.1 * u)
 
 
 def sh_a2(u, t):        # ama bu tabela on yildan uzun sure
@@ -434,7 +434,7 @@ def sh_k1(u, t):        # cope atilmaz
 
 
 def sh_son(u, t):
-    return koridor(t, lk(u, (0.5, 1.6, -2.1), (0.4, 1.65, -2.6), (0, 2.0, -6), fov=50, dur=4.5), isik=0.3)
+    return koridor(t, lk(u, (0.5, 1.6, -2.1), (0.4, 1.65, -2.6), (0, 2.0, -6), fov=50, dur=4.5), isik=0.5)
 
 
 SHOTS = [(-1.0, sh_a1), (Z["kablosu"] - 0.15, sh_a1b), (Z["ama"] - 0.05, sh_a2), (Z["sirri"] - 0.1, sh_b1), (Z["tup"] - 0.1, sh_c1), (Z["hid"] - 0.1, sh_d1),
