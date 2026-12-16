@@ -183,3 +183,8 @@ Beş videonun görüntüsü `pipeline/stil_3d/` ile 3D olarak yeniden üretildi;
 - Oynatma listesi: Nükleer Arşiv · Sezon 1.
 - Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 4; abone öğesi soldaki kaynak kartını kapatmasın diye sağ yarıya taşındı. Bölüm 4'ün bitiş ekranındaki video öğesi Bölüm 3'ten Bölüm 5'e çevrildi.
 - Soru yorumu: yazılmadı (kullanıcı kararı 2026-12-07: sorular yalnız YouTube topluluk/Gönderiler'de).
+
+## Bölüm 6 uzun video (2026-12-16, zamanlandı: 2026-12-17 17:00)
+
+- YouTube: https://youtu.be/1qtCsaC1a_w · "Nükleer Santral Elektriği Nasıl Üretir? Isıdan Elektriğe | Nükleer Arşiv Bölüm 6" · ZAMANLANDI: 17 Aralık 2026 17:00 (GMT+03:00) herkese açık olacak (o zamana kadar gizli). Kullanıcı isteğiyle 2026-12-16 17:30'da yüklendi (haftalık limit perşembeden önce dolabileceği için); perşembe 17:00 uzun bölüm görevi Bölüm 6'yı YENİDEN YÜKLEMESİN. Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 25 etiket. Claude in Chrome ile YouTube Studio'dan yüklendi (üst kalite, 7 parça birleştirildi, 606.133.427 bayt). Açıklama bolum-06/yayin.md.
+- Küçük resim: kucuk-resim-1.png ("ISIDAN ELEKTRİĞE") yükleme penceresinde yüklendi ve önizlemede göründü.
