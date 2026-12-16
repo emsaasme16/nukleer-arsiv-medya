@@ -7,33 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 22. iki-milyar-yillik-dogal-reaktor.mp4 (47,8 sn)
-
-**YouTube başlığı:** 2 milyar yıl önce çalışan reaktörü kim yaptı? #Shorts
-
-**YouTube açıklaması:**
-1972'de Fransa'daki bir tesiste, Gabon'daki Oklo madeninden gelen uranyum ölçülürken bir gariplik fark edildi. Uluslararası Atom Enerjisi Ajansı'na (IAEA) göre bugün doğal uranyumun %0,720'si uranyum-235'tir; Oklo'dan gelen kayada ise bu oran %0,717 idi. Ek incelemelerde cevherin tamamen doğal olduğu ve içinde çekirdek bölünmesi (fisyon) ürünlerinin izleri bulunduğu anlaşıldı: kayada yaklaşık iki milyar yıl önce, insan eli değmeden zincirleme tepkime yaşanmıştı. O çağda uranyum-235 oranı %3'ün üstündeydi, cevher yeterince zengin ve kalındı, içindeki su da nötronları yavaşlatıyordu. IAEA'nın yayınına göre tepkime yüz binlerce yıl sürdü. Uranyum-235 oranı milyonlarca yılda çok azaldığı için aynı olayın bugün başka bir madende tekrarlanması mümkün değil. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Uluslararası Atom Enerjisi Ajansı (IAEA), "Meet Oklo, the Earth's Two-billion-year-old only Known Natural Nuclear Reactor": https://www.iaea.org/newscenter/news/meet-oklo-the-earths-two-billion-year-old-only-known-natural-nuclear-reactor
-- Uluslararası Atom Enerjisi Ajansı (IAEA), "Oklo - A Nuclear Reactor 1800 Million Years Ago": https://www.iaea.org/sites/default/files/17304780204.pdf
-
-Devamı kanalda: Bölüm 3.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-2 milyar yıl önce çalışan reaktörü kim yaptı? Kimse. 1972'de Gabon'daki Oklo madeninden gelen uranyumda U-235 oranı %0,720 yerine %0,717 çıktı ve cevherde fisyon izleri bulundu. IAEA'ya göre o çağda U-235 oranı %3'ün üstündeydi; cevherdeki su nötronları yavaşlattı ve zincirleme tepkime kendiliğinden başlayıp yüz binlerce yıl sürdü. Bugün tekrarlanamaz, çünkü U-235 zamanla çok azaldı. Kaynak: Uluslararası Atom Enerjisi Ajansı (IAEA). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- IAEA, "Meet Oklo, the Earth's Two-billion-year-old only Known Natural Nuclear Reactor" (10 Ağustos 2018; 2026-12-14 açılıp okundu): "All natural uranium today contains 0.720% of U-235."; "But that bit of rock from Oklo contained only 0.717%."; "they discovered a footprint of fission products in the ore."; "the rock was evidence of natural fission that occurred over two billion years ago."; "Without water to slow the neutrons down, controlled fission would not have been possible."
-- IAEA, S. Eklund, "Oklo - A Nuclear Reactor 1800 Million Years Ago" (2026-12-14 açılıp okundu): "In the French gaseous diffusion plant for enrichment of the isotope-235 at Pierrelatte, regular measurements are carried out on the concentration of uranium-235"; "about 2 000 million years ago was much higher relative to that of uranium-238 -- over 3% instead of the 0.7%"; "a total energy of about 10 000 MW years was probably generated over a period of some hundreds of thousands of years."; "there is no risk that the OKLO process will recur in any other mine. The concentration of U-235 has, in the course of millions of years, decreased too far."
-- Not: iki kaynak yaş için "iki milyardan fazla" ve "1,8 milyar" der; seste ve ekranda "yaklaşık iki milyar yıl".
-
----
-
 ## 23. pilsiz-cikis-tabelasi-nasil-yanar.mp4 (42,3 sn)
 
 **YouTube başlığı:** Pilsiz çıkış tabelası 10 yıl nasıl yanar? #Shorts
