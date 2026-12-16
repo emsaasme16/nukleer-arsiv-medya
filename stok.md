@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 23. pilsiz-cikis-tabelasi-nasil-yanar.mp4 (42,3 sn)
-
-**YouTube başlığı:** Pilsiz çıkış tabelası 10 yıl nasıl yanar? #Shorts
-
-**YouTube açıklaması:**
-Bazı çıkış tabelaları elektriğe ya da pile bağlı olmadan ışık verir. ABD Çevre Koruma Ajansı'na (EPA) göre trityumlu çıkış tabelaları elektrik ya da pil olmadan 10 yıldan uzun süre parlar. ABD Nükleer Düzenleme Kurulu'na (NRC) göre trityum hidrojenin bir türüdür; tabelada trityum gazı, iç yüzü ışık veren bir maddeyle kaplı, kapalı cam tüplerin içindedir. Trityumun saçtığı düşük enerjili beta ışınımı bu kaplamayı parlatır; bu tür ışınım bir kağıt yaprağını ya da giysiyi geçemez. Bu tabelalar elektrikli tabela kurmanın zor olduğu yerlerde, örneğin kapıların üstünde kullanılabilir. EPA'ya göre tabela hasar görürse trityum dışarı çıkabilir: kırık bir tabelaya dokunulmaz, bölgeden hemen uzaklaşılır ve yardım çağrılır. İstenmeyen trityumlu tabelalar sıradan çöpe atılamaz, özel olarak bertaraf edilir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Çevre Koruma Ajansı (EPA), "Tritium in Exit Signs": https://www.epa.gov/radtown/tritium-exit-signs
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Tritium EXIT Signs": https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/fs-tritium.html
-
-Devamı kanalda: Bölüm 7.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Pili yok, kablosu yok; yine de 10 yıldan uzun süre ışık verir. Trityumlu çıkış tabelasındaki ince cam tüplerde trityum gazı var: hidrojenin radyoaktif bir türü. Saçtığı beta ışınımı tüpün iç yüzündeki kaplamayı parlatır; bu ışınım bir kağıdı bile geçemez. Tabela kırılırsa gaz dışarı çıkabilir: dokunma, uzaklaş, görevliye haber ver. Eskiyen tabela çöpe atılmaz. Kaynaklar: ABD Çevre Koruma Ajansı (EPA), ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- EPA RadTown, "Tritium in Exit Signs" (2026-12-14 ve 2026-12-15 açılıp okundu): "Tritium exit signs will glow without electricity or batteries for more than 10 years."; "radioactive particles from tritium decay and hit a small bit of material called a phosphor, making it fluoresce or emit light."; "If a tritium exit sign is damaged, the tritium could be released."; "If a tritium exit sign is broken, never tamper with it. Leave the area immediately and call for help."; "Unwanted tritium exit signs may not be put into ordinary trash; they require special disposal."
-- NRC, "Backgrounder on Tritium EXIT Signs" (2026-12-14 ve 2026-12-15 açılıp okundu): "Tritium, also known as 3H or H-3, is a form of hydrogen."; "In EXIT signs, tritium gas is contained in sealed glass tubes lined with a light-emitting compound."; "The tritium gives off low-energy beta radiation that causes the lining to glow."; "This type of radiation cannot penetrate a sheet of paper or clothing."; "can be used where it is hard to install electric signs, such as above doors."
-
----
-
 ## 24. duman-dedektorunde-neden-radyoaktif-madde-var.mp4 (44,9 sn)
 
 **YouTube başlığı:** Duman dedektöründe neden radyoaktif madde var? #Shorts
