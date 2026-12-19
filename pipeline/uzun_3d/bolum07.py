@@ -1351,22 +1351,24 @@ def s6_saha(v, u):
 
 
 def s6_olcer(v, u):
-    cam = path(u, [(S6["olcer"] - 1, (1.5, 1.62, 2.3), (0.1, 1.44, 0.75), 42), (S6["bua"] + 1, (0.85, 1.52, 2.15), (0.12, 1.47, 0.75), 42)], far=60, aperture=0.06)
+    # yaka doz olceri tezgahta, dedektorun yaninda; arkada gorevli (sirti donuk)
+    cam = path(u, [(S6["olcer"] - 1, (0.42, 1.26, 1.02), (-0.16, 0.985, 0.10), 35), (S6["bua"] + 1, (0.16, 1.20, 0.94), (-0.20, 0.985, 0.12), 34)], far=60, aperture=0.02)
     S = lab_sahne(u)
-    M = TRS((0.3, 0, 0.75), ry(0.35))
-    uzman(S, M)
-    S.add(BOX, M @ TRS((0.085, 1.36, 0.138), rx(-0.12), (0.055, 0.085, 0.014)), Mat(srgb((214, 150, 40)), 0.7))      # yaka doz olceri
-    S.add(BOX, M @ TRS((0.085, 1.375, 0.146), rx(-0.12), (0.034, 0.026, 0.004)), Mat(srgb((40, 60, 70)), 0.6, emi=(0.10, 0.45, 0.35)))
-    S.add(BOX, M @ TRS((0.085, 1.41, 0.134), rx(-0.12), (0.016, 0.03, 0.012)), DZ.KOYU)
-    DZ.dedektor(S, TRS((-0.5, 0.905, 0.15), ry(0.3)), 0.2 + 0.03 * math.sin(u * 9))
+    uzman(S, TRS((-1.75, 0, 0.62), ry(2.5)))
+    M = TRS((0.0, 0.905, 0.26), ry(0.28))
+    S.add(BOX, M @ TRS((0, 0.006, 0.0), s=(0.085, 0.012, 0.055)), DZ.KOYU)                                            # ayaklik
+    S.add(BOX, M @ TRS((0, 0.058, 0.0), rx(-0.16), (0.060, 0.092, 0.014)), Mat(srgb((214, 150, 40)), 0.7))            # yaka doz olceri
+    S.add(BOX, M @ TRS((0, 0.072, 0.0065), rx(-0.16), (0.040, 0.030, 0.004)), Mat(srgb((40, 60, 70)), 0.6, emi=(0.10, 0.45, 0.35)))
+    S.add(BOX, M @ TRS((0, 0.112, -0.008), rx(-0.16), (0.018, 0.034, 0.012)), DZ.KOYU)
+    DZ.dedektor(S, TRS((-0.52, 0.905, 0.10), ry(0.3)), 0.2 + 0.03 * math.sin(u * 9))
     S.light((0.9, 1.9, 2.2), 3.0, (1.0, 0.98, 0.95), 0.8)
     img = ciz(S, cam, u)
     etiket(img, "Doz ölçer: çalışanın dozunu izler", 960, 120, win(u, S6["olcer"] + 0.3, S6["ve"] + 0.2), 46, maxw=1400)
     a = win(u, S6["olcer"] + 0.8, S6["ve"] + 0.2)
     if a > 0:
-        p = proj(cam, (M @ np.array([0.085, 1.36, 0.15, 1.0]))[:3])
+        p = proj(cam, (M @ np.array([0.0, 0.062, 0.01, 1.0]))[:3])
         o = img.copy()
-        cv2.circle(o, (int(p[0] * OL), int(p[1] * OL)), int(74 * OL), AMBER, int(4 * OL), cv2.LINE_AA)
+        cv2.circle(o, (int(p[0] * OL), int(p[1] * OL)), int(150 * OL), AMBER, int(4 * OL), cv2.LINE_AA)
         cv2.addWeighted(o, a, img, 1 - a, 0, img)
     cardl(img, ["Doz, mümkün olan en düşük düzeyde tutulur"], 960, 140, win(u, S6["doz"] - 0.2, S6["bua"] + 0.3), 48, amber=True)
     return img

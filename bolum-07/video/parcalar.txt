@@ -1,0 +1,8 @@
+dosya: bolum-07-radyasyon-ve-doz.mp4
+boyut: 469056572
+sha256: 19051a947acf35bcfe3a3ab872f1ff11683dd1eefccd65ee7d82d9a00f906497
+parca-00
+parca-01
+parca-02
+parca-03
+parca-04
