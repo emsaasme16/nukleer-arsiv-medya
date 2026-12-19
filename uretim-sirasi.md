@@ -35,4 +35,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: 3030 MW ısının ne kadarı elektrik olur? (Bölüm 6, verim / enerji hesabı) -> santral-isisinin-ne-kadari-elektrik-olur.mp4 (yerel üretici, 2026-12-15T19:27:17Z)
 - STOKTA: Santralden denize dönen su kaç derece ısınır? (Bölüm 6, yoğuşturucu ve dolaşım suyu) -> denize-donen-su-kac-derece-isinir.mp4 (yerel üretici, 2026-12-15T19:46:56Z)
 - STOKTA: Three Mile Island çevresi kaç milirem aldı? (Bölüm 11, Three Mile Island) -> three-mile-island-cevresi-kac-milirem-aldi.mp4 (yerel üretici, 2026-12-19T06:03:25Z)
-- ÜRETİLİYOR: Çernobil'den sonra kaç kişi tahliye edildi? (Bölüm 12, Çernobil) -> cernobilden-sonra-kac-kisi-tahliye-edildi.mp4 (yerel üretici, 2026-12-19T06:18:39Z)
+- STOKTA: Çernobil'den sonra kaç kişi tahliye edildi? (Bölüm 12, Çernobil) -> cernobilden-sonra-kac-kisi-tahliye-edildi.mp4 (yerel üretici, 2026-12-19T06:18:39Z)
+- ÜRETİLİYOR: Fukuşima'da jeneratörler kaç dakika çalıştı? (Bölüm 13, Fukushima Daiichi) -> fukusimada-jeneratorler-kac-dakika-calisti.mp4 (yerel üretici, 2026-12-19T06:40:26Z)

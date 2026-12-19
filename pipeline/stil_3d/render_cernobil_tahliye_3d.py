@@ -179,17 +179,23 @@ def kontrol_sahne(t, cam, bariyer=0.0):
     santral.human(S, TRS((5.5, 0, 2.6), ry(-1.2)), col=(0.32, 0.38, 0.28))
     santral.car(S, TRS((-2.2, 0, -14 - 3.0 * sm(clamp01(t / 3.0))), ry(0.0)), col=(0.55, 0.58, 0.6))
     santral.car(S, TRS((2.2, 0, -40 + 4.0 * t % 60), ry(math.pi)), col=(0.25, 0.3, 0.4))
-    cevre.cevre_doldur(S, (0, 0, 0), 26.0, 21, "bina_gunduz", goz=cam.eye, t=t, gorus=[(tuple(cam.eye), (0, 1, 0))],
+    cevre.cevre_doldur(S, (0, 0, 0), 26.0, 21, "bina_gunduz", goz=cam.eye, t=t, gorus=_GORUS_K,
                        bos=((0, 0, 40), (0, 120, 30), (0, -120, 30)))
     return ciz(S, cam, t)
 
 
+K1 = ((-14, 4.5, 26), (-12, 4.2, 23), (0, 1.5, 0))
+K2 = ((12, 2.0, -24), (11, 2.0, -21), (-2, 1.4, 2))
+# sabit bakis cizgileri (her karede degisen gorus cevre onbellegini sisirir: 2026-12-19 bellek tasmasi)
+_GORUS_K = [(tuple(np.array(e0) * (1 - k) + np.array(e1) * k), g) for e0, e1, g in (K1, K2) for k in (0.0, 0.5, 1.0)]
+
+
 def sh_k1(u, t):
-    return kontrol_sahne(t, cm(u, (-14, 4.5, 26), (-12, 4.2, 23), (0, 1.5, 0), None, 46), bariyer=0.0)
+    return kontrol_sahne(t, cm(u, K1[0], K1[1], K1[2], None, 46), bariyer=0.0)
 
 
 def sh_k2(u, t):
-    return kontrol_sahne(t, cm(u, (12, 2.0, -24), (11, 2.0, -21), (-2, 1.4, 2), None, 44), bariyer=0.0)
+    return kontrol_sahne(t, cm(u, K2[0], K2[1], K2[2], None, 44), bariyer=0.0)
 
 
 # ----------------------------------------------------------------- bos mahalle (render_radon_3d evleri)
