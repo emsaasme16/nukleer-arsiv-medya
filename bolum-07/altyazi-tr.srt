@@ -1,0 +1,775 @@
+1
+00:00:01,120 --> 00:00:03,010
+Yaz ortası, öğle vakti.
+
+2
+00:00:03,060 --> 00:00:04,110
+Bir kumsaldasın.
+
+3
+00:00:04,160 --> 00:00:05,430
+Güneş tepede.
+
+4
+00:00:05,480 --> 00:00:08,210
+On dakika kalırsan yüzün ısınır, o kadar.
+
+5
+00:00:08,260 --> 00:00:12,330
+Bütün öğleden sonrayı gölgesiz geçirirsen
+akşama derin yanar.
+
+6
+00:00:12,380 --> 00:00:13,830
+Güneş aynı güneş.
+
+7
+00:00:13,880 --> 00:00:16,550
+Değişen tek şey, ondan ne kadar aldığın.
+
+8
+00:00:16,600 --> 00:00:20,930
+İşte bu bölümün anahtarı tek bir kelime:
+doz.
+
+9
+00:00:20,980 --> 00:00:25,510
+Geçen bölümde ısının elektriğe dönüşmesini
+izledik ve bir soruyla ayrıldık.
+
+10
+00:00:25,560 --> 00:00:27,990
+Radyasyon ne zaman tehlikeli olur?
+
+11
+00:00:28,040 --> 00:00:31,710
+Çoğumuz bu kelimeyi duyunca tek bir şey
+düşünürüz: uzak dur.
+
+12
+00:00:31,760 --> 00:00:35,030
+Oysa radyasyon, Dünya oluştuğundan beri
+çevremizde.
+
+13
+00:00:35,080 --> 00:00:39,791
+Nükleer Düzenleme Kurulu'na göre uzaydan
+gelir, yerden gelir, hatta kendi
+
+14
+00:00:39,841 --> 00:00:41,510
+bedenimizin içinden gelir.
+
+15
+00:00:41,560 --> 00:00:46,607
+Soluduğumuz havada, yediğimiz yemekte,
+içtiğimiz suda ve evimizin duvarlarında
+
+16
+00:00:46,657 --> 00:00:47,070
+vardır.
+
+17
+00:00:47,120 --> 00:00:49,990
+Yani soru, radyasyon var mı sorusu değil.
+
+18
+00:00:50,040 --> 00:00:54,850
+Doğru soru şu: ne kadar var, ne türden ve
+ne kadar sürede alıyoruz?
+
+19
+00:00:54,900 --> 00:00:57,890
+Bu yolculukta önce ışınımın ne olduğuna
+bakacağız.
+
+20
+00:00:57,940 --> 00:00:59,930
+Sonra onu ölçmeyi öğreneceğiz.
+
+21
+00:00:59,980 --> 00:01:03,370
+Ardından günlük hayatta aldığımız dozları
+yan yana koyacağız.
+
+22
+00:01:03,420 --> 00:01:07,550
+En sonda da tehlikenin nerede başladığını
+ve nasıl korunduğumuzu göreceğiz.
+
+23
+00:01:08,720 --> 00:01:13,370
+Bir taşın içine, sonra o taştaki tek bir
+atomun çekirdeğine inelim.
+
+24
+00:01:13,420 --> 00:01:15,470
+Bazı çekirdekler kararsızdır.
+
+25
+00:01:15,520 --> 00:01:18,370
+Fazla enerjilerini dışarı atarak
+sakinleşirler.
+
+26
+00:01:18,420 --> 00:01:21,830
+Çevre Koruma Ajansı buna radyoaktif
+bozunma der.
+
+27
+00:01:21,880 --> 00:01:23,690
+Her ışınım aynı değildir.
+
+28
+00:01:23,740 --> 00:01:28,404
+Radyo dalgaları, görünür ışık ve
+mikrodalgalar atomları titreştirir ama
+
+29
+00:01:28,454 --> 00:01:30,290
+onlardan elektron koparamaz.
+
+30
+00:01:30,340 --> 00:01:34,250
+İyonlaştırıcı ışınım ise elektron
+koparacak kadar enerji taşır.
+
+31
+00:01:34,300 --> 00:01:37,170
+Canlı dokuya zarar verebilmesinin nedeni
+de budur.
+
+32
+00:01:37,220 --> 00:01:39,370
+Çekirdekten üç yolcu çıkar.
+
+33
+00:01:39,420 --> 00:01:41,350
+Birincisi alfa parçacığı.
+
+34
+00:01:41,400 --> 00:01:45,850
+İki proton ve iki nötrondan oluşur,
+ağırdır ve çabuk yorulur.
+
+35
+00:01:45,900 --> 00:01:49,090
+Ajansa göre derinin en dış tabakasını bile
+geçemez.
+
+36
+00:01:49,140 --> 00:01:53,330
+Ama yutulur ya da solunursa, bedenin
+içinde çok zararlı olabilir.
+
+37
+00:01:53,380 --> 00:01:55,270
+İkincisi beta parçacığı.
+
+38
+00:01:55,320 --> 00:01:57,750
+Küçük, hızlı ve eksi yüklüdür.
+
+39
+00:01:57,800 --> 00:01:59,470
+Alfadan daha uzağa gider.
+
+40
+00:01:59,520 --> 00:02:03,190
+Onu bir kat giysi ya da ince bir alüminyum
+tabaka durdurabilir.
+
+41
+00:02:03,240 --> 00:02:04,950
+Üçüncüsü gama ışını.
+
+42
+00:02:05,000 --> 00:02:07,290
+Kütlesi yoktur, saf enerjidir.
+
+43
+00:02:07,340 --> 00:02:10,750
+Görünür ışığa benzer ama enerjisi çok daha
+yüksektir.
+
+44
+00:02:10,800 --> 00:02:12,850
+Bedenin içinden geçip gidebilir.
+
+45
+00:02:12,900 --> 00:02:18,730
+Onu durdurmak için santimetrelerce kurşun,
+hatta bir metreye yakın beton gerekebilir.
+
+46
+00:02:18,780 --> 00:02:21,330
+Röntgen ışını da gamanın yakın
+akrabasıdır.
+
+47
+00:02:21,380 --> 00:02:24,310
+Ajansa göre genellikle enerjisi daha
+düşüktür.
+
+48
+00:02:24,360 --> 00:02:27,330
+Demek ki tehlikeyi yalnızca miktar
+belirlemez.
+
+49
+00:02:27,380 --> 00:02:31,570
+Işınımın türü ve kaynağın bedenin içinde
+mi dışında mı olduğu da önemlidir.
+
+50
+00:02:32,720 --> 00:02:36,290
+Radyasyonu göremeyiz, koklayamayız,
+duyamayız.
+
+51
+00:02:36,340 --> 00:02:41,121
+Nükleer Düzenleme Kurulu'na göre bir şeyin
+radyoaktif olup olmadığını ancak bir
+
+52
+00:02:41,171 --> 00:02:42,670
+dedektörle anlayabiliriz.
+
+53
+00:02:42,720 --> 00:02:45,410
+Bir laboratuvar masasında küçük bir kaynak
+düşün.
+
+54
+00:02:45,460 --> 00:02:47,750
+Ona iki ayrı soru sorabiliriz.
+
+55
+00:02:47,800 --> 00:02:50,845
+İlk soru şu: kaynak ne kadar hareketli?
+
+56
+00:02:50,895 --> 00:02:52,281
+Bunu becquerel ile ölçeriz.
+
+57
+00:02:52,331 --> 00:02:56,190
+Bir becquerel, saniyede bir çekirdeğin
+bozunması demektir.
+
+58
+00:02:56,240 --> 00:02:59,770
+İkinci soru daha önemli: bundan bana ne
+kadar ulaştı?
+
+59
+00:02:59,820 --> 00:03:01,290
+Buna doz deriz.
+
+60
+00:03:01,340 --> 00:03:04,830
+Önce dokunun kilogramına ne kadar enerji
+bırakıldığına bakılır.
+
+61
+00:03:04,880 --> 00:03:09,265
+Sonra ışınımın türü ve organların
+duyarlılığı hesaba katılır.
+
+62
+00:03:09,315 --> 00:03:12,512
+Sonuç sievert ile ya da rem ile ifade
+edilir.
+
+63
+00:03:12,562 --> 00:03:14,530
+Bir sievert çok büyük bir miktardır.
+
+64
+00:03:14,580 --> 00:03:19,430
+Bu yüzden günlük hayatta binde birini
+kullanırız: milisievert ve milirem.
+
+65
+00:03:19,480 --> 00:03:22,610
+1 milisievert, 100 milirem eder.
+
+66
+00:03:22,660 --> 00:03:23,750
+Kumsala dönelim.
+
+67
+00:03:23,800 --> 00:03:26,010
+Güneşin parlaklığı becquerele benzer.
+
+68
+00:03:26,060 --> 00:03:28,270
+Tenine ulaşan ışık ise dozdur.
+
+69
+00:03:28,320 --> 00:03:32,110
+Parlak bir güneşin altında gölgede oturan
+biri, az doz alır.
+
+70
+00:03:32,160 --> 00:03:34,570
+Çevre Koruma Ajansı bir uyarı da ekler.
+
+71
+00:03:34,620 --> 00:03:38,390
+Bu sayı bir tahmindir, tek bir kişinin
+başına ne geleceğini söyleyemez.
+
+72
+00:03:39,600 --> 00:03:42,210
+Şimdi bir yıl boyunca bir insanı
+izleyelim.
+
+73
+00:03:42,260 --> 00:03:48,121
+Nükleer Düzenleme Kurulu'na göre ABD'de
+yaşayan biri yılda ortalama 620 milirem
+
+74
+00:03:48,171 --> 00:03:48,500
+alır.
+
+75
+00:03:48,550 --> 00:03:51,330
+Bu, 6,2 milisievert eder.
+
+76
+00:03:51,380 --> 00:03:52,930
+Bunun yarısı doğaldır.
+
+77
+00:03:52,980 --> 00:03:57,150
+En büyük payı, yerkabuğundan sızan ve
+havaya karışan radon gazı alır.
+
+78
+00:03:57,200 --> 00:04:01,830
+Doğal dozun yaklaşık üçte ikisi radon ve
+toron gazlarındandır.
+
+79
+00:04:01,880 --> 00:04:03,330
+Uzaydan da pay gelir.
+
+80
+00:04:03,380 --> 00:04:06,990
+Atmosfer bizi korur ama yükseldikçe bu
+kalkan incelir.
+
+81
+00:04:07,040 --> 00:04:12,896
+Çevre Koruma Ajansı'na göre Amerika'yı bir
+uçtan öbür uca geçen bir uçuşta 2 ile 5
+
+82
+00:04:12,946 --> 00:04:13,990
+milirem alırız.
+
+83
+00:04:14,040 --> 00:04:15,570
+Yediklerimiz de listede.
+
+84
+00:04:15,620 --> 00:04:19,550
+Muzda, patateste, havuçta doğal
+potasyum-40 bulunur.
+
+85
+00:04:19,600 --> 00:04:23,430
+Yiyecek ve sudan yılda ortalama 30 milirem
+alırız.
+
+86
+00:04:23,480 --> 00:04:27,710
+Öteki yarı insan yapımıdır ve neredeyse
+tamamı tıptan gelir.
+
+87
+00:04:27,760 --> 00:04:30,590
+Bir göğüs röntgeni yaklaşık 10 milirem
+verir.
+
+88
+00:04:30,640 --> 00:04:33,483
+Tüm vücut tomografisi ise 1.000
+miliremdir.
+
+89
+00:04:33,533 --> 00:04:35,530
+Arada yüz kat fark var.
+
+90
+00:04:35,580 --> 00:04:39,970
+Ama ikisi de hekimin gerekli gördüğü bir
+bilgi karşılığında alınır.
+
+91
+00:04:40,020 --> 00:04:43,690
+Peki nükleer santralin yanında yaşamak?
+
+92
+00:04:43,740 --> 00:04:49,426
+Kurula göre bir santralin 80 kilometre
+çevresinde yaşayan biri, santralden yılda
+
+93
+00:04:49,476 --> 00:04:52,330
+ortalama yalnızca 0,01 milirem doz alır.
+
+94
+00:04:52,380 --> 00:04:54,630
+Yan yana koyunca tablo değişir.
+
+95
+00:04:54,680 --> 00:04:58,842
+Ortalama bir göğüs röntgeni, santral
+komşusunun bir yılda aldığı bu dozun
+
+96
+00:04:58,892 --> 00:05:00,070
+yaklaşık bin katıdır.
+
+97
+00:05:01,200 --> 00:05:04,310
+Işınım bir hücreye girdiğinde ne olur?
+
+98
+00:05:04,360 --> 00:05:08,650
+Genetik şifremizi taşıyan uzun sarmal
+molekülden bir parça kopabilir.
+
+99
+00:05:08,700 --> 00:05:11,730
+Nükleer Düzenleme Kurulu'na göre üç yol
+vardır.
+
+100
+00:05:11,780 --> 00:05:14,170
+Hücre kendini onarır ve iz kalmaz.
+
+101
+00:05:14,220 --> 00:05:16,590
+Ya da ölür ve yerine yenisi gelir.
+
+102
+00:05:16,640 --> 00:05:18,650
+Ya da kendini yanlış onarır.
+
+103
+00:05:18,700 --> 00:05:23,110
+Çevre Koruma Ajansı'na göre hücrelerimiz
+bu onarımda son derece ustadır.
+
+104
+00:05:23,160 --> 00:05:26,410
+Ama yanlış onarım yıllar sonra kansere
+dönüşebilir.
+
+105
+00:05:26,460 --> 00:05:28,270
+Şimdi merdiveni tırmanalım.
+
+106
+00:05:28,320 --> 00:05:33,268
+Alt basamaklarda, yani 10.000 miliremin
+altında, kurula göre kanserle kesin bir
+
+107
+00:05:33,318 --> 00:05:34,870
+bağ gösteren veri yoktur.
+
+108
+00:05:34,920 --> 00:05:37,430
+Bu, 100 milisievertin altı demektir.
+
+109
+00:05:37,480 --> 00:05:39,590
+Bu, risk sıfır demek değildir.
+
+110
+00:05:39,640 --> 00:05:43,786
+Düzenleyiciler ihtiyatlı davranır ve her
+dozun küçük de olsa bir risk
+
+111
+00:05:43,836 --> 00:05:45,390
+taşıyabileceğini varsayar.
+
+112
+00:05:45,440 --> 00:05:47,690
+Doz arttıkça risk de artar.
+
+113
+00:05:47,740 --> 00:05:52,650
+Elli bin miliremin üstünde ise doz
+hücreleri öldürmeye başlar.
+
+114
+00:05:52,700 --> 00:05:57,629
+Çok yüksek bir doz kısa sürede alınırsa,
+ajansa göre saatler içinde bulantı ve
+
+115
+00:05:57,679 --> 00:05:58,470
+kusma başlar.
+
+116
+00:05:58,520 --> 00:06:00,950
+Buna akut radyasyon sendromu denir.
+
+117
+00:06:01,000 --> 00:06:05,742
+Bu düzey, bütün bedene kısa sürede 18.000
+göğüs röntgeni almak gibidir.
+
+118
+00:06:05,792 --> 00:06:09,270
+Bu, 1986'da Çernobil'de yaşandı.
+
+119
+00:06:09,320 --> 00:06:14,551
+Kurula göre santral çalışanları ve
+itfaiyecilerden 134 kişi, 80.000 ile
+
+120
+00:06:14,601 --> 00:06:19,530
+1.600.000 milirem arasında doz aldı ve
+akut radyasyon hastası oldu.
+
+121
+00:06:19,580 --> 00:06:23,130
+Bunlardan 28'i ilk üç ay içinde yaşamını
+yitirdi.
+
+122
+00:06:23,180 --> 00:06:24,490
+Süre de önemlidir.
+
+123
+00:06:24,540 --> 00:06:28,150
+Aynı doz yıllara yayılırsa beden onarım
+için zaman bulur.
+
+124
+00:06:28,200 --> 00:06:32,550
+Kurula göre uzun süreye yayılmış düşük
+dozlar hemen bir soruna yol açmaz.
+
+125
+00:06:32,600 --> 00:06:35,590
+Bir öğleden sonranın güneşiyle bütün yazın
+güneşi gibi.
+
+126
+00:06:36,760 --> 00:06:38,930
+Kumsalda kendini nasıl korursun?
+
+127
+00:06:38,980 --> 00:06:43,350
+Güneşte az kalırsın, gölgeye çekilirsin,
+üstüne bir şey giyersin.
+
+128
+00:06:43,400 --> 00:06:48,452
+Nükleer Düzenleme Kurulu'na göre
+radyasyondan korunmanın üç ilkesi de tam
+
+129
+00:06:48,502 --> 00:06:51,570
+olarak böyle çalışır: süre, uzaklık ve
+engel.
+
+130
+00:06:51,620 --> 00:06:53,050
+Birincisi süre.
+
+131
+00:06:53,100 --> 00:06:57,110
+Kaynağın yanında ne kadar kısa kalırsan, o
+kadar az doz alırsın.
+
+132
+00:06:57,160 --> 00:06:58,870
+İkincisi uzaklık.
+
+133
+00:06:58,920 --> 00:07:03,675
+Bir kamp ateşinden uzaklaştıkça sıcaklığı
+nasıl hızla azalırsa, kaynaktan
+
+134
+00:07:03,725 --> 00:07:05,810
+uzaklaştıkça doz da hızla düşer.
+
+135
+00:07:05,860 --> 00:07:07,510
+Üçüncüsü engel.
+
+136
+00:07:07,560 --> 00:07:11,250
+Kurşun, beton ve su, gama ışınlarını
+zayıflatır.
+
+137
+00:07:11,300 --> 00:07:14,830
+Diş röntgeninde üstüne örtülen kurşun
+önlük de bu yüzdendir.
+
+138
+00:07:14,880 --> 00:07:17,450
+Bir nükleer santral bu üç ilkeyle kurulur.
+
+139
+00:07:17,500 --> 00:07:20,710
+Reaktörün çevresinde çelik ve kalın beton
+vardır.
+
+140
+00:07:20,760 --> 00:07:25,122
+Kurula göre çalışan santralin doğrudan
+ışınımının çoğunu bu çelik ve beton
+
+141
+00:07:25,172 --> 00:07:26,150
+yapılar durdurur.
+
+142
+00:07:26,200 --> 00:07:30,030
+Kalanı, santralin çevresindeki denetimli
+boş alanda dağılır.
+
+143
+00:07:30,080 --> 00:07:31,910
+Üstüne bir de sınır konur.
+
+144
+00:07:31,960 --> 00:07:36,553
+Kurul, santrallerin halktan birine
+verebileceği dozu, doğal dozun üstüne
+
+145
+00:07:36,603 --> 00:07:38,450
+yılda 100 miliremle sınırlar.
+
+146
+00:07:38,500 --> 00:07:42,650
+Radyasyonla çalışan yetişkinler için sınır
+yılda 5.000 miliremdir.
+
+147
+00:07:42,700 --> 00:07:46,910
+Çalışanların dozu, üzerlerinde taşıdıkları
+küçük ölçerlerle izlenir.
+
+148
+00:07:46,960 --> 00:07:48,470
+Ve bir ilke daha var.
+
+149
+00:07:48,520 --> 00:07:50,570
+Sınırın altında kalmak yetmez.
+
+150
+00:07:50,620 --> 00:07:54,390
+Doz, makul ölçüde mümkün olan en düşük
+düzeyde tutulur.
+
+151
+00:07:54,440 --> 00:07:57,510
+Bu arada, ışınım almak seni radyoaktif
+yapmaz.
+
+152
+00:07:57,560 --> 00:07:59,830
+Güneşlenen birinin geceleri parlamaması
+gibi.
+
+153
+00:08:00,980 --> 00:08:02,290
+Toparlayalım.
+
+154
+00:08:02,340 --> 00:08:05,550
+Radyasyon enerjidir ve her zaman
+çevremizdedir.
+
+155
+00:08:05,600 --> 00:08:10,930
+Alfayı deri, betayı ince bir metal, gamayı
+kurşun ya da kalın beton durdurur.
+
+156
+00:08:10,980 --> 00:08:14,970
+Kaynağın hareketini becquerel ile, bedene
+ulaşanı sievert ile ölçeriz.
+
+157
+00:08:15,020 --> 00:08:19,210
+Ortalama yıllık doz 620 miliremdir ve
+yarısı doğadan gelir.
+
+158
+00:08:19,260 --> 00:08:22,250
+Tehlikeyi kelimenin kendisi değil, doz
+belirler.
+
+159
+00:08:22,300 --> 00:08:25,690
+Ne kadar, ne sürede, ne türden ve nereden.
+
+160
+00:08:25,740 --> 00:08:31,230
+Korunmanın yolu ise üç adımdır: süreyi
+kısalt, uzaklaş, araya engel koy.
+
+161
+00:08:31,280 --> 00:08:32,810
+Sorumuza dönelim.
+
+162
+00:08:32,860 --> 00:08:35,290
+Radyasyon ne zaman tehlikeli olur?
+
+163
+00:08:35,340 --> 00:08:38,330
+Doz yükseldiğinde ve kısa sürede
+alındığında.
+
+164
+00:08:38,380 --> 00:08:41,670
+Düşük dozda ise risk küçüktür, ama yok
+sayılmaz.
+
+165
+00:08:41,720 --> 00:08:46,690
+Kumsaldaki güneş gibi: ondan korkmak
+yerine onu tanımak ve ölçmek gerekir.
+
+166
+00:08:46,740 --> 00:08:51,990
+Peki bir santralde işler ters giderse, bu
+ışınımı bizden uzak tutan şey nedir?
+
+167
+00:08:52,040 --> 00:08:57,014
+Bir sonraki bölümde soğanın katmanlarını
+tek tek soyacağız: yakıtın kendisinden
+
+168
+00:08:57,064 --> 00:08:59,590
+koruma kabına kadar güvenlik katmanları.
+
+169
+00:08:59,640 --> 00:09:03,070
+Sence günlük hayattaki en şaşırtıcı doz
+hangisiydi?
+
+170
+00:09:03,120 --> 00:09:04,010
+Yorumlarda buluşalım.
+
