@@ -37,3 +37,8 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Three Mile Island çevresi kaç milirem aldı? (Bölüm 11, Three Mile Island) -> three-mile-island-cevresi-kac-milirem-aldi.mp4 (yerel üretici, 2026-12-19T06:03:25Z)
 - STOKTA: Çernobil'den sonra kaç kişi tahliye edildi? (Bölüm 12, Çernobil) -> cernobilden-sonra-kac-kisi-tahliye-edildi.mp4 (yerel üretici, 2026-12-19T06:18:39Z)
 - STOKTA: Fukuşima'da jeneratörler kaç dakika çalıştı? (Bölüm 13, Fukushima Daiichi) -> fukusimada-jeneratorler-kac-dakika-calisti.mp4 (yerel üretici, 2026-12-19T06:40:26Z)
+- ÜRETİLİYOR: 1 gram füzyon yakıtı kaç litre petrole eşit? (Bölüm 20, füzyon) -> bir-gram-fuzyon-yakiti-kac-litre-petrol.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
+- ÜRETİLİYOR: Nükleer kaza ölçeğinde bir basamak kaç kat? (Bölüm 15, INES) -> nukleer-kaza-olceginde-bir-basamak-kac-kat.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
+- ÜRETİLİYOR: Mit mi, gerçek mi? Nükleer atık sonsuza kadar mı tehlikeli? (Bölüm 18, yarılanma ömrü) -> nukleer-atik-sonsuza-kadar-mi-tehlikeli.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
+- ÜRETİLİYOR: Bir nükleer santral kaç parçadan oluşur? (Bölüm 19, Akkuyu) -> nukleer-santral-kac-parcadan-olusur.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
+- ÜRETİLİYOR: Santralin yanında yaşayan kaç milirem alır? (Bölüm 17, santral komşusu) -> santralin-yaninda-yasayan-kac-milirem-alir.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
