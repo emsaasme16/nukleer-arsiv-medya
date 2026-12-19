@@ -7,33 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 28. three-mile-island-cevresi-kac-milirem-aldi.mp4 (50,5 sn)
-
-**YouTube başlığı:** Three Mile Island çevresi kaç milirem aldı? #Shorts
-
-**YouTube açıklaması:**
-28 Mart 1979'da ABD'deki Three Mile Island santralinin 2. ünitesi kısmen eridi. ABD Nükleer Düzenleme Kurulu'na (NRC) göre bu, ABD ticari nükleer santral tarihinin en ciddi kazası. Peki dışarı ne kadar radyasyon çıktı? NRC'ye göre kaza sırasında santralin çevresindeki yaklaşık 2 milyon kişinin aldığı ortalama doz, olağan doğal dozun üstüne yalnızca yaklaşık 1 milirem. Karşılaştırma için bir göğüs röntgeni yaklaşık 6 milirem, bölgenin doğal radyasyonu yılda yaklaşık 100-125 milirem. Tesis sınırındaki bir kişinin alabileceği en yüksek doz bile doğal dozun üstüne 100 miliremden azdı. Küçük radyoaktif salımların çalışanlarda ve halkta saptanabilir bir sağlık etkisi olmadı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on the Three Mile Island Accident": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-2 milyon kişi kazanın yanındaydı. Ama ortalama dozları bir röntgenden azdı. 1979'da Three Mile Island santralinin 2. ünitesi kısmen eridi; NRC'ye göre çevredeki yaklaşık 2 milyon kişi ortalama yalnızca ≈ 1 milirem ek doz aldı. Bir göğüs röntgeni ≈ 6 milirem, bölgenin doğal radyasyonu yılda 100-125 milirem. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Backgrounder on the Three Mile Island Accident" (2026-12-19 nrc.gov'dan tarayıcıda açıldı ve okundu): "The Three Mile Island Unit 2 reactor, near Middletown, Pa., partially melted down on March 28, 1979. This was the most serious accident in U.S. commercial nuclear power plant operating history, although its small radioactive releases had no detectable health effects on plant workers or the public."
-- Aynı sayfa, "Health Effects": "The approximately 2 million people around TMI-2 during the accident are estimated to have received an average radiation dose of only about 1 millirem above the usual background dose. To put this into context, exposure from a chest X ray is about 6 millirem and the area's natural radioactive background dose is about 100-125 millirem per year for the area. The accident's maximum dose to a person at the site boundary would have been less than 100 millirem above background."
-
----
-
----
-
 ## 29. cernobilden-sonra-kac-kisi-tahliye-edildi.mp4 (50,0 sn)
 
 **YouTube başlığı:** Çernobil'den sonra kaç kişi tahliye edildi? #Shorts
