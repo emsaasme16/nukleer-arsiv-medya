@@ -41,4 +41,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Nükleer kaza ölçeğinde bir basamak kaç kat? (Bölüm 15, INES) -> nukleer-kaza-olceginde-bir-basamak-kac-kat.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
 - STOKTA: Mit mi, gerçek mi? Nükleer atık sonsuza kadar mı tehlikeli? (Bölüm 18, yarılanma ömrü) -> nukleer-atik-sonsuza-kadar-mi-tehlikeli.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
 - STOKTA: Bir nükleer santral kaç parçadan oluşur? (Bölüm 19, Akkuyu) -> nukleer-santral-kac-parcadan-olusur.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
-- ÜRETİLİYOR: Santralin yanında yaşayan kaç milirem alır? (Bölüm 17, santral komşusu) -> santralin-yaninda-yasayan-kac-milirem-alir.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
+- STOKTA: Santralin yanında yaşayan kaç milirem alır? (Bölüm 17, santral komşusu) -> santralin-yaninda-yasayan-kac-milirem-alir.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
