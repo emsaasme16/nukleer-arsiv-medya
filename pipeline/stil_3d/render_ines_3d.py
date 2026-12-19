@@ -31,7 +31,7 @@ Z = dict(ama=zt("Ama"), adi=zt("Adı"), dep=zt("Depremdeki"), gibi=zt("gibi"), i
 
 # ----------------------------------------------------------------- merdiven
 RH, TD, SW = 0.95, 1.75, 5.2
-RENK = [(58, 132, 160), (58, 132, 160), (58, 132, 160), (186, 150, 70), (190, 122, 56), (176, 84, 48), (150, 48, 42)]
+RENK = [(54, 98, 116), (54, 98, 116), (54, 98, 116), (138, 112, 60), (142, 92, 50), (134, 66, 42), (116, 42, 38)]
 BAS_M = [Mat(srgb(c), 0.92, 0.0, pat="beton", scale=0.8) for c in RENK]
 UST_M = Mat(srgb((132, 130, 126)), 0.95, 0.0, pat="beton", scale=0.6)
 YAN_M = Mat(srgb((150, 148, 142)), 0.95, 0.0, pat="beton", scale=0.35)
@@ -52,16 +52,17 @@ def merdiven_sahne(t, cam, yak=(), kisi=1, poz=0.80):
     S.sun_dir = norm((0.45, 0.62, 0.70))
     S.sun_col = (2.5, 2.4, 2.2)
     S.shadow_box = ((0, 2, -4), 17.0)
-    S.add(BOX, TRS((0, -0.1, 0), s=(46, 0.2, 46)), ZEMIN_MAT)
+    S.ssao = 0.0                                                          # alcak kamerada yere yalanci koyu leke veriyordu
+    S.add(BOX, TRS((0, -0.10, 0), s=(46, 0.5, 46)), ZEMIN_MAT.but(col=srgb((72, 72, 72))))       # ust yuz y = 0,15 (arazinin ustunde)
     for k in range(-11, 12):                                              # doseme derzleri
-        S.add(BOX, TRS((k * 2.0, 0.003, 4), s=(0.03, 0.008, 36)), Mat(srgb((34, 34, 36)), 1.0))
-        S.add(BOX, TRS((0, 0.003, 4 + k * 1.6), s=(46, 0.008, 0.03)), Mat(srgb((34, 34, 36)), 1.0))
+        S.add(BOX, TRS((k * 2.0, 0.153, 4), s=(0.03, 0.008, 36)), Mat(srgb((34, 34, 36)), 1.0))
+        S.add(BOX, TRS((0, 0.153, 4 + k * 1.6), s=(46, 0.008, 0.03)), Mat(srgb((34, 34, 36)), 1.0))
     yak = dict(yak)
     for i in range(1, 8):
         z = -(i - 1) * TD
         e = yak.get(i, 0.0)
         c = BAS_M[i - 1].col
-        S.add(BOX, TRS((0, i * RH / 2, z), s=(SW, i * RH, TD)), BAS_M[i - 1].but(emi=tuple(1.1 * e * q for q in c)))
+        S.add(BOX, TRS((0, i * RH / 2, z), s=(SW, i * RH, TD)), BAS_M[i - 1].but(emi=tuple(1.0 * e * q for q in c)))
         S.add(BOX, TRS((0, i * RH + 0.03, z + 0.03), s=(SW + 0.06, 0.06, TD + 0.06)), UST_M)
     L = 7 * TD
     for s in (-1, 1):                                                     # yan duvarlar (egimli korkuluk)
@@ -69,12 +70,10 @@ def merdiven_sahne(t, cam, yak=(), kisi=1, poz=0.80):
             S.add(BOX, TRS((s * (SW / 2 + 0.35), (i * RH + 0.55) / 2, -(i - 1) * TD), s=(0.6, i * RH + 0.55, TD)), YAN_M)
     S.add(BOX, TRS((0, 7 * RH / 2, -L - 1.5), s=(SW + 1.3, 7 * RH, 4.5)), YAN_M)                     # ust sahanlik
     if kisi:
-        yk = 0.0
+        yk = 0.15
         doz.insan(S, TRS((1.55, yk, 2.5 - 0.35 * min(t, 3.0)), ry(math.pi)), ust=srgb((60, 74, 98)), alt=srgb((48, 46, 50)), yuru=t * 3.2 if t < 3 else 0.0)
         if kisi > 1:
-            doz.insan(S, TRS((-1.5, 0, 3.4), ry(math.pi - 0.2)), ust=srgb((150, 96, 70)), alt=srgb((60, 64, 72)))
-    for s in (-1, 1):
-        santral.lamp_post(S, TRS((s * 5.4, 0, 3.0), ry(-s * math.pi / 2)), h=6.0, on=0.0)
+            doz.insan(S, TRS((-1.5, 0.15, 3.4), ry(math.pi - 0.2)), ust=srgb((150, 96, 70)), alt=srgb((60, 64, 72)))
     cevre.cevre_doldur(S, (0, 0, -4), 24.0, 33, "bina_gunduz", goz=cam.eye, t=t, gorus=_GOR, bos=((0.0, -4.0, 16.0), (0.0, 12.0, 12.0)))
     return ciz(S, cam, t)
 
@@ -82,13 +81,13 @@ def merdiven_sahne(t, cam, yak=(), kisi=1, poz=0.80):
 MC = dict(
     a1=((1.6, 1.7, 10.5), (1.2, 2.0, 9.6), (0.0, 3.1, -4.0), (0.0, 3.3, -4.0), 54, 3.0),
     a2=((-6.6, 3.6, 10.2), (-5.8, 3.9, 9.8), (0.0, 2.9, -4.5), None, 54, 3.0),
-    b1=((7.4, 6.4, 11.4), (6.6, 6.4, 11.4), (0.0, 2.6, -4.0), None, 52, 3.0),
-    c1=((0.4, 2.4, 7.2), (0.2, 2.5, 6.6), (0.0, 1.5, -1.8), None, 50, 3.0),
-    c2=((0.6, 6.2, 5.0), (0.2, 6.4, 4.4), (0.0, 5.0, -8.2), None, 48, 3.0),
+    b1=((7.4, 6.0, 13.4), (6.6, 6.0, 13.4), (0.0, 4.3, -4.0), None, 52, 3.0),
+    c1=((0.4, 3.4, 8.2), (0.2, 3.4, 7.6), (0.0, 2.55, -1.8), None, 50, 3.0),
+    c2=((0.6, 6.6, 5.0), (0.2, 6.8, 4.4), (0.0, 5.5, -8.2), None, 50, 3.0),
     d1=((-1.6, 5.6, 4.6), (-1.2, 5.6, 4.0), (0.0, 4.6, -7.6), None, 50, 3.0),
     d2=((1.4, 7.4, 1.6), (1.0, 7.4, 1.0), (0.0, 6.2, -10.5), None, 50, 3.0),
     e1=((0.0, 5.8, 4.4), (0.0, 6.0, 3.8), (0.0, 5.1, -9.0), None, 48, 3.0),
-    f1=((3.6, 1.5, 8.4), (3.2, 1.5, 7.9), (0.0, 3.0, -4.0), None, 58, 3.0),
+    f1=((3.6, 1.6, 9.4), (3.2, 1.6, 8.9), (0.0, 3.5, -4.0), None, 58, 3.0),
     son=((0.8, 3.4, 13.0), (0.6, 3.6, 12.4), (0.0, 3.2, -4.0), None, 52, 4.0),
 )
 for e0, e1, g0, g1, fov, dur in MC.values():
@@ -150,8 +149,8 @@ def kup_sahne(t, cam, n1, n2, m1, m2, t0, hiz=0.9):
     return ciz(S, cam, t)
 
 
-def sh_q1(u, t): return kup_sahne(t, kc(u, (0.8, 3.4, 12.6), (0.2, 3.2, 11.8), (-0.45, 2.55, 0), fov=44, far=200), 1, 10, KUP[0], KUP[0], Z["ama"] - 0.1, 1.2)
-def sh_q2(u, t): return kup_sahne(t, kc(u, (-1.4, 3.6, 13.6), (0.6, 3.4, 13.0), (0.35, 2.6, 0), fov=46, far=200), 1, 100, KUP[1], KUP[2], Z["ama2"] - 0.1, 1.5)
+def sh_q1(u, t): return kup_sahne(t, kc(u, (0.8, 3.6, 16.0), (0.2, 3.4, 15.0), (-0.45, 3.35, 0), fov=44, far=200), 1, 10, KUP[0], KUP[0], Z["ama"] - 0.1, 1.2)
+def sh_q2(u, t): return kup_sahne(t, kc(u, (-0.8, 3.8, 18.2), (0.8, 3.6, 17.4), (0.62, 3.5, 0), fov=46, far=200), 1, 100, KUP[1], KUP[2], Z["ama2"] - 0.1, 1.5)
 
 
 # ----------------------------------------------------------------- sismograf
@@ -205,16 +204,16 @@ def sismo_sahne(t, cam):
     a_ig = 1.05
     xi = -0.15 + 3 * 0.05 + genlik(a_ig + w)
     uc = np.array([xi, 0.19 + 0.1225 * math.sin(a_ig), 0.1225 * math.cos(a_ig)])
-    S.add(CYL, TRS((0.0, 0.14, 0.17), s=(0.012, 0.26, 0.012)), PIR)
-    S.add(CYL_LO, align((0.0, 0.275, 0.17), tuple(uc + np.array([0, 0.012, 0.004])), 0.0026), PIR)
+    S.add(CYL, TRS((0.20, 0.14, 0.17), s=(0.009, 0.26, 0.009)), PIR)
+    S.add(CYL_LO, align((0.20, 0.275, 0.17), tuple(uc + np.array([0, 0.012, 0.004])), 0.0026), PIR)
     S.add(CYL_LO, align(tuple(uc + np.array([0, 0.012, 0.004])), tuple(uc), 0.0016), MUREK)
-    S.add(SPH, TRS((0.0, 0.275, 0.17), s=0.014), PIR)
+    S.add(SPH, TRS((0.20, 0.275, 0.17), s=0.011), PIR)
     S.light((0.5, 0.7, 0.6), 1.6, (1.0, 0.92, 0.8), 0.7)
     return ciz(S, cam, t)
 
 
-def sh_s1(u, t): return sismo_sahne(t, kc(u, (0.42, 0.46, 0.80), (0.30, 0.42, 0.66), (0.0, 0.17, 0.0), fov=42, near=0.02, far=30))
-def sh_s2(u, t): return sismo_sahne(t, kc(u, (-0.16, 0.40, 0.42), (-0.10, 0.39, 0.38), (0.0, 0.23, 0.05), fov=40, near=0.02, far=30))
+def sh_s1(u, t): return sismo_sahne(t, kc(u, (-0.50, 0.60, 1.05), (-0.36, 0.54, 0.92), (0.0, 0.22, 0.0), fov=42, near=0.02, far=30))
+def sh_s2(u, t): return sismo_sahne(t, kc(u, (-0.14, 0.50, 0.62), (-0.06, 0.48, 0.56), (0.0, 0.265, 0.03), fov=40, near=0.02, far=30))
 def sh_tmi(u, t): return sk.sh_dongu1(u, t)
 def sh_tmi2(u, t): return se.sh_n3(u, t)
 def sh_cer(u, t): return cr.sh_p2(u, t)
@@ -241,12 +240,14 @@ def basamak_no(img, t):
     cam = mc(KAM[fn], t - t0)
     for n in range(1, 8):
         p = on_yuz(n)
-        x, y = proj(cam, p)
-        _, y2 = proj(cam, p + np.array([0, 0.5 * RH, 0]))
-        h = abs(y - y2) * 2
-        if h < 14 or not (0 < x < 1080) or y < 60 or y > 1900:
+        x, yu = proj(cam, p + np.array([0, 0.5 * RH, 0]))
+        _, ya = proj(cam, p - np.array([0, 0.5 * RH, 0]))
+        if n > 1:                                                         # alt kenari onceki basamagin ucu ortebilir
+            ya = min(ya, proj(cam, on_yuz(n - 1) + np.array([0, 0.5 * RH + 0.06, 0]))[1])
+        h, y = ya - yu, 0.5 * (ya + yu)
+        if h < 22 or not (0 < x < 1080) or y < 665 or 1290 < y < 1475 or y > 1880:
             continue
-        blit(img, T(str(n), F_XB, 120, WHITE), int(x), int(y), op=a * 0.96, scale=min(1.6, h * 0.62 / 120))
+        blit(img, T(str(n), F_XB, 120, WHITE), int(x), int(y), op=a * 0.96, scale=min(1.6, h * 0.66 / 120))
 
 
 def yazilar(img, t):
