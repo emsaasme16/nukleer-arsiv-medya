@@ -136,3 +136,19 @@ Kurallar: tek model (uçak, Dünya) kadraj genişliğinin %60'ını geçmez (`or
 motor yakın çekimi yerine kanat üstü bakış (`ucak-2` örneği). PARLAMA YOK: örnek karelerde ≥245 piksel oranı en çok %0,19.
 Kare süresi: bulut denizi + uçak 11-16 sn / kare (KALITE=2, 4 alt örnek); 60 fps 50 sn'lik Short ≈ 3000 kare → 4 çekirdekte
 ~9-13 saat. Gerekirse `bulut_denizi(..., olcek=0.5)` (ara doku + bikubik büyütme; bulut-1 karesi 13,3 → 5,3 sn, bulutlar hafif yumuşar).
+
+## Yeni ortak parçalar (2026-12-19)
+
+- `../uzun_3d/modeller/gunes.py`: `gunes(S, R, t)` (S.arka; hareketli granüller, kenar kararması, taç) ve `plazma(S, t, guc)`
+  (S.on_cizim; D kesitli simitte hacimsel plazma). Örnek: `render_fuzyon_3d.py`.
+- `../uzun_3d/modeller/tokamak.py`: kesitli tokamak (`tokamak(S, t, kes=(merkez, yarı açı))`, `salon`, `ortam`). Bölüm 20 için hazır.
+- `S.parca_maskesiz = True`: parçacık çizilirken derinlik yazımı gerçekten kapanır. moderngl'de `ctx.depth_mask` etkisizdir; bu
+  yüzden aynı düzlemdeki parıltı/buhar diskleri birbirini maskeler (koyu diskler, keskin yay izleri). Varsayılan değişmedi; yeni
+  sahnelerde aç.
+- Alçak kamerada yerde dikdörtgen koyu leke görünürse neden SSAO'dur: `S.ssao = 0.0` (dış plan) yeterli.
+- `cevre_doldur` arazisiyle aynı yükseklikteki zemin döşemesi titrer (yeşil çizgiler): döşemenin üst yüzünü ≥ 0,15 m yap.
+- `T()` ok işaretini (→) çizmez (kutu çıkar); iki nokta ya da yazı kullan.
+- Kule vinç, yükselen silindir yapı ve belge masası: `render_santral_insaat_3d.py`; ışıklı yarılanma panosu: `render_yarilanma_3d.py`;
+  numaralı merdiven ve tambur sismograf: `render_ines_3d.py`.
+- Kapanış sesi: anlatım perdesi ~157-163 Hz olduğunda V1 (141 Hz) sınırı tutmuyor; V2 (kullanilmis-yakitta-yuzde-90 videosunun v2
+  kaydı, 148 Hz) kullanıldı.
