@@ -1471,8 +1471,15 @@ class Renderer:
         ibo = ctx.buffer(arr.tobytes())
         vao = ctx.vertex_array(p, [(self.pquad, "2f", "in_xy"), (ibo, "4f 4f 4f/i", "p_pos", "p_col", "p_par")])
         ctx.depth_mask = False
+        # 2026-12-19: moderngl'de derinlik yazimi framebuffer'a aittir (ctx.depth_mask etkisiz); S.parca_maskesiz=True olan
+        # sahnede gercekten kapatilir (ayni duzlemdeki parilti diskleri birbirini maskelemesin). Varsayilan degismez.
+        mk = getattr(S, "parca_maskesiz", False)
+        if mk:
+            self.ms.depth_mask = False
         ctx.blend_func = (mgl.ONE, mgl.ONE_MINUS_SRC_ALPHA)
         vao.render(mgl.TRIANGLES, instances=n)
+        if mk:
+            self.ms.depth_mask = True
         ctx.depth_mask = True
         vao.release()
         ibo.release()
