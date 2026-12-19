@@ -81,6 +81,33 @@ Takip et · Kaydet 🔖
 
 ---
 
+---
+
+## 28. three-mile-island-cevresi-kac-milirem-aldi.mp4 (50,5 sn)
+
+**YouTube başlığı:** Three Mile Island çevresi kaç milirem aldı? #Shorts
+
+**YouTube açıklaması:**
+28 Mart 1979'da ABD'deki Three Mile Island santralinin 2. ünitesi kısmen eridi. ABD Nükleer Düzenleme Kurulu'na (NRC) göre bu, ABD ticari nükleer santral tarihinin en ciddi kazası. Peki dışarı ne kadar radyasyon çıktı? NRC'ye göre kaza sırasında santralin çevresindeki yaklaşık 2 milyon kişinin aldığı ortalama doz, olağan doğal dozun üstüne yalnızca yaklaşık 1 milirem. Karşılaştırma için bir göğüs röntgeni yaklaşık 6 milirem, bölgenin doğal radyasyonu yılda yaklaşık 100-125 milirem. Tesis sınırındaki bir kişinin alabileceği en yüksek doz bile doğal dozun üstüne 100 miliremden azdı. Küçük radyoaktif salımların çalışanlarda ve halkta saptanabilir bir sağlık etkisi olmadı. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on the Three Mile Island Accident": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+2 milyon kişi kazanın yanındaydı. Ama ortalama dozları bir röntgenden azdı. 1979'da Three Mile Island santralinin 2. ünitesi kısmen eridi; NRC'ye göre çevredeki yaklaşık 2 milyon kişi ortalama yalnızca ≈ 1 milirem ek doz aldı. Bir göğüs röntgeni ≈ 6 milirem, bölgenin doğal radyasyonu yılda 100-125 milirem. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC, "Backgrounder on the Three Mile Island Accident" (2026-12-19 nrc.gov'dan tarayıcıda açıldı ve okundu): "The Three Mile Island Unit 2 reactor, near Middletown, Pa., partially melted down on March 28, 1979. This was the most serious accident in U.S. commercial nuclear power plant operating history, although its small radioactive releases had no detectable health effects on plant workers or the public."
+- Aynı sayfa, "Health Effects": "The approximately 2 million people around TMI-2 during the accident are estimated to have received an average radiation dose of only about 1 millirem above the usual background dose. To put this into context, exposure from a chest X ray is about 6 millirem and the area's natural radioactive background dose is about 100-125 millirem per year for the area. The accident's maximum dose to a person at the site boundary would have been less than 100 millirem above background."
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -390,3 +417,10 @@ Takip et · Kaydet 🔖
 - Still/parlama ön kontrolü (23 + 8 + 2 kare, 3 tur): yoğuşturucu tüp demeti yakın planları çok karanlık ve soyuttu → yalnız bu planlarda poz ×1,9 ve tüp demetine yumuşak ışık, kameralar geri alındı; buhar parçacıkları kar tanesi gibi iriydi → opaklık %60; türbin salonu ve 'vakum' planlarında öndeki tanklar kadrajı kaplıyordu → kamera yükseltildi. Görseller Bölüm 6 uzun videosunun salon/yoğuşturucu/kıyı santrali sahnelerinden (bolum06.py) dikey kameralarla. Otomatik ölçüm (0,5 sn, 113 kare): ≥245 en çok %0,33; ham sıçrama %178 → HEDEF eğrisiyle %17,0.
 - Kalan ElevenLabs karakteri: ~139.140 (264.176 sınır; bu çalıştırmada iki video toplam 1.648 kredi).
 - Render: yerel GPU (RTX 4060), 8,3 dk + düzeltme turu 2,5 dk, 6 işçi (uzun bölüm kilidi yok; ilk deneme bolum06.py'nin WORK'teki tek sahnelik cues.json'u okuması yüzünden açılışta durdu → betikte CUES Bölüm 6'ya sabitlendi); LUFS/tepe -14,0 LUFS / -2,5 dBFS; 55,1 MB, 56,18 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 28 kare, 7 tabaka): 40-43 sn ve 48-50,5 sn'de yazı kutusunda 2-3 sn boş satır alanı → satırlar kutuyla birlikte gösterildi, yalnız c017-c018 ve c020-c021 KALITE=2 ile yeniden çizildi ve bölümler yeniden incelendi / kalanlar: 20 sn'de 'YOĞUŞTURUCU' kutusunda ~1,5 sn boş satır alanı; yoğuşturucu tüp demeti yakın planları koyu (tüpler okunuyor); kıyı santrali sahnesinde soğutma kulesi de görünüyor (Bölüm 6 modeli); ekrandaki rakamlar (≈3-6 °C, 5-10 °F) kaynak ve hesapla aynı; altyazı senkronu doğru; son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 6 yayınlanmadı); tempo: 22 plan, en uzun 3,6 sn (açılış); parlama kontrolü: düzeltildi (yoğuşturucu planları aydınlatıldı; son videoda ≥245 en çok %0,02, en büyük sıçrama %17,8).
+- three-mile-island-cevresi-kac-milirem-aldi.mp4 (Sezon 2, Bölüm 11: Three Mile Island; plan fikri "Mit mi: TMI çevreye büyük radyasyon yaydı"; haftalık ders: somut + kaynaklı sayı + "ama", başlıkta sayı sorusu): ElevenLabs flow 3wJ3Fe27WKP3lpomXr53, ana kayıt sbq1iFIaQsS1AfThUU78 (eleven_v4, Can Seçkin, 'tr', 403 kredi); kapanış ton kontrolü için 2 bağlamlı kapanış varyantı (mg1tLwFY3wp4360GeZSU, XUusnDQOgxOrpLnRX1TX; 50 + 50 kredi); dinleme kontrolü transkripti 265 kredi. Ana kayıt 48,24 sn (duraklamalar ≤ 0,70 sn, kısaltılmadı); birleşik ses 48,39 sn. Bu video toplam 768 kredi.
+- Açılış cümlesi adayları (0-2 × 5 ölçüt: anlaşılır / merak / somut / doğrulanabilir / doğal Türkçe): (c+f, haftalık ders) "İki milyon kişi kazanın yanındaydı. Ama ortalama dozları bir röntgenden azdı." 2+2+2+2+2 = **10 (SEÇİLDİ)**; (c) "Bu reaktör 1979'da kısmen eridi. Ama çevredekiler sadece bir milirem aldı." 2+1+2+2+2 = 9 ("milirem" ilk saniyede anlaşılmıyor); (e) "Bir reaktör erirse çevredekiler ne kadar doz alır?" 2+2+1+2+2 = 9 (haftalık ders "ne olur" sorusunu önermiyor); (d) "Göğüs röntgeni mi, Amerika'nın en ciddi nükleer kazası mı?" 1+2+2+2+1 = 8; (b) "Mit mi, gerçek mi? Three Mile Island çevreye büyük radyasyon yaydı." 1+1+1+2+2 = 7. İlk karede "2 MİLYON KİŞİ / KAZANIN YANINDA", ardından "ORTALAMA DOZ: BİR RÖNTGENDEN AZ".
+- Okunuş taraması (grep -nP, etiketler hariç): temiz (yıl ve sayılar yazıyla; "Tri Maayl Ayland" sözlükteki onaylı yazım; "milirem" daha önce doğrulandı). Dinleme kontrolü: bağımsız transkript (ayrı flow MuSZSi5JYy664SrNIY0t'e dosya olarak yüklenen mp3; etiket yok, sayılar rakamla, "Tri Maayl Ayland" → "Three Mile Island"): "Amerikan Nükleer Düzenleme Kurulu'na", "bin dokuz yüz yetmiş dokuz" → "1979", "yüz ile yüz yirmi beş" → "100 ile 125", "saptanabilir", "milirem" doğru. Yeni kulakla doğrulanacak yazım yok.
+- Kapanış ton kontrolü (otokorelasyon F0; anlatım 153,5 Hz, aralık 12,48 yt): ana kayıtta kapanış 99,4 Hz (−%35,2) → tutmadı. V1 kapanış (qcpqpn4Rs7siHZw01GoR) eklendiğinde 141,1 Hz (−%8,1), aralık 9,35 yt (%75) → sınırın 0,1 puan dışında; bağlamlı varyant 1: 132,2 Hz (−%13,9), aralık %43; varyant 2: 125,6 Hz (−%18,2), aralık %60 → en yakın V1 kullanıldı (kapanis_ekle.py, kesim ana 45,55 / V1 1,717 sn, 30 ms geçiş, kazanç +0,57 dB). Kulakla doğrulanmalı: kapanış tonu (−%8,1, sınırda).
+- Still/parlama ön kontrolü (20 + 8 kare, 2 tur): açılış, 1979 ve NRC kutularında satırlar sonradan geldiği için 2-4 sn boş kutu alanı vardı → açılış iki kutuya bölündü ("2 MİLYON KİŞİ / KAZANIN YANINDA" ve "ORTALAMA DOZ: BİR RÖNTGENDEN AZ"), diğer kutularda satırlar kutuyla birlikte; doz çubukları kutusu satır geldikçe büyüyor. Görseller kum saati kuleli santral (render_sogutma_kulesi_3d), reaktör kabı (render_santral_elektrik_3d), göğüs röntgeni odası ve mahalle evleri (render_doz_3d / render_radon_3d), tesis sınırı çit ve insanlar; doz ekranda doğrusal çubuklarla (125 mrem = tam; 1 mrem ince çizgi). Otomatik ölçüm (0,5 sn, 102 kare): ≥245 en çok %0,33; ham sıçrama %49,7 → HEDEF eğrisiyle %15,7.
+- Kalan ElevenLabs karakteri: ~138.368 (264.176 sınır; bu video 768 kredi).
+- Render: yerel GPU (RTX 4060), 6,9 dk, 6 işçi (uzun bölüm kilidi yok); LUFS/tepe -14,1 LUFS / -2,0 dBFS; 41,6 MB, 50,50 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 25 kare, 7 tabaka): düzeltme gerektiren eksik bulunmadı / kalanlar: reaktör kabı iç planları (11-16 sn) koyu ve sade; açılış santral planı 3,4 sn yavaş kayıyor; doz çubuklarında 1 mrem bilerek ince çizgi; yazı, altyazı senkronu ve rakamlar (2 milyon, 1, 6, 100-125, < 100 mrem, 28 Mart 1979) kaynakla aynı, son kart 4,0 sn ve yalnız 'DEVAMI KANALDA' (Bölüm 11 yayınlanmadı); parlama kontrolü: geçti (≥245 en çok %0,0, HEDEF eğrisiyle en büyük sıçrama %15,7).
