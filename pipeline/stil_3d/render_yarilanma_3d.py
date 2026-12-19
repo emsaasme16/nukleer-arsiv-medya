@@ -76,7 +76,7 @@ def pano(S, T, kalan, renk, t, guc=1.0):
         p = g * guc * (0.92 + 0.08 * math.sin(t * 3 + i * 1.7))
         S.add(SPH_LO, T @ TRS((x, 0.33, z), s=0.082), Mat(tuple(0.05 + 0.25 * c * p for c in renk), 0.5, 0.0, emi=tuple(1.15 * c * p for c in renk)))
         if kalan < 0.02 and g > 0.5:
-            S.particle(tuple((T @ np.array([x, 0.36, z, 1]))[:3]), 0.75, (*renk, 0.55), add=True)
+            S.particle(tuple((T @ np.array([x, 0.42, z, 1]))[:3]), 0.42, (*renk, 0.45), add=True)
 
 
 AMB, MAV = (1.0, 0.50, 0.10), (0.16, 0.55, 1.0)
@@ -120,11 +120,35 @@ def pc(u, e0, e1, g0, g1=None, fov=44, dur=3.0):
 _k = hv.kcam
 
 
-def sh_a1(u, t): return hv.kuru_kap(t, _k(u, (13.0, 2.6, 17.0), (11.5, 2.9, 15.8), (2.5, 4.4, 3.0), (2.5, 4.6, 3.0), 46))
-def sh_a2(u, t): return hv.kuru_kap(t, _k(u, (-15.0, 5.6, 17.0), (-13.5, 5.8, 16.0), (2.0, 3.0, 0.0), (2.5, 3.0, 0.0), 46))
+def kap_sahasi(t, cam):
+    """hv.kuru_kap'in yer titremesi olmayan surumu: beton doseme arazinin 0,18 m ustunde."""
+    S = Sahne()
+    gunduz(S)
+    S.exposure, S.bloom, S.bloom_th, S.ssao = 0.78, 0.2, 2.5, 0.0
+    S.shadow_box = ((0, 0, 0), 30.0)
+    S.add(BOX, TRS((0, -0.07, 0), s=(38, 0.5, 24)), ZEMIN_MAT.but(col=srgb((74, 74, 74))))
+    for k in range(-3, 4):
+        S.add(BOX, TRS((k * 5.0, 0.183, 0), s=(0.05, 0.01, 24)), Mat(srgb((40, 40, 42)), 1.0))
+    for i in range(6):
+        for j in range(2):
+            x, z = -12.5 + i * 5.0, -3.0 + j * 6.0
+            S.add(CYL, TRS((x, 3.08, z), s=(1.65, 5.8, 1.65)), hv.BETON_K)
+            S.add(CYL, TRS((x, 6.03, z), s=(1.6, 0.12, 1.6)), santral.CELIK)
+            for k in range(4):
+                a = k * math.pi / 2 + 0.4
+                S.add(BOX, TRS((x + math.cos(a) * 1.66, 0.78, z + math.sin(a) * 1.66), ry(-a), (0.05, 0.4, 0.5)), santral.CELIK_KOYU)
+
+    santral.fence(S, TRS((0, 0, -13.5)), length=40.0)
+    import cevre
+    cevre.cevre_doldur(S, (0, 0, 0), 45.0, 17, "bina_gunduz", goz=cam.eye, t=t, bos=((0.0, 0.0, 30.0),))
+    return ciz(S, cam, t)
+
+
+def sh_a1(u, t): return kap_sahasi(t, _k(u, (13.0, 2.6, 17.0), (11.5, 2.9, 15.8), (2.5, 4.4, 3.0), (2.5, 4.6, 3.0), 46))
+def sh_a2(u, t): return kap_sahasi(t, _k(u, (-15.0, 5.6, 17.0), (-13.5, 5.8, 16.0), (2.0, 3.0, 0.0), (2.5, 3.0, 0.0), 46))
 def sh_b1(u, t): return hv.su_alti_raf(t, kc_.ccam(u, (1.5, -5.0, 4.0), (1.2, -5.4, 3.4), (0, -7.6, 0), (0, -7.6, 0), 46, ap=0.04))
 def sh_b2(u, t): return kk.kesit_sahne(t, sk.cam_at((5.6 - 0.4 * u, 5.4, 9.8), (0, 2.6, 0), 44))
-def sh_b3(u, t): return kk.kesit_sahne(t, sk.cam_at((2.2 - 0.3 * u, 4.4, 4.6), (0, 2.7, 0), 42), dis=False, gaz=1.2)
+def sh_b3(u, t): return kk.kesit_sahne(t, sk.cam_at((6.4 - 0.4 * u, 4.6, 7.4), (0, 2.9, 0), 46), dis=False, gaz=1.2)
 def sh_c0(u, t): return pano_sahne(t, pc(u, (9.5, 5.5, 12.5), (6.0, 8.5, 14.5), (0, 0.2, 0.5), fov=46), kalan_cs=kal_cs(t))
 def sh_c1(u, t): return pano_sahne(t, pc(u, (0.8, 19.0, 15.5), (0.2, 18.6, 14.6), (0, 0.6, 0.0)), kalan_cs=kal_cs(t))
 def sh_c2(u, t): return pano_sahne(t, pc(u, (-3.2, 14.5, 17.5), (-2.4, 14.5, 17.0), (0, 0.4, -0.2)), kalan_cs=kal_cs(t))
@@ -132,11 +156,11 @@ def sh_c3(u, t): return pano_sahne(t, pc(u, (2.6, 17.0, 15.5), (1.6, 11.0, 11.0)
 def sh_c4(u, t): return pano_sahne(t, pc(u, (1.2, 5.2, 6.6), (0.6, 4.4, 5.6), (-0.6, 0.3, 0.8)), kalan_cs=kal_cs(t))
 def sh_p1(u, t): return pano_sahne(t, pc(u, (-8.5, 5.5, 13.0), (-6.0, 8.5, 14.5), (0, 0.2, 0.5), fov=46), tek="pu", kalan_pu=1.0)
 def sh_p2(u, t): return pano_sahne(t, pc(u, (0.8, 19.0, 15.5), (0.2, 18.6, 14.6), (0, 0.6, 0.0)), tek="pu", kalan_pu=kal_pu(t))
-def sh_q1(u, t): return pano_sahne(t, pc(u, (1.0, 26.0, 27.0), (0.4, 25.0, 25.5), (0, 0.0, 0.6), fov=46), ikili=True, kalan_cs=0.0, kalan_pu=0.5 ** (1000 / 24000.0))
+def sh_q1(u, t): return pano_sahne(t, pc(u, (1.0, 26.0, 27.0), (0.4, 25.0, 25.5), (0, 0.0, -1.6), fov=46), ikili=True, kalan_cs=0.0, kalan_pu=0.5 ** (1000 / 24000.0))
 def sh_q2(u, t): return pano_sahne(t, pc(u, (-9.0, 9.0, 22.0), (-7.5, 9.0, 21.0), (0.3, 0.0, 2.2), fov=46), ikili=True, kalan_cs=0.0, kalan_pu=0.5 ** (1000 / 24000.0))
-def sh_y1(u, t): return hv.kuru_kap(t, _k(u, (8.0, 3.2, 22.0), (6.5, 3.4, 21.0), (-6.0, 3.0, 0.0), (-6.5, 3.0, 0.0), 44))
-def sh_y2(u, t): return hv.kuru_kap(t, _k(u, (24.0, 20.0, 30.0), (22.0, 19.0, 28.0), (0.0, 0.0, 0.0), (-1.0, 0.0, 0.0), 46))
-def sh_son(u, t): return hv.kuru_kap(t, _k(u, (16.0, 5.0, 18.0), (15.0, 5.4, 17.4), (-2.0, 3.0, 0), (-2.4, 3.0, 0), 46, dur=4.0))
+def sh_y1(u, t): return kap_sahasi(t, _k(u, (8.0, 3.2, 22.0), (6.5, 3.4, 21.0), (-6.0, 3.0, 0.0), (-6.5, 3.0, 0.0), 44))
+def sh_y2(u, t): return kap_sahasi(t, _k(u, (24.0, 20.0, 30.0), (22.0, 19.0, 28.0), (0.0, 0.0, 0.0), (-1.0, 0.0, 0.0), 46))
+def sh_son(u, t): return kap_sahasi(t, _k(u, (16.0, 5.0, 18.0), (15.0, 5.4, 17.4), (-2.0, 3.0, 0), (-2.4, 3.0, 0), 46, dur=4.0))
 
 
 SHOTS = [(-1.0, sh_a1), (Z["nuk"] - 0.1, sh_a2), (Z["kul"] - 0.1, sh_b1), (Z["kul"] + 1.6, sh_b2), (Z["sez"] - 0.1, sh_b3), (Z["amer"] - 0.1, sh_c0), (Z["bu"] - 0.1, sh_c1),
@@ -152,7 +176,7 @@ def yazilar(img, t):
     kutu(img, t, -1.0, Z["kul"] - 0.1, [("MİT Mİ, GERÇEK Mİ?", CYAN, 70, None), ("NÜKLEER ATIK SONSUZA", WHITE, 62, None), ("KADAR TEHLİKELİ", AMBER, 80, None)])
     kutu(img, t, Z["kul"], Z["amer"] - 0.1, [("ISI VE IŞINIMIN ÇOĞU:", WHITE, 62, None), ("SEZYUM · STRONSİYUM", AMBER, 72, Z["sez"])])
     kutu(img, t, Z["amer"], Z["alt"] - 0.1, [("SEZYUM-137, STRONSİYUM-90", WHITE, 50, None), ("30 YILDA YARIYA İNER", AMBER, 70, Z["otuz"] - 0.2)])
-    kutu(img, t, Z["alt"], Z["uc"] - 0.1, [("60 YIL → 1/4", WHITE, 88, None), ("90 YIL → 1/8", AMBER, 88, Z["dok"])])
+    kutu(img, t, Z["alt"], Z["uc"] - 0.1, [("60 YIL: 1/4", WHITE, 88, None), ("90 YIL: 1/8", AMBER, 88, Z["dok"])])
     kutu(img, t, Z["uc"], Z["ama"] - 0.1, [("300 YIL SONRA", WHITE, 80, None), ("≈ BİNDE 1", AMBER, 120, Z["binde"] - 0.2)])
     kutu(img, t, Z["ama"], Z["bin"] - 0.1, [("PLÜTONYUM-239", CYAN, 80, None), ("YARILANMA: 24.000 YIL", WHITE, 62, Z["yirmi"] - 0.3)])
     kutu(img, t, Z["bin"], Z["yani"] - 0.1, [("1.000 YIL SONRA", WHITE, 76, None), ("KALAN TEHLİKENİN ÇOĞU:", WHITE, 54, None), ("AĞIR ELEMENTLER", CYAN, 78, Z["agir"] - 0.2)])
@@ -170,8 +194,8 @@ def yazilar(img, t):
         label(img, "%s / 1.024 ışık" % sayi(1024 * kal_pu(t)), 540, 1650, a, 46, WHITE, F_B)
     a = win(t, Z["bin"] + 0.1, Z["agir"] - 0.6, 0.2)
     if a > 0:
-        cam = pc(t - Z["bin"] + 0.1, (1.0, 26.0, 27.0), (0.4, 25.0, 25.5), (0, 0.0, 0.6), fov=46)
-        for p, s, c in (((0, 0.4, -5.6), "SEZYUM: SÖNDÜ", AMBER), ((0, 0.4, 5.6), "PLÜTONYUM: SÜRÜYOR", CYAN)):
+        cam = pc(t - Z["bin"] + 0.1, (1.0, 26.0, 27.0), (0.4, 25.0, 25.5), (0, 0.0, -1.6), fov=46)
+        for p, s, c in (((0, 0.4, -5.6), "SEZYUM: SÖNDÜ", AMBER), ((0, 0.4, 3.0), "PLÜTONYUM: SÜRÜYOR", CYAN)):
             x, y = proj(cam, p)
             blit(img, pill(s, F_B, 46, NAVYTXT, c, padx=24, pady=10, fill=c, fill_a=0.95), int(x), int(y), op=a)
 
