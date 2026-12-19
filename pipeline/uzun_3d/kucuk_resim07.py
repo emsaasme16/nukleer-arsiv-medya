@@ -30,12 +30,12 @@ out = sys.argv[1]
 u1 = b.S1["gunes"] + 3.0
 img = b.G.birikim(lambda t: b.s1_golge(t, t), u1, b.FPS)
 img = cv2.resize(img, (1280, 720), interpolation=cv2.INTER_AREA)
-img = big(img, ["NE KADARI", "TEHLİKELİ?"], 50, 20, 116, [(255, 255, 255), (255, 181, 71)])
-Image.fromarray(img).save(os.path.join(out, "kucuk-resim-1.png"), optimize=True)
+img = big(img, ["HER YERDE", "RADYASYON"], 620, 450, 88, [(255, 255, 255), (255, 181, 71)])
+Image.fromarray(img).save(os.path.join(out, "kucuk-resim-2.png"), optimize=True)
 # 2: isinimin DNA'ya carpmasi
 u2 = b.S5["gen"] + 2.4
 img = b.G.birikim(lambda t: b.s5_dna(t, t), u2, b.FPS)
 img = cv2.resize(img, (1280, 720), interpolation=cv2.INTER_AREA)
-img = big(img, ["HER YERDE", "RADYASYON"], 40, 440, 112, [(255, 255, 255), (255, 181, 71)])
-Image.fromarray(img).save(os.path.join(out, "kucuk-resim-2.png"), optimize=True)
+img = big(img, ["NE KADARI", "TEHLİKELİ?"], 40, 440, 112, [(255, 255, 255), (255, 181, 71)])
+Image.fromarray(img).save(os.path.join(out, "kucuk-resim-1.png"), optimize=True)
 print("tamam")
