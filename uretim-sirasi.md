@@ -34,3 +34,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Mit mi, gerçek mi? Mikrodalga yemeği radyoaktif yapar mı? (Bölüm 7, iyonlaştırmayan ışınım) -> mikrodalga-yemegi-radyoaktif-yapar-mi.mp4 (yerel üretici, 2026-12-15T10:47:47Z)
 - STOKTA: 3030 MW ısının ne kadarı elektrik olur? (Bölüm 6, verim / enerji hesabı) -> santral-isisinin-ne-kadari-elektrik-olur.mp4 (yerel üretici, 2026-12-15T19:27:17Z)
 - STOKTA: Santralden denize dönen su kaç derece ısınır? (Bölüm 6, yoğuşturucu ve dolaşım suyu) -> denize-donen-su-kac-derece-isinir.mp4 (yerel üretici, 2026-12-15T19:46:56Z)
+- ÜRETİLİYOR: Three Mile Island çevresi kaç milirem aldı? (Bölüm 11, Three Mile Island) -> three-mile-island-cevresi-kac-milirem-aldi.mp4 (yerel üretici, 2026-12-19T06:03:25Z)
