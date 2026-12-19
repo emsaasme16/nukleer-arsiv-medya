@@ -7,35 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 29. cernobilden-sonra-kac-kisi-tahliye-edildi.mp4 (50,0 sn)
-
-**YouTube başlığı:** Çernobil'den sonra kaç kişi tahliye edildi? #Shorts
-
-**YouTube açıklaması:**
-26 Nisan 1986'da bir sistem testi sırasında ani bir güç artışı, Çernobil nükleer santralinin 4. ünitesini yıktı. ABD Nükleer Düzenleme Kurulu'na (NRC) göre kaza ve ardından çıkan yangın çevreye çok büyük miktarda radyoaktif madde saldı. Yetkililer santralin 30 km çevresini kapattı; bölgeye yalnızca santralde ve kazanın sonuçlarıyla görevli kişiler girebildi. 1986'da en çok kirlenen bölgelerden yaklaşık 115.000 kişi, sonraki yıllarda 220.000 kişi daha tahliye edildi (UNSCEAR 2008). Santralin yakınındaki yaklaşık 1 mil kare (≈ 2,6 km²) çam ormanı da kesilip gömüldü. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Chernobyl Nuclear Power Plant Accident": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-chernobyl-nuclear-power-plant-accident
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-335.000 kişi. Hepsi tek bir kazadan sonra evini bıraktı. 1986'da Çernobil'in 4. ünitesi yıkıldı; NRC'ye göre santralin 30 km çevresi kapatıldı, 1986'da yaklaşık 115.000, sonraki yıllarda 220.000 kişi daha tahliye edildi. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC), UNSCEAR 2008. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Backgrounder on Chernobyl Nuclear Power Plant Accident" (2026-12-19 nrc.gov'dan tarayıcıda açıldı ve okundu): "On April 26, 1986, a sudden surge of power during a reactor systems test destroyed Unit 4 of the nuclear power station at Chernobyl, Ukraine, in the former Soviet Union. The accident and the fire that followed released massive amounts of radioactive material into the environment."
-- Aynı sayfa: "The Soviet government also cut down and buried about a square mile of pine forest near the plant to reduce radioactive contamination at and near the site."
-- Aynı sayfa: "After the accident, officials closed off the area within 30 kilometers (18 miles) of the plant, except for persons with official business at the plant and those people evaluating and dealing with the consequences of the accident and operating the undamaged reactors. The Soviet (and later on, Russian) government evacuated about 115,000 people from the most heavily contaminated areas in 1986, and another 220,000 people in subsequent years (Source: UNSCEAR 2008, pg. 53)."
-- Aynı sayfa ("Discussion"): "The Chernobyl reactors, called RBMKs, were high-powered reactors that used graphite to help maintain the chain reaction and cooled the reactor cores with water." (görselde kubbeli koruma kabı kullanılmadı)
-
----
-
----
-
 ## 30. fukusimada-jeneratorler-kac-dakika-calisti.mp4 (55,7 sn)
 
 **YouTube başlığı:** Fukuşima'da jeneratörler kaç dakika çalıştı? #Shorts
