@@ -50,9 +50,9 @@ def uc_k(u, e0, e1, g, fov=42, dur=3.0):
 EV = [((-62, 0, 128), 0.25, None, None), ((-84, 0, 136), -0.1, (188, 196, 204), (70, 74, 80)), ((-40, 0, 138), 0.1, (206, 186, 160), None), ((-100, 0, 122), 0.4, (214, 206, 190), (96, 70, 58))]
 KCAM = dict(
     a1=((-86, 8.5, 172), (-80, 8.0, 166), (-40, 24, 30), None, 52, 3.0),
-    a2=((-34, 3.0, 160), (-37, 3.0, 157), (-58, 10, 80), None, 52, 3.0),
+    a2=((-24, 4.6, 182), (-28, 4.6, 178), (-52, 15, 80), None, 50, 3.0),
     b1=((-150, 46, 210), (-140, 44, 200), (-40, 22, 40), None, 50, 3.0),
-    c1=((-72, 2.4, 152), (-70, 2.3, 148), (-50, 12, 60), None, 50, 3.0),
+    c1=((-128, 5.0, 178), (-122, 4.8, 174), (-58, 17, 70), None, 52, 3.0),
     d1=((30, 60, 230), (18, 58, 220), (-40, 20, 20), None, 50, 3.0),
     son=((-170, 60, 240), (-160, 58, 230), (-40, 30, 20), None, 50, 4.0),
 )
@@ -67,6 +67,8 @@ def komsu(t, nm, u):
     cam = kc(u, e0, e1, g0, None, fov=fov, dur=dur, near=0.5, far=9000)
     S = Sahne()
     sk.ortam(S)
+    S.ssao = 0.0
+    S.parca_maskesiz = True
     I = np.eye(4)
     S.add(BOX, TRS((10, 0.05, 40), s=(260, 0.1, 9)), santral.ASFALT)
     S.add(BOX, TRS((15, 0.04, 0), s=(150, 0.08, 90)), ZEMIN_MAT)
@@ -95,17 +97,17 @@ def komsu(t, nm, u):
 
 
 def sh_u1(u, t): return ucus(t, *uc_k(u, (-110, 24, 118), (-96, 22, 112), (2, -4, 0), 40))
-def sh_u2(u, t): return ucus(t, *uc_k(u, (88, 14, 96), (78, 12, 96), (0, -3, 0), 40))
+def sh_u2(u, t): return ucus(t, *uc_k(u, (96, 16, 112), (86, 14, 112), (0, -3, 0), 42))
 def sh_u3(u, t): return ucus(t, *uc_k(u, (-150, 46, -70), (-138, 42, -66), (6, -8, 0), 42))
-def sh_u4(u, t): return ucus(t, *uc_k(u, (70, -6, 62), (62, -6, 62), (0, 1, 0), 42))
+def sh_u4(u, t): return ucus(t, *uc_k(u, (100, -10, 92), (90, -10, 92), (-2, 4, 0), 42))
 def sh_k1(u, t): return komsu(t, "a1", u)
 def sh_k2(u, t): return komsu(t, "a2", u)
 def sh_k3(u, t): return komsu(t, "b1", u)
 def sh_k4(u, t): return komsu(t, "c1", u)
 def sh_k5(u, t): return komsu(t, "d1", u)
 def sh_son(u, t): return komsu(t, "son", u)
-def sh_w1(u, t): return dz.sh_d2(u, t)
-def sh_w2(u, t): return dz.sh_d3(u, t)
+def sh_w1(u, t): return dz.deniz_sahne(t, dz.dcam(u, (-250, 22, 30), (-240, 20, 20), (-175, 2, -40), fov=50), ilik=0.0)
+def sh_w2(u, t): return dz.deniz_sahne(t, dz.dcam(u, (-330, 120, 120), (-310, 115, 100), (-60, 10, -30), fov=50), ilik=0.0)
 def sh_r1(u, t): return rd.sh_k1(u, t)
 def sh_r2(u, t): return rd.sh_y4(u, t)
 def sh_r3(u, t): return rd.sh_e3(u, t)

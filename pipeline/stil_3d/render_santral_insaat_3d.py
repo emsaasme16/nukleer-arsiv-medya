@@ -154,8 +154,8 @@ def masa_ortam(S):
 def kalem(S, uc, yon, hareket=0.0):
     uc = np.asarray(uc, float)
     d = norm(yon)
-    S.add(CYL, align(tuple(uc + d * 0.012), tuple(uc + d * 0.14), 0.0048), Mat(srgb((24, 30, 48)), 0.35, 0.3))
-    S.add(("in_uc", lambda: m_lathe([(0.0, 0), (1.0, 1.0)], 20)), align(tuple(uc), tuple(uc + d * 0.013), 0.0048) @ TRS((0, -0.5, 0)), Mat(srgb((170, 140, 70)), 0.35, 0.9))
+    S.add(CYL, align(tuple(uc + d * 0.012), tuple(uc + d * 0.14), 0.0040), Mat(srgb((52, 66, 104)), 0.4, 0.4))
+    S.add(("in_uc", lambda: m_lathe([(0.0, 0), (1.0, 1.0)], 20)), align(tuple(uc), tuple(uc + d * 0.013), 0.0040) @ TRS((0, -0.5, 0)), Mat(srgb((170, 140, 70)), 0.35, 0.9))
 
 
 def masa_sahne(t, cam, tip="anlasma", u=0.0):
@@ -168,7 +168,7 @@ def masa_sahne(t, cam, tip="anlasma", u=0.0):
         belge(S, T, n=19, imza=k, tohum=2)
         s = min(60, int(60 * k))
         p = np.array([0.025 + 0.055 * s / 60 + 0.004 * math.sin(s * 0.7), 0.004, 0.112 + 0.010 * math.sin(s * 0.55) * math.exp(-s / 70), 1.0])
-        kalem(S, (T @ p)[:3] + np.array([0, 0.03 * sm((u - 2.0) / 0.5), 0]), (0.45, 0.8, 0.35))
+        kalem(S, (T @ p)[:3] + np.array([0, 0.03 * sm((u - 2.0) / 0.5), 0]), (0.62, 0.66, -0.42))
     elif tip == "rapor":
         for q in range(26):                                              # kalin rapor: ust uste ciltler
             S.add(BOX, TRS((0.004 * math.sin(q * 2.1), 0.0025 + q * 0.0050, 0.003 * math.cos(q * 1.7)), ry(0.02 * math.sin(q * 3.3)), (0.214, 0.0044, 0.301)), KAG.but(col=tuple(c * (0.86 + 0.14 * ((q * 7) % 5) / 4) for c in KAG.col)))
@@ -254,12 +254,12 @@ def unite(S, x, k, t, i=0):
 
 SCAM = dict(
     s1=((-300, 60, 210), (-285, 62, 200), (-30, 18, -20), None, 50, 3.0),
-    s2=((-250, 9, 96), (-246, 9, 88), (-120, 24, -10), None, 56, 3.0),
+    s2=((-262, 12, 66), (-256, 12, 60), (-150, 26, -8), None, 56, 3.0),
     s3=((-215, 74, 120), (-205, 72, 112), (-160, 20, 0), None, 50, 3.0),
     s4=((-110, 46, 130), (-104, 45, 122), (-50, 12, 0), None, 50, 3.0),
     s5=((10, 46, 130), (16, 45, 122), (58, 10, 0), None, 50, 3.0),
     s6=((118, 46, 120), (124, 45, 112), (166, 6, -4), None, 50, 3.0),
-    s7=((-330, 150, 300), (-250, 160, 330), (0, 5, -20), (10, 5, -20), 54, 3.6),
+    s7=((-430, 215, 420), (-360, 222, 460), (-46, 10, -10), (-30, 10, -10), 52, 3.8),
     s8=((330, 90, 250), (315, 92, 245), (30, 15, -10), None, 52, 3.0),
     b1=((-260, 70, 230), (-240, 70, 226), (0, 4, -20), None, 52, 3.0),
     son=((-360, 130, 330), (-340, 130, 325), (-10, 10, -20), None, 52, 4.0),
@@ -282,6 +282,7 @@ def saha(t, cam, ks=(None,) * 4, vincler=True, tam=False):
     S.sun_dir = norm((0.35, 0.6, 0.55))
     S.clouds = 0.4
     S.exposure *= 0.92
+    S.ssao = 0.25
     S.add(BOX, TRS((0, 0.10, -18), s=(470, 0.20, 190)), TOPRAK)
     S.add(BOX, TRS((0, 0.24, 52), s=(470, 0.10, 10)), ZEMIN_MAT.but(pat="asfalt", scale=1.0))
     S.add(BOX, TRS((0, 0.9, 80), s=(470, 2.0, 4)), BET_Y)                 # kiyi duvari
@@ -308,7 +309,7 @@ def saha(t, cam, ks=(None,) * 4, vincler=True, tam=False):
                     S.add(BOX, TRS((x, 0.5 + 0.35 * w, z), s=(9.0, 0.28, 2.0)), DEMIR if q % 4 else cevrim.AHSAP)
         for q in range(14):
             santral.human(S, TRS((rng.uniform(-200, 200), 0.3, rng.uniform(24, 46)), ry(rng.uniform(0, 6))), col=(0.85, 0.42, 0.08), walk=t * 3 + q)
-    cevre.cevre_doldur(S, (0, 0, -20), 250.0, 29, "bina_gunduz", goz=cam.eye, t=t, gol=(0.0, 780.0, 2400.0, 694.0), gorus=_GORUS, su_mat=DENIZ)
+    cevre.cevre_doldur(S, (0, 0, -20), 250.0, 29, "bina_gunduz", goz=cam.eye, t=t, gol=(0.0, 780.0, 2400.0, 694.0), pompa=(-340.0, 74.0), gorus=_GORUS, su_mat=DENIZ)
     return ciz(S, cam, t)
 
 
@@ -330,13 +331,13 @@ def sh_a3(u, t): return saha(t, sc("b1", u))
 def sh_b1(u, t): return masa_sahne(t, mcam(u, (0.16, 0.42, 0.52), (0.12, 0.38, 0.46), (-0.02, 0.01, 0.02)), "anlasma", u)
 def sh_b2(u, t): return masa_sahne(t, mcam(u, (0.20, 0.17, 0.32), (0.17, 0.16, 0.29), (0.05, 0.01, 0.09)), "anlasma", u)
 def sh_c1(u, t): return masa_sahne(t, mcam(u, (0.30, 0.50, 0.50), (0.24, 0.46, 0.44), (-0.04, 0.08, 0.01)), "rapor", u)
-def sh_c2(u, t): return masa_sahne(t, mcam(u, (-0.20, 0.40, 0.42), (-0.14, 0.36, 0.38), (0.02, 0.01, 0.03)), "lisans", u)
+def sh_c2(u, t): return masa_sahne(t, mcam(u, (-0.18, 0.44, 0.50), (-0.12, 0.40, 0.46), (0.02, 0.01, 0.085)), "lisans", u)
 def sh_d1(u, t): return saha(t, sc("s2", u), ks=(u1(t, Z["ilk"], Z["y18"] + 1.4, 0.07, 0.30), None, None, None))
 def sh_d2(u, t): return saha(t, sc("s3", u), ks=(u1(t, Z["ilk"], Z["y18"] + 1.4, 0.07, 0.30), None, None, None))
 def sh_e1(u, t): return saha(t, sc("s4", u), ks=(0.55, u1(t, Z["ikinci"] + 0.6, Z["y20"] + 1.0, 0.03, 0.16), None, None))
 def sh_e2(u, t): return saha(t, sc("s5", u), ks=(0.68, 0.34, u1(t, Z["ucuncu"] + 0.3, Z["ucuncu"] + 2.0, 0.03, 0.15), None))
 def sh_e3(u, t): return saha(t, sc("s6", u), ks=(0.76, 0.46, 0.24, 0.05))
-def sh_f1(u, t): return saha(t, sc("s7", u), ks=(0.94, 0.66, 0.40, 0.16))
+def sh_f1(u, t): return saha(t, sc("s7", u), ks=(0.86, 0.66, 0.40, 0.16))
 def sh_g1(u, t): return masa_sahne(t, mcam(u, (-0.28, 0.46, 0.46), (-0.22, 0.42, 0.40), (0.0, 0.07, 0.01)), "rapor", 2.0 + u)
 def sh_g2(u, t): return saha(t, sc("s8", u), ks=(1.0, 0.80, 0.55, 0.30))
 def sh_son(u, t): return saha(t, sc("son", u), ks=(1.0, 0.80, 0.55, 0.30))
