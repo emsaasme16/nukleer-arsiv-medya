@@ -26,12 +26,13 @@ Z = dict(ama=zt("Ama"), isigin=zt("Işığın"), firl=zt("fırlayan"), hic=zt("H
 def su_alti(dens=0.055):
     S = Sahne()
     rk.ortam_su(S, dens=dens, caus=0.35, cscale=1.2)
-    S.fog_col = (0.004, 0.030, 0.085)
-    S.sky_zen, S.sky_hor, S.gnd = (0.03, 0.09, 0.20), (0.02, 0.07, 0.16), (0.01, 0.03, 0.07)
-    S.sun_col = (0.16, 0.22, 0.32)
+    S.fog_col = (0.001, 0.010, 0.040)
+    S.sky_zen, S.sky_hor, S.gnd = (0.012, 0.035, 0.085), (0.008, 0.025, 0.065), (0.004, 0.012, 0.03)
+    S.sun_col = (0.06, 0.09, 0.14)
     S.shadow = False
     S.parca_maskesiz = True
-    S.bloom = 0.45
+    S.bloom = 0.35
+    S.exposure = 0.85
     return S
 
 
@@ -47,8 +48,8 @@ def hav(u, t, e0, e1, g0, g1=None, fov=52, k=1.0, ust=False, dur=3.0, ek=None):
     return ciz(S, kc(u, e0, e1, g0, g1, fov=fov, dur=dur), t)
 
 
-def sh_a1(u, t): return hav(u, t, (2.9, 13.2, 5.4), (1.9, 12.2, 4.4), (0, 2.6, 0), fov=50, ust=True, dur=4.5)
-def sh_a2(u, t): return hav(u, t, (2.4, 4.8, 2.4), (1.6, 3.9, 2.8), (0, 1.5, 0), fov=58)
+def sh_a1(u, t): return hav(u, t, (1.5, 15.0, 4.6), (1.0, 13.2, 3.8), (0, 1.2, 0.9), fov=52, ust=True, dur=4.5, k=1.7)
+def sh_a2(u, t): return hav(u, t, (2.6, 4.4, 2.2), (1.9, 3.8, 2.7), (0, 1.75, 0), fov=58)
 def sh_g1(u, t): return hav(u, t, (-2.6, 3.0, 2.0), (-2.0, 2.4, 2.4), (0, 1.1, 0), fov=58)
 def sh_z1(u, t): return hav(u, t, (-1.4, 4.6, 2.9), (-2.2, 5.6, 2.2), (0, 1.3, 0), fov=58)
 def sh_son(u, t): return hav(u, t, (-2.2, 5.6, 2.2), (-1.6, 6.4, 2.6), (0, 1.3, 0), fov=58, dur=4.0)
@@ -63,14 +64,14 @@ def parcalar(S, t):
     for x, y, f0, d in _PR:
         f = (t * 0.75 + f0) % 1.0
         a = math.sin(min(1.0, f * 1.15) * math.pi)
-        p = np.array([x, y, 0.95]) + np.array(d) * 2.6 * f
-        S.particle(tuple(p), 0.13, (1.0, 0.82, 0.45, a), kind=0, add=True)
+        p = np.array([x, y, 1.05]) + np.array(d) * 1.25 * f
+        S.particle(tuple(p), 0.11, (1.0, 0.82, 0.45, a), kind=0, add=True)
         for j in range(12):
             q = p - np.array(d) * 0.07 * j
-            S.particle(tuple(q), 0.13 + 0.014 * j, (0.2, 0.6, 1.0, 0.32 * a * (1 - j / 12)), kind=0, add=True)
+            S.particle(tuple(q), 0.08 + 0.008 * j, (0.2, 0.6, 1.0, 0.32 * a * (1 - j / 12)), kind=0, add=True)
 
 
-def sh_f1(u, t): return hav(u, t, (1.5, 2.2, 3.3), (1.0, 1.9, 2.9), (0, 1.15, 0.2), fov=52, ek=lambda S: parcalar(S, t))
+def sh_f1(u, t): return hav(u, t, (1.7, 2.9, 3.0), (1.2, 2.6, 3.1), (0, 1.5, 0), fov=58, ek=lambda S: parcalar(S, t))
 
 
 # ------------------------------------------------------------------ isik yarisi: bosluk ve su sutunu
@@ -78,7 +79,7 @@ YB = {}
 H = 8.6
 
 
-def yaris(t, cam, f_bos=None, f_su=None, f_par=None, tek=False):
+def yaris(t, cam, f_bos=None, f_su=None, f_par=None, tek=False, bos=False):
     S = Sahne()
     atom_ortami(S)
     S.bg = (0.008, 0.011, 0.022)
@@ -88,67 +89,65 @@ def yaris(t, cam, f_bos=None, f_su=None, f_par=None, tek=False):
     S.shadow = False
     met = Mat(srgb((120, 128, 138)), 0.5, 0.6, pat="fircali")
     S.add(BOX, TRS((0, -H / 2 - 0.65, 0), s=(40, 0.3, 40)), Mat(srgb((32, 36, 46)), 0.9, pat="beton", scale=0.4))
-    for x, su in (((0.0, True),) if tek else ((-1.35, False), (1.35, True))):
+    for x, su in (((0.0, not bos),) if tek else ((-1.35, False), (1.35, True))):
         for y in (-H / 2 - 0.2, H / 2 + 0.2):
             S.add(CYL, TRS((x, y, 0), s=(1.05, 0.34, 1.05)), met)
-        S.add(("ck_cam", lambda: m_lathe([(0.92, -H / 2), (0.92, H / 2)], 72)), TRS((x, 0, 0)), Mat(srgb((170, 195, 215)), 0.15, alpha=0.13, cast=False))
+        S.add(("ck_cam", lambda: m_lathe([(0.92, -H / 2), (0.92, H / 2)], 72)), TRS((x, 0, 0)), Mat(srgb((16, 96, 190)), 0.7, alpha=0.50, emi=(0.0, 0.05, 0.16), cast=False) if su else Mat(srgb((150, 165, 185)), 0.6, alpha=0.06, cast=False))
         for k in range(9):
             S.add(("ck_olc", lambda: m_torus(0.94, 0.018, 72, 8)), TRS((x, -H / 2 + H * k / 8, 0)), met)
         if su:
-            S.add(CYL, TRS((x, 0, 0), s=(0.88, H, 0.88)), Mat(srgb((20, 84, 140)), 0.35, pat="su", scale=0.8, alpha=0.42, cast=False))
             for k in range(26):
                 a = k * 2.4
                 y = (-0.5 + (k * 0.37 + t * 0.05) % 1.0) * H
-                S.particle((x + 0.55 * math.cos(a), y, 0.55 * math.sin(a)), 0.05, (0.7, 0.9, 1.0, 0.35), kind=2)
+                S.particle((x + 0.55 * math.cos(a), y, 0.75 + 0.2 * math.sin(a)), 0.05, (0.7, 0.9, 1.0, 0.35), kind=2)
     xs = 0.0 if tek else 1.35
 
     def isik(x, f):
         if f is None:
             return
         y = -H / 2 + H * f
-        S.particle((x, y, 0.2), 1.7, (1.0, 0.86, 0.55, 0.55), kind=0, add=True)
-        S.particle((x, y, 0.2), 0.55, (1.0, 0.96, 0.85, 1.0), kind=0, add=True)
-        for j in range(18):
-            yy = y - 0.11 * j
+        S.add(SPH, TRS((x, y, 0.96), s=(0.20, 0.20, 0.10)), Mat((0.9, 0.8, 0.5), 0.6, emi=(1.0, 0.80, 0.42), cast=False))
+        S.particle((x, y, 1.75), 1.4, (1.0, 0.80, 0.42, 0.55), kind=0, add=True)
+        for j in range(22):
+            yy = y - 0.09 * j
             if yy > -H / 2:
-                S.particle((x, yy, 0.2), 0.5 * (1 - j / 22), (1.0, 0.82, 0.45, 0.4 * (1 - j / 18)), kind=0, add=True)
-        S.light((x, y, 1.6), 3.5, (1.0, 0.85, 0.6), 1.0)
-    isik(-1.35, f_bos)
+                S.particle((x, yy, 1.45), 0.42 * (1 - j / 28), (1.0, 0.78, 0.40, 0.42 * (1 - j / 22)), kind=0, add=True)
+    isik(0.0 if bos else -1.35, f_bos)
     isik(xs, f_su)
     if f_par is not None:
         y = -H / 2 + H * f_par
-        ce.iz_konisi(S, t, (xs, y, 0.1), (0, 1, 0), max(0.0, H * f_par), 1.0, aci=0.55, n=9, adim=0.30)
-        S.add(SPH, TRS((xs + 0.0, y, 0.25), s=(0.16,) * 3), Mat(srgb((255, 120, 60)), 0.4, emi=(0.9, 0.25, 0.05)))
-        S.particle((xs, y, 0.25), 0.9, (1.0, 0.45, 0.12, 0.5), kind=0, add=True)
+        ce.iz_konisi(S, t, (xs, y, 1.0), (0, 1, 0), max(0.0, H * f_par), 1.0, aci=0.45, n=9, adim=0.24)
+        S.add(SPH, TRS((xs + 0.0, y, 1.0), s=(0.16,) * 3), Mat(srgb((255, 120, 60)), 0.4, emi=(0.9, 0.25, 0.05)))
+        S.particle((xs, y, 1.1), 0.9, (1.0, 0.45, 0.12, 0.5), kind=0, add=True)
     YB["cam"] = cam
     return ciz(S, cam, t)
 
 
 def sh_h1(u, t):         # hicbir sey isiktan hizli gidemez: isik darbesi bosluk sutununda
-    return yaris(t, kc(u, (-3.6, -1.5, 7.2), (-3.0, -0.4, 7.8), (-0.9, 0.2, 0), fov=52), f_bos=(u * 0.62) % 1.0)
+    return yaris(t, kc(u, (-3.2, 1.2, 13.5), (-2.2, 1.6, 12.6), (0, 1.3, 0), fov=52), f_bos=(u * 0.62) % 1.0, tek=True, bos=True)
 
 
 def sh_h2(u, t):
-    return yaris(t, kc(u, (0.9, 4.8, 8.2), (0.5, 4.0, 8.9), (-0.4, 0.6, 0), fov=52), f_bos=(u * 0.62 + 0.15) % 1.0)
+    return yaris(t, kc(u, (3.4, 3.2, 10.6), (2.8, 2.8, 11.4), (0, 1.3, 0), fov=52), f_bos=(u * 0.62 + 0.15) % 1.0, tek=True, bos=True)
 
 
 def sh_w1(u, t):         # suya girince yavaslar: iki sutun
-    return yaris(t, kc(u, (0.8, 0.8, 11.6), (0.4, 0.5, 11.0), (0, 0.2, 0), fov=54), f_bos=(u * 0.5) % 1.0, f_su=(u * 0.5) % 1.0 * 0.75)
+    return yaris(t, kc(u, (0.8, 1.9, 16.2), (0.4, 1.7, 15.4), (0, 1.45, 0), fov=54), f_bos=(u * 0.5) % 1.0, f_su=(u * 0.5) % 1.0 * 0.75)
 
 
 def sh_w2(u, t):         # %75: bitis cizgisinde fark
     f = min(1.0, sm(u / max(0.5, Z["yuz"] - Z["hizi"] + 0.3)) * 0.96)
-    return yaris(t, kc(u, (2.4, -0.6, 11.4), (1.2, 0.2, 10.4), (0.1, 0.4, 0), fov=54), f_bos=f, f_su=f * 0.75)
+    return yaris(t, kc(u, (2.6, 1.4, 15.6), (1.4, 1.6, 15.0), (0, 1.45, 0), fov=54), f_bos=f, f_su=f * 0.75)
 
 
 def sh_w0(u, t):
-    return yaris(t, kc(u, (3.8, 2.2, 8.0), (3.2, 1.6, 8.8), (0.7, 0.3, 0), fov=52), f_bos=(0.1 + u * 0.4) % 1.0, f_su=((0.1 + u * 0.4) % 1.0) * 0.75)
+    return yaris(t, kc(u, (-4.4, 2.6, 14.0), (-3.6, 2.2, 14.6), (0, 1.4, 0), fov=54), f_bos=(0.1 + u * 0.4) % 1.0, f_su=((0.1 + u * 0.4) % 1.0) * 0.75)
 
 
 def sh_w3(u, t):         # parcacik suda isigi gecer
     d = Z["ses"] - Z["yakit"]
     x = u / d
-    return yaris(t, kc(u, (1.6, -2.2, 7.6), (0.9, 0.9, 7.2), (0, -1.0, 0), (0, 1.2, 0), fov=52, dur=d), f_su=0.22 + 0.52 * x, f_par=0.02 + 0.94 * x, tek=True)
+    return yaris(t, kc(u, (2.2, 1.0, 13.8), (1.2, 1.8, 13.0), (0, 1.4, 0), (0, 1.4, 0), fov=52, dur=d), f_su=0.32 + 0.40 * x, f_par=0.10 + 0.78 * x, tek=True)
 
 
 # ------------------------------------------------------------------ ucak
@@ -156,26 +155,27 @@ def ucus(u, t, e0, e1, g0, g1=None, fov=46, k=0.0):
     S = Sahne()
     bulut.bulut_denizi(S, irtifa=11500.0, taban=5200.0, tepe=7200.0, kaplama=0.5, t=t, gunes=(0.35, 0.55, 0.6), parlaklik=0.62, ruzgar=(-330.0, 0, 0))
     S.sun_col = (1.9, 1.85, 1.75)
-    S.exposure = 0.72
+    S.exposure = 0.55
     S.ssao = 0.0
     S.parca_maskesiz = True
-    S.shadow_box = ((0, 0, 0), 14.0)
-    T = TRS((0, 0.12 * math.sin(t * 1.3), 0), rx(0.05 * math.sin(t * 0.9)) @ rz(0.03))
+    P = np.array((0.0, 11500.0, 0.0))
+    S.shadow_box = (tuple(P), 14.0)
+    T = TRS((0, 11500.0 + 0.12 * math.sin(t * 1.3), 0), rx(0.05 * math.sin(t * 0.9)) @ rz(0.03))
     ce.jet(S, T, t)
     if k > 0:
         ce.sok(S, T, u, k)
-    return ciz(S, kc(u, e0, e1, g0, g1, fov=fov, near=0.3, far=200000), t)
+    return ciz(S, kc(u, tuple(P + e0), tuple(P + e1), tuple(P + g0), None if g1 is None else tuple(P + g1), fov=fov, near=0.3, far=200000), t)
 
 
-def sh_u1(u, t): return ucus(u, t, (19, 5.5, 15), (16, 4.5, 17), (0.5, 0, 0), fov=48)
-def sh_u2(u, t): return ucus(u, t, (10, 12, 34), (4, 10, 37), (-5, -1, 0), fov=52, k=sm(u / 0.8))
+def sh_u1(u, t): return ucus(u, t, (20, 7.5, 24), (16, 6.5, 26), (0.8, 1.5, 0), fov=48)
+def sh_u2(u, t): return ucus(u, t, (8, 11, 48), (3, 10, 50), (-1.5, 1.5, 0), fov=52, k=sm(u / 0.8))
 
 
 # ------------------------------------------------------------------ su molekulleri ve parcacik
 _RM = np.random.default_rng(21)
 _ML = []
 for _ in range(900):
-    _p = _RM.uniform((-6.5, -9, -8), (6.5, 9, 2.5))
+    _p = _RM.uniform((-6.5, -9, -8), (6.5, 9, 1.0))
     if all(np.linalg.norm(_p - q[0]) > 1.75 for q in _ML):
         _ML.append((_p, _RM.uniform(0, 6.28, 3), _RM.uniform(0, 6.28, 3)))
     if len(_ML) > 120:
@@ -224,10 +224,10 @@ def sh_d1(u, t):
     S.bg = (0.010, 0.012, 0.024)
     S.shadow = False
     S.bloom = 0.4
-    for ad, y, boy, gen, c, e in (("k", 1.75, 4.2, 0.55, (220, 60, 46), (0.55, 0.08, 0.04)), ("m", 0.0, 1.7, 0.50, (50, 120, 240), (0.05, 0.26, 0.95)),
-                                  ("v", -1.75, 1.15, 0.45, (140, 80, 235), (0.28, 0.10, 0.85))):
+    for ad, y, boy, gen, c, e in (("k", 1.50, 4.2, 0.42, (220, 60, 46), (0.55, 0.08, 0.04)), ("m", 0.0, 1.7, 0.42, (50, 120, 240), (0.05, 0.26, 0.95)),
+                                  ("v", -1.50, 1.15, 0.40, (140, 80, 235), (0.28, 0.10, 0.85))):
         ce.dalga(S, ad, boy, gen, TRS(((t * 1.6) % boy, y, 0)), Mat(srgb(c), 0.45, emi=e), r=0.075, uz=24)
-    c = kc(u, (1.6, 0.9, 9.4), (0.9, 0.5, 8.6), (0, -0.1, 0), fov=52)
+    c = kc(u, (1.6, 0.6, 11.6), (0.9, 0.2, 10.9), (0, -0.35, 0), fov=52)
     DB["cam"] = c
     AT_toz(S, t)
     return ciz(S, c, t)
@@ -264,7 +264,7 @@ def sh_l1(u, t):
     for x, r, h in ((-1.95, 0.28, 1.3), (-2.6, 0.36, 0.9)):                                                                     # deney tupleri / beher
         S.add(("ck_beh%.2f" % r, lambda r=r, h=h: m_lathe([(0, 0.0), (r, 0.0), (r, h), (r * 1.08, h + 0.04)], 48)), TRS((x, 0, -0.5)), Mat(srgb((180, 200, 210)), 0.15, alpha=0.25, cast=False))
     S.light((-3.2, 4.0, 3.0), 8.0, (1.0, 0.82, 0.6), 0.8)
-    return ciz(S, kc(u, (1.6, 2.3, 6.6), (0.9, 1.8, 5.4), (0, 1.0, 0), fov=50), t)
+    return ciz(S, kc(u, (1.8, 2.5, 8.2), (1.1, 2.1, 7.0), (0, 0.75, 0), fov=50), t)
 
 
 def sh_n1(u, t):
@@ -275,7 +275,7 @@ def sh_n1(u, t):
     ce.madalya(S, TRS((0, 1.82, 0), ry(-0.35 + 0.22 * u) @ rx(-0.10)))
     S.light((-2.5, 4.2, 3.6), 9.0, (1.0, 0.86, 0.62), 1.5)
     S.light((3.0, 1.0, 3.0), 6.0, (0.3, 0.5, 1.0), 0.6)
-    return ciz(S, kc(u, (-1.4, 2.4, 6.4), (-0.8, 2.1, 5.6), (0, 1.75, 0), fov=48), t)
+    return ciz(S, kc(u, (-1.6, 2.6, 9.6), (-0.9, 2.3, 8.6), (0, 1.75, 0), fov=48), t)
 
 
 SHOTS = [(-1.0, sh_a1), (Z["ama"] - 0.1, sh_a2), (Z["isigin"] - 0.1, sh_f1), (Z["hic"] - 0.1, sh_h1), (Z["bos"] - 0.1, sh_h2), (Z["ama2"] - 0.1, sh_w1),
@@ -292,16 +292,16 @@ def yazilar(img, t):
     kutu(img, t, Z["amer"], Z["yakit"] - 0.1, [("DOE'YE GÖRE SUDA", CYAN, 64, None), ("NORMAL HIZIN %75'İ", AMBER, 82, Z["hizi"])])
     if "cam" in YB:
         k = win(t, Z["ama2"] + 0.1, Z["yakit"] - 0.2, 0.2)
-        etiket(img, YB["cam"], (-1.35, -2.1, 0.95), "BOŞLUK", k, (200, 210, 225), 46)
-        etiket(img, YB["cam"], (1.35, -2.1, 0.95), "SU", k, (120, 200, 255), 46)
+        etiket(img, YB["cam"], (-1.35, -1.0, 0.95), "BOŞLUK", k, (200, 210, 225), 46)
+        etiket(img, YB["cam"], (1.35, -1.0, 0.95), "SU", k, (120, 200, 255), 46)
     kutu(img, t, Z["yakit"], Z["ses"] - 0.1, [("SUDA PARÇACIK", WHITE, 78, None), ("IŞIĞI GEÇEBİLİR", AMBER, 88, Z["isigi"] - 0.4)])
     kutu(img, t, Z["ses"], Z["burada"] - 0.1, [("SES HIZINI AŞAN UÇAK", WHITE, 74, None), ("SES PATLAMASI", AMBER, 90, Z["arka"])])
-    kutu(img, t, Z["burada"], Z["parc"] - 0.1, [("BURADA DA AYNISI", WHITE, 78, None), ("AMA IŞIKLA", CYAN, 94, Z["burada"] + 1.6)])
+    kutu(img, t, Z["burada"], Z["parc"] - 0.1, [("BURADA DA BENZERİ", WHITE, 78, None), ("AMA IŞIKLA", CYAN, 94, Z["burada"] + 1.6)])
     kutu(img, t, Z["parc"], Z["bu"] - 0.1, [("MOLEKÜLLERİ SARSAR", WHITE, 76, None), ("IŞIK DALGASI KALIR", CYAN, 80, Z["ardinda"])])
     kutu(img, t, Z["bu"], Z["goz"] - 0.1, [("KISA DALGA BOYU", CYAN, 86, None)])
     if "cam" in DB:
         k = win(t, Z["bu"] + 0.1, Z["goz"] - 0.15, 0.2)
-        for y, s, c in ((1.1, "KIRMIZI: UZUN", (255, 150, 130)), (-0.75, "MAVİ: KISA", (130, 200, 255)), (-2.45, "MOR: DAHA KISA", (200, 165, 255))):
+        for y, s, c in ((0.80, "KIRMIZI: UZUN", (255, 150, 130)), (-0.72, "MAVİ: KISA", (130, 200, 255)), (-2.15, "MOR: DAHA KISA", (200, 165, 255))):
             etiket(img, DB["cam"], (0, y, 0), s, k, c, 44)
     kutu(img, t, Z["goz"], Z["bunu"] - 0.1, [("GÖZÜMÜZ", WHITE, 80, None), ("MAVİ YA DA MOR GÖRÜR", CYAN, 72, None)])
     kutu(img, t, Z["bunu"], Z["kesif"] - 0.1, [("1934", AMBER, 120, None), ("PAVEL ÇERENKOV", WHITE, 80, Z["cer"] - 0.4)])

@@ -42,18 +42,18 @@ def kalp(S, t=0.0, k=1.0):
     for y, s, a in ((0.9, 5.2, 0.14), (1.6, 7.5, 0.07), (2.6, 5.0, 0.05)):
         S.particle((0, y, 0), s, (*MAVI, a * k), kind=0, add=True)
     for p, r, g in (((0, 2.9, 0), 6.0, 1.6), ((2.2, 1.0, 0.8), 4.5, 1.1), ((-2.2, 1.0, 0.8), 4.5, 1.1), ((0, 1.0, 2.2), 4.5, 1.1), ((0, 1.0, -2.2), 4.5, 1.1)):
-        S.light(p, r, (0.12, 0.45, 1.0), g * k)
+        S.light(p, r, (0.07, 0.36, 1.0), 0.75 * g * k)
 
 
 def havuz(S, t=0.0, k=1.0, su_ust=False):
     """derin yuvarlak havuz: beton/celik duvar, taban, kalp; su_ust: yuzey + kenar platformu + korkuluk."""
     S.add(("cr_duvar", lambda: m_lathe([(3.6, -2.2), (3.6, 8.0)], 96)), TRS((0, 0, 0)), DUVAR)
-    S.add(CYL, TRS((0, -2.3, 0), s=(3.7, 0.2, 3.7)), DUVAR)
+    S.add(CYL, TRS((0, -2.3, 0), s=(3.7, 0.2, 3.7)), Mat(srgb((64, 78, 88)), 1.0))
     for y in (0.5, 3.2, 5.9):
         S.add(("cr_kusak%.1f" % y, lambda y=y: m_torus(3.58, 0.05, 96, 8)), TRS((0, y, 0)), CELIK)
     kalp(S, t, k)
     if su_ust:
-        S.add(CYL, TRS((0, 7.3, 0), s=(3.6, 0.02, 3.6)), Mat(srgb((16, 70, 120)), 0.30, 0.0, pat="su", scale=1.1, alpha=0.30, cast=False))
+        S.add(BOX, TRS((0, 7.3, 0), s=(7.4, 0.02, 7.4)), Mat(srgb((16, 70, 120)), 0.55, 0.0, pat="su", scale=1.1, alpha=0.18, cast=False))
         S.add(("cr_platform", lambda: m_lathe([(3.6, 7.7), (3.6, 8.1), (3.75, 8.16), (9.0, 8.16)], 96)), TRS((0, 0, 0)), Mat(srgb((92, 98, 104)), 0.9, pat="beton", scale=0.5))
         for y in (8.75, 9.25):
             S.add(("cr_kork%.2f" % y, lambda: m_torus(4.0, 0.03, 96, 8)), TRS((0, y, 0)), CELIK)
@@ -76,12 +76,12 @@ def _kuyruk():
 
 def jet(S, T, t=0.0):
     """ince govdeli, delta kanatli genel gecis ses ustu ucak; burun +x, boy ~20."""
-    G = Mat(srgb((196, 202, 210)), 0.42, 0.15)
+    G = Mat(srgb((120, 128, 140)), 0.55, 0.1)
     S.add(("cr_jet", lambda: m_lathe([(0.0, 10.6), (0.12, 9.6), (0.42, 7.4), (0.74, 4.6), (0.88, 1.5), (0.90, -3.0), (0.80, -6.4), (0.62, -8.0), (0.46, -8.1), (0.40, -7.2), (0.0, -7.0)], 64)),
           T @ TRS((0, 0, 0), rz(-math.pi / 2)), G)
     for sg in (-1, 1):
-        S.add(("cr_kanat%d" % sg, lambda sg=sg: _kanat(sg)), T, G.but(col=srgb((176, 183, 192))))
-    S.add(("cr_kuyruk", _kuyruk), T, G.but(col=srgb((176, 183, 192))))
+        S.add(("cr_kanat%d" % sg, lambda sg=sg: _kanat(sg)), T, G.but(col=srgb((98, 106, 118))))
+    S.add(("cr_kuyruk", _kuyruk), T, G.but(col=srgb((98, 106, 118))))
     S.add(SPH, T @ TRS((5.6, 0.50, 0), s=(1.9, 0.42, 0.42)), Mat(srgb((16, 22, 32)), 0.08, 0.2))
     p = (T @ np.array([-8.4, 0, 0, 1.0]))[:3]
     S.particle(tuple(p), 1.5, (1.0, 0.55, 0.22, 0.6), kind=0, add=True)
