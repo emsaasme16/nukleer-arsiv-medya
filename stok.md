@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 35. santralin-yaninda-yasayan-kac-milirem-alir.mp4 (39,2 sn)
-
-**YouTube başlığı:** Uçak mı, santral komşuluğu mu: hangisi daha çok radyasyon verir? #Shorts
-
-**YouTube açıklaması:**
-ABD Nükleer Düzenleme Kurulu'na (NRC) göre Washington - Los Angeles arası gidiş dönüş bir uçuş yaklaşık 4 milirem doz verir. Aynı kurum, santral sınırına yakın yaşayan biri için santralin sıvı salımlarından gelen dozda yılda 3 miliremlik bir hedef koyar (tüm vücut). Ortalama bir Amerikalının doğal kaynaklardan aldığı doz ise yılda yaklaşık 310 milirem; çoğu radon gazından gelir. Trityum ve nükleer santral salımlarından gelen doz, toplam doğal dozun binde birinden az. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Tritium, Radiation Protection Limits, and Drinking Water Standards": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-tritium-radiation-protection-limits-and-drinking-water-standards
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Hangisi daha çok radyasyon verir: bir uçak yolculuğu mu, bir santralin yanında yaşamak mı? ABD'de kıyıdan kıyıya gidiş dönüş uçuş ≈ 4 milirem. Santral sınırında, sudan gelen doz için hedef: yılda en çok 3 milirem. Doğadan gelen: yılda ≈ 310 milirem. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Backgrounder on Tritium, Radiation Protection Limits, and Drinking Water Standards" (2026-12-19 nrc.gov'dan açıldı ve okundu): "12 times lower than the dose from a round-trip cross-country airplane flight (e.g., 4 mrem from Washington, D.C. to Los Angeles and back)"; "For liquid releases, such as diluted tritium, the ALARA annual offsite dose objective is 3 mrem to the whole body and 10 mrem to any organ of someone living close to the plant boundary."; "the average U.S. citizen receives about 310 mrem annually from natural sources, mostly radon gas (NCRP, 2009)"; "Doses from tritium and nuclear power plant releases account for less than 0.1 percent of the total background dose (NCRP, 2009)".
-
----
-
 ## 36. cernobil-reaktoru-neden-farkliydi.mp4 (58,40 sn)
 
 **YouTube başlığı:** Çernobil'in 12 metrelik kalbi neden farklıydı? #Shorts
