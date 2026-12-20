@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 33. nukleer-atik-sonsuza-kadar-mi-tehlikeli.mp4 (43,7 sn)
-
-**YouTube başlığı:** Mit mi, gerçek mi? Nükleer atık sonsuza kadar tehlikeli #Shorts
-
-**YouTube açıklaması:**
-Nükleer atık sonsuza kadar tehlikeli mi kalır? ABD Nükleer Düzenleme Kurulu'na (NRC) göre kullanılmış yakıtta ısının ve delici ışınımın çoğu sezyum-137 ve stronsiyum-90 gibi fisyon ürünlerinden gelir; bu ikisinin yarılanma ömrü yaklaşık 30 yıldır. Yani 60 yılda dörtte biri, 90 yılda sekizde biri, 300 yılda (10 yarılanma) yaklaşık binde biri kalır. Plütonyum-239'un yarılanma ömrü ise 24.000 yıldır; 1.000 yıl sonra kalan tehlikenin çoğu bu ağır elementlerden gelir. Sonuç: sonsuza kadar değil, ama bir kısmı için binlerce yıl gerekir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Radioactive Waste": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-radioactive-waste
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Mit mi, gerçek mi? Nükleer atık sonsuza kadar tehlikeli kalır. Sezyum ve stronsiyumun radyoaktifliği her 30 yılda yarıya iner: 300 yıl sonra yaklaşık binde biri kalır. Plütonyum-239 için ise tek bir yarılanma 24.000 yıl. Yani sonsuz değil, ama bir kısmı için binlerce yıl. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Backgrounder on Radioactive Waste" (2026-12-19 nrc.gov'dan açıldı ve okundu): "The fission creates radioactive isotopes of lighter elements such as cesium-137 and strontium-90. These isotopes, called "fission products," account for most of the heat and penetrating radiation in high-level waste."; "Radioactive isotopes eventually decay, or disintegrate, to harmless materials. Some isotopes decay in hours or even minutes, but others decay very slowly. Strontium-90 and cesium-137 have half-lives of about 30 years (half the radioactivity will decay in 30 years). Plutonium-239 has a half-life of 24,000 years."; "Transuranic wastes, sometimes called TRU, account for most of the radioactive hazard remaining in high-level waste after 1,000 years."
-- Hesap (kaynaktaki yarılanma ömründen): 60 yıl = 1/4, 90 yıl = 1/8, 300 yıl = 1/1.024.
-
----
-
 ## 34. nukleer-santral-kac-parcadan-olusur.mp4 (42,7 sn)
 
 **YouTube başlığı:** Bir nükleer santral kaç parçadan oluşur? #Shorts
