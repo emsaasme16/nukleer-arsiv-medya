@@ -37,11 +37,11 @@ def deniz_alti(t, dens=0.016, isik=1.0, taban=True):
     S.sun_col = (1.25 * isik, 1.65 * isik, 1.8 * isik)
     S.sky_zen, S.sky_hor, S.gnd = (0.12, 0.34, 0.46), (0.05, 0.18, 0.27), (0.02, 0.06, 0.09)
     S.shadow_box = ((-2, 0, 0), 26.0)
-    S.ssao_r = 0.5
+    S.ssao = 0.0
     S.parca_maskesiz = True
     S.bloom = 0.35
     if taban:
-        S.add(("dz_taban", _taban), TRS(((-t * 3.0) % 60.0 - 30.0, -17.0, 0)), Mat(srgb((112, 116, 104)), 0.95, pat="toprak", scale=0.25))
+        S.add(("dz_taban", _taban), TRS(((-t * 3.0) % 60.0 - 30.0, -17.0, 0)), Mat(srgb((112, 116, 104)), 0.95, pat="beton", scale=0.25, cast=False))
     for k in range(9):                    # yuzeyden inen isik huzmeleri
         x = -26 + k * 6.5 + 1.5 * math.sin(t * 0.3 + k)
         for j in range(10):
@@ -62,7 +62,7 @@ def _taban():
     X, Zz = np.meshgrid(xs, zs, indexing="ij")
     xp = X % 60.0
     c, s = np.cos(2 * np.pi * xp / 60) * 9.55, np.sin(2 * np.pi * xp / 60) * 9.55      # 60 birimde dikissiz tekrar
-    Y = 5.0 * g3(np.stack([c * 0.16 + 5, s * 0.16 + 3, Zz * 0.08], -1), 1.0, 4) + 1.2 * np.abs(g3(np.stack([c * 0.6, s * 0.6, Zz * 0.35], -1), 1.0, 3))
+    Y = 5.0 * g3(np.stack([c * 0.16 + 5, s * 0.16 + 3, Zz * 0.08], -1), 1.0, 2) + 0.5 * g3(np.stack([c * 0.4, s * 0.4, Zz * 0.22], -1), 1.0, 2)
     P = np.stack([X, Y, Zz], -1)
     N = np.cross(np.gradient(P, axis=1), np.gradient(P, axis=0))
     N /= np.linalg.norm(N, axis=-1, keepdims=True) + 1e-9
@@ -90,7 +90,7 @@ def alt(u, t, e0, e1, g0, g1=None, fov=50, dur=3.0, dens=0.016, isik=1.0, kay=0.
 
 
 def sh_a1(u, t): return alt(u, t, (33, -3.0, 22), (28, -2.0, 24), (4, 0.6, 0), (2, 0.6, 0), fov=52, dur=4.5)
-def sh_a2(u, t): return alt(u, t, (26, 5.5, 13), (23, 4.0, 15), (8, 0.8, 0), fov=52)
+def sh_a2(u, t): return alt(u, t, (26, 5.5, 13), (23, 4.0, 15), (8, 2.4, 0), fov=52)
 def sh_p1(u, t): return alt(u, t, (14, -9.5, 18), (8, -8.5, 20), (-1, 0.6, 0), fov=54)
 def sh_s1(u, t): return alt(u, t, (-34, 4.0, 13), (-32, 3.0, 11), (-16, 0, 0), fov=48)
 def sh_u1(u, t): return alt(u, t, (-6, 11, 27), (0, 8.5, 30), (-1, 1.0, 0), fov=52, dur=4.0)
@@ -113,6 +113,7 @@ def yer(u, t, e0, e1, g, n, R_=10.0):
     S.sun_disk = 0.0
     S.parca_maskesiz = True
     S.ssao = 0.0
+    S.bloom = 0.18
     S.shadow = False
     tam = int(n)
     EG = rz(0.36) @ rx(0.32)
@@ -124,7 +125,7 @@ def yer(u, t, e0, e1, g, n, R_=10.0):
         f = (n - tam) if son else 1.0
         if f <= 0.01:
             continue
-        m = Mat((0.4, 0.2, 0.05), 0.6, emi=((1.0, 0.50, 0.10) if son else (0.72, 0.34, 0.07)), cast=False)
+        m = Mat((0.4, 0.2, 0.05), 0.6, emi=((0.75, 0.38, 0.08) if son else (0.48, 0.23, 0.05)), cast=False)
         kal = 0.055 if t < Z["ama"] else 0.11
         if son:
             adim = max(2, int(48 * f))
@@ -140,8 +141,8 @@ def yer(u, t, e0, e1, g, n, R_=10.0):
     return ciz(S, kc(u, e0, e1, g, fov=46, near=0.5, far=4000), t)
 
 
-def sh_e1(u, t): return yer(u, t, (6, 8, 34), (1, 7, 36), (0, 2.2, 0), tur_say(t))
-def sh_e2(u, t): return yer(u, t, (-6, 5, 35), (-2, 4, 33), (0, 2.2, 0), tur_say(t))
+def sh_e1(u, t): return yer(u, t, (6, 8, 34), (1, 7, 36), (0, 3.4, 0), tur_say(t))
+def sh_e2(u, t): return yer(u, t, (-6, 5, 35), (-2, 4, 33), (0, 3.4, 0), tur_say(t))
 
 
 # ------------------------------------------------------------------ yuzey
@@ -218,10 +219,10 @@ def kalp(u, t, e0, e1, g0, g1=None, isi=1.0, fov=44, dur=3.0):
     return ciz(S, kc(u, e0, e1, g0, g1, fov=fov, dur=dur), t)
 
 
-def sh_k1(u, t): return kalp(u, t, (1.8, 1.6, 6.2), (1.1, 1.1, 5.2), (0, 0.05, 0))
-def sh_k2(u, t): return kalp(u, t, (-1.2, 1.1, 4.0), (-0.6, 0.7, 3.4), (0, 0.0, 0), fov=46)
+def sh_k1(u, t): return kalp(u, t, (1.9, 1.7, 6.8), (1.2, 1.2, 6.0), (0, 0.35, 0))
+def sh_k2(u, t): return kalp(u, t, (-2.0, 1.7, 6.4), (-1.0, 1.1, 5.6), (0, 0.0, 0), fov=46)
 def sh_k3(u, t): return kalp(u, t, (-2.6, 2.4, 5.6), (-1.6, 2.0, 5.2), (0, 0.1, 0), dur=4.0)
-def sh_k4(u, t): return kalp(u, t, (1.0, 0.6, 3.6), (0.5, 0.3, 4.4), (0, 0.0, 0), fov=46)
+def sh_k4(u, t): return kalp(u, t, (1.7, 1.0, 5.4), (0.8, 0.6, 6.4), (0, 0.0, 0), fov=46)
 
 
 KB = {}
@@ -232,7 +233,7 @@ def sutun(u, t, e0, e1, g0, g1, dur=3.0):
     S = stud((0.012, 0.016, 0.026))
     S.shadow_box = ((0, 4.0, 0), 11.0)
     S.add(BOX, TRS((0, -0.1, 0), s=(60, 0.2, 60)), ZEM)
-    n = 1 + 15 * sm((t - Z["bugun"] - 0.2) / 2.2)
+    n = 16 * sm((t - Z["bugun"] - 0.1) / 2.4)
     S.add(BOX, TRS((-1.15, 0.31, 0), s=(1.05, 0.56, 1.05)), Mat(srgb((96, 150, 200)), 0.6, emi=(0.02, 0.06, 0.10)))
     for k in range(16):
         a = clamp01(n - k)
@@ -245,8 +246,8 @@ def sutun(u, t, e0, e1, g0, g1, dur=3.0):
     return ciz(S, c, t)
 
 
-def sh_c1(u, t): return sutun(u, t, (-2.2, 1.6, 5.6), (-1.6, 1.5, 5.0), (-0.8, 0.6, 0), (-0.8, 0.6, 0))
-def sh_c2(u, t): return sutun(u, t, (-2.0, 2.5, 9.0), (1.6, 6.0, 15.5), (0, 1.8, 0), (0, 5.6, 0), dur=3.9)
+def sh_c1(u, t): return sutun(u, t, (-2.6, 1.9, 5.8), (-1.8, 1.7, 5.0), (-1.15, 0.5, 0), (-1.15, 0.5, 0))
+def sh_c2(u, t): return sutun(u, t, (-2.0, 2.5, 10.0), (1.6, 6.8, 20.5), (0, 2.0, 0), (0, 6.5, 0), dur=3.9)
 
 
 # ------------------------------------------------------------------ govde kesiti
@@ -282,7 +283,7 @@ def sh_f1(u, t):
     S.parca_maskesiz = True
     S.bloom = 0.45
     q = sm((u - 0.65) / 0.35)
-    ayr = 26.0 * max(0.0, u - 0.8) ** 0.8 * (1 if u > 0.8 else 0)
+    ayr = 7.5 * max(0.0, u - 0.8) ** 0.8 * (1 if u > 0.8 else 0)
     R = ry(0.5) @ rz(0.9)
     mer = {0: np.array([-6.0 * q - ayr, 0, 0]), 1: np.array([5.0 * q + ayr, 0, 0])}
     for i in range(236):
@@ -336,7 +337,7 @@ def yazilar(img, t):
     kutu(img, t, Z["peki"], Z["govde"] - 0.1, [("BU GÜÇ NEREDEN?", WHITE, 88, None)])
     kutu(img, t, Z["govde"], Z["uran"] - 0.1, [("GÖVDENİN İÇİNDE", WHITE, 74, None), ("BASINÇLI SU REAKTÖRÜ", AMBER, 74, Z["basinc"])])
     kutu(img, t, Z["uran"], Z["isi"] - 0.3, [("URANYUM BÖLÜNÜR", WHITE, 80, None), ("SU ISINIR", AMBER, 92, Z["suyu"])])
-    kutu(img, t, Z["isi"] - 0.15, Z["dizel"] - 0.1, [("ISI → BUHAR", AMBER, 88, None), ("BUHAR → TÜRBİN", WHITE, 80, Z["turbin"] - 0.3), ("TÜRBİN → PERVANE", CYAN, 76, Z["perv"])])
+    kutu(img, t, Z["isi"] - 0.15, Z["dizel"] - 0.1, [("ISI BUHAR YAPAR", AMBER, 88, None), ("TÜRBİN DÖNER", WHITE, 80, Z["turbin"] - 0.3), ("PERVANE DÖNER", CYAN, 76, Z["perv"])])
     if "cam" in KS:
         k1 = win(t, Z["basinc"], Z["uran"] - 0.15, 0.2) + win(t, Z["isi"] - 0.1, Z["turbin"] - 0.45, 0.2)
         etiket(img, KS["cam"], (dz.X_R, -1.3, 1.0), "REAKTÖR", k1, AMBER, 44)
