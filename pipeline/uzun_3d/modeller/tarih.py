@@ -48,6 +48,7 @@ def _yigin(k, n=16):
 def yigin(S, n=16, iskele=True):
     for k in range(3):
         S.add(("tr_yigin%d_%d" % (k, n), lambda k=k: _yigin(k, n)), np.eye(4), GRAFIT[k])
+    S.add(BOX, TRS((0, 2.5, Z0), s=(3.6, 4.5, 3.6)), Mat((0.004, 0.004, 0.005), 1.0))
     if iskele:
         for x in (-3.85, 3.85):
             for z in (-3.6, 0, 3.6):
