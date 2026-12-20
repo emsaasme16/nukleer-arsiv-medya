@@ -48,3 +48,7 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Voyager'ın pili 49 yıldır nasıl çalışıyor? (uzayda nükleer pil, plütonyum-238) -> voyager-pili-49-yildir-nasil-calisir.mp4 (yerel üretici, 2026-12-20T10:31Z)
 - STOKTA: Reaktör suyu neden mavi parlar? (Çerenkov ışıması) -> reaktor-suyu-neden-mavi-parlar.mp4 (yerel üretici, 2026-12-20T10:31Z)
 - STOKTA: Denizaltı tek yakıtla Dünya'yı kaç kez dolaşır? (deniz reaktörleri) -> denizalti-tek-yakitla-dunyayi-kac-kez-dolasir.mp4 (yerel üretici, 2026-12-20T10:31Z)
+- ÜRETİLİYOR: Atomun yaktığı ilk 4 ampul (EBR-I, ilk nükleer elektrik) -> atomun-yaktigi-ilk-dort-ampul.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
+- ÜRETİLİYOR: İlk reaktör neden spor salonundaydı? (Chicago Pile-1) -> ilk-reaktor-neden-spor-salonundaydi.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
+- ÜRETİLİYOR: Uranyumlu bardak neden yeşil parlar? (antikalarda radyoaktif madde) -> uranyumlu-bardak-neden-yesil-parlar.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
+- ÜRETİLİYOR: Işınlanmış yiyecek radyoaktif olur mu? (gıda ışınlama) -> isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
