@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 34. nukleer-santral-kac-parcadan-olusur.mp4 (42,7 sn)
-
-**YouTube başlığı:** Bir nükleer santral kaç parçadan oluşur? #Shorts
-
-**YouTube açıklaması:**
-T.C. Enerji ve Tabii Kaynaklar Bakanlığı'na göre bir nükleer santral projesi yaklaşık 550 bin parçadan oluşur. Akkuyu'da süreç 12 Mayıs 2010'da imzalanan anlaşmayla başladı; 1 Aralık 2014'te ÇED olumlu kararı, 15 Haziran 2017'de elektrik üretim lisansı alındı. Birinci ünitenin reaktör binası inşaatı 2 Nisan 2018'de, yani anlaşmadan yaklaşık sekiz yıl sonra başladı. İkinci ünitenin temeli 8 Nisan 2020'de, üçüncününki 10 Mart 2021'de atıldı; 28 Ekim 2021'de dördüncü üniteye lisans verilmesiyle sahadaki dört ünite de inşa aşamasına ulaştı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- T.C. Enerji ve Tabii Kaynaklar Bakanlığı, "Nükleer Enerji": https://enerji.gov.tr/bilgi-merkezi-enerji-nukleer-enerji
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bir nükleer santral yaklaşık 550.000 parça. Ama Akkuyu'da inşaat için yaklaşık 8 yıl beklendi: 2010 anlaşma, 2014 çevre raporu onayı, 2017 üretim lisansı, Nisan 2018 ilk reaktör binası. 2021'de dört ünite de inşa aşamasındaydı. Kaynak: T.C. Enerji ve Tabii Kaynaklar Bakanlığı. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- T.C. Enerji ve Tabii Kaynaklar Bakanlığı, "Nükleer Enerji" (2026-12-19 enerji.gov.tr'den açıldı ve okundu; sayfanın güncelleme tarihi 15.09.2025): "Yaklaşık 550 bin parçadan oluşan nükleer santral projeleri, diğer sektörlere de sağlayacağı dinamizm ve istihdam imkânlarıyla birlikte ülkemiz sanayisine önemli derecede bir katma değer sunma potansiyeline sahiptir."; "... İşbirliğine İlişkin Anlaşma, 12 Mayıs 2010 tarihinde imzalanmıştır."; "1 Aralık 2014: ÇED Olumlu Kararı alındı. 15 Haziran 2017: Elektrik üretim lisansı verildi. 2 Nisan 2018: Birinci ünite için inşaat lisansı alındı ve reaktör binası inşaatı başladı. 8 Nisan 2020: İkinci ünitenin temeli atıldı. 10 Mart 2021: Üçüncü ünitenin temeli atıldı. 28 Ekim 2021: Dördüncü üniteye lisans verilerek sahadaki tüm üniteler inşa aşamasına ulaştı."
-- Hesap: 12 Mayıs 2010 - 2 Nisan 2018 = yaklaşık 7,9 yıl. Sayfa 2025 tarihli olduğu için videoda santralin bugünkü durumu hakkında bir şey söylenmez.
-
----
-
 ## 35. santralin-yaninda-yasayan-kac-milirem-alir.mp4 (39,2 sn)
 
 **YouTube başlığı:** Uçak mı, santral komşuluğu mu: hangisi daha çok radyasyon verir? #Shorts
