@@ -42,6 +42,6 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Mit mi, gerçek mi? Nükleer atık sonsuza kadar mı tehlikeli? (Bölüm 18, yarılanma ömrü) -> nukleer-atik-sonsuza-kadar-mi-tehlikeli.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
 - STOKTA: Bir nükleer santral kaç parçadan oluşur? (Bölüm 19, Akkuyu) -> nukleer-santral-kac-parcadan-olusur.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
 - STOKTA: Santralin yanında yaşayan kaç milirem alır? (Bölüm 17, santral komşusu) -> santralin-yaninda-yasayan-kac-milirem-alir.mp4 (yerel üretici, 2026-12-19T18:34:22Z)
-- ÜRETİLİYOR: Çernobil'in reaktörü neden farklıydı? (izleyici önerisi 3, RBMK: grafit + su) -> cernobil-reaktoru-neden-farkliydi.mp4 (yerel üretici, 2026-12-20T00:39Z)
+- STOKTA: Çernobil'in reaktörü neden farklıydı? (izleyici önerisi 3, RBMK: grafit + su) -> cernobil-reaktoru-neden-farkliydi.mp4 (yerel üretici, 2026-12-20T00:39Z)
 - ÜRETİLİYOR: Kontrol odası açık vanayı neden görmedi? (Bölüm 11, Three Mile Island kontrol odası) -> kontrol-odasi-acik-vanayi-neden-gormedi.mp4 (yerel üretici, 2026-12-20T00:39Z)
 - ÜRETİLİYOR: Dünyada kaç nükleer reaktör çalışıyor? (IAEA PRIS, 419 reaktör) -> dunyada-kac-nukleer-reaktor-calisiyor.mp4 (yerel üretici, 2026-12-20T00:39Z)

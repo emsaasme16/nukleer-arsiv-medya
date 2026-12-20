@@ -15,7 +15,7 @@ Shorts üretim rutini konu seçerken ÖNCE bu dosyadaki "SIRADA" durumlu konular
 - Çeviri notu: 10 mil ≈ 16 km, 50 mil ≈ 80 km. Sağlık yönünü (potasyum iyodür) yalnız kaynaktaki kadarıyla, "yetkililer gerekirse dağıtır" çerçevesinde anlat; dozaj ya da tavsiye verme. Korku dili yok, nesnel anlatım.
 - Bağlantı: derinlemesine savunma (kubbe videosu) ile ilişkili; son kartta ilgili bölüm yoksa yalnız "DEVAMI KANALDA".
 
-## 3. Çernobil'deki reaktör (RBMK) bugünkü reaktörlerin çoğundan nasıl farklı? — SIRADA
+## 3. Çernobil'deki reaktör (RBMK) bugünkü reaktörlerin çoğundan nasıl farklı? — ÜRETİLDİ (cernobil-reaktoru-neden-farkliydi.mp4, 2026-12-20)
 - Öneren: TikTok, 2026-12-13, "Kullanılmış yakıtta enerjinin %90'ı kalır mı?" videosu altına gelen gözlem: "Baştaki reaktör animasyonundaki Reaktör RBMK reaktörüne benziyor". Kanal 2026-12-19'da "reaktör tasarımını ayrı bir videoda kaynaklarıyla anlatalım" diye cevap verdi; kullanıcı aynı gün "Listeye ekle" dedi (taslaklar 34).
 - Kaynak (2026-12-19 okundu): OECD-NEA, "Chernobyl: Chapter I. The site and accident sequence", https://oecd-nea.org/jcms/pl_28271/chernobyl-chapter-i-the-site-and-accident-sequence — "The RBMK-1000 (Figure 2) is a Soviet designed and built graphite moderated pressure tube type reactor, using slightly enriched (2% 235U) uranium dioxide fuel." ve "The most important characteristic of the RBMK reactor is that it possesses a "positive void coefficient"."
 - Ek kaynak (2026-12-19 okundu): World Nuclear Association, "RBMK Reactors", https://world-nuclear.org/information-library/appendices/rbmk-reactors — "The combination of graphite moderator and water coolant is found in no other power reactors in the world." ve "There is no secure containment in the sense accepted in the West."
