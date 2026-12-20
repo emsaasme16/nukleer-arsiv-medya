@@ -213,3 +213,12 @@ Beş videonun görüntüsü `pipeline/stil_3d/` ile 3D olarak yeniden üretildi;
 - Oynatma listesi: Nükleer Arşiv · Sezon 1.
 - Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 5; video öğesi sol yarıdaki "Bölüm 7 · Yakında" kartını örtmemesi için sağ üste taşındı, abone öğesi sağ altta. Bölüm 5'in bitiş ekranındaki video öğesi Bölüm 4 → Bölüm 6 yapıldı ve kaydedildi (Studio uyarısı: Bölüm 6 17 Aralık 17:00'e kadar gizli olduğundan o zamana dek yerine başka video gösterilir).
 - Soru yorumu yazılmadı (2026-12-07 kararı).
+
+## Bölüm 7 uzun video (2026-12-20)
+
+- YouTube: https://youtu.be/75-thPOMysM · "Radyasyon Ne Zaman Tehlikeli Olur? Doz Nedir? | Nükleer Arşiv Bölüm 7" · Herkese açık, Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 25 etiket. 2026-12-20 17:26, zamanlanmış görev (yoğun dönem), Claude in Chrome ile YouTube Studio'dan yüklendi (üst kalite, 5 parça birleştirildi, 469.056.572 bayt; içerik kontrolü sorunsuz bittikten sonra yayınlandı). Açıklama bolum-07/yayin.md.
+- Küçük resim: kucuk-resim-1.png ("NE KADARI TEHLİKELİ?") yüklendi; Ayrıntılar sayfasında gözle doğrulandı.
+- Altyazı: bolum-07/altyazi-tr.srt normal yazımla geldi; 0,7 sn'den kısa 2 satır birleştirildi (170 → 168), Diller sayfasında "Manuel olarak yükle" → "Zamanlama ile" ile yüklendi, düzenleyicide ilk satırlar doğrulandı, "Türkçe altyazılar yayınlandı" bildirimi göründü.
+- Oynatma listesi: Nükleer Arşiv · Sezon 1.
+- Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 6; soldaki "Bölüm 8 · Yakında" kartını örtmesin diye video öğesi sağ üstte, abone öğesi sağ altta. Bölüm 6'nın bitiş ekranındaki video öğesi Bölüm 5'ten Bölüm 7'ye çevrildi.
+- Soru yorumu yazılmadı (2026-12-07 kararı).
