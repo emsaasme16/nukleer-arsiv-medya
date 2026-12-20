@@ -35,8 +35,7 @@ def a1(u, t, e0, e1, g0, g1, fov):                        # cilekler isin perdes
     I.ortam(S, ((0.5, 1.0, 0), 5.5), 0.85)
     I.salon(S, t, yuk=False, v=0.55, kapi=-13.6)
     S.add(BOX, TRS((0.2, 3.95, -0.1), s=(1.0, 0.8, 3.2)), I.CELIK)
-    for z in (-1.75, 1.55):
-        S.add(BOX, TRS((0.2, 0.7, z), s=(0.7, 6.3, 0.22)), I.CELIK)
+    S.add(BOX, TRS((0.2, 0.7, -1.75), s=(0.7, 6.3, 0.22)), I.CELIK)
     S.add(BOX, TRS((0.2, 3.53, -0.1), s=(0.5, 0.06, 2.5)), I.CAMG.but(emi=(0.10, 0.45, 0.8)))
     perde(S, 0.2, t)
     for i in range(-3, 3):
@@ -118,9 +117,9 @@ def ic(u, t, e0, e1, g0, g1, ad="x", mat=I.MOR, fov=44):
     S.bloom, S.bloom_th = 0.4, 1.2
     for i in range(7):
         d = -8.0 + (u * 5.2 + i * 2.35 + 4) % 16.5
-        y, z = (-0.9, 0.5, -0.1, 1.0, -0.5, 0.8, 0.15)[i], (0.3, -0.2, 0.5, 0.2, -0.3, 0.4, 0.0)[i]
+        y, z = (-1.0, 0.1, -0.4, 0.5, -0.8, 0.3, -0.2)[i], (0.3, -0.2, 0.5, 0.2, -0.3, 0.4, 0.0)[i]
         I.dalga(S, ad + "b", (d, y, z), (1, 0, 0), mat, boy=0.75, gen=0.22, L=2.3, r=0.05)
-    T = TRS((0, 0.1, 0), ry(0.4 + 0.12 * math.sin(t * 0.6)) @ rz(0.10), 4.0)
+    T = TRS((0, -0.25, 0), ry(0.4 + 0.12 * math.sin(t * 0.6)) @ rz(0.10), 3.1)
     S.add(("is_cilek", I.m_cilek), T, I.CILEK.but(alpha=0.50, cast=False))
     S.add(("is_cek", I.m_cekirdek), T, I.CEKIRDEK)
     S.add(("is_canak", I.m_canak), T, I.YAPRAK)
@@ -200,7 +199,7 @@ def rf(u, t, tur, e0, e1, g0, g1, fov=46):
 
 
 def sh_r1(u, t): return rf(u, t, "poset", (-2.6, 5.4, 12.0), (-1.2, 5.0, 10.6), (-0.2, 4.6, 0), (0, 4.5, 0))
-def sh_r2(u, t): return rf(u, t, "poset", (2.2, 4.9, 5.6), (1.3, 4.8, 5.2), (1.2, 4.6, 0), (0.4, 4.6, 0), 44)
+def sh_r2(u, t): return rf(u, t, "poset", (2.0, 5.0, 7.6), (0.8, 4.9, 7.0), (0.9, 4.6, 0), (0.2, 4.6, 0), 44)
 def sh_z1(u, t): return bk(u, t, lambda i: 1.0, (1.8, 2.2, 8.0), (1.0, 1.9, 7.2), (0, 0.1, 0), (0, 0.1, 0))
 def sh_z2(u, t): return bk(u, t, lambda i: 1.0, (-1.0, 2.0, 7.2), (-0.2, 1.7, 6.4), (0, 0.2, 0), (0, 0.2, 0), zeh=True)
 
@@ -215,7 +214,7 @@ def sh_z3(u, t):                                          # zehir yiyecekte kali
 
 
 def sh_e1(u, t): return rf(u, t, "market", (-2.4, 5.2, 10.6), (-1.0, 4.8, 9.2), (-0.2, 4.4, 0), (-1.0, 4.2, 0), 46)
-def sh_e2(u, t): return rf(u, t, "market", (-0.2, 4.6, 4.6), (-0.9, 4.1, 3.2), (-1.3, 4.05, 0.9), (-1.65, 3.95, 0.9), 42)
+def sh_e2(u, t): return rf(u, t, "market", (-0.6, 4.7, 5.0), (-1.3, 4.2, 4.2), (-1.5, 4.05, 0.9), (-1.62, 4.0, 0.9), 42)
 def sh_y1(u, t): return ic(u, t, (-1.4, 1.0, 10.4), (-0.6, 0.8, 9.8), (0, 0.1, 0), (0, 0.1, 0), ad="g", mat=I.YES)
 
 
@@ -234,7 +233,8 @@ def yazilar(img, t):
     kutu(img, t, -1.0, Z["cev"] - 0.1, [("ÇİLEK RADYASYONDAN GEÇTİ", WHITE, 62, None), ("RADYOAKTİF Mİ?", AMBER, 100, None)])
     kutu(img, t, Z["cev"], Z["pak"] - 0.1, [("CEVAP:", WHITE, 84, None), ("HAYIR", YS, 116, None)])
     kutu(img, t, Z["pak"], Z["ora"] - 0.1, [("PAKETLİ YİYECEK", WHITE, 84, None), ("IŞINLAMA ODASINA GİRER", AMBER, 68, Z["bnt"])])
-    kutu(img, t, Z["ora"], Z["yiy"] - 0.1, [("1. RÖNTGEN IŞINI", MR, 76, Z["ron"] - 0.2), ("2. ELEKTRON DEMETİ", MV, 76, Z["ele"] - 0.2), ("3. GAMA IŞINI", YS, 76, Z["gam"] - 0.2)])
+    kutu(img, t, Z["ora"], Z["ron"] - 0.1, [("ÜÇ IŞINDAN", WHITE, 84, None), ("BİRİ KULLANILIR", AMBER, 84, Z["ora"] + 0.5)])
+    kutu(img, t, Z["ron"], Z["yiy"] - 0.1, [("1. RÖNTGEN IŞINI", MR, 76, None), ("2. ELEKTRON DEMETİ", MV, 76, Z["ele"] - 0.2), ("3. GAMA IŞINI", YS, 76, Z["gam"] - 0.2)])
     kutu(img, t, Z["yiy"], Z["bu"] - 0.1, [("KAYNAĞA HİÇ DEĞMEZ", WHITE, 78, None), ("YALNIZCA IŞIN GEÇER", AMBER, 78, Z["ici"] - 0.1)])
     kutu(img, t, Z["bu"], Z["amer"] - 0.1, [("BAKTERİ VE KÜFÜN", WHITE, 80, None), ("BAĞLARI KOPAR", KIR, 96, Z["kop"] - 0.2)])
     kutu(img, t, Z["amer"], Z["tam"] - 0.1, [("EPA'YA GÖRE", CYAN, 62, None), ("PATATESTE FİLİZLENME", WHITE, 72, Z["pat"] - 0.2), ("GECİKİR", AMBER, 96, Z["pat"] + 0.5)])

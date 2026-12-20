@@ -86,7 +86,7 @@ def m_canak(n=9):
         c, s_ = math.cos(a), math.sin(a)
         L = 0.40 + 0.07 * math.sin(i * 2.3)
         s = np.linspace(0, 1, 14)
-        x, y = 0.03 + L * s, 0.43 + 0.05 * np.sin(s * math.pi) - 0.15 * s ** 2.5 + 0.05 * s * math.sin(i * 1.9)
+        x, y = 0.03 + L * s, 0.43 + 0.05 * np.sin(s * math.pi) - 0.07 * s ** 2.5 + 0.05 * s * math.sin(i * 1.9)
         w = 0.085 * np.sin(math.pi * np.clip(s * 0.93 + 0.07, 0, 1)) ** 0.8
         for yon in (1, -1):
             for j in range(13):
@@ -112,7 +112,7 @@ def _yerler():
     for nx, nz, y in ((4, 3, 0.36), (4, 3, 0.80), (3, 2, 1.14)):
         for i in range(nx):
             for j in range(nz):
-                p = ((i - (nx - 1) / 2) * 0.56 + rng.uniform(-0.05, 0.05), y + rng.uniform(-0.04, 0.04), (j - (nz - 1) / 2) * 0.50 + rng.uniform(-0.04, 0.04))
+                p = ((i - (nx - 1) / 2) * 0.54 + rng.uniform(-0.05, 0.05), y + rng.uniform(-0.04, 0.04), (j - (nz - 1) / 2) * 0.43 + rng.uniform(-0.04, 0.04))
                 Y.append((p, ry(rng.uniform(0, 6.28)) @ rz(rng.uniform(0.9, 2.1)) @ ry(rng.uniform(0, 6.28)), rng.uniform(0.54, 0.64)))
     return Y
 
