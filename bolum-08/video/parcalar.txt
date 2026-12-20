@@ -1,0 +1,10 @@
+dosya: bolum-08-guvenlik-katmanlari.mp4
+boyut: 611923372
+sha256: 4c2ba43d1001089a647fbb307e2914ec5b1271046c8c48869192e7fef8690c12
+parca-00
+parca-01
+parca-02
+parca-03
+parca-04
+parca-05
+parca-06
