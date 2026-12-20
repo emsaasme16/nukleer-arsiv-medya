@@ -158,3 +158,9 @@ Kare süresi: bulut denizi + uçak 11-16 sn / kare (KALITE=2, 4 alt örnek); 60 
 - Geniş deniz tabanında ssao=0 ve pat="beton" kullan; ssao ile "toprak" deseni birlikte siyah kırıklar çıkardı.
 - Poppins'te "→" yok (kutu çıkar); ekran yazısında ok kullanma.
 - Yeni modeller: uzun_3d/modeller/cerenkov.py (havuz kalbi, uçak, şok konisi, su molekülleri), denizalti.py (gövde, kesit, reaktör, türbin, dizel).
+
+## Saydam cam ve ışınlama sahneleri (2026-12-20, ikinci tur)
+- Saydam (alpha < 0,999) döner yüzey derinlik yazmadan, ağ sırasıyla çizilir: önce arka yarı, sonra ön yarı çizilmeli ve nesne döndürülmemeli; yoksa kenarda dişli iz çıkar. Örnek: `bardak._oluklu`.
+- Güçlü turuncu emisyon ton eşlemede sarıya kayar.
+- Kamera yolunun önünden geçen direk kadrajı bütünüyle kapatabilir; yalnız arka direği çiz.
+- Yeni modeller: uzun_3d/modeller/col.py, tarih.py, bardak.py, isinlama.py. `doz.insan` için `uzun_kol` ve `eller` parametreleri eklendi.

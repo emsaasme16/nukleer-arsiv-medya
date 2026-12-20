@@ -51,4 +51,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Atomun yaktığı ilk 4 ampul (EBR-I, ilk nükleer elektrik) -> atomun-yaktigi-ilk-dort-ampul.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
 - STOKTA: İlk reaktör neden spor salonundaydı? (Chicago Pile-1) -> ilk-reaktor-neden-spor-salonundaydi.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
 - STOKTA: Uranyumlu bardak neden yeşil parlar? (antikalarda radyoaktif madde) -> uranyumlu-bardak-neden-yesil-parlar.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
-- ÜRETİLİYOR: Işınlanmış yiyecek radyoaktif olur mu? (gıda ışınlama) -> isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
+- STOKTA: Işınlanmış yiyecek radyoaktif olur mu? (gıda ışınlama) -> isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (yerel üretici, 2026-12-20T18:33:35Z)

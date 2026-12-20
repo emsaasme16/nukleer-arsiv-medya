@@ -211,6 +211,30 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 45. isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (53,6 sn)
+
+**YouTube başlığı:** Bu çilekler radyasyondan geçti: artık radyoaktif mi? #Shorts
+
+**YouTube açıklaması:**
+Işınlanan yiyecek radyoaktif olmaz. Paketli ürün bir bant üzerinde ışınlama odasına girer; röntgen ışını, elektron demeti ya da gama ışını içinden geçer ama yiyecek radyoaktif maddeye hiç değmez. Işın, bakteri ve küf hücrelerindeki kimyasal bağları koparır. ABD Çevre Koruma Ajansı'na (EPA) göre ışınlama patatesin filizlenmesini geciktirir, tam sterilize edilen yiyecek de buzdolabı olmadan yıllarca saklanabilir. Bakterinin önceden bıraktığı zehri ise yok etmez. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- ABD Çevre Koruma Ajansı (EPA), RadTown, "Food Irradiation": https://www.epa.gov/radtown/food-irradiation
+
+Devamı kanalda.
+
+#NükleerArşiv #radyasyon #nükleer #gıda #çilek #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Çilekler radyasyondan geçti ama radyoaktif olmadı: ışın içinden geçer, orada kalmaz. Kaynak: ABD Çevre Koruma Ajansı (EPA). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #radyasyon #nükleer #bilim #gıda #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan bilgiler:**
+- EPA RadTown, "Food Irradiation" (2026-12-20 açıldı ve okundu): yiyeceğin radyoaktif olmaması, üç ışın türü, radyoaktif maddeye değmeme, kimyasal bağların kopması, filizlenmenin gecikmesi, sterilize yiyeceğin buzdolabı olmadan yıllarca saklanması, önceden oluşan zehrin kalması, ABD'de etikette Radura işareti.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -646,3 +670,10 @@ yerel GPU (RTX 4060), 5,0 dk, 6 işçi; -14,2 LUFS, tepe -1,9 dBFS; 51 MB, 54,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 154,8 Hz, -%4,2), aralık 10,68 yt (anlatım 13,37) → geçti.
 - Yeni model: modeller/bardak.py (oluklu kadeh, vazo, kase, sürahi, morötesi lamba, antika dolabı, cam atölyesi, cam atom ağı, kırık cam, radyum rakamlı saat; biçimler temsili). doz.insan'a `eller` parametresi eklendi. Still kontrolü 3 tur: cam kenarındaki dişli iz, dolapta panele giren kase ve atölyenin turuncu ışığı düzeltildi.
 yerel GPU (RTX 4060), ~5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 48 MB, 54,5 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 27 kare, 7 tabaka): parlama en çok %0,01, sıçrama en çok %15,3; düzeltme gerekmedi
+- isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (açılış kalıbı: günlük nesne + merak sorusu): ElevenLabs ana kayıt 9JylGlqDiCSTRGuABAuu (eleven_v4, Can Seçkin, 'tr').
+- Açılış cümlesi (5 aday, ses üretiminden ÖNCE puanlandı): kullanılan 10/10; diğerleri (b) 9, (f) 8, (c) 8, (a) 7.
+- Haftalık ders: ilk karede somut nesne ve büyük yazıyla soru.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 153,1 Hz, -%3,1), aralık 10,68 yt (anlatım 13,78) → geçti.
+- Yeni model: modeller/isinlama.py (çilek, koli, bant, ışınlama odası, üç ışın, bakteri, küf, zehir, patates, steril poşet, Radura etiketi, raf; biçimler temsili). Still kontrolü 2 tur: kadrajı kapatan ön direk, boş başlık kutusu, kesilen etiket ve fazla büyük çilek düzeltildi.
+yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 sn, 1080×1920, 60 fps; Analiz (2 sn aralıklı 27 kare, 7 tabaka): parlama en çok %0,01, sıçrama en çok %15,2; düzeltme gerekmedi
