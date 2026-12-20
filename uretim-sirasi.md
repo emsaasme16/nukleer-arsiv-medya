@@ -47,4 +47,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Dünyada kaç nükleer reaktör çalışıyor? (IAEA PRIS, 419 reaktör) -> dunyada-kac-nukleer-reaktor-calisiyor.mp4 (yerel üretici, 2026-12-20T00:39Z)
 - STOKTA: Voyager'ın pili 49 yıldır nasıl çalışıyor? (uzayda nükleer pil, plütonyum-238) -> voyager-pili-49-yildir-nasil-calisir.mp4 (yerel üretici, 2026-12-20T10:31Z)
 - STOKTA: Reaktör suyu neden mavi parlar? (Çerenkov ışıması) -> reaktor-suyu-neden-mavi-parlar.mp4 (yerel üretici, 2026-12-20T10:31Z)
-- ÜRETİLİYOR: Denizaltı tek yakıtla Dünya'yı kaç kez dolaşır? (deniz reaktörleri) -> denizalti-tek-yakitla-dunyayi-kac-kez-dolasir.mp4 (yerel üretici, 2026-12-20T10:31Z)
+- STOKTA: Denizaltı tek yakıtla Dünya'yı kaç kez dolaşır? (deniz reaktörleri) -> denizalti-tek-yakitla-dunyayi-kac-kez-dolasir.mp4 (yerel üretici, 2026-12-20T10:31Z)
