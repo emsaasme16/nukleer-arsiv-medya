@@ -7,34 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 36. cernobil-reaktoru-neden-farkliydi.mp4 (58,40 sn)
-
-**YouTube başlığı:** Çernobil'in 12 metrelik kalbi neden farklıydı? #Shorts
-
-**YouTube açıklaması:**
-Çernobil tipi reaktörün (RBMK) kalbi, OECD Nükleer Enerji Ajansı'na göre yaklaşık 7 metre yüksekliğinde ve 12 metre çapında bir grafit kütlesiydi. Batı'daki çoğu reaktörde aynı su hem yakıtı soğutur hem de nötronları yavaşlatır; su buharlaşınca zincir zayıflar. RBMK'da ise yavaşlatma işini grafit yapar. Dünya Nükleer Birliği'ne (WNA) göre su buhara dönse bile grafit yerinde kalır ve zincir sürer; buhar sudan daha az nötron yuttuğu için zincir güçlenebilir. Kazadan sonra bu tip reaktörlerin tasarımı önemli ölçüde değiştirildi. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Dünya Nükleer Birliği (WNA), "RBMK Reactors": https://world-nuclear.org/information-library/appendices/rbmk-reactors
-- OECD Nükleer Enerji Ajansı (NEA), "Chernobyl: Chapter I. The site and accident sequence": https://oecd-nea.org/jcms/pl_28271/chernobyl-chapter-i-the-site-and-accident-sequence
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Chernobyl Nuclear Power Plant Accident": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-chernobyl-nuclear-power-plant-accident
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Çernobil'in reaktör kalbi 12 metre genişliğinde bir grafit kütlesiydi. Batı'daki çoğu reaktörde su giderse zincir zayıflar. Çernobil tipinde ise grafit yerinde kalır ve zincir sürer. Kaynaklar: Dünya Nükleer Birliği (WNA), OECD Nükleer Enerji Ajansı (NEA). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- OECD-NEA, "Chernobyl: Chapter I" (2026-12-20 açıldı ve okundu): "The core itself is about 7 m high and about 12 m in diameter."; "if the power increases or the flow of water decreases, there is increased steam production in the fuel channels, so that the neutrons that would have been absorbed by the denser water will now produce increased fission in the fuel."
-- WNA, "RBMK Reactors" (2026-12-20 açıldı ve okundu): "in its own vertical pressure tube or channel about 7 m long"; "excess steam generation reduces the slowing of neutrons necessary to sustain the nuclear chain reaction."; "as the moderator remains intact the nuclear chain reaction continues."; "water is both a more efficient coolant and a more effective neutron absorber than steam".
-- NRC, "Backgrounder on Chernobyl Nuclear Power Plant Accident" (2026-12-20 açıldı ve okundu): "The Chernobyl reactors, called RBMKs, were high-powered reactors that used graphite to help maintain the chain reaction and cooled the reactor cores with water."
-
----
-
 ## 37. kontrol-odasi-acik-vanayi-neden-gormedi.mp4 (54,98 sn)
 
 **YouTube başlığı:** Gösterge kapalı dedi, vana açıktı: 28 Mart 1979 #Shorts
