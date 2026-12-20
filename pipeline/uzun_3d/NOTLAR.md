@@ -214,3 +214,6 @@ KALITE=2 test sonuçları (2026-12-12, ayrıntı `ornek/kalite-testi/RAPOR.md`):
 4 süreçte ≈ 3,6 saat; Bölüm 2 1440p ortalama 67,5 sn/kare/süreç (yakın demet 180 sn'ye kadar) → 10 dk bölüm bu makinede
 ≈ 84 saat, tek oturumda bitmez (yerel GPU önerilir). 1440p crf 18 ≈ 18 Mb/s: uzun bölüm 95 MB'a sığmaz; tam kaliteli
 mp4 `split -b 90M -d -a 2 x.mp4 x.mp4.part` ile parçalanıp yerelde `cat x.mp4.part* > x.mp4` ile birleştirilir.
+
+modeller/voyager.py (2026-12-20): arac(S,T,sicak,cihaz,manyeto), rtg_yer(i), rtg_kesit(S,T,t,isi,akim). Uzayda genis los dolgu parcaciklari
+yalniz S.parca_maskesiz=True ile; aksi halde parcaciklar birbirini keser ve gokyuzunde keskin yay kenarlari cikar.
