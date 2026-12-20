@@ -53,7 +53,7 @@ def havuz(S, t=0.0, k=1.0, su_ust=False):
         S.add(("cr_kusak%.1f" % y, lambda y=y: m_torus(3.58, 0.05, 96, 8)), TRS((0, y, 0)), CELIK)
     kalp(S, t, k)
     if su_ust:
-        S.add(BOX, TRS((0, 7.3, 0), s=(7.4, 0.02, 7.4)), Mat(srgb((16, 70, 120)), 0.55, 0.0, pat="su", scale=1.1, alpha=0.18, cast=False))
+        # su yuzeyi duzlemi yok: saydam duzlem derinlik yazip alttaki mavi isimayi (parcacik) siliyor
         S.add(("cr_platform", lambda: m_lathe([(3.6, 7.7), (3.6, 8.1), (3.75, 8.16), (9.0, 8.16)], 96)), TRS((0, 0, 0)), Mat(srgb((92, 98, 104)), 0.9, pat="beton", scale=0.5))
         for y in (8.75, 9.25):
             S.add(("cr_kork%.2f" % y, lambda: m_torus(4.0, 0.03, 96, 8)), TRS((0, y, 0)), CELIK)
