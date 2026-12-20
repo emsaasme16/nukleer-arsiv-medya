@@ -146,7 +146,7 @@ def kumsal(S, t, kisi=True, semsiyeler=True, aksam=0.0):
         insan(S, TRS((11.5, -0.1, -8.5), ry(1.2)), ust=srgb((110, 150, 120)), alt=srgb((210, 200, 180)), sac=sac, yuru=t * 1.7 + 2)
 
 
-def insan(S, T, ust=(0.5, 0.5, 0.5), alt=(0.1, 0.12, 0.2), sac=(0.05, 0.03, 0.02), yuru=0.0, onluk=False, kollar=1.0):
+def insan(S, T, ust=(0.5, 0.5, 0.5), alt=(0.1, 0.12, 0.2), sac=(0.05, 0.03, 0.02), yuru=0.0, onluk=False, kollar=1.0, uzun_kol=False):
     """sivil insan figuru (1,75 m): baretsiz, sacli, kol ve bacak eklemli; yumusak kapsul bicimleri."""
     ten = Mat(srgb((196, 154, 124)), 0.75)
     u, a = Mat(ust, 0.92, pat="kagit", scale=5.0), Mat(alt, 0.92, pat="kagit", scale=5.0)
@@ -172,8 +172,8 @@ def insan(S, T, ust=(0.5, 0.5, 0.5), alt=(0.1, 0.12, 0.2), sac=(0.05, 0.03, 0.02
         el = dir_ + np.array([0.0, -0.25, 0.1 + 0.16 * side])
         S.add(SPH, T @ TRS(tuple(om), s=(0.062, 0.060, 0.062)), kol)
         S.add(CYL, T @ align(om, dir_, 0.052), kol)
-        S.add(SPH, T @ TRS(tuple(dir_), s=0.048), kol if onluk else ten)
-        S.add(CYL, T @ align(dir_, el, 0.04), kol if onluk else ten)
+        S.add(SPH, T @ TRS(tuple(dir_), s=0.048), kol if (onluk or uzun_kol) else ten)
+        S.add(CYL, T @ align(dir_, el, 0.04), kol if (onluk or uzun_kol) else ten)
         S.add(SPH, T @ TRS(tuple(el), s=(0.04, 0.055, 0.045)), ten)
     S.add(CYL, T @ TRS((0, 1.54, 0.0), s=(0.05, 0.12, 0.05)), ten)
     S.add(SPH, T @ TRS((0, 1.67, 0.008), s=(0.085, 0.115, 0.1)), ten)
