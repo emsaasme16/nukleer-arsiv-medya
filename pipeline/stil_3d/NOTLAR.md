@@ -152,3 +152,9 @@ Kare süresi: bulut denizi + uçak 11-16 sn / kare (KALITE=2, 4 alt örnek); 60 
   numaralı merdiven ve tambur sismograf: `render_ines_3d.py`.
 - Kapanış sesi: anlatım perdesi ~157-163 Hz olduğunda V1 (141 Hz) sınırı tutmuyor; V2 (kullanilmis-yakitta-yuzde-90 videosunun v2
   kaydı, 148 Hz) kullanıldı.
+
+## Havuz ve denizaltı sahneleri (2026-12-20)
+- Saydam yüzey derinlik yazar: arkasında kalan parçacık ışıması (kind=0) silinir ya da çizgiyle kesilir. Işıma camın önüne konur; havuzda su yüzeyi düzlemi kullanılmaz.
+- Geniş deniz tabanında ssao=0 ve pat="beton" kullan; ssao ile "toprak" deseni birlikte siyah kırıklar çıkardı.
+- Poppins'te "→" yok (kutu çıkar); ekran yazısında ok kullanma.
+- Yeni modeller: uzun_3d/modeller/cerenkov.py (havuz kalbi, uçak, şok konisi, su molekülleri), denizalti.py (gövde, kesit, reaktör, türbin, dizel).
