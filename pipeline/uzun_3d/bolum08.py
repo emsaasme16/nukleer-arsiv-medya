@@ -1558,7 +1558,7 @@ def _worker(args):
     i0, i1, pth = args
     sys.path.insert(0, HERE)
     import importlib
-    m = importlib.import_module("bolum07")
+    m = importlib.import_module("bolum08")
     first = np.ascontiguousarray(m.frame(i0 / FPS))
     h, w = first.shape[:2]
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "%dx%d" % (w, h),
