@@ -7,34 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 31. bir-gram-fuzyon-yakiti-kac-litre-petrol.mp4 (47,5 sn)
-
-**YouTube başlığı:** 1 gram füzyon yakıtı kaç litre petrole eşit? #Shorts
-
-**YouTube açıklaması:**
-ABD Enerji Bakanlığı'na (DOE) göre yalnızca 1 gram döteryum-trityum yakıtının füzyonla açığa çıkardığı enerji, yaklaşık 2.400 galon (≈ 9.000 litre) petrolün enerjisine eşit. Döteryum ve trityum çekirdekleri birleşince helyum ve hızlı bir nötron çıkar. Güneş de enerjisini füzyondan alır. Ama elementlerin çoğu ancak bir yıldızın içinde birleşir; Dünya'da yakıtın çok sıcak bir plazmaya dönüştürülmesi ve tokamak adı verilen simit biçimli makinede manyetik alanla tutulması gerekir. Trityum ise doğada nadirdir ve yarılanma ömrü yaklaşık 12 yıldır. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), "DOE Explains...Deuterium-Tritium Fusion Fuel": https://www.energy.gov/science/doe-explainsdeuterium-tritium-fusion-fuel
-- ABD Enerji Bakanlığı (DOE), "DOE Explains...Fusion Energy Science": https://www.energy.gov/science/doe-explainsfusion-energy-science
-- ABD Enerji Bakanlığı (DOE), "DOE Explains...Tokamaks": https://www.energy.gov/science/doe-explainstokamaks
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu kapta yalnızca 1 gram füzyon yakıtı var. Ama enerjisi yaklaşık 9.000 litre petrole eşit. Peki evimizde neden füzyon elektriği yok? Çünkü yakıtı çok sıcak bir plazmaya çevirip mıknatıslarla bir kabın içinde tutmak gerekiyor. Kaynak: ABD Enerji Bakanlığı (DOE). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- DOE, "DOE Explains...Deuterium-Tritium Fusion Fuel" (2026-12-19 energy.gov'dan açıldı ve okundu): "The fusion energy released from just 1 gram of deuterium-tritium fuel equals the energy from about 2,400 gallons of oil." (2.400 ABD galonu = 9.085 litre); "When deuterium and tritium fuse, they create a helium atom, which has two protons and two neutrons, and an energetic neutron."; "But most elements will not fuse unless they are in the interior of a star."; "Tritium is not common. It is a radioactive isotope that decays relatively quickly, with a 12-year half-life. It is rare in nature and not immediately available for use in potential power plants."
-- DOE, "DOE Explains...Fusion Energy Science": "Fusion occurs when two nuclei combine to form a new nucleus. This process occurs in our Sun and other stars. Creating conditions for fusion on Earth involves generating and sustaining a plasma. Plasmas are gases that are so hot that electrons are freed from atomic nuclei."
-- DOE, "DOE Explains...Tokamaks": "A tokamak is a machine that confines a plasma using magnetic fields in a donut shape that scientists call a torus."
-
----
-
 ## 32. nukleer-kaza-olceginde-bir-basamak-kac-kat.mp4 (44,5 sn)
 
 **YouTube başlığı:** Nükleer kaza ölçeğinde bir basamak kaç kat? #Shorts
