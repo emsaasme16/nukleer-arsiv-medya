@@ -41,6 +41,12 @@ def hav(u, t, e0, e1, g0, g1=None, fov=52, k=1.0, ust=False, dur=3.0, ek=None):
     ce.havuz(S, t, k, ust)
     if ust:
         S.light((3.0, 12.5, 5.0), 14.0, (0.85, 0.9, 1.0), 0.8)
+        q = sm(u / dur)                      # su yuzeyinin hemen ustunde, bakis isini boyunca kalbin mavi isimasi
+        e = np.array(e0) * (1 - q) + np.array(e1) * q
+        for yk, bo, al in ((1.0, 4.2, 0.50), (1.2, 7.5, 0.26)):
+            h = np.array([0.0, yk, 0.0])
+            f = (7.6 - e[1]) / (h[1] - e[1])
+            S.particle(tuple(e + (h - e) * f), bo * f, (0.16, 0.55, 1.0, al * (1 + 0.04 * math.sin(t * 2.3))), kind=0, add=True)
     else:
         rk.su_kabarcik(S, t, (0, 2.4, 0), 3.0, n=70, seed=4, size=0.022, speed=0.10)
     if ek:
