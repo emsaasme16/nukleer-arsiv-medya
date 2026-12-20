@@ -82,7 +82,7 @@ def mat_kap(S, T, **kw):
         yakit.REAKTOR_CELIK = old
 
 
-def kab_sahne(t, cam, cut=0.0, kor=0.0, isik=1.0):
+def kab_sahne(t, cam, cut=0.0, kor=0.0, isik=1.0, on=0.0):
     """koruma kabi icinde reaktor kabi: beton kuyu (kalkan), kapak nozullari, dort sicak/soguk bacak borusu
     kabdan disari uzanir. cut>0: kabin on yarisi kesik, cekirdek ici gorunur (kor: cekirdek isimasi)."""
     S = Sahne()
@@ -95,7 +95,15 @@ def kab_sahne(t, cam, cut=0.0, kor=0.0, isik=1.0):
     S.shadow_box = ((0, 5, 0), 12.0)
     mat_kap(S, TRS((0, 0, 0)), cut=cut, head=True)
     if cut > 0:
-        yakit.core(S, TRS((0, 1.6, 0)), lod=1, glow=kor)
+        if on > 0:                                           # mat boyali demetler: karanlikta da okunur cekirdek
+            for k, (x, z) in enumerate(yakit.core_positions()):
+                c = ((150, 146, 138), (128, 125, 119))[(int(round(x / 0.217)) + int(round(z / 0.217))) % 2]
+                S.add(BOX, TRS((x, 3.6, z), s=(0.200, 4.0, 0.200)),
+                      Mat(srgb(c), 0.75, 0.0, emi=(0.07 + 0.10 * kor, 0.062 + 0.06 * kor, 0.052 + 0.02 * kor)))
+                for y in (1.7, 2.5, 3.3, 4.1, 4.9, 5.55):
+                    S.add(BOX, TRS((x, y, z), s=(0.212, 0.06, 0.212)), Mat(srgb((120, 126, 132)), 0.6, 0.2))
+        else:
+            yakit.core(S, TRS((0, 1.6, 0)), lod=1, glow=kor)
     kontrol.kalkan(S, np.eye(4), cut=1.0 if cut > 0 else 0.6, ri=3.4, ro=5.2, h=9.5, y0=-2.6)
     for k in range(4):                                       # bacak borulari: nozuldan disari, sonra asagi
         a = math.pi / 4 + k * math.pi / 2
@@ -122,6 +130,9 @@ def kab_sahne(t, cam, cut=0.0, kor=0.0, isik=1.0):
         S.light(p, 14.0, (1.0, 0.97, 0.9), 0.7 * isik)
     if cut > 0 and kor > 0:
         S.light((0, 4.0, 1.2), 3.0, (1.0, 0.6, 0.3), 1.2 * kor)
+    if on > 0:                                               # on dolgu isigi (kesik kapta koyu cekirdek icin)
+        S.light((1.5, 6.0, 7.5), 12.0, (0.9, 0.95, 1.0), 2.2 * on)
+        S.light((-2.5, 3.0, 5.5), 9.0, (1.0, 0.85, 0.65), 1.6 * on)
     return ciz(S, cam, t)
 
 
