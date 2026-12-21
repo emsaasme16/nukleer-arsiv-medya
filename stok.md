@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 40. reaktor-suyu-neden-mavi-parlar.mp4 (55,5 sn)
-
-**YouTube başlığı:** Işık suda %75 hıza iner: reaktör neden mavi parlar? #Shorts
-
-**YouTube açıklaması:**
-Havuz tipi bir reaktörün suyu masmavi parlar, ama içinde lamba yoktur. Bu ışığın adı Çerenkov ışığı. Hiçbir şey boşluktaki ışık hızını aşamaz; fakat ABD Enerji Bakanlığı'na (DOE) göre ışık suda normal hızının %75'ine yavaşlar. Yakıttan çıkan yüklü parçacıklar suda bu yavaşlamış ışığı geçebilir. Geçerken su moleküllerini sarsar ve ses patlamasına benzeyen bir ışık dalgası bırakırlar. Dalga boyu kısa olduğu için gözümüz onu mavi ya da mor görür. Pavel Çerenkov bu ışığı 1934'te keşfetti; keşif 1958'de Nobel Ödülü getirdi. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), "Cherenkov Radiation Explained": https://www.energy.gov/ne/articles/cherenkov-radiation-explained
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Reaktörün suyu masmavi parlıyor, ama içinde tek bir lamba yok. Işık suda normal hızının %75'ine yavaşlar; yakıttan çıkan yüklü parçacıklar suda onu geçebilir ve ardında mavi bir iz bırakır. Kaynak: ABD Enerji Bakanlığı (DOE). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- DOE, "Cherenkov Radiation Explained" (2026-12-20 açıldı ve okundu): "happens when electrically charged particles, such as protons or electrons, travel faster than light in a clear medium like water"; "Light slows down to 75 percent of its normal speed when it travels through water. This allows the particles emitted from nuclear fuel to move faster than light in water."; "As these charged particles disrupt water molecules in their path, light particles, known as photons, are released"; "similar to the sonic boom"; "high frequency and short wavelength"; "first discovered in 1934 by Russian physicist Pavel Cherenkov"; "Nobel Prize in 1958" (Frank ve Tamm ile birlikte).
-
----
-
 ## 41. denizalti-tek-yakitla-dunyayi-kac-kez-dolasir.mp4 (56,8 sn)
 
 **YouTube başlığı:** Bir denizaltı tek yakıtla Dünya'yı 40 kez dolaşır mı? #Shorts
