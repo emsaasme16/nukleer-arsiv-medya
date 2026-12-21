@@ -53,3 +53,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Uranyumlu bardak neden yeşil parlar? (antikalarda radyoaktif madde) -> uranyumlu-bardak-neden-yesil-parlar.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
 - STOKTA: Işınlanmış yiyecek radyoaktif olur mu? (gıda ışınlama) -> isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (yerel üretici, 2026-12-20T18:33:35Z)
 - STOKTA: Nükleer atık 430 metre derine neden gömülür? (Onkalo, derin jeolojik depo; Bölüm 9) -> nukleer-atik-430-metre-derine-neden-gomulur.mp4 (yerel üretici, 2026-12-21T10:48Z)
+- ÜRETİLİYOR: Bir nükleer santral kaç kilometrekare kaplar? (santral alanı, güneş/rüzgar karşılaştırması) -> santral-kac-kilometrekare-kaplar.mp4 (yerel üretici, 2026-12-21T11:09Z)
