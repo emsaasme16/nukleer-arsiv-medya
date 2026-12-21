@@ -1,0 +1,7 @@
+# Bölüm 9 · Görüntü analizi (KALITE=2, 2560×1440)
+
+## Still kare turları (tam çizimden önce)
+- 1. tur (deneme + sahne 1-2) → düzeltilen: kesik borunun yanlış yarısı (kanister ve dik kap kesitleri), yumurta biçimli ve renkli taşlar (yassı, tek gri tona çekildi), disk/mantar gibi görünen ağaçlar (kaldırıldı), çekirdeği kapatan iç duvar, yazı tipinde olmayan ⅓ ve ⅛ işaretleri (1/3, 1/8), olimpik havuzu örten zemin plakası.
+- 2. tur (sahne 1-4, 33 kare) → düzeltilen: raf hücrelerinde gömülü kalan yakıt demetleri, görünmeyen bor levhalar, raf ışığının yaptığı parlak leke, fazla parlak havuz kenarı, gri top gibi görünen duman parçacıkları, tünel tavanından sarkan silindir (kutuya çevrildi; yükleme makinesi portal vince dönüştü), salon duvarları ve ön zeminin kapattığı havuz kesiti, s4_son'da kabın içinde kalan kamera, arabayı görmeyen kanal kamerası, köze fazla yakın kamera.
+- 3. tur (sahne 5-7 ve bitiş, 31 kare) → düzeltilen: bor levha ışıması ve köz parlaklığı azaltıldı, dolu havuzda yakıt yığını görünür kılındı (su yüzeyi saydamlaştı), havuz ve insanlar zemine gömülmeyecek şekilde yükseltildi, futbol sahası kamerasının bakış yönü, derin depo kesitini kapatan zemin plakası (kesitin önünden kaldırıldı, kaya bloğu genişletildi), kuru kap sahasına çok yakın tünel öncesi kamera.
+- Kalan: kamp sahnesinin zemini sade (kül ve taş, bitki yok); kaya kesiti şematik ve açık gri; insan figürleri sade.
