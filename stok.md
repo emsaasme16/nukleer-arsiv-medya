@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 38. dunyada-kac-nukleer-reaktor-calisiyor.mp4 (50,34 sn)
-
-**YouTube başlığı:** Dünyada 419 nükleer reaktör çalışıyor, ama yalnız 31 ülkede #Shorts
-
-**YouTube açıklaması:**
-Dünyada çalışan bütün nükleer reaktörleri bir ovaya dizsek 419 tane olurdu, ama hepsi yalnız 31 ülkede. Sayılar Uluslararası Atom Enerjisi Ajansı'nın (IAEA) reaktör veri tabanı PRIS'ten; inşaatı süren 76 reaktör daha var, 16 ülkede. Türkiye de ilk santralini kuran ülkelerden biri. Dünya Nükleer Birliği'ne (WNA) göre nükleer, dünya elektriğinin yaklaşık %9'unu üretiyor; 14 ülkede pay en az dörtte bir, Slovakya'da yaklaşık üçte iki. Sayılar 20 Aralık 2026'da kaynak sayfalarından okundu. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Uluslararası Atom Enerjisi Ajansı (IAEA), PRIS: https://pris-stats.iaea.org/
-- World Nuclear Association, "Nuclear Power in the World Today": https://world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #enerji #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Çalışan bütün reaktörleri bir ovaya dizsek 419 tane olurdu, ama hepsi yalnız 31 ülkede. İnşaatta 76 reaktör daha var; Türkiye de ilk santralini kuran ülkelerden biri. Kaynaklar: IAEA PRIS ve Dünya Nükleer Birliği. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #enerji #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- IAEA PRIS (2026-12-20 pris-stats.iaea.org'dan açıldı ve okundu): "In Operation 381 222 MW(e) Net Capacity 419 reactors 31 countries"; "Under Construction 79 738 MW(e) 76 reactors 16 countries"; "It contains information collected by the IAEA since 1969".
-- World Nuclear Association (2026-12-20 açıldı ve okundu): "Nuclear energy now provides about 9% of the world's electricity"; "Fourteen countries in 2025 produced at least one-quarter of their electricity from nuclear."; "Slovakia gets about two-thirds"; "Egypt and Turkey are constructing their first nuclear power plants."
-
----
-
 ## 39. voyager-pili-49-yildir-nasil-calisir.mp4 (56,5 sn)
 
 **YouTube başlığı:** 26 milyar km uzakta: 49 yıldır çalışan pil #Shorts
