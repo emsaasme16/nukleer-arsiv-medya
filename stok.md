@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 42. atomun-yaktigi-ilk-dort-ampul.mp4 (55,7 sn)
-
-**YouTube başlığı:** 4 ampul, 1951: atomdan gelen ilk elektrik #Shorts
-
-**YouTube açıklaması:**
-20 Aralık 1951'de Amerika'da, çölün ortasındaki bir binada dört ampul yandı. Her biri 200 watt'tı ve elektriği atomdan geliyordu. EBR-I adlı bu deney reaktöründe ısıyı su değil, sodyum ve potasyum karışımı sıvı metal taşıyordu. ABD Enerji Bakanlığı'na (DOE) göre burası, atomu bölerek kullanılabilir elektrik üreten ilk santraldi; sonra bütün tesisi aydınlatacak kadar elektrik üretti. 1954'te Rusya'daki Obninsk reaktörü şebekeye 5 megawatt verdi, 1955'te Borax-III küçük Arco kasabasını aydınlattı. EBR-I bugün bir müze. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), "9 Notable Facts About the World's First Nuclear Power Plant - EBR-I": https://www.energy.gov/ne/articles/9-notable-facts-about-worlds-first-nuclear-power-plant-ebr-i
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #tarih #bilim #elektrik #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-20 Aralık 1951: çölün ortasındaki bir binada dört ampul yandı ve elektrikleri atomdan geliyordu. Isıyı su değil, sıvı metal taşıyordu. O bina bugün bir müze. Kaynak: ABD Enerji Bakanlığı (DOE). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #tarih #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- DOE, "9 Notable Facts About the World's First Nuclear Power Plant - EBR-I" (2026-12-20 açıldı ve okundu): "On December 20, 1951, EBR-I became the first power plant to produce usable electricity through atomic fission. It powered four 200-watt lightbulbs and eventually generated enough electricity to light the entire facility."; "In 1954, Russia's Obninsk APS-1 provided 5 megawatts of electricity to the power grid"; Borax-III, 1955, Arco kasabası; sodyum-potasyum alaşımı; çöl; müze.
-
----
-
 ## 43. ilk-reaktor-neden-spor-salonundaydi.mp4 (54,6 sn)
 
 **YouTube başlığı:** 49 kişi, 1942: ilk reaktör spor salonundaydı #Shorts
