@@ -234,3 +234,12 @@ Beş videonun görüntüsü `pipeline/stil_3d/` ile 3D olarak yeniden üretildi;
 - Oynatma listesi: Nükleer Arşiv · Sezon 1.
 - Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 6; soldaki "Bölüm 8 · Yakında" kartını örtmesin diye video öğesi sağ üstte, abone öğesi sağ altta. Bölüm 6'nın bitiş ekranındaki video öğesi Bölüm 5'ten Bölüm 7'ye çevrildi.
 - Soru yorumu yazılmadı (2026-12-07 kararı).
+
+## Bölüm 8 uzun video (2026-12-21)
+
+- YouTube: https://youtu.be/kheeWOek41I · "Nükleer Santralde Bir Şey Ters Giderse Ne Olur? | Nükleer Arşiv Bölüm 8" · Herkese açık, Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 26 etiket. 2026-12-21 17:40, zamanlanmış görev (yoğun dönem), Claude in Chrome ile YouTube Studio'dan yüklendi (üst kalite, 7 parça birleştirildi, 611.923.372 bayt). İçerik kontrolü sürerken "Yine de yayınla" ile yayınlandı. Açıklama bolum-08/yayin.md.
+- Küçük resim: kucuk-resim-1.png ("BORU YIRTILIRSA?") yüklendi; Ayrıntılar sayfasında gözle doğrulandı.
+- Altyazı: bolum-08/altyazi-tr.srt normal yazımla geldi; 0,7 sn'den kısa satırlar birleştirildi (198 → 189), Diller sayfasında "Manuel olarak yükle" → "Zamanlama ile" ile yüklendi, düzenleyicide ilk satırlar doğrulandı, "Türkçe altyazılar yayınlandı" bildirimi göründü.
+- Oynatma listesi: Nükleer Arşiv · Sezon 1.
+- Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 7; soldaki "Bölüm 9 · Yakında" kartını örtmesin diye video öğesi sağ üstte, abone öğesi sağ altta. Bölüm 7'nin bitiş ekranındaki video öğesi Bölüm 6'dan Bölüm 8'e çevrildi.
+- Soru yorumu yazılmadı (2026-12-07 kararı).
