@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 37. kontrol-odasi-acik-vanayi-neden-gormedi.mp4 (54,98 sn)
-
-**YouTube başlığı:** Gösterge kapalı dedi, vana açıktı: 28 Mart 1979 #Shorts
-
-**YouTube açıklaması:**
-28 Mart 1979, sabah 4 suları. Three Mile Island santralinde basınçlandırıcının tepesindeki vana açıldı ve basınç düştüğünde kapanması gerekirken açık takılı kaldı. ABD Nükleer Düzenleme Kurulu'na (NRC) göre kontrol odasındaki göstergeler vanayı kapalı gösteriyordu; soğutma suyu ise buhar olarak dışarı akıyordu. Kalpteki su seviyesini gösteren bir cihaz da yoktu. Görevliler kalbin suyla kaplı olduğunu sanarak su akışını kıstı, kalp aşırı ısındı ve kısmen eridi. Kazadan sonra operatör eğitimi yenilendi, göstergeler iyileştirildi. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Nükleer Düzenleme Kurulu (NRC), "Backgrounder on the Three Mile Island Accident": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-the-three-mile-island-accident
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Saat sabahın dördü. Kontrol odasındaki gösterge "vana kapalı" diyor, ama vana açık. 28 Mart 1979, Three Mile Island: görevliler panele baktı, panel gerçeği göstermedi. Kaynak: ABD Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, "Backgrounder on the Three Mile Island Accident" (2026-12-20 nrc.gov'dan açıldı ve okundu): "The valve should have closed when the pressure fell to proper levels, but it became stuck open. Instruments in the control room, however, indicated to the plant staff that the valve was closed."; "unaware that cooling water in the form of steam was pouring out"; "there was no need for a water-level instrument to show whether water in the vessel covered the core"; "the water level in the pressure vessel dropped and the core overheated"; "revamping operator training and staffing requirements, followed by improved instrumentation".
-
----
-
 ## 38. dunyada-kac-nukleer-reaktor-calisiyor.mp4 (50,34 sn)
 
 **YouTube başlığı:** Dünyada 419 nükleer reaktör çalışıyor, ama yalnız 31 ülkede #Shorts
