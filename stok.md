@@ -7,34 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 41. denizalti-tek-yakitla-dunyayi-kac-kez-dolasir.mp4 (56,8 sn)
-
-**YouTube başlığı:** Bir denizaltı tek yakıtla Dünya'yı 40 kez dolaşır mı? #Shorts
-
-**YouTube açıklaması:**
-Bugünün nükleer denizaltıları tek bir yakıt yüklemesiyle 1 milyon milden (yaklaşık 1,6 milyon km) fazla yol gidebiliyor. Bu, Dünya'nın çevresinin yaklaşık 40 katı. ABD Enerji Bakanlığı'na (DOE/NNSA) göre ilk denizaltı reaktörünün kalbi yaklaşık 62.000 mil (100.000 km), yani iki buçuk tur dayanıyordu. Gövdenin içindeki basınçlı su reaktöründe uranyum bölünür, ısı buhar üretir, buhar türbini, türbin de pervaneyi çevirir. Reaktör hava istemediği için denizaltı uzun süre yüzeye çıkmadan yol alabilir. Dünya Nükleer Birliği'ne göre çoğu denizaltıda yeni kalpler 30-40 yıl dayanacak şekilde tasarlanıyor. Tur sayısı, mesafenin yaklaşık 40.000 km'lik Dünya çevresine bölünmesiyle hesaplandı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE/NNSA), "Powering the Navy": https://www.energy.gov/nnsa/powering-navy
-- Dünya Nükleer Birliği (WNA), "Nuclear-Powered Ships": https://world-nuclear.org/information-library/non-power-nuclear-applications/transport/nuclear-powered-ships
-- NASA, "Facts About Earth": https://science.nasa.gov/earth/facts/
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Tek bir yakıt yüklemesi, Dünya'nın çevresini 40 kez dolaşacak kadar yol demek. Oysa ilk nükleer denizaltıda bu yalnız iki buçuk turdu. Kaynaklar: ABD Enerji Bakanlığı (DOE/NNSA), Dünya Nükleer Birliği (WNA), NASA. Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- DOE/NNSA, "Powering the Navy" (2026-12-20 açıldı ve okundu): "the first submarine core endurance was about 62,000 miles; today, submarine and aircraft carrier cores have an endurance of over 1 million miles."
-- WNA, "Nuclear-Powered Ships" (2026-12-20 açıldı ve okundu): ilk nükleer denizaltı 1955'te denize açıldı; "powered by single pressurized water reactors"; "new cores are designed to last ... 30-40 years (over 1.5 million kilometres) in most submarines".
-- NASA, "Facts About Earth" (2026-12-20 açıldı ve okundu): ekvator çapı 12.756 km. Hesap: çevre ~40.074 km; 1,6 milyon / 40.074 ≈ 40 tur; 100.000 / 40.074 ≈ 2,5 tur.
-
----
-
 ## 42. atomun-yaktigi-ilk-dort-ampul.mp4 (55,7 sn)
 
 **YouTube başlığı:** 4 ampul, 1951: atomdan gelen ilk elektrik #Shorts
