@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 47. santral-kac-kilometrekare-kaplar.mp4 (48,6 sn)
-
-**YouTube başlığı:** Bir nükleer santral kaç kilometrekare kaplar? #Shorts
-
-**YouTube açıklaması:**
-Amerikan Enerji Bakanlığı'na (DOE) göre ABD'de 1.000 megavatlık tipik bir nükleer santral, çalışmak için 1 mil kareden biraz fazla (yaklaşık 2,6 km²) alana ihtiyaç duyar. Nükleer Enerji Enstitüsü'ne (NEI) göre aynı elektriği üretmek için güneş santrali 75 kat, rüzgar çiftliği 360 kat daha fazla alan ister. Bakanlık aynı gücü 3 milyondan fazla güneş paneline ya da 430'dan fazla rüzgar türbinine denk sayıyor; bu sayılarda kapasite faktörü hesaba katılmadı. Farkın kaynağı yakıt: nükleer yakıtın enerji yoğunluğu, geleneksel kaynakların yaklaşık 1 milyon katı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Enerji Bakanlığı (DOE), "3 Reasons Why Nuclear is Clean and Sustainable": https://www.energy.gov/ne/articles/3-reasons-why-nuclear-clean-and-sustainable
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #nükleerenerji #güneşenerjisi #rüzgarenerjisi #enerji #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bir nükleer santral yaklaşık 2,6 km²'ye sığıyor. Aynı elektrik için güneş 75 kat, rüzgar 360 kat daha fazla alan ister. Kaynak: Amerikan Enerji Bakanlığı (DOE). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #nükleerenerji #enerji #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan bilgiler:**
-- DOE Nükleer Enerji Ofisi makalesi (31 Mart 2021, Haziran 2022 güncellemesi; 2026-12-21 açıldı ve okundu): 1.000 MW'lık tipik ABD santralinin 1 mil kareden biraz fazla alana ihtiyacı; NEI'ye göre rüzgar 360 kat, güneş PV 75 kat daha fazla alan; 3 milyondan fazla güneş paneli ya da 430'dan fazla rüzgar türbini (kapasite faktörü dahil değil); nükleer yakıtın enerji yoğunluğunun geleneksel kaynakların yaklaşık 1 milyon katı olması.
-
----
-
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
