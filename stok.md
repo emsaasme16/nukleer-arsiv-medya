@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 44. uranyumlu-bardak-neden-yesil-parlar.mp4 (54,5 sn)
-
-**YouTube başlığı:** Camında uranyum var: bu bardak neden yeşil parlıyor? #Shorts
-
-**YouTube açıklaması:**
-Bu bardağın camında uranyum var, ama onu parlatan şey radyasyon değil. Uranyum, gözümüzün görmediği morötesi ışığı alır ve yeşil ışık olarak geri verir; lamba kapanınca parlama da biter. ABD Çevre Koruma Ajansı'na (EPA) göre cam ustaları yüzlerce yıl boyunca, yalnızca renk için cama az miktarda uranyum kattı. Yaydığı radyasyon çok düşük, yine de bu bardaktan su içilmez: cam ufalanırsa parçacıkları yutulabilir. Eski saatlerin parlayan rakamlarında ise radyum vardı ve onlar karanlıkta kendiliğinden parlıyordu. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Çevre Koruma Ajansı (EPA), RadTown, "Radioactivity in Antiques": https://www.epa.gov/radtown/radioactivity-antiques
-
-Devamı kanalda.
-
-#NükleerArşiv #uranyum #nükleer #radyasyon #antika #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Camında uranyum olan bardak morötesi ışıkta yeşil parlar, ama sebebi radyasyon değil. Eski saatler ise kendi ışığını üretirdi. Kaynak: ABD Çevre Koruma Ajansı (EPA). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #uranyum #nükleer #bilim #antika #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan bilgiler:**
-- EPA RadTown, "Radioactivity in Antiques" (2026-12-20 açıldı ve okundu): uranyumlu cam, yüzlerce yıl boyunca renk için az miktarda uranyum, morötesi ışıkta yeşil parlama, çok düşük radyasyon, sağlam antikaların genellikle sağlık riski oluşturmaması, yiyecek ve içecek için kullanmama, ufalanma ve yutma, saatlerde radyum.
-
----
-
 ## 45. isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (53,6 sn)
 
 **YouTube başlığı:** Bu çilekler radyasyondan geçti: artık radyoaktif mi? #Shorts
