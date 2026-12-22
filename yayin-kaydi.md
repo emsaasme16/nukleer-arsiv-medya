@@ -257,3 +257,12 @@ Beş videonun görüntüsü `pipeline/stil_3d/` ile 3D olarak yeniden üretildi;
 - Oynatma listesi: Nükleer Arşiv · Sezon 1.
 - Bitiş ekranı: "1 video, 1 abone" şablonu, video öğesi Bölüm 7; soldaki "Bölüm 9 · Yakında" kartını örtmesin diye video öğesi sağ üstte, abone öğesi sağ altta. Bölüm 7'nin bitiş ekranındaki video öğesi Bölüm 6'dan Bölüm 8'e çevrildi.
 - Soru yorumu yazılmadı (2026-12-07 kararı).
+
+## Bölüm 9 uzun video (2026-12-22)
+
+- YouTube: https://youtu.be/Yvrlq7C9A8w · "Kullanılmış Nükleer Yakıt Nereye Gider? | Nükleer Arşiv Bölüm 9" · Herkese açık, Eğitim, çocuklara özel değil, ücretli tanıtım yok, yapay zekâ kullanımı: Evet, 24 etiket. 2026-12-22 17:18, zamanlanmış görev (yoğun dönem), Claude in Chrome ile YouTube Studio'dan yüklendi (üst kalite, 6 parça birleştirildi, 544.760.113 bayt; içerik kontrolü sorunsuz bittikten sonra yayınlandı). Açıklama bolum-09/yayin.md.
+- Küçük resim: kucuk-resim-1.png ("KÜLÜN İÇİNDE KÖZ") yüklendi; Ayrıntılar sayfasında gözle doğrulandı.
+- Altyazı: bolum-09/altyazi-tr.srt normal yazımla geldi; 0,7 sn'den kısa satırlar birleştirildi (174 → 166), Diller sayfasında "Manuel olarak yükle" → "Zamanlama ile" ile yüklendi, düzenleyicide ilk satırlar doğrulandı, "Türkçe altyazılar yayınlandı" bildirimi göründü.
+- Oynatma listesi: Nükleer Arşiv · Sezon 1.
+- Bitiş ekranı: Bölüm 8'in yerleşimi "En yeni videodan içe aktar" ile alındı (video öğesi sağ üstte, abone öğesi sağ altta), video öğesi Bölüm 8. Bölüm 8'in bitiş ekranındaki video öğesi Bölüm 7'den Bölüm 9'a çevrildi.
+- Soru yorumu yazılmadı (2026-12-07 kararı).
