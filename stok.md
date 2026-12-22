@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 46. nukleer-atik-430-metre-derine-neden-gomulur.mp4 (52,8 sn)
-
-**YouTube başlığı:** Nükleer atık 430 metre derine neden gömülür? #Shorts
-
-**YouTube açıklaması:**
-Finlandiya'daki Onkalo, kullanılmış nükleer yakıt için dünyanın ilk derin jeolojik deposu. Tüneller 400-430 metre derinde; bugün 10 kilometre tünel var, önümüzdeki yüzyılda 40 kilometre daha kazılacak. Uluslararası Atom Enerjisi Ajansı'na (IAEA) göre yakıt reaktörde 3-6 yıl kalır, çıktığında hem çok sıcak hem çok radyoaktiftir; önce havuzda soğutulur. Sonra paslanmaya dayanıklı bakır kaplara konur, kapların çevresi bentonit kiliyle sarılır, en dışta sağlam ana kaya vardır. Bu engeller atığı on binlerce, hatta milyonlarca yıl yalıtacak şekilde tasarlanır; atığın tehlikeli kaldığı süreden çok daha uzun. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- IAEA Bulletin, "A sustainable solution for spent fuel and high level waste disposal": https://www.iaea.org/bulletin/a-sustainable-solution-for-spent-fuel-and-high-level-waste-disposal
-- IAEA, "Finland's Spent Fuel Repository a 'Game Changer' for the Nuclear Industry": https://www.iaea.org/newscenter/news/finlands-spent-fuel-repository-a-game-changer-for-the-nuclear-industry-director-general-grossi-says
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #nükleeratık #Onkalo #Finlandiya #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Nükleer atık 430 metre derine gömülüyor: bakır kap, bentonit kil ve ana kaya. Finlandiya'daki Onkalo, dünyanın ilk derin deposu. Kaynak: Uluslararası Atom Enerjisi Ajansı (IAEA). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #nükleeratık #Onkalo #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan bilgiler:**
-- IAEA Bulletin (2026-12-21 açıldı ve okundu): yakıtın reaktörde 3-6 yıl kalması, çıkınca çok sıcak ve radyoaktif olması, önce havuzda soğutulması, ısı ve radyasyonun zamanla azalması, on binlerce-milyonlarca yıl yalıtım ve bunun tehlike süresinden uzun olması, Finlandiya'nın böyle bir depoyu devreye alan ilk ülke olması, 400-430 m derinlik, bugün 10 km tünel ve gelecek yüzyılda 40 km daha, bakır kap + bentonit kil + sağlam ana kaya.
-- IAEA haber, 26 Kasım 2020 (açıldı ve okundu): Onkalo'nun kullanılmış yakıt için dünyanın ilk derin jeolojik deposu olması.
-
----
-
 ## 47. santral-kac-kilometrekare-kaplar.mp4 (48,6 sn)
 
 **YouTube başlığı:** Bir nükleer santral kaç kilometrekare kaplar? #Shorts
