@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 43. ilk-reaktor-neden-spor-salonundaydi.mp4 (54,6 sn)
-
-**YouTube başlığı:** 49 kişi, 1942: ilk reaktör spor salonundaydı #Shorts
-
-**YouTube açıklaması:**
-2 Aralık 1942'de Chicago'da 49 kişi bir spor salonunda toplandı, ama ortada maç yoktu. Terk edilmiş bir stadyumun duvar tenisi salonunda, grafit bloklardan ve küçük uranyum disklerinden örülmüş dünyanın ilk nükleer reaktörü duruyordu. ABD Enerji Bakanlığı'na (DOE) göre yığını üç takım kontrol çubuğu tutuyordu: biri otomatik, biri acil durum için, üçüncüsü bir bilim insanının elinde. Saat 15.36'da zincirleme tepkime ilk kez kontrollü biçimde kendi kendine sürdü. Orada kimlerin olduğunu gösteren tek yazılı kayıt, kutlamada imzalanan bir şişe etiketi. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Enerji Bakanlığı (DOE), "10 Intriguing Facts About the World's First Nuclear Chain Reaction": https://www.energy.gov/ne/articles/10-intriguing-facts-about-worlds-first-nuclear-chain-reaction
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #atom #tarih #bilim #reaktör #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-2 Aralık 1942, Chicago: 49 kişi bir duvar tenisi salonunda dünyanın ilk nükleer reaktörünü izliyordu. Tek yazılı kayıt, imzalanmış bir şişe etiketi. Kaynak: ABD Enerji Bakanlığı (DOE). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #tarih #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan bilgiler:**
-- DOE, "10 Intriguing Facts About the World's First Nuclear Chain Reaction" (2026-12-20 açıldı ve okundu): 2 Aralık 1942, saat 3:36 p.m.; Chicago Üniversitesi'nin terk edilmiş Stagg Field stadyumunda duvar tenisi (squash) salonu; 49 bilim insanı; küçük uranyum diskleri içeren grafit bloklar; üç takım kontrol çubuğu (otomatik, acil durum, elle); katılanların çoğunun imzaladığı şarap şişesi etiketi tek yazılı kayıt.
-
----
-
 ## 44. uranyumlu-bardak-neden-yesil-parlar.mp4 (54,5 sn)
 
 **YouTube başlığı:** Camında uranyum var: bu bardak neden yeşil parlıyor? #Shorts
