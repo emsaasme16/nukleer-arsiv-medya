@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 45. isinlanmis-yiyecek-radyoaktif-olur-mu.mp4 (53,6 sn)
-
-**YouTube başlığı:** Bu çilekler radyasyondan geçti: artık radyoaktif mi? #Shorts
-
-**YouTube açıklaması:**
-Işınlanan yiyecek radyoaktif olmaz. Paketli ürün bir bant üzerinde ışınlama odasına girer; röntgen ışını, elektron demeti ya da gama ışını içinden geçer ama yiyecek radyoaktif maddeye hiç değmez. Işın, bakteri ve küf hücrelerindeki kimyasal bağları koparır. ABD Çevre Koruma Ajansı'na (EPA) göre ışınlama patatesin filizlenmesini geciktirir, tam sterilize edilen yiyecek de buzdolabı olmadan yıllarca saklanabilir. Bakterinin önceden bıraktığı zehri ise yok etmez. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- ABD Çevre Koruma Ajansı (EPA), RadTown, "Food Irradiation": https://www.epa.gov/radtown/food-irradiation
-
-Devamı kanalda.
-
-#NükleerArşiv #radyasyon #nükleer #gıda #çilek #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Çilekler radyasyondan geçti ama radyoaktif olmadı: ışın içinden geçer, orada kalmaz. Kaynak: ABD Çevre Koruma Ajansı (EPA). Bağlantı YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #radyasyon #nükleer #bilim #gıda #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan bilgiler:**
-- EPA RadTown, "Food Irradiation" (2026-12-20 açıldı ve okundu): yiyeceğin radyoaktif olmaması, üç ışın türü, radyoaktif maddeye değmeme, kimyasal bağların kopması, filizlenmenin gecikmesi, sterilize yiyeceğin buzdolabı olmadan yıllarca saklanması, önceden oluşan zehrin kalması, ABD'de etikette Radura işareti.
-
----
-
 ## 46. nukleer-atik-430-metre-derine-neden-gomulur.mp4 (52,8 sn)
 
 **YouTube başlığı:** Nükleer atık 430 metre derine neden gömülür? #Shorts
