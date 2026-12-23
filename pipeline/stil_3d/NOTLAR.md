@@ -164,3 +164,10 @@ Kare süresi: bulut denizi + uçak 11-16 sn / kare (KALITE=2, 4 alt örnek); 60 
 - Güçlü turuncu emisyon ton eşlemede sarıya kayar.
 - Kamera yolunun önünden geçen direk kadrajı bütünüyle kapatabilir; yalnız arka direği çiz.
 - Yeni modeller: uzun_3d/modeller/col.py, tarih.py, bardak.py, isinlama.py. `doz.insan` için `uzun_kol` ve `eller` parametreleri eklendi.
+
+## Saydam kap, mücevher ve vana sahneleri (2026-12-23)
+- Saydam cam/vücut içindeki parçacık (S.particle) silinir; ışıklı katı küre kullan (`render_teknesyum_3d.tane`).
+- `modeller/mucevher.py`: fasetli taş (`tas(S, T, goz, renk(k))`, k: 0 turuncu, 1 mavi), `yuzuk`, `dis`. Kameranın konumu (goz) verilmeli.
+- `render_turbin_hiz_3d.py`: türbin rotoru (`rotor`), buhar vanası kesiti (`buhar_vanasi`), kopan iletim hattı. `render_teknesyum_3d.py`: gama kamera odası, molibden üreteci, saydam vücut.
+- Görünen dönüş hızı kanat adımının yarısından az olmalı (kare başına), yoksa rotor geriye dönüyor gibi görünür.
+- `ck.hav` havuzunda kamera duvarın içinde (yarıçap < 3,6) kalmalı; dışarıdan bakınca kare kararır.
