@@ -184,7 +184,7 @@ def buhar_vanasi(S, T, kalk, t, akim=1.0, x_uz=6.5):
     kb = lambda key, pr, th: S.add(TB.mesh(key, lambda: B.m_kabuk(pr, th, *ar, 72)), T, VGOV)
     kb("bv_g", [(1.42 * math.cos(a), 0.12 + 1.22 * math.sin(a)) for a in np.radians(np.linspace(-53, 64, 28))] + [(0.62, 1.42)], 0.20)
     kb("bv_c", [(0.86, -4.6), (0.86, -0.85)], 0.18)
-    S.add(TB.mesh("bv_yuva", lambda: B.m_kabuk([(0.84, -0.98), (0.84, -0.66), (0.70, -0.60)], 0.16, *ar, 72)), T, KESIK)
+    S.add(TB.mesh("bv_yuva", lambda: B.m_kabuk([(0.84, -0.98), (0.84, -0.66), (0.70, -0.60)], 0.16, *ar, 72)), T @ TRS((0, 0, 0.02)), KESIK)
     # giris borusu (arka yari kabuk) + flans
     S.add(TB.mesh("bv_gir", lambda: TB._kabuk_x([(0.80, 0.0), (0.80, x_uz)], 0.16, math.pi / 2, 1.5 * math.pi)), T @ TRS((-x_uz - 1.18, 0.22, 0)), VGOV)
     S.add(TB.mesh("bv_fl", lambda: TB._kabuk_x([(1.04, 0.0), (1.04, 0.22)], 0.24, math.pi / 2, 1.5 * math.pi)), T @ TRS((-2.6, 0.22, 0)), VGOV)
@@ -218,6 +218,7 @@ def buhar_vanasi(S, T, kalk, t, akim=1.0, x_uz=6.5):
 
 def vana_sahne(u, t, e0, e1, g0, g1, kalk, akim, fov=48, iki=False):
     S = salon(((0, 0, 0), 9.0))
+    S.exposure = 0.92                                        # acik duvarli sahne: komsu planlarla parlaklik esit
     S.add(BOX, TRS((0, -4.75, 0), s=(60, 0.3, 60)), TB.ZEMIN)
     S.add(BOX, TRS((0, 8, -9), s=(60, 30, 0.4)), TB.DUVAR)
     for k in range(-4, 5):
