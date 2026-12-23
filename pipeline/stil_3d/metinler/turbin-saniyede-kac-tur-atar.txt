@@ -1,0 +1,11 @@
+[curious] Bu türbinin kanadı bir metreden uzun. Ama saniyede otuz tur atıyor.
+Amerikan Nükleer Düzenleme Kurulu'ndaki bir tasarım belgesine göre bu, dakikada bin sekiz yüz devir demek.
+Buhar önce yüksek basınç türbinine girer, sonra üç alçak basınç türbinine geçer.
+Hepsi aynı mile bağlı. Mil de jeneratörü döndürür.
+Peki elektrik hattı bir anda koparsa? Yük kalkar ve türbin hızlanmaya başlar.
+Hız yalnızca yüzde bir artınca, buhar vanaları kapanmaya başlar.
+Artış yüzde ona ulaşırsa, acil sistem buharın bütün yollarını keser.
+Vanaların kapanması ne kadar sürer? Saniyenin onda üçü.
+Bu sürede türbin yalnızca dokuz tur atar.
+Dev bir makineyi dizginleyen şey, bir saniyeden hızlı kapanan bu vanalar.
+[calm] Devamı kanalda. Takip et, kaçırma.
