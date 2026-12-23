@@ -55,5 +55,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Nükleer atık 430 metre derine neden gömülür? (Onkalo, derin jeolojik depo; Bölüm 9) -> nukleer-atik-430-metre-derine-neden-gomulur.mp4 (yerel üretici, 2026-12-21T10:48Z)
 - STOKTA: Bir nükleer santral kaç kilometrekare kaplar? (santral alanı, güneş/rüzgar karşılaştırması) -> santral-kac-kilometrekare-kaplar.mp4 (yerel üretici, 2026-12-21T11:09Z)
 - STOKTA: Nükleer santral türbini saniyede kaç tur atar? (Bölüm 6, türbin hızı ve hız koruması) -> turbin-saniyede-kac-tur-atar.mp4 (yerel üretici, 2026-12-23T18:31Z)
-- ÜRETİLİYOR: Hastanedeki bu madde neden 6 saatte kaybolur? (teknesyum-99m, nükleer tıp) -> hastanedeki-madde-neden-6-saatte-kaybolur.mp4 (yerel üretici, 2026-12-23T18:39Z)
+- STOKTA: Hastanedeki bu madde neden 6 saatte kaybolur? (teknesyum-99m, nükleer tıp) -> hastanedeki-madde-neden-6-saatte-kaybolur.mp4 (yerel üretici, 2026-12-23T18:39Z)
 - ÜRETİLİYOR: Mavi topaz reaktörde nasıl renklenir? (ışınlanmış mücevher taşı) -> mavi-topaz-reaktorde-nasil-renklenir.mp4 (yerel üretici, 2026-12-23T18:48Z)
