@@ -57,6 +57,30 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 5. reaktor-kapagindaki-oyuk-nasil-olustu.mp4 (46,4 sn)
+
+**YouTube başlığı:** 5 milyon dolarlık ceza: reaktör kapağındaki oyuk nasıl oluştu? #Shorts
+
+**YouTube açıklaması:**
+5 Mart 2002'de ABD'nin Ohio eyaletindeki Davis-Besse nükleer santralinde bakım ekibi, reaktör kabının kapağında Amerikan futbolu topu büyüklüğünde bir oyuk buldu. Amerikan Nükleer Düzenleme Kurulu'na (NRC) göre çatlaklardan sızan soğutma suyu buharlaştı, geride kalan borik asit zamanla çeliği aşındırdı. Oyuk bir kazaya yol açmadı, ama yakıtla çevre arasındaki üç engelden biri neredeyse delinecekti. Santral, kapak yenilenene kadar kapalı kaldı. Kurul, işletmeci şirkete 5 milyon dolardan fazla ceza kesti; bu, NRC tarihinin en büyük cezası. İnceleme ekibi 51 öneri hazırladı ve kapak denetimleri sıkılaştırıldı. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Improvements Resulting From Davis-Besse Incident": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-improvements-resulting-from-davis-besse-incident
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #reaktör #mühendislik #güvenlik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Reaktörün çelik kapağında top büyüklüğünde bir oyuk vardı, ama reaktör çalışıyordu. Suçlu: soğutma suyundaki borik asit. Kaza olmadı, ceza 5 milyon doları aştı. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #reaktör #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (Aralık 2024; 2026-12-24 açıldı ve okundu): "On March 5, 2002, maintenance workers at the Davis-Besse nuclear power plant in Oak Harbor, Ohio, discovered a football-sized void in the reactor vessel head."; "The near-failure of one of three barriers between the reactor fuel and the environment"; "The NRC fined FirstEnergy more than $5 million (the largest fine in NRC history)"; "The evaporating cooling water leaves boric acid deposits behind"; "The task force made 51 recommendations".
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -548,3 +572,10 @@ Render: yerel GPU (RTX 4060), 3,9 dk, 6 işçi, 37,8 MB, 1080×1920, 60 fps; -14
 - Still kontrolü 2 tur: kadrajdan taşan belge, kâğıt ve yıl karoları, simülatörde ön planı kaplayan baş, boş simülatör koltuğu, tavandaki koyu çerçeve izi düzeltildi. Ölçüm: oran %0,33, sıçrama %14,4. Son rötuş (göz tablosunun yeri, yıl karolarında ssao=0) kareyle görülmedi; analizde 33. ve 35. sn karelerine bak.
 - ElevenLabs kalan kredi: 99.548 karakter.
 Render: yerel GPU (RTX 4060), ~5 dk (kalemli üç dilim ikinci kez), 40 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,5 dBFS; Analiz (2 sn aralıklı 23 kare, 6 tabaka, 1 düzeltme turu): kopuk kalem ucu düzeltildi; kalan küçük kusur: figürler yüzsüz ve sade. Parlama kontrolü: geçti (oran %0,00, sıçrama %17,9; yazılar dahil ham karede 28,5. sn'de %21,3).
+- reaktor-kapagindaki-oyuk-nasil-olustu.mp4 (açılış kalıbı: somut nesne + ölçek + "ama"): ElevenLabs flow oDhA6yZpNno7e5WaBpm5, ana kayıt 00UjpkRvGAGM6k2Hc6pH (eleven_v4, Can Seçkin, 'tr'), 364 kredi; dinleme transkripti e6k406F9ziDVf75mZHCq, 243 kredi.
+- Açılış cümlesi (5 aday, ses üretiminden ÖNCE puanlandı): kullanılan "Bu çelik kapakta bir top büyüklüğünde oyuk vardı. Ama reaktör çalışmaya devam ediyordu." 10/10; diğerleri "Reaktörün kapağını ne yedi?" 9, "5 milyon dolarlık ceza bir oyuk yüzünden kesildi" 8, "Asit çelik bir kapağı delebilir mi?" 8, "2002'de bakım ekibi kapakta ne buldu?" 7.
+- Haftalık ders: ilk karede somut nesne (oyuk ve ölçek topu), açılışta "ama"; sayılar ekran yazısında ve ortada.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: ham kapanış 115,3 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 144,3 Hz, +%2,8), aralık 10,68 yt (anlatım 12,04) → geçti.
+- Yeni model: modeller/kapak.py (oyuklu çelik kubbe, sürücü boruları, asit birikintisi, büyüyen çelik kesiti) ve render_kapak_oyugu_3d.py; çelik kalınlığı ve oyuk biçimi temsili. Still kontrolü 3 tur: oyuğu kapatan borular, balon gibi birikinti, boncuk gibi sızıntı, kesitin arkasındaki siyah tümsek, kadraj dışı top ve taşan para yazısı düzeltildi. Ölçüm: oran %0,29, sıçrama %14,5.
+Render: yerel GPU (RTX 4060), 6,3 dk, 6 işçi, 39,9 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,3 dBFS; Analiz (2 sn aralıklı 23 kare, 6 tabaka): düzeltme gerekmedi; kalan küçük kusur: asit birikintisi çakıl taşı gibi görünüyor. Parlama kontrolü: geçti (oran en çok %0,01, sıçrama %16,6).
