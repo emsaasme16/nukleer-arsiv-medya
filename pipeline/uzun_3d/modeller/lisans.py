@@ -260,7 +260,7 @@ def kagit_yakin(t, k):
     v = norm((0.42, 0.75, 0.50))
     uc = np.array(uc)
     S.add(CYL, align(tuple(uc + 0.016 * v), tuple(uc + 0.19 * v), 0.0055), Mat(srgb((206, 150, 40)), 0.7))
-    S.add(("kalem_uc", lambda: m_lathe([(0.0, 0.0), (0.0055, 0.018)], 20)), TRS(tuple(uc)) @ align((0, 0, 0), tuple(v), 1.0), Mat(srgb((190, 160, 120)), 0.8))
+    S.add(("kalem_uc", lambda: m_lathe([(0.0, 0.0), (0.0055, 0.018)], 20)), TRS(tuple(uc)) @ align(tuple(-0.5 * np.asarray(v)), tuple(0.5 * np.asarray(v)), 1.0), Mat(srgb((190, 160, 120)), 0.8))
     S.add(CYL, align(tuple(uc + 0.19 * v), tuple(uc + 0.205 * v), 0.006), KIRM)
     return S
 
