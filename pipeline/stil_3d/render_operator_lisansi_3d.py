@@ -67,7 +67,7 @@ SHOTS = [(-1.0, sh_b1), (Z["ama"] - 0.1, sk.sh_nrc1), (Z["bir"] - 0.1, sh_k1), (
 
 
 def yazilar(img, t):
-    kutu(img, t, -1.0, Z["bir"] - 0.1, [("BU LİSANS 6 YIL GEÇERLİ", CYAN, 70, None), ("AMA TEK SANTRALDE", AMBER, 84, Z["ama"])])
+    kutu(img, t, -1.0, Z["bir"] - 0.1, [("BU LİSANS 6 YIL GEÇERLİ", CYAN, 70, None), ("AMA TEK SANTRALDE", AMBER, 84, None)])
     kutu(img, t, Z["bir"], Z["amer"] - 0.1, [("REAKTÖR KUMANDASINA", WHITE, 72, None), ("OTURMA LİSANSI", CYAN, 88, Z["kum"])])
     kutu(img, t, Z["amer"], Z["sonra"] - 0.1, [("NRC'YE GÖRE ÖNCE", WHITE, 70, None), ("YILLARCA DENEYİM", AMBER, 84, Z["aday"])])
     kutu(img, t, Z["sonra"], Z["sinav"] - 0.1, [("DERSLİK", WHITE, 74, None), ("SİMÜLATÖR", CYAN, 74, Z["simu"]), ("İŞ BAŞI", AMBER, 74, Z["isb"])])

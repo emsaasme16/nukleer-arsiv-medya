@@ -29,6 +29,7 @@ def pm(u, t, e0, e1, g0, g1=None, figs=(), fov=48, dur=3.0):
     """pompa odasi; figs: (x, z, yaw, hiz)."""
     S = AC.pompa_odasi(t)
     S.exposure = 0.92
+    S.add(BOX, TRS((11.0, 7, 0), s=(0.6, 14, 40)), AC.DUVAR_A)               # sag duvar: arkada siyah bosluk kalmasin
     for i, (x, z, yaw, v) in enumerate(figs):
         L.gozetmen(S, TRS((x + math.sin(yaw) * v * u, 0, z + math.cos(yaw) * v * u), ry(yaw)), yuru=7.0 * u + i if v else 0.0)
     return ciz(S, kc(u, e0, e1, g0, g1, fov=fov, dur=dur), t)

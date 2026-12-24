@@ -66,6 +66,33 @@ def mumluk(S, T, t, egim=0.0, guc=1.0, boy=0.30):
         alev(S, tuple(p), t, boy, egim, guc)
 
 
+TEN = Mat(srgb((196, 154, 124)), 0.75)
+
+
+def mum_eli(S, mum, omuz, kol=True):
+    """mumu kavrayan el (avuc, dort parmak, basparmak); kol=True ise omuza dogru mavi kollu onkol da cizilir."""
+    c = np.array([mum[0], mum[1] + 0.17, mum[2]], float)
+    d = np.array(omuz, float) - c
+    a0 = math.atan2(d[2], d[0])
+    yon = np.array([math.cos(a0), 0.0, math.sin(a0)])
+    S.add(SPH, TRS(tuple(c + yon * 0.118), ry(-a0), (0.036, 0.088, 0.062)), TEN)
+    def parmak(ad, dy, r0, uz, kal):
+        yol = [c + np.array([0.104 * math.cos(a0 + r0 + uz * k), dy, 0.104 * math.sin(a0 + r0 + uz * k)]) for k in np.linspace(0, 1, 14)]
+        S.add(("mu_pr_%s_%.2f_%.2f_%.2f" % (ad, a0, c[0], c[2]), lambda yol=yol: m_tube(np.array(yol), kal, 12)), np.eye(4), TEN)
+        S.add(SPH, TRS(tuple(yol[-1]), s=kal), TEN)
+    for i in range(4):
+        parmak("p%d" % i, -0.063 + 0.042 * i, 0.25, 1.75 - 0.10 * abs(i - 1.5), 0.021)
+    parmak("b", 0.045, -0.25, -1.15, 0.024)
+    bilek = c + yon * 0.150 + np.array([0, -0.03, 0])
+    S.add(SPH, TRS(tuple(bilek), s=0.050), TEN)
+    if kol:
+        y = np.array(omuz, float) - bilek
+        y /= np.linalg.norm(y)
+        S.add(CYL, doz.align(bilek, bilek + y * 0.10, 0.040), TEN)
+        S.add(CYL, doz.align(bilek + y * 0.09, bilek + y * 1.6, 0.056), Mat(srgb((70, 98, 128)), 0.92, pat="kagit", scale=5.0))
+    return bilek
+
+
 def galeri(S, yanik=0.0, vurgu=0.0, t=0.0, sargi=0.0):
     """kablo tavalari x boyunca, x=1,3'teki beton duvarin deliginden gecer. yanik: 0..1 duvardan sola kararma."""
     for y, h in ((-0.55, 1.5), (3.15, 2.1)):
@@ -102,9 +129,12 @@ def gal(u, t, e0, e1, g0, g1=None, fov=46, dur=3.0, poz=0.80, yanik=0.0, vurgu=0
     galeri(S, yanik, vurgu, t, sargi)
     if mum is not None:
         mumluk(S, TRS(mum), t, egim)
+        if not isci:
+            mum_eli(S, mum, (mum[0] - 0.55, mum[1] - 0.75, mum[2] + 1.25))
     if isci:
         T = TRS((-0.25, -1.2, 1.42), ry(2.35), 1.12)
-        el = np.linalg.inv(T) @ np.array([mum[0], mum[1] + 0.16, mum[2], 1.0])
+        bilek = mum_eli(S, mum, (T @ np.array([0.172, 1.415, 0.0, 1.0]))[:3], kol=False)
+        el = np.linalg.inv(T) @ np.append(bilek, 1.0)
         doz.insan(S, T, ust=srgb((70, 98, 128)), alt=srgb((52, 60, 78)), uzun_kol=True, eller=((-0.20, 0.95, 0.12), tuple(el[:3])))
     if onarim:
         for i, (x, yaw, c) in enumerate(((-1.0, 2.7, (214, 128, 40)), (-2.6, 2.9, (70, 98, 128)))):
@@ -137,6 +167,9 @@ def sh_o1(u, t): return gal(u, t, (0.4, 1.9, 6.2), (-0.1, 1.8, 5.6), (-1.5, 1.00
 def sh_s1(u, t): return gal(u, t, (-3.4, 2.2, 5.6), (-2.9, 2.1, 5.0), (-0.9, 1.15, -0.4), sargi=sm(clamp01((u + 0.1) / 0.9)), poz=0.98, fov=50)
 
 
+def sh_son(u, t): return gal(u, t, (-3.0, 2.0, 5.6), (-3.5, 2.1, 6.2), (-0.7, 1.05, -0.4), sargi=1.0, poz=0.86, fov=50, dur=4.0)
+
+
 def sh_saat(u, t):
     """yaklasik yedi saat: ibreler hizla doner."""
     S = Sahne()
@@ -144,7 +177,6 @@ def sh_saat(u, t):
     B.oda(S)
     s = 12.0 + 7.0 * sm(clamp01((u - 0.1) / 2.0))
     _saat(S, s)
-    alev(S, (-1.75, 0.10, -0.9), t, 0.9 * (1 - sm(clamp01((u - 1.5) / 0.7))) + 0.01, 0.0, 1.0 * (1 - sm(clamp01((u - 1.5) / 0.7))))
     S.light((0.2, 2.4, 2.6), 4.5, (1.0, 0.82, 0.6), 0.7)
     return ciz(S, kc(u, (0.6, 2.0, 5.9), (0.3, 1.8, 5.3), (0, 1.62, 0), fov=46), t)
 
@@ -163,7 +195,7 @@ def sh_ay(u, t): return ciz(AC.pompa_odasi(t), kc(u, (3.0, 2.9, 11.6), (2.5, 2.7
 
 SHOTS = [(-1.0, sh_a1), (Z["ama"] - 0.1, sh_f1), (Z["yil"] - 0.1, sh_d1), (Z["bro"] - 0.1, sk.sh_a1), (Z["isc"] - 0.1, sh_i1), (Z["mum"] - 0.1, sh_i2), (Z["hava"] - 0.1, sh_h1),
          (Z["yan"] - 0.1, sh_saat), (Z["etk"] - 0.1, sh_y1), (Z["n628"] - 0.2, sh_y2), (Z["ope"] - 0.1, sh_op), (Z["rea"] - 0.1, sh_op2), (Z["acil"] - 0.1, sh_o1),
-         (Z["bu"] - 0.1, sh_d2), (Z["bug"] - 0.1, sh_s1), (Z["ded"] - 0.1, dd.sh_e1), (Z["yed"] - 0.1, sh_ay), (END0 - 0.1, sk.sh_son3)]
+         (Z["bu"] - 0.1, sh_d2), (Z["bug"] - 0.1, sh_s1), (Z["ded"] - 0.1, dd.sh_e1), (Z["yed"] - 0.1, sh_ay), (END0 - 0.1, sh_son)]
 
 
 def yazilar(img, t):
@@ -173,7 +205,8 @@ def yazilar(img, t):
     kutu(img, t, Z["yan"], Z["etk"] - 0.1, [("YANGIN YAKLAŞIK", WHITE, 78, None), ("7 SAAT SÜRDÜ", AMBER, 100, Z["yan"] + 1.2)])
     kutu(img, t, Z["n628"] - 0.15, Z["ope"] - 0.1, [("628 KABLO", AMBER, 104, None), ("GÜVENLİK İÇİN ÖNEMLİYDİ", WHITE, 62, Z["n628"] + 1.1)])
     kutu(img, t, Z["ope"], Z["bu"] - 0.1, [("SANTRALİ NORMAL İZLEYEMEDİLER", WHITE, 50, None), ("ACİL ONARIMLA", CYAN, 80, Z["acil"]), ("DURDURDULAR", CYAN, 80, Z["acil"])])
-    kutu(img, t, Z["bu"], END0, [("BUGÜN ŞART:", WHITE, 80, Z["bug"]), ("YANGIN ENGELİ", CYAN, 70, Z["bug"] + 0.4), ("DEDEKTÖR", CYAN, 70, Z["ded"]), ("YEDEK EKİPMAN", CYAN, 70, Z["yed"])])
+    kutu(img, t, Z["bu"], Z["bug"] - 0.1, [("YANGIN KURALLARI", WHITE, 78, None), ("KÖKTEN DEĞİŞTİ", AMBER, 86, Z["bu"] + 1.2)])
+    kutu(img, t, Z["bug"], END0, [("BUGÜN ŞART: ENGEL", CYAN, 72, None), ("DEDEKTÖR", CYAN, 70, Z["ded"]), ("YEDEK EKİPMAN", CYAN, 70, Z["yed"])])
 
 
 K.kur("render_mum_yangini_3d", SHOTS, yazilar)

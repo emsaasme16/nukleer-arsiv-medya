@@ -96,6 +96,17 @@ CAMK = [Mat(srgb(c), 0.25, 0.0) for c in ((96, 54, 26), (40, 74, 62), (54, 60, 9
 KUTU = [Mat(srgb(c), 0.9, 0.0, pat="kagit", scale=3.0) for c in ((150, 60, 48), (56, 96, 92), (176, 140, 70))]
 
 
+def m_etiket(txt="RADYUM", h=0.135, r=0.464):
+    """siseye sarilan yazi: duz harf agi silindire bukulur."""
+    m, _ = L.m_yazi(txt, "Poppins-ExtraBold.ttf")
+    v = np.array(m, np.float32).copy()
+    a, z = v[:, 0] * h / r, r + 0.004 + v[:, 2] * h * 0.2
+    n = v[:, 3:6].copy()
+    v[:, 0], v[:, 1], v[:, 2] = z * np.sin(a), v[:, 1] * h, z * np.cos(a)
+    v[:, 3], v[:, 5] = n[:, 0] * np.cos(a) + n[:, 2] * np.sin(a), -n[:, 0] * np.sin(a) + n[:, 2] * np.cos(a)
+    return v
+
+
 def vitrin(u, t, e0, e1, g0, fov=48):
     S = Sahne()
     B.ortam(S, 0.75, ((0, 2.6, 0), 6.0))
@@ -110,7 +121,7 @@ def vitrin(u, t, e0, e1, g0, fov=48):
                 S.add(("rs_sise", lambda: m_lathe([(0, 0), (0.42, 0), (0.45, 0.05), (0.45, 1.05), (0.36, 1.25), (0.16, 1.38), (0.16, 1.62), (0, 1.62)], 48)), T, CAMK[(i + j) % 3])
                 S.add(CYL, T @ TRS((0, 1.68, 0), s=(0.18, 0.16, 0.18)), Mat(srgb((178, 140, 100)), 0.95))
                 S.add(("rs_etk", lambda: m_lathe([(0.458, 0.28), (0.458, 0.86)], 48)), T, L.KREM)
-                L.yazi(S, T @ TRS((0, 0.62, 0.462)), "RADYUM", 0.150, L.KIRM, font="Poppins-ExtraBold.ttf")
+                S.add(("rs_etyz", m_etiket), T @ TRS((0, 0.62, 0)), L.KIRM)
                 S.add(BOX, T @ TRS((0, 0.46, 0.460), s=(0.34, 0.02, 0.006)), L.MUREK)
             else:
                 S.add(BOX, T @ TRS((0, 0.55, 0), s=(0.98, 1.10, 0.6)), KUTU[(i + 2 * j) % 3 if j % 2 else (j + i) % 3])

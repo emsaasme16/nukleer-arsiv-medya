@@ -76,6 +76,7 @@ def ortam(S, soguk=False):
     S.shadow_box = ((-40, 0, -110), 340)
     S.shadow_bias = 0.002
     S.ssao_r = 1.2
+    S.ssao = 0.35                          # cimde kararma olmasin (2026-12-24)
 
 
 def buhar(S, t, n=200, yay=1.0, gorunur=1.0, a0=0.5):

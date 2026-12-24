@@ -171,3 +171,12 @@ Kare süresi: bulut denizi + uçak 11-16 sn / kare (KALITE=2, 4 alt örnek); 60 
 - `render_turbin_hiz_3d.py`: türbin rotoru (`rotor`), buhar vanası kesiti (`buhar_vanasi`), kopan iletim hattı. `render_teknesyum_3d.py`: gama kamera odası, molibden üreteci, saydam vücut.
 - Görünen dönüş hızı kanat adımının yarısından az olmalı (kare başına), yoksa rotor geriye dönüyor gibi görünür.
 - `ck.hav` havuzunda kamera duvarın içinde (yarıçap < 3,6) kalmalı; dışarıdan bakınca kare kararır.
+
+## 2026-12-24 (ikinci parti): yeniden kullanılabilir sahneler
+- `render_santral_80_yil_3d.dosya(u, t, bas, buyuk, alt, e0, e1, g0, h)`: masadaki dosyada büyük sayı; `sutunlar`: yükselen sütunlar. Büyük rakamın kenarı tırtıklı çıkarsa betikte `L.m_yazi.__defaults__ = ("Poppins-Bold.ttf", 380)`.
+- `modeller/kapak.py`: reaktör kapağı, oyuk, kesit. `render_kapak_oyugu_3d.sh_vinc(2.8 - 1.5*u, t)`: kapak kalkar (söküm).
+- `render_sg_borulari_3d`: boru aynası, incelen boru kesiti. `render_radyum_saat_3d`: `kadran`, `firca`, `kap`, `vitrin`, `atolye(dolu=0/1)`.
+- `render_mufettis_3d`: `pm` (pompa odasında müfettiş; figs = x, z, yön, hız), `yemek`, `sh_150` (kalabalık). `render_sokum_3d`: `sh_yol` (iki tabela), `kesim` (boru kesen işçi, kıvılcım), `sh_az` (azalan sütunlar), `sh_kasa`, `sh_mal`, `arazi`.
+- `render_kampus_reaktoru_3d`: `hu` (havuz + platformda öğrenciler), `kampus`, `dallar` (dört etiketli stant). `render_bileklik_3d`: `bant`, `olcum`, `kol`, `sh_deri`, `cop`. `render_mum_yangini_3d`: `galeri(yanik, vurgu, sargi)`, `alev(koyu=1: yangın)`, `mumluk`, `sh_saat`.
+- Kadraj dersleri: yazı kutusu üst %17-37'yi kaplar, kişi ve etiketler onun altında kalacak biçimde bakış noktası yükseltilir; yan yana iki nesnede kamera uzaklığı ≥ genişliğin 3 katı; zemine yakın etiket levhasının alt kenarı zeminin üstünde olmalı.
+- `araclar/zincir.sh <ad> <önceki ad>` (is klasörü): render'ları sırayla çalıştırır, her biri bitince ayrı bildirim gelir.

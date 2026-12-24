@@ -29,7 +29,7 @@ YES = (126, 232, 110)
 
 # ----------------------------------------------------------------- 40 / 60 / 80 yil sutunlari
 def sutunlar(u, t, e0, e1, g0, ks, fov=48):
-    S = ko.hol(((0, 1.4, 0), 6.5), 0.95)
+    S = ko.hol(((0, 3.0, -3.0), 15.0), 0.95)
     for i, (y, h, c) in enumerate(((40, 2.0, (0.10, 0.38, 0.85)), (60, 3.0, (0.10, 0.62, 0.70)), (80, 4.0, (0.95, 0.50, 0.12)))):
         k = max(0.02, sm(clamp01(ks[i])))
         x = (i - 1) * 1.75
@@ -55,8 +55,10 @@ def dosya(u, t, bas, buyuk, alt, e0, e1, g0, h=0.15, fov=44):
     S.shadow_box = ((0, 0.05, 0), 0.9)
     S.add(BOX, TRS((0, -0.02, 0), s=(5, 0.04, 4)), Mat(srgb((74, 84, 98)), 0.9, 0.0, pat="kagit", scale=3.0))
     S.light((-0.4, 0.8, 0.3), 2.0, (1.0, 0.96, 0.88), 0.6)
+    n = 12
+    S.add(BOX, TRS((0, 0.004 + (n - 1) * 0.00325, 0), s=(0.425, n * 0.0065 - 0.002, 0.565)), L.KAGIT)       # yigin ici dolu
     for i in range(12):
-        S.add(BOX, TRS((0.004 * math.sin(i * 2.3), 0.004 + i * 0.0065, 0.004 * math.cos(i * 1.7)), ry(0.02 * math.sin(i * 3.1)), (0.44, 0.006, 0.58)),
+        S.add(BOX, TRS((0.004 * math.sin(i * 2.3), 0.004 + i * 0.0065, 0.004 * math.cos(i * 1.7)), ry(0.005 * math.sin(i * 3.1)), (0.44, 0.006, 0.58)),
               L.KAGIT.but(col=tuple(c * (0.84 + 0.16 * ((i * 5) % 7) / 6) for c in L.KAGIT.col)))
     P = TRS((0, 0.004 + 12 * 0.0065, 0), rx(-math.pi / 2))
     S.add(BOX, P @ TRS(s=(0.44, 0.58, 0.004)), L.KAGIT)

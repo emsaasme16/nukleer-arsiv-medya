@@ -35,8 +35,24 @@ def sh_nrc(u, t): return sk.dis_sahne(t, sk.orbit(u, 0.30, 0.05, 340, 325, 190, 
 
 def sh_yak(u, t):
     p = yakit_p()
-    return hv.cekirdek_kaldir(t, hv.kc.ccam(u, (0.5, 9.4, 3.6), (0.3, 9.2, 3.3), (p[0] * 0.5, 5.2, p[1] * 0.5), (p[0] * 0.5, 5.4, p[1] * 0.5), 50, ap=0.02),
+    return cekirdek(t, hv.kc.ccam(u, (0.5, 9.4, 3.6), (0.3, 9.2, 3.3), (p[0] * 0.5, 5.2, p[1] * 0.5), (p[0] * 0.5, 5.4, p[1] * 0.5), 50, ap=0.02),
                               lambda k: 0.6 + 2.2 * sm(clamp01(u / 2.4)) if k == hv.SEC[0] else 0.0)
+
+
+def cekirdek(t, cam, lift):
+    """hv.cekirdek_kaldir'in berrak sulu hali."""
+    S = Sahne()
+    hv.rk.ortam_su(S, dens=0.10, caus=0.3, cscale=4)
+    S.shadow = False
+    for k, (x, z) in enumerate(hv.yakit.core_positions()):
+        hv.yakit.assembly(S, TRS((x, lift(k), z)), lod=1)
+    S.add(("kab_ic", lambda: m_lathe([(1, 0), (1, 1)], 96)), TRS((0, -0.5, 0), s=(2.2, 6.0, 2.2)), hv.yakit.REAKTOR_CELIK.but(rough=0.7))
+    x, z = yakit_p()
+    y = lift(hv.SEC[0])
+    S.add(BOX, TRS((x, y + 6.9, z), s=(0.25, 6.0, 0.25)), Mat(srgb((206, 164, 44)), 0.6, 0.2))
+    S.add(BOX, TRS((x, y + 3.95, z), s=(0.30, 0.16, 0.30)), Mat(srgb((60, 64, 72)), 0.6, 0.4))
+    S.light((0.0, 7.6, 1.2), 7.0, (0.75, 0.95, 1.0), 2.6)
+    return ciz(S, cam, t)
 
 
 def yakit_p():

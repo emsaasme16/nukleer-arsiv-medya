@@ -9,7 +9,7 @@ Kullanim: WORK=.. KALITE=2 FPS=60 python render_kapak_oyugu_3d.py still 0 3 ... 
 from short_kit import *
 import kapak as KP
 import doz, lisans as L
-L.m_yazi.__defaults__ = ("Poppins-Bold.ttf", 170)          # yakin planda harf kenari puruzsuz
+L.m_yazi.__defaults__ = ("Poppins-Bold.ttf", 380)          # yakin planda harf kenari puruzsuz
 import render_sogutma_kulesi_3d as sk
 import render_bariyer_3d as rb
 import render_tmi_kontrol_3d as tm
@@ -80,7 +80,7 @@ def sh_a1(u, t): return kapak_sahne(u, t, ek((0.45, 1.05, 1.75)), ek((0.30, 0.95
 def sh_a2(u, t): return kapak_sahne(u, t, ek((-0.30, 0.85, 0.90)), ek((-0.15, 0.80, 0.72)), ek((0, 0.09, 0)), fov=42)
 def sh_a3(u, t): return kapak_sahne(u, t, (2.6, 3.2, 7.4), (1.9, 2.9, 6.6), (0, 1.35, 0.4), fov=48, ekip=True)
 def sh_a4(u, t): return kapak_sahne(u, t, (-2.2, 3.1, 4.6), (-1.5, 2.9, 3.9), (0, 1.75, 0.6), fov=46, ekip=True)
-def sh_a5(u, t): return kapak_sahne(u, t, (3.4, 4.4, 6.0), (2.7, 4.2, 5.6), (0, 1.5, 0.3), fov=48, ekip=True, oyuk=False, kabuk=0.0)
+def sh_a5(u, t): return kapak_sahne(u, t, (3.6, 4.6, 7.6), (2.9, 4.4, 7.1), (0, 0.95, 0.3), fov=48, ekip=True, oyuk=False, kabuk=0.0)
 def sh_a6(u, t): return kapak_sahne(u, t, ek((0.55, 1.15, 1.25)), ek((0.40, 1.10, 1.10)), ek((0, -0.02, 0)), fov=44, dur=4.0)
 
 
@@ -127,8 +127,9 @@ def masa(u, t, tip, e0, e1, g0, fov=42):
     S.add(BOX, TRS((0, -0.02, 0), s=(5, 0.04, 4)), L.AHSAP)
     S.light((-0.4, 0.8, 0.3), 2.0, (1.0, 0.96, 0.88), 0.6)
     n = 34 if tip == "51" else 5
+    S.add(BOX, TRS((0, 0.004 + (n - 1) * 0.00325, 0), s=(0.425, n * 0.0065 - 0.002, 0.565)), L.KAGIT)       # yigin ici dolu
     for i in range(n):                                       # dosya yigini
-        S.add(BOX, TRS((0.004 * math.sin(i * 2.3), 0.004 + i * 0.0065, 0.004 * math.cos(i * 1.7)), ry(0.02 * math.sin(i * 3.1)), (0.44, 0.006, 0.58)), L.KAGIT.but(col=tuple(c * (0.84 + 0.16 * ((i * 5) % 7) / 6) for c in L.KAGIT.col)))
+        S.add(BOX, TRS((0.004 * math.sin(i * 2.3), 0.004 + i * 0.0065, 0.004 * math.cos(i * 1.7)), ry(0.005 * math.sin(i * 3.1)), (0.44, 0.006, 0.58)), L.KAGIT.but(col=tuple(c * (0.84 + 0.16 * ((i * 5) % 7) / 6) for c in L.KAGIT.col)))
     y = 0.004 + n * 0.0065
     P = TRS((0, y, 0)) @ TRS((0, 0, 0), rx(-math.pi / 2))
     S.add(BOX, P @ TRS(s=(0.44, 0.58, 0.004)), L.KAGIT)

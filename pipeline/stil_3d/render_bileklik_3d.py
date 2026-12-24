@@ -95,7 +95,7 @@ def sh_kes(u, t):
             S.add(("bl_kart", lambda: m_chamfer_box(1.55, 0.95, 0.10, 0.05)), Q, c)
             L.yazi(S, Q @ TRS((0, 0.13, 0.056)), a, 0.60, L.MUREK, font="Poppins-ExtraBold.ttf")
             L.yazi(S, Q @ TRS((0, -0.29, 0.056)), ad, 0.21, L.MUREK, font="Poppins-ExtraBold.ttf")
-    return ciz(S, kc(u, (0.7, 1.7, 9.9), (0.4, 1.5, 9.2), (0, 0.62, 0.2), fov=46), t)
+    return ciz(S, kc(u, (0.7, 1.7, 9.9), (0.4, 1.5, 9.2), (0, 1.48, 0.2), fov=46), t)
 
 
 # ----------------------------------------------------------------- kolye, yastik, yoga mati

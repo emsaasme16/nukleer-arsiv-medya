@@ -44,7 +44,7 @@ def _cogalt(tri, P):
     return out.reshape(-1, 6)
 
 
-def m_agiz(): return _cogalt(m_lathe([(RT * 0.72, 0.0), (RT * 0.72, 0.075), (RT, 0.075), (RT, 0.0)], 26), _AY)
+def m_agiz(): return _cogalt(m_lathe([(RT * 0.72, 0.0), (RT * 0.72, 0.071), (RT * 0.78, 0.075), (RT * 0.94, 0.075), (RT, 0.071), (RT, 0.0)][::-1], 36, smooth=False), _AY)
 def m_delik(): return _cogalt(m_lathe([(0.0, 0.004), (RT * 0.74, 0.004)], 20), _AY)
 
 
@@ -172,6 +172,9 @@ def sh_b4(u, t):
 
 
 # ----------------------------------------------------------------- boy karsilastirmasi (21 m)
+_YAKIN = False
+
+
 def sh_boy(u, t):
     S = ko.hol(((0, 9, 0), 15.0), 1.0)
     S.items = [it for it in S.items]
@@ -182,10 +185,21 @@ def sh_boy(u, t):
         for i in range(0, 22):
             S.add(BOX, TRS((x + 0.35, -1.2 + i, 0.6), s=(0.75 if i % 5 == 0 else 0.4, 0.07, 0.10)), Mat(srgb((240, 200, 120)), 0.6, emi=(0.10, 0.07, 0.02)))
     doz.insan(S, TRS((3.2, -1.2, 2.6), ry(-2.6)), ust=srgb((214, 128, 40)), alt=srgb((52, 60, 78)), uzun_kol=True)
+    if _YAKIN:
+        return ciz(S, kc(u, (10.5, 3.0, 23.0), (9.5, 4.5, 21.5), (0.2, 11.5, 0), fov=54, far=400), t)
     return ciz(S, kc(u, (5.0, 6.0, 37.0), (4.0, 7.0, 35.0), (-0.4, 12.0, 0), fov=50, far=400), t)
 
 
-SHOTS = [(-1.0, bu.sh_a1), (1.7, sh_a1), (Z["ama"] - 0.1, sh_a2), (Z["adi"] - 0.1, bu.sh_k1), (Z["boyu"] - 0.1, sh_boy), (Z["reak"] - 0.1, bu.sh_t1),
+def sh_boy0(u, t):
+    global _YAKIN
+    _YAKIN = True
+    try:
+        return sh_boy(u, t)
+    finally:
+        _YAKIN = False
+
+
+SHOTS = [(-1.0, bu.sh_a1), (1.7, sh_a1), (Z["ama"] - 0.1, sh_a2), (Z["adi"] - 0.1, sh_boy0), (Z["boyu"] - 0.1, sh_boy), (Z["reak"] - 0.1, bu.sh_t1),
          (Z["dis"] - 0.1, bu.sh_t2), (Z["tur"] - 0.1, bu.sh_tb1), (Z["iki"] - 0.1, bu.sh_t3), (Z["ara"] - 0.1, sh_b1), (Z["peki"] - 0.1, sh_b2),
          (Z["amer"] - 0.1, sh_a3), (Z["duz"] - 0.3, sh_b3), (Z["cogu"] - 0.1, sh_a2), (Z["duv"] - 0.1, sh_b4), (Z["onar"] - 0.2, sh_a4), (Z["dig"] - 0.1, sh_a5),
          (Z["dev"] - 0.1, bu.sh_x1), (Z["baz"] - 0.1, sh_a2), (END0 - 0.1, bu.sh_r1)]

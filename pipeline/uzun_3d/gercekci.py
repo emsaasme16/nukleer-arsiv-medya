@@ -581,7 +581,7 @@ void main(){
   vec4 g = texture(geo, uv);
   if (g.a <= 0.0){ frag = vec4(1.0); return; }
   vec3 p = viewPos(uv); vec3 n = normalize(g.xyz);
-  float occ = 0.0; float rr = radius * clamp(g.a*0.08, 0.15, 3.0);
+  float occ = 0.0; float say = 0.0; float rr = radius * clamp(g.a*0.08, 0.15, 3.0);
   float ang = hash(vec3(gl_FragCoord.xy, 1.0))*6.2831;
   for (int i=0;i<12;i++){
     float fi = float(i);
@@ -592,11 +592,12 @@ void main(){
     vec3 s = p + dir*rad;
     vec4 c = P*vec4(s,1.0); vec2 st = c.xy/c.w*0.5+0.5;
     if (st.x<0.0||st.x>1.0||st.y<0.0||st.y>1.0) continue;
+    say += 1.0;                      // ekran disi ornekler ortalamaya girmez (kenarda parlak cerceve olmasin)
     float sd = texture(geo, st).a; if (sd <= 0.0) continue;
     float diff = (-s.z) - sd;
     occ += step(0.02*rr, diff) * smoothstep(0.0, 1.0, rr/abs(diff));
   }
-  frag = vec4(vec3(1.0 - occ/12.0), 1.0);
+  frag = vec4(vec3(1.0 - occ/max(say, 3.0)), 1.0);
 }
 """
 

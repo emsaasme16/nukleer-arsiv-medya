@@ -50,6 +50,17 @@ def _yama(a0, a1, b0, b1, na, nb, oyuk=False, sec=None):
     return np.array(out, np.float32)
 
 
+def m_dudak():
+    """oyugun agzi boyunca ince, asinmis kenar."""
+    P = []
+    for i in range(241):
+        f = 2 * math.pi * i / 240
+        w = 1 + 0.16 * math.sin(3 * f + 0.8) + 0.09 * math.sin(7 * f)
+        r = 1 / math.hypot(math.cos(f) / (0.185 * w), math.sin(f) / (0.125 * w))
+        P.append(nokta(A0 + r * math.sin(f) / R, B0 + r * math.cos(f) / (R * math.sin(A0)), R * 0.9995))
+    return m_tube(np.array(P), 0.0045, 10)
+
+
 DA, DB = 0.16, 0.42
 
 
@@ -70,6 +81,7 @@ def kubbe(S, T, oyuk=True, kabuk=1.0, noz=True, boy=1.5):
                             (A0 - DA, A0 + DA, B0 + DB, B0 - DB + 2 * math.pi, 14, 84))):
         S.add(("kp_g%d" % k, lambda ar=ar: _yama(*ar)), T, CELIK_K)
     if oyuk:
+        S.add(("kp_dudak", m_dudak), T, PAS_K)               # iki malzemenin basamakli sinirini orter
         S.add(("kp_y0", lambda: _yama(A0 - DA, A0 + DA, B0 - DB, B0 + DB, 200, 230, True, False)), T, CELIK_K)
         S.add(("kp_y1", lambda: _yama(A0 - DA, A0 + DA, B0 - DB, B0 + DB, 200, 230, True, True)), T, PAS)
     else:
