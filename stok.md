@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 4. reaktor-operatoru-lisansi-kac-yil-gecerli.mp4 (46,3 sn)
-
-**YouTube başlığı:** Reaktör kumandasına kim oturabilir? 6 yıllık lisans #Shorts
-
-**YouTube açıklaması:**
-Amerikan Nükleer Düzenleme Kurulu'na (NRC) göre bir nükleer reaktörün kumandasına yalnızca lisanslı operatörler oturabilir. Adayın önce yıllar süren ilgili deneyimi olmalı, ardından derslikte, simülatörde ve iş başında kapsamlı bir eğitim alır. Sınav iki parçadır: reaktör teorisi, ısı bilimi ve sistemleri ölçen yazılı sınav ile santral turu ve simülatörden oluşan uygulama sınavı. Lisans 6 yıl geçerlidir ve yalnızca eğitim alınan santralde kullanılır. Operatör her yıl yeniden uygulama sınavına, iki yılda bir hekim muayenesine girer, 24 ayda bir yenileme eğitimini tamamlar. İşten ayrılırsa lisansı sona erer. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Reactor Operator Licensing": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-reactor-operator-licensing
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #reaktör #operatör #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu lisans 6 yıl geçerli, ama yalnızca tek bir santralde. Reaktör operatörü yazılı sınavı ve simülatörü geçse bile her yıl yeniden sınanır, iki yılda bir hekim muayenesine girer. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #reaktör #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (Mayıs 2022; 2026-12-24 açıldı ve okundu): "the applicant must have several years of related experience"; "extensive classroom, simulator and on-the-job training"; "The exam consists of two parts. One is a written test covering reactor theory, thermodynamics, components, nuclear power plant systems, procedures, and administrative requirements. The operating test includes a plant walk-through and a performance demonstration on the plant's reactor simulator."; "The operator and senior operator licenses are only valid at the facility where the applicant was trained and tested."; "be examined by a physician every two years"; "Licensed operators must complete requalification training every 24 months. Each operator must complete the program and pass a written exam and an annual operating test"; "Licenses expire six years after they are issued. They also expire when the employee leaves the job."
-
----
-
 ## 5. reaktor-kapagindaki-oyuk-nasil-olustu.mp4 (46,4 sn)
 
 **YouTube başlığı:** 5 milyon dolarlık ceza: reaktör kapağındaki oyuk nasıl oluştu? #Shorts
