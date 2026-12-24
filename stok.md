@@ -205,6 +205,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 13. nukleer-santralde-yangini-mum-mu-cikardi.mp4 (43,3 sn)
+
+**YouTube başlığı:** Bir mum nükleer santralde 1.600 kabloyu nasıl etkiledi? #Shorts
+
+**YouTube açıklaması:**
+22 Mart 1975'te Amerika'daki Browns Ferry nükleer santralinde işçiler, kabloların duvardan geçtiği yerde hava kaçağını mum aleviyle arıyordu. Hava akımı alevi yalıtıma ve kablolara taşıdı; yangın yaklaşık 7 saat sonra söndürüldü. 1.600'den fazla kablo etkilendi, bunların 628'i güvenlik için önemliydi. Operatörler santrali normal şekilde izleyemedi ve reaktörü güvenle durdurmak için acil onarım yaptı. Olay, yangın kurallarını kökten değiştirdi: bugün yangın engelleri, dedektörler ve yedek kapatma ekipmanı gerekiyor. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Fire Protection for Nuclear Power Plants": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-fire-protection-for-nuclear-power-plants
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #reaktör #yangın #tarih #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu yangını tek bir mum başlattı, ama nükleer santralde 1.600'den fazla kablo etkilendi. 1975'teki Browns Ferry yangını, santrallerin yangın kurallarını kökten değiştirdi. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #yangın #tarih #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-24 açıldı ve okundu): "The March 22, 1975, fire at the Browns Ferry Nuclear Power Plant ... fundamentally changed how the NRC dealt with fire protection"; "The workers used a lit candle to check for air leaks. An air leak caused the candle flame to ignite both seal material and the cables passing through it."; "Firefighters extinguished the fire almost seven hours later. More than 1,600 electrical cables were affected, 628 of which were important to plant safety."; "prevented operators from monitoring the plant normally"; "Operators had to perform emergency repairs on fire-affected systems in order to shut the reactor down safely."; "fire barriers ... smoke detectors and sprinklers ... redundant shutdown equipment available".
+- Sahneler ve kişiler temsilidir; dış görüntüdeki santral Browns Ferry'nin kendisi değildir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -758,3 +783,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Render: yerel GPU (RTX 4060), KALİTE 2, 60 fps, 5,7 dk. Analiz: kareler sık aralıkla denetlendi, görüntü kusurları düzeltilip baştan render edildi; LUFS -14,1, tepe -2,5 dBFS, en çok sıçrama %14,4, boş kutu yok
 - santraldeki-mufettis-neden-7-yil-kalir.mp4 yeniden render edildi (2026-12-24, kalite denetimi): görüntü kusurları düzeltildi; LUFS -14,1, en çok sıçrama %15,0
 - kapatilan-nukleer-santrale-ne-olur.mp4 yeniden render edildi (2026-12-24, kalite denetimi): yakıt başlıklarındaki hareli desen giderildi; LUFS -14,1, en çok sıçrama %12,9
+- nukleer-santralde-yangini-mum-mu-cikardi.mp4 (açılış kalıbı: somut nesne + kaynaklı sayı + "ama"): ElevenLabs flow GmKLpycADgGqfA9l5r5p, ana kayıt uVwTv9e6SpkEyPKZumNy (eleven_v4, Can Seçkin, 'tr'), 331 kredi; dinleme transkripti 3C3nCrHMIoNAd30dOPYU, 226 kredi.
+- Açılış cümlesi (5 aday, ses üretiminden ÖNCE puanlandı): kullanılan "Bu yangını tek bir mum başlattı. Ama nükleer santralde 1.600'den fazla kablo etkilendi." 10/10; diğerleri "Bir mum nükleer santrali durdurabilir mi?" 9, "1975'te bir santral 7 saat yandı" 8, "Santralde mumla ne arıyorlardı?" 8, "Yangın kurallarını değiştiren mum" 7.
+- Haftalık ders: açılış somut nesne + kaynaklı sayı + ama kalıbıyla; başlıkta sayı var.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru; "Brauns Feri" yazımı "Browns Ferry" olarak doğru duyuldu.
+- Kapanış ton kontrolü: ham kapanış 120,4 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 143,8 Hz, +%3,1), aralık 10,68 yt (anlatım 12,28) → geçti.
+- Yeni betik: render_mum_yangini_3d.py (kablo tavaları ve duvar geçişi, mum, kablo yangını, yanık kablolar, yangın sargısı; saat bardak.py, dedektör render_duman_dedektoru_3d). Still kontrolü 2 tur; soluk alev ve boş kutu düzeltildi. Ölçüm: oran %0,29, sıçrama %14,5.
+- Render: yerel GPU (RTX 4060), KALİTE 2, 60 fps. Analiz: kareler sık aralıkla denetlendi; boş yazı kutusu, elsiz kol ve havada duran mum düzeltilip yeniden render edildi; LUFS -14,1, tepe -2,5 dBFS, en çok sıçrama %15,9

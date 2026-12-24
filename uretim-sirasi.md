@@ -66,4 +66,4 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Kapatılan nükleer santrale ne olur? (söküm, 60 yıl) -> kapatilan-nukleer-santrale-ne-olur.mp4 (yerel üretici, 2026-12-24T10:17Z)
 - STOKTA: Üniversitede neden nükleer reaktör var? (araştırma reaktörleri) -> universitede-neden-nukleer-reaktor-var.mp4 (yerel üretici, 2026-12-24T10:17Z)
 - STOKTA: Negatif iyon bilekliği radyoaktif mi? (uranyum, toryum) -> negatif-iyon-bilekligi-radyoaktif-mi.mp4 (yerel üretici, 2026-12-24T10:46Z)
-- ÜRETİLİYOR: Nükleer santralde yangını bir mum mu çıkardı? (Browns Ferry 1975) -> nukleer-santralde-yangini-mum-mu-cikardi.mp4 (yerel üretici, 2026-12-24T10:46Z)
+- STOKTA: Nükleer santralde yangını bir mum mu çıkardı? (Browns Ferry 1975) -> nukleer-santralde-yangini-mum-mu-cikardi.mp4 (yerel üretici, 2026-12-24T10:46Z)
