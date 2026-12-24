@@ -747,3 +747,4 @@ Render: yerel GPU (RTX 4060), 7,7 dk, 6 işçi, 39,4 MB, 1080×1920, 60 fps; -14
 - reaktor-kapagindaki-oyuk-nasil-olustu.mp4 yeniden render edildi (2026-12-24, kalite denetimi): oyuk kenarı ve yazılar düzeltildi; LUFS -14,1, en çok sıçrama %12,9
 - nukleer-santral-80-yil-calisabilir-mi.mp4 yeniden render edildi (2026-12-24, kalite denetimi): gölge ve çim düzeltildi; LUFS -14,1, en çok sıçrama %12,0
 - buhar-uretecinde-kac-boru-var.mp4 yeniden render edildi (2026-12-24, kalite denetimi): boru ağzı ve su ortamı düzeltildi; LUFS -14,1, en çok sıçrama %13,0
+- radyum-boyali-saat-neden-parlardi.mp4 yeniden render edildi (2026-12-24, kalite denetimi): görüntü kusurları düzeltildi; LUFS -14,1, en çok sıçrama %17,4
