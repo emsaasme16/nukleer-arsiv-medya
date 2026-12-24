@@ -59,5 +59,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Mavi topaz reaktörde nasıl renklenir? (ışınlanmış mücevher taşı) -> mavi-topaz-reaktorde-nasil-renklenir.mp4 (yerel üretici, 2026-12-23T18:48Z)
 - STOKTA: Reaktör kumandasına kim oturabilir? (operatör lisansı, 6 yıl, NRC) -> reaktor-operatoru-lisansi-kac-yil-gecerli.mp4 (yerel üretici, 2026-12-24T00:30Z)
 - STOKTA: Reaktör kapağındaki oyuk nasıl oluştu? (Davis-Besse 2002, borik asit) -> reaktor-kapagindaki-oyuk-nasil-olustu.mp4 (yerel üretici, 2026-12-24T09:40Z)
-- ÜRETİLİYOR: Bir nükleer santral 80 yıl çalışabilir mi? (lisans uzatma) -> nukleer-santral-80-yil-calisabilir-mi.mp4 (yerel üretici, 2026-12-24T09:40Z)
+- STOKTA: Bir nükleer santral 80 yıl çalışabilir mi? (lisans uzatma) -> nukleer-santral-80-yil-calisabilir-mi.mp4 (yerel üretici, 2026-12-24T09:40Z)
 - ÜRETİLİYOR: Buhar üretecinde kaç boru var? (3.000-16.000 boru, denetim) -> buhar-uretecinde-kac-boru-var.mp4 (yerel üretici, 2026-12-24T09:40Z)

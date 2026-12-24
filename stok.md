@@ -81,6 +81,30 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 6. nukleer-santral-80-yil-calisabilir-mi.mp4 (46,2 sn)
+
+**YouTube başlığı:** Bir nükleer santral 80 yıl çalışabilir mi? #Shorts
+
+**YouTube açıklaması:**
+ABD'de nükleer santrallerin ilk işletme lisansı 40 yıla kadar verilir. Amerikan Nükleer Düzenleme Kurulu'na (NRC) göre bu süreyi teknolojinin sınırları değil, ekonomi ve rekabet kuralları belirledi. Lisans her seferinde 20 yıl uzatılabilir: 40, 60 ve 80 yıl. ABD'deki ticari santrallerin neredeyse tamamı bugün 60 yıla uzanan yenilenmiş bir lisansla çalışıyor. Yaşlanan reaktör parçaları, beton koruma yapıları, borular ve elektrik kabloları özel yaşlanma yönetimi programlarıyla izlenir. Her uzatma için güvenlik ve çevre incelemesi yapılır; Kurulun hedefi incelemeyi 18 ayda tamamlamak. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Subsequent License Renewal": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-subsequent-license-renewal
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #santral #enerji #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu santralin ilk lisansı 40 yıllık, ama 80 yıla kadar çalışabilir. 40 yıl teknik bir sınır değil; süreyi ekonomi ve rekabet kuralları belirledi. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (Aralık 2023; 2026-12-24 açıldı ve okundu): "Almost every U.S. commercial nuclear power plant operates under a renewed license, valid for up to 60 years of total operation."; "operation for an additional 20 years for potential operation of up to 80 years"; "Economic and antitrust considerations, not limitations of nuclear technology, determined the original 40-year term for reactor licenses."; "reactor parts, concrete containment structures, piping and electrical cables"; "the staff's goal is to complete license renewal reviews within 18 months of docketing".
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -579,3 +603,10 @@ Render: yerel GPU (RTX 4060), ~5 dk (kalemli üç dilim ikinci kez), 40 MB, 1080
 - Kapanış ton kontrolü: ham kapanış 115,3 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 144,3 Hz, +%2,8), aralık 10,68 yt (anlatım 12,04) → geçti.
 - Yeni model: modeller/kapak.py (oyuklu çelik kubbe, sürücü boruları, asit birikintisi, büyüyen çelik kesiti) ve render_kapak_oyugu_3d.py; çelik kalınlığı ve oyuk biçimi temsili. Still kontrolü 3 tur: oyuğu kapatan borular, balon gibi birikinti, boncuk gibi sızıntı, kesitin arkasındaki siyah tümsek, kadraj dışı top ve taşan para yazısı düzeltildi. Ölçüm: oran %0,29, sıçrama %14,5.
 Render: yerel GPU (RTX 4060), 6,3 dk, 6 işçi, 39,9 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,3 dBFS; Analiz (2 sn aralıklı 23 kare, 6 tabaka): düzeltme gerekmedi; kalan küçük kusur: asit birikintisi çakıl taşı gibi görünüyor. Parlama kontrolü: geçti (oran en çok %0,01, sıçrama %16,6).
+- nukleer-santral-80-yil-calisabilir-mi.mp4 (açılış kalıbı: somut nesne + kaynaklı sayı + "ama"): ElevenLabs flow JY4RDlGiCBv4mqrD2ijK, ana kayıt e7WVkHWLs2vhvK1b7zrz (eleven_v4, Can Seçkin, 'tr'), 355 kredi; dinleme transkripti GGibU521MoiEutKsQH40, 242 kredi.
+- Açılış cümlesi (5 aday, ses üretiminden ÖNCE puanlandı): kullanılan "Bu santralin ilk lisansı 40 yıllık. Ama 80 yıla kadar çalışabilir." 10/10; diğerleri "Bir nükleer santral kaç yıl yaşar?" 8, "40, 60, 80: santralin üç ömrü" 8, "40 yıl teknik bir sınır değil" 7, "Dedenden yaşlı bir reaktör çalışabilir mi?" 7.
+- Haftalık ders: açılış somut nesne + kaynaklı sayı + "ama" kalıbıyla, başlıkta sayı var.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: ham kapanış 105,3 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 151,2 Hz, -%1,9), aralık 10,68 yt (anlatım 11,96) → geçti.
+- Yeni betik: render_santral_80_yil_3d.py (yıl sütunları, lisans dosyası, kablo galerisi; diğer çekimler var olan santral, kap ve pompa sahneleri). Still kontrolü 2 tur: dosyadan taşan başlıklar ve kablo sahnesinin kadrajı düzeltildi. Ölçüm: oran %0,29, sıçrama %14,3.
+Render: yerel GPU (RTX 4060), 11,8 dk, 6 işçi, 38,4 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,5 dBFS; Analiz (2 sn aralıklı 23 kare, 6 tabaka): düzeltme gerekmedi; kalan küçük kusur: dış çekimlerin kenarında ince koyu çerçeve izi. Parlama kontrolü: geçti (oran %0,00, sıçrama %14,2).
