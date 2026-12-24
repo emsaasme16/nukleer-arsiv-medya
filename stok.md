@@ -179,6 +179,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 11. universitede-neden-nukleer-reaktor-var.mp4 (43,5 sn)
+
+**YouTube başlığı:** Üniversitede neden nükleer reaktör var? #Shorts
+
+**YouTube açıklaması:**
+Bazı üniversitelerde çalışan nükleer reaktörler var, ama elektrik üretmiyorlar. Bunlara araştırma reaktörü denir. Amerikan Nükleer Düzenleme Kurulu (NRC) çalışan 31 araştırma ve test reaktörünü denetliyor; çoğu üniversitelerde. Fizikten tıbba, jeolojiden arkeolojiye kadar birçok alanda kullanılıyorlar. İçlerinde sınırlı miktarda radyoaktif madde olduğu için risk düşük görülüyor. Yine de 2 megawatt ve üstündekiler her yıl, daha küçükler iki yılda bir denetleniyor; operatörler 6 yıllık lisans alıyor. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Research and Test Reactors": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-research-and-test-reactors
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #reaktör #üniversite #araştırma #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu reaktör bir üniversitede çalışıyor ama elektrik üretmiyor. Amerika'da böyle 31 araştırma ve test reaktörü var; tıptan arkeolojiye kadar birçok alanda kullanılıyorlar. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #üniversite #araştırma #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-24 açıldı ve okundu): "Nuclear Regulatory Commission regulates 31 operating research and test reactors."; "Most research and test reactors in the United States are at universities or colleges."; "almost every field of science including physics, chemistry, biology, medicine, geology, archeology"; "limited amount of radioactive material on site and therefore pose a low risk"; "2 megawatts or greater, the inspection program is completed annually"; altı "every two years"; "The NRC issues six-year licenses to operators".
+- Kampüs ve kişiler temsilidir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -712,3 +737,10 @@ Render: yerel GPU (RTX 4060), 8,2 dk, 6 işçi, 37,0 MB, 1080×1920, 60 fps; -14
 - Kapanış ton kontrolü: ham kapanış 114,5 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 152,6 Hz, -%2,8), aralık 10,68 yt (anlatım 12,70) → geçti.
 - Yeni betik: render_sokum_3d.py (buharsız kule, SÖK/BEKLE tabelaları, boru kesimi, azalan sütunlar, kasa, para yığınları, yeşil arazi). Still kontrolü 2 tur; kadraj, kesik etiket ve kutu arkasında kalan nesneler düzeltildi. Ölçüm: oran %0,29, sıçrama %17,6.
 Render: yerel GPU (RTX 4060), 10,4 dk, 6 işçi, 38,3 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,5 dBFS; Analiz (2 sn aralıklı 22 kare, 6 tabaka): düzeltme gerekmedi. Parlama kontrolü: geçti (oran %0,00, sıçrama %17,7; yazılı ham %18,2).
+- universitede-neden-nukleer-reaktor-var.mp4 (açılış kalıbı: somut nesne + "ama"): ElevenLabs flow rLzxloGSWCKdZBG2WgRa, ana kayıt NiFBxTsTLbcHLyzT6ml1 (eleven_v4, Can Seçkin, 'tr'), 336 kredi; dinleme transkripti ISKH2nVcahLlluABoHrJ, 227 kredi.
+- Açılış cümlesi (5 aday, ses üretiminden ÖNCE puanlandı): kullanılan "Bu reaktör bir üniversitede çalışıyor. Ama elektrik üretmiyor." 10/10; diğerleri "Kampüste nükleer reaktör olur mu?" 9, "31 reaktör elektrik üretmeden çalışıyor" 8, "Öğrenciler reaktör çalıştırabilir mi?" 8, "Arkeologlar reaktörü neden kullanır?" 8.
+- Haftalık ders: açılış somut nesne + ama kalıbıyla; açılışta sayı yok.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: ham kapanış 124,1 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 154,1 Hz, -%3,8), aralık 10,68 yt (anlatım 13,21) → geçti.
+- Yeni betik: render_kampus_reaktoru_3d.py (havuz reaktörü platformunda öğrenciler, kampüs binası, dört bilim dalı standı). Still kontrolü 2 tur; kadraj, kesik etiket ve kutu arkasında kalan nesneler düzeltildi. Ölçüm: oran %0,29, sıçrama %18,6.
+Render: yerel GPU (RTX 4060), 7,7 dk, 6 işçi, 39,4 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,5 dBFS; Analiz (2 sn aralıklı 22 kare, 6 tabaka): düzeltme gerekmedi. Parlama kontrolü: geçti (oran %0,00, sıçrama %17,8; yazılı ham %17,7).
