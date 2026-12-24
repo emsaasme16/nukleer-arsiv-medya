@@ -129,6 +129,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 9. santraldeki-mufettis-neden-7-yil-kalir.mp4 (40,9 sn)
+
+**YouTube başlığı:** Santraldeki müfettiş neden en çok 7 yıl kalabilir? #Shorts
+
+**YouTube açıklaması:**
+Amerika'da her nükleer santralde en az 2 yerleşik müfettiş bulunur. Santralin çalışanı değil, Amerikan Nükleer Düzenleme Kurulu'nun (NRC) gözü kulağıdırlar: kontrol odasını, kayıtları, testleri ve onarımları izler, önemli sorunları bildirirler. Bir müfettiş aynı santralde 7 yıldan fazla kalamaz; tarafsızlığı korumak için santral çalışanlarının sosyal etkinliklerine katılması da istenmez. Program 1978'de başladı, bugün yaklaşık 150 yerleşik müfettiş var. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on NRC Resident Inspectors Program": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-resident-inspectors-program
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #reaktör #müfettiş #santral #güvenlik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu müfettiş her gün santralde ama aynı yerde 7 yıldan fazla kalamaz. Sebebi tarafsızlık: çalışanların sosyal etkinliklerine katılması bile istenmiyor. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #müfettiş #santral #güvenlik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-24 açıldı ve okundu): "Each plant has at least two such inspectors"; "If any problems are significant enough, the NRC will consider whether enforcement action is warranted."; "The agency has about 150 resident inspectors"; "It was launched in 1978"; "resident inspectors are discouraged from participating in social activities in which plant employees are involved"; "resident inspectors can remain at any given plant no longer than seven years.".
+- 150 sayısına yakıt tesisleri ve yeni santral şantiyelerindeki müfettişler de dahildir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -648,3 +673,10 @@ Render: yerel GPU (RTX 4060), 7,1 dk, 6 işçi, 54,7 MB, 1080×1920, 60 fps; -14
 - Kapanış ton kontrolü: ham kapanış 111,5 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 141,9 Hz, +%4,5), aralık 10,68 yt (anlatım 11,65) → geçti.
 - Yeni betik: render_radyum_saat_3d.py (parlayan masa saati, rakam rakam boyanan kadran, fırça, boya kabı, eski vitrin, boya atölyesi). Still kontrolü 2 tur; kadraj, kesik etiket ve kutu arkasında kalan nesneler düzeltildi. Ölçüm: oran %0,29, sıçrama %15,7.
 Render: yerel GPU (RTX 4060), 8,5 dk, 6 işçi, 37,9 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,1 dBFS; Analiz (2 sn aralıklı 21 kare, 6 tabaka): düzeltme gerekmedi. Parlama kontrolü: geçti (oran %0,00, sıçrama %17,4; yazılı ham %19,9).
+- santraldeki-mufettis-neden-7-yil-kalir.mp4 (açılış kalıbı: somut nesne + "ama"): ElevenLabs flow JbpyK6RICbINk7PaC49C, ana kayıt eUzPEBdVMxDinQLyPOy6 (eleven_v4, Can Seçkin, 'tr'), 309 kredi; dinleme transkripti E4gVzteCs3yjjtbXDodW, 213 kredi.
+- Açılış cümlesi (5 aday, ses üretiminden ÖNCE puanlandı): kullanılan "Bu müfettiş her gün santralde. Ama aynı yerde 7 yıldan fazla kalamaz." 10/10; diğerleri "Santrali kim gözetliyor?" 8, "150 müfettiş, tek görev" 7, "Santralin içinde yaşayan göz" 7, "Bu kişi çalışanlarla yemeğe bile çıkamaz" 6.
+- Haftalık ders: açılış somut kişi + kaynaklı sayı + ama kalıbıyla.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: ham kapanış 124,7 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 148,6 Hz, -%0,2), aralık 10,68 yt (anlatım 12,78) → geçti.
+- Yeni betik: render_mufettis_3d.py (pompa odasında müfettiş, yemekhane, 150 kişilik kalabalık; kontrol odası lisans.py). Still kontrolü 2 tur; kadraj, kesik etiket ve kutu arkasında kalan nesneler düzeltildi. Ölçüm: oran %0,29, sıçrama %14,3.
+Render: yerel GPU (RTX 4060), 8,2 dk, 6 işçi, 37,0 MB, 1080×1920, 60 fps; -14,1 LUFS, tepe -2,5 dBFS; Analiz (2 sn aralıklı 20 kare, 5 tabaka): düzeltme gerekmedi. Parlama kontrolü: geçti (oran %0,00, sıçrama %17,4; yazılı ham %19,7).
