@@ -719,3 +719,4 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Render: yerel GPU (RTX 4060), KALİTE 2, 60 fps. Analiz: kareler sık aralıkla denetlendi; boş yazı kutusu, elsiz kol ve havada duran mum düzeltilip yeniden render edildi; LUFS -14,1, tepe -2,5 dBFS, en çok sıçrama %15,9
 - universitede-neden-nukleer-reaktor-var.mp4 yeniden render edildi (2026-12-24, kalite denetimi): altyazının kapattığı etiketler açıldı; LUFS -14,1, en çok sıçrama %16,1
 - radyum-boyali-saat-neden-parlardi.mp4 yeniden render edildi (2026-12-24, kalite denetimi): son motorla kenar seridi giderildi
+- santraldeki-mufettis-neden-7-yil-kalir.mp4 yeniden render edildi (2026-12-24, kalite denetimi): son motorla kenar seridi giderildi
