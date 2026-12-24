@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 1. turbin-saniyede-kac-tur-atar.mp4 (48,7 sn)
-
-**YouTube başlığı:** Nükleer santral türbini saniyede kaç tur atar? #Shorts
-
-**YouTube açıklaması:**
-Amerikan Nükleer Düzenleme Kurulu'nda (NRC) yer alan AP1000 tasarım belgesine göre santralin türbini dakikada 1.800 devirle, yani saniyede 30 turla döner. Son sıradaki kanatların boyu 52 inç, yaklaşık 1,3 metredir. Buhar önce bir yüksek basınç türbinine, sonra üç alçak basınç türbinine girer; hepsi aynı mile bağlıdır. Elektrik hattı koparsa yük kalkar ve türbin hızlanmaya başlar. Hız %1 artınca vanalar kapanmaya başlar, artış %10'a ulaşırsa acil sistem buharın bütün yollarını keser. Ana vanaların kapanma süresi 0,3 saniyedir; bu sürede türbin yalnızca 9 tur atar. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "AP1000 Design Control Document, Section 10.2 Turbine-Generator": https://www.nrc.gov/docs/ML1117/ML11171A342.pdf
-
-Devamı kanalda: Bölüm 6.
-
-#NükleerArşiv #nükleer #türbin #elektrik #mühendislik #fizik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu türbinin kanadı 1 metreden uzun, ama saniyede 30 tur atıyor. Elektrik hattı koparsa vanalar buharı 0,3 saniyede keser. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #türbin #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC, AP1000 Design Control Document Rev. 19, 10.2.2.1 (2026-12-23 açıldı ve okundu): "The turbine is a 1800-rpm, tandem-compound, six-flow, reheat unit with 52-inch last-stage blades (TC6F 52-inch LSB)."
-- Tablo 10.2-2: "101 Control and intercept valves begin to close."; "110 A trip signal is sent by the overspeed trip system to actuate closure of the main stop, control, intercept, and reheat stop valves". Tablo 10.2-4: "Main Stop Valves 0.3" (saniye).
-- Hesap: 1.800 / 60 = 30 tur/sn; 30 × 0,3 = 9 tur; 52 inç × 2,54 cm = 1,32 m.
-
----
-
 ## 2. hastanedeki-madde-neden-6-saatte-kaybolur.mp4 (49,8 sn)
 
 **YouTube başlığı:** Hastanedeki bu madde neden 6 saatte yarıya iner? #Shorts
