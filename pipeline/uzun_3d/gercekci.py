@@ -591,11 +591,15 @@ void main(){
     vec3 dir = normalize(t*cos(th) + bt*sin(th) + n*(0.4+0.6*fract(fi*0.371)));
     vec3 s = p + dir*rad;
     vec4 c = P*vec4(s,1.0); vec2 st = c.xy/c.w*0.5+0.5;
+    float ol = 1.0;                  // ekran disina dusen ornek atilmaz, ekrana girene dek kisaltilir (kenarda cerceve, yakinda benek olmasin)
+    for (int k=0; k<7 && (st.x<0.0||st.x>1.0||st.y<0.0||st.y>1.0); k++){
+      ol *= 0.6; s = p + dir*rad*ol; c = P*vec4(s,1.0); st = c.xy/c.w*0.5+0.5;
+    }
     if (st.x<0.0||st.x>1.0||st.y<0.0||st.y>1.0) continue;
-    say += 1.0;                      // ekran disi ornekler ortalamaya girmez (kenarda parlak cerceve olmasin)
+    say += 1.0;
     float sd = texture(geo, st).a; if (sd <= 0.0) continue;
     float diff = (-s.z) - sd;
-    occ += step(0.02*rr, diff) * smoothstep(0.0, 1.0, rr/abs(diff));
+    occ += step(0.02*rr*ol, diff) * smoothstep(0.0, 1.0, rr*ol/abs(diff));
   }
   frag = vec4(vec3(1.0 - occ/max(say, 3.0)), 1.0);
 }
