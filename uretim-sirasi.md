@@ -68,5 +68,5 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Negatif iyon bilekliği radyoaktif mi? (uranyum, toryum) -> negatif-iyon-bilekligi-radyoaktif-mi.mp4 (yerel üretici, 2026-12-24T10:46Z)
 - STOKTA: Nükleer santralde yangını bir mum mu çıkardı? (Browns Ferry 1975) -> nukleer-santralde-yangini-mum-mu-cikardi.mp4 (yerel üretici, 2026-12-24T10:46Z)
 - STOKTA: Santrale neden sahte saldırı düzenlenir? (force-on-force) -> santrale-neden-sahte-saldiri-duzenlenir.mp4 (yerel üretici, 2026-12-24T19:29Z)
-- ÜRETİLİYOR: Nükleer santral depreme göre nasıl tasarlanır? -> nukleer-santral-depreme-gore-nasil-tasarlanir.mp4 (yerel üretici, 2026-12-24T19:29Z)
+- STOKTA: Nükleer santral depreme göre nasıl tasarlanır? -> nukleer-santral-depreme-gore-nasil-tasarlanir.mp4 (yerel üretici, 2026-12-24T19:29Z)
 - ÜRETİLİYOR: Santral çevresinde neden inek sütü ölçülür? -> santral-cevresinde-neden-sut-olculur.mp4 (yerel üretici, 2026-12-24T19:29Z)
