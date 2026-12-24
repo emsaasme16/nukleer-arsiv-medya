@@ -7,30 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 6. nukleer-santral-80-yil-calisabilir-mi.mp4 (46,2 sn)
-
-**YouTube başlığı:** Bir nükleer santral 80 yıl çalışabilir mi? #Shorts
-
-**YouTube açıklaması:**
-ABD'de nükleer santrallerin ilk işletme lisansı 40 yıla kadar verilir. Amerikan Nükleer Düzenleme Kurulu'na (NRC) göre bu süreyi teknolojinin sınırları değil, ekonomi ve rekabet kuralları belirledi. Lisans her seferinde 20 yıl uzatılabilir: 40, 60 ve 80 yıl. ABD'deki ticari santrallerin neredeyse tamamı bugün 60 yıla uzanan yenilenmiş bir lisansla çalışıyor. Yaşlanan reaktör parçaları, beton koruma yapıları, borular ve elektrik kabloları özel yaşlanma yönetimi programlarıyla izlenir. Her uzatma için güvenlik ve çevre incelemesi yapılır; Kurulun hedefi incelemeyi 18 ayda tamamlamak. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Subsequent License Renewal": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-subsequent-license-renewal
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #santral #enerji #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu santralin ilk lisansı 40 yıllık, ama 80 yıla kadar çalışabilir. 40 yıl teknik bir sınır değil; süreyi ekonomi ve rekabet kuralları belirledi. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (Aralık 2023; 2026-12-24 açıldı ve okundu): "Almost every U.S. commercial nuclear power plant operates under a renewed license, valid for up to 60 years of total operation."; "operation for an additional 20 years for potential operation of up to 80 years"; "Economic and antitrust considerations, not limitations of nuclear technology, determined the original 40-year term for reactor licenses."; "reactor parts, concrete containment structures, piping and electrical cables"; "the staff's goal is to complete license renewal reviews within 18 months of docketing".
-
----
-
 ## 7. buhar-uretecinde-kac-boru-var.mp4 (47,1 sn)
 
 **YouTube başlığı:** 16.000 boru tek kabın içinde: buhar üreteci nasıl çalışır? #Shorts
