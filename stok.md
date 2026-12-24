@@ -790,3 +790,4 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: ham kapanış 120,4 Hz düştü; V2 kapanış kaydı eklendi, 148,3 Hz (anlatım 143,8 Hz, +%3,1), aralık 10,68 yt (anlatım 12,28) → geçti.
 - Yeni betik: render_mum_yangini_3d.py (kablo tavaları ve duvar geçişi, mum, kablo yangını, yanık kablolar, yangın sargısı; saat bardak.py, dedektör render_duman_dedektoru_3d). Still kontrolü 2 tur; soluk alev ve boş kutu düzeltildi. Ölçüm: oran %0,29, sıçrama %14,5.
 - Render: yerel GPU (RTX 4060), KALİTE 2, 60 fps. Analiz: kareler sık aralıkla denetlendi; boş yazı kutusu, elsiz kol ve havada duran mum düzeltilip yeniden render edildi; LUFS -14,1, tepe -2,5 dBFS, en çok sıçrama %15,9
+- universitede-neden-nukleer-reaktor-var.mp4 yeniden render edildi (2026-12-24, kalite denetimi): altyazının kapattığı etiketler açıldı; LUFS -14,1, en çok sıçrama %16,1

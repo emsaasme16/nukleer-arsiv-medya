@@ -149,8 +149,8 @@ def dallar(u, t, e0, e1, g0, fov=48):
     return ciz(S, kc(u, e0, e1, g0, fov=fov), t)
 
 
-def sh_b1(u, t): return dallar(u, t, (1.2, 2.6, 13.0), (0.8, 2.4, 12.2), (0, 2.0, 0))
-def sh_b2(u, t): return dallar(u, t, (-1.6, 2.2, 11.6), (-1.0, 2.0, 11.0), (0, 1.9, 0), fov=48)
+def sh_b1(u, t): return dallar(u, t, (1.2, 2.6, 13.0), (0.8, 2.4, 12.2), (0, 0.9, 0))
+def sh_b2(u, t): return dallar(u, t, (-1.6, 2.2, 11.6), (-1.0, 2.0, 11.0), (0, 0.75, 0), fov=51)
 
 
 def _d(ad, bas, buyuk, alt, s, h):
