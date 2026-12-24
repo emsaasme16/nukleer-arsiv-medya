@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 7. buhar-uretecinde-kac-boru-var.mp4 (47,1 sn)
-
-**YouTube başlığı:** 16.000 boru tek kabın içinde: buhar üreteci nasıl çalışır? #Shorts
-
-**YouTube açıklaması:**
-Basınçlı su reaktörlerinde kullanılan buhar üretecinin içinde 3.000 ile 16.000 arasında boru bulunur; her birinin çapı yaklaşık 1,9 santimetredir. Amerikan Nükleer Düzenleme Kurulu'na (NRC) göre bir buhar üretecinin boyu 21 metreye ulaşabilir. Reaktörden gelen sıcak su boruların içinden geçer, dışarıdaki radyoaktif olmayan su ısınıp buhara dönüşür ve türbini döndürür. İki su arasında yalnızca boru duvarı vardır. Bu yüzden borular düzenli olarak denetlenir: çoğu basınçlı su reaktöründe ilk sınıra göre duvarının %60'ından azı kalan boru onarılır ya da tıkanıp devreden çıkarılır. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Steam Generator Tube Issues": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-steam-generator-tube-issues
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #reaktör #buhar #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu kabın içinde 16.000'e kadar boru var, ama her biri 2 santimden ince. İçinden reaktör suyu geçer, dışında buhar oluşur; arada yalnızca ince bir duvar var. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #reaktör #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "They can be up to 70 feet tall and weigh as much as 800 tons."; "Steam generators hold from 3,000 to 16,000 tubes, each about three-quarters of an inch in diameter."; "The water inside the tubes heats non-radioactive water on the outside, which makes steam."; "The original wall thickness limit for most PWRs was 60 percent of the original tube wall; tubes with walls thinner than that are removed from service or repaired."; "more often removed from use by plugging".
-- Hesap: 70 ft × 0,3048 = 21,3 m; 3/4 inç = 1,9 cm.
-
----
-
 ## 8. radyum-boyali-saat-neden-parlardi.mp4 (42,1 sn)
 
 **YouTube başlığı:** Radyum boyalı saat neden parlardı? #Shorts
