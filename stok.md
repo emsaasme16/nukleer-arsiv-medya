@@ -756,3 +756,4 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: ±%8 SINIRINI TUTMADI. Ham kapanış 116,9 Hz; bağlamla iki yeniden üretim 118,1 ve 118,0 Hz; en yakını V2 kaydı 148,3 Hz seçildi (anlatım 163,6 Hz, -%9,4), aralık 10,68 yt (anlatım 13,35, sınır içinde).
 - Yeni betik: render_bileklik_3d.py (iyon bilekliği, mineral taneli kesit, ürün standı, ölçüm masası, bilek, cilt kesiti, mıknatıslı/hologramlı bant, çöp kutusu). Still kontrolü 2 tur; büyük yastık ve kesik etiketler düzeltildi. Ölçüm: oran %0,29, sıçrama %13,9.
 - Render: yerel GPU (RTX 4060), KALİTE 2, 60 fps, 5,7 dk. Analiz: kareler sık aralıkla denetlendi, görüntü kusurları düzeltilip baştan render edildi; LUFS -14,1, tepe -2,5 dBFS, en çok sıçrama %14,4, boş kutu yok
+- santraldeki-mufettis-neden-7-yil-kalir.mp4 yeniden render edildi (2026-12-24, kalite denetimi): görüntü kusurları düzeltildi; LUFS -14,1, en çok sıçrama %15,0
