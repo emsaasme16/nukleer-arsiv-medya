@@ -723,3 +723,4 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - kapatilan-nukleer-santrale-ne-olur.mp4 yeniden render edildi (2026-12-24, kalite denetimi): son motorla kenar seridi giderildi
 - universitede-neden-nukleer-reaktor-var.mp4 yeniden render edildi (2026-12-24, kalite denetimi): son motorla kenar seridi giderildi
 - negatif-iyon-bilekligi-radyoaktif-mi.mp4 yeniden render edildi (2026-12-24, kalite denetimi): son motorla kenar seridi giderildi
+- nukleer-santralde-yangini-mum-mu-cikardi.mp4 yeniden render edildi (2026-12-24, kalite denetimi): son motorla kenar seridi giderildi
