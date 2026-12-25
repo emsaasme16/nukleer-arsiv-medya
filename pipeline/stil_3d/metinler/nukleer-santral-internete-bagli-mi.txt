@@ -1,0 +1,6 @@
+[curious] Bir bilgisayar korsanı, nükleer santrale internetten girebilir mi?
+Amerika'da santralin güvenliği için kritik olan dijital sistemler, internetten ayrı tutuluyor. Bu ayrım pek çok siber tehdidi engelliyor. Ama tek başına yeterli sayılmıyor.
+Her santralin bir siber güvenlik planı olmak zorunda. Plan; güvenlik sistemlerini, koruma sistemlerini ve acil durum haberleşmesini kapsıyor.
+Çalışan santrallerin planları iki bin onda incelenip onaylandı. Müfettişler planın gerçekten uygulanıp uygulanmadığını da denetliyor.
+Bir siber olay yaşanırsa, Nükleer Düzenleme Kurulu'nun özel ekibi devreye giriyor.
+[calm] Devamı kanalda. Takip et, kaçırma.

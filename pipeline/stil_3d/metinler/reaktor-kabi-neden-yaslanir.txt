@@ -1,0 +1,6 @@
+[curious] Bu kalın çelik kap, içeriden yaşlanıyor. Sebebi, gözle görülmeyen nötronlar.
+Reaktörün yakıtı bu kabın içinde duruyor. Çekirdekten kaçan nötronlar çelikteki atomlara çarpıyor. Zamanla çeliğin çatlamaya karşı direnci azalabiliyor. Buna gevrekleşme deniyor.
+En çok etkilenen yer, kabın yakıta en yakın orta bölümü.
+Mühendislerin hesapladığı tehlike ise ani soğuma. Basınç altındaki kaba soğuk su girerse, çelikte büyük bir gerilme oluşuyor.
+Bu yüzden birçok reaktörde çekirdek, duvara daha az nötron çarpacak şekilde düzenleniyor. Gevrekleşme belli bir sınıra gelirse ek inceleme şart.
+[calm] Devamı kanalda. Takip et, kaçırma.
