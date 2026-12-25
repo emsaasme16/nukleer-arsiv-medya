@@ -1,7 +1,7 @@
 # Render işi: santral-yakininda-kanser-daha-mi-cok.mp4
 - durum: render ediliyor (yerel GPU, 2026-12-25T16:16:27Z)
 - hazırlandı: 2026-12-25T16:16:27Z
-- modul: render_kanser_risk_3d.py
+- modul: render_kanser_risk_3d
 - ses: pipeline/stil_3d/sesler/santral-yakininda-kanser-daha-mi-cok.birlesik.mp3
 - TAIL: 1.21
 - ortam: KALITE=2 FPS=60 TOTAL_SN=37.32

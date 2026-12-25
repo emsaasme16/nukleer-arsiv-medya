@@ -1,7 +1,7 @@
 # Render işi: silah-plutonyumu-elektrik-uretir-mi.mp4
 - durum: render ediliyor (yerel GPU, 2026-12-25T16:16:22Z)
 - hazırlandı: 2026-12-25T16:16:22Z
-- modul: render_silah_plutonyum_3d.py
+- modul: render_silah_plutonyum_3d
 - ses: pipeline/stil_3d/sesler/silah-plutonyumu-elektrik-uretir-mi.birlesik.mp3
 - TAIL: 1.21
 - ortam: KALITE=2 FPS=60 TOTAL_SN=39.81

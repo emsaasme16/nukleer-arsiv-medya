@@ -1,7 +1,7 @@
 # Render işi: cernobilde-kac-kisi-radyasyon-hastasi-oldu.mp4
 - durum: render ediliyor (yerel GPU, 2026-12-25T16:16:31Z)
 - hazırlandı: 2026-12-25T16:16:31Z
-- modul: render_cernobil_hasta_3d.py
+- modul: render_cernobil_hasta_3d
 - ses: pipeline/stil_3d/sesler/cernobilde-kac-kisi-radyasyon-hastasi-oldu.birlesik.mp3
 - TAIL: 1.21
 - ortam: KALITE=2 FPS=60 TOTAL_SN=36.35
