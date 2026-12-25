@@ -1,0 +1,862 @@
+1
+00:00:01,160 --> 00:00:02,870
+Sabahın erken saati.
+
+2
+00:00:02,920 --> 00:00:05,670
+Şehrin çıkışında, yol kenarında
+duruyorsun.
+
+3
+00:00:05,720 --> 00:00:07,830
+Önünden küçük bir otomobil geçiyor.
+
+4
+00:00:07,880 --> 00:00:09,670
+Ardından ağır bir kamyon.
+
+5
+00:00:09,720 --> 00:00:11,930
+Sonra kırmızı bir itfaiye aracı.
+
+6
+00:00:11,980 --> 00:00:15,290
+Biri aileyi taşıyor, biri yükü, biri suyu.
+
+7
+00:00:15,340 --> 00:00:17,310
+Üçü de birbirine hiç benzemiyor.
+
+8
+00:00:17,360 --> 00:00:23,060
+Ama kaputlarını açsan aynı fikri görürsün:
+yakıt yanar, ısı çıkar, ısı harekete
+
+9
+00:00:23,110 --> 00:00:23,650
+dönüşür.
+
+10
+00:00:23,700 --> 00:00:26,170
+Aynı motor, farklı araba.
+
+11
+00:00:26,220 --> 00:00:28,390
+Nükleer reaktörler de böyledir.
+
+12
+00:00:28,440 --> 00:00:33,549
+Uluslararası Atom Enerjisi Ajansı'nın
+listesine göre, 2025 yılının sonunda
+
+13
+00:00:33,599 --> 00:00:35,810
+dünyada 413 reaktör çalışıyordu.
+
+14
+00:00:35,860 --> 00:00:41,405
+Hepsinin içinde aynı fikir var: uranyum ya
+da plütonyum çekirdeği bölünür, ısı çıkar,
+
+15
+00:00:41,455 --> 00:00:42,870
+ısı elektriğe dönüşür.
+
+16
+00:00:42,920 --> 00:00:45,890
+Bu sezon boyunca bu yolculuğu adım adım
+izledik.
+
+17
+00:00:45,940 --> 00:00:49,750
+Ama çoğunlukla tek bir arabaya bindik:
+basınçlı su reaktörüne.
+
+18
+00:00:49,800 --> 00:00:52,170
+Bugün otoparkın tamamını geziyoruz.
+
+19
+00:00:52,220 --> 00:00:56,240
+Bazılarının içinde su kaynıyor,
+bazılarının içinde gaz dolaşıyor,
+
+20
+00:00:56,290 --> 00:00:58,530
+bazılarında ise erimiş metal akıyor.
+
+21
+00:00:58,580 --> 00:01:02,810
+Ve şu soruyu cevaplayacağız: aynı fikir
+neden bu kadar farklı tasarlanıyor?
+
+22
+00:01:03,980 --> 00:01:07,070
+Bir araba tasarlarken birkaç temel karar
+verirsin.
+
+23
+00:01:07,120 --> 00:01:08,010
+Hangi yakıt?
+
+24
+00:01:08,060 --> 00:01:09,030
+Kaç tekerlek?
+
+25
+00:01:09,080 --> 00:01:10,610
+Nasıl soğutacaksın?
+
+26
+00:01:10,660 --> 00:01:13,090
+Reaktörde de üç büyük karar var.
+
+27
+00:01:13,140 --> 00:01:14,570
+Birincisi yakıt.
+
+28
+00:01:14,620 --> 00:01:19,600
+Doğada çıkan uranyumu olduğu gibi mi
+kullanacaksın, yoksa U-235 oranını
+
+29
+00:01:19,650 --> 00:01:20,750
+artıracak mısın?
+
+30
+00:01:20,800 --> 00:01:22,570
+İkincisi yavaşlatıcı.
+
+31
+00:01:22,620 --> 00:01:25,490
+Bölünen çekirdekten çıkan nötronlar çok
+hızlıdır.
+
+32
+00:01:25,540 --> 00:01:29,330
+Oysa yeni bir bölünmeyi en kolay yavaş
+nötronlar başlatır.
+
+33
+00:01:29,380 --> 00:01:31,950
+Onları yavaşlatan maddeye moderatör denir.
+
+34
+00:01:32,000 --> 00:01:36,030
+Üç yaygın seçenek var: sıradan su, ağır su
+ve grafit.
+
+35
+00:01:36,080 --> 00:01:37,710
+Üçüncüsü soğutucu.
+
+36
+00:01:37,760 --> 00:01:40,190
+Yakıttaki ısıyı alıp dışarı taşıyan şey.
+
+37
+00:01:40,240 --> 00:01:43,810
+Su olabilir, gaz olabilir, hatta sıvı
+metal olabilir.
+
+38
+00:01:43,860 --> 00:01:48,350
+İşin püf noktası şu: bu kararlar birbirine
+bağlıdır.
+
+39
+00:01:48,400 --> 00:01:52,330
+Sıradan su nötronu iyi yavaşlatır ama bir
+kısmını da yutar.
+
+40
+00:01:52,380 --> 00:01:56,590
+Bu yüzden sıradan su kullanan reaktör,
+zenginleştirilmiş uranyum ister.
+
+41
+00:01:56,640 --> 00:02:00,270
+Ağır su ise nötronu yavaşlatırken
+neredeyse hiç yutmaz.
+
+42
+00:02:00,320 --> 00:02:02,190
+O zaman doğal uranyum da yeter.
+
+43
+00:02:02,240 --> 00:02:05,510
+Yani bir kararı değiştirince, bütün makine
+değişir.
+
+44
+00:02:05,560 --> 00:02:08,610
+Kabın boyu, boruların yeri, yakıtın
+biçimi.
+
+45
+00:02:08,660 --> 00:02:11,730
+Dışarıdan bakınca iki santral birbirine
+benzeyebilir.
+
+46
+00:02:11,780 --> 00:02:14,550
+Farkı görmek için kapağı kaldırmak
+gerekir.
+
+47
+00:02:14,600 --> 00:02:17,730
+Şimdi otoparka dönelim ve en kalabalık
+sıradan başlayalım.
+
+48
+00:02:18,960 --> 00:02:20,770
+Bu sırada iki akraba var.
+
+49
+00:02:20,820 --> 00:02:22,950
+İkisi de sıradan su kullanır.
+
+50
+00:02:23,000 --> 00:02:25,387
+İlki eski tanıdığımız: basınçlı su
+reaktörü.
+
+51
+00:02:25,437 --> 00:02:29,750
+Dünyadaki 413 reaktörün 306'sı bu türden.
+
+52
+00:02:29,800 --> 00:02:31,750
+Yani yaklaşık dörtte üçü.
+
+53
+00:02:31,800 --> 00:02:37,650
+İçindeki basınç o kadar yüksektir ki, su
+300 °C'yi aşar ama kaynamaz.
+
+54
+00:02:37,700 --> 00:02:41,870
+Bu sıcak su, buhar üretecinde ısısını
+ikinci bir su devresine verir.
+
+55
+00:02:41,920 --> 00:02:44,650
+Türbini o ikinci devrenin buharı döndürür.
+
+56
+00:02:44,700 --> 00:02:49,256
+Ajansın tablosunda, Mersin'deki Akkuyu
+santralinin dört reaktörü de bu türde
+
+57
+00:02:49,306 --> 00:02:49,870
+görünüyor.
+
+58
+00:02:49,920 --> 00:02:51,174
+İkincisi kaynar su reaktörü.
+
+59
+00:02:51,224 --> 00:02:53,370
+43 tane var.
+
+60
+00:02:53,420 --> 00:02:58,510
+Burada fikir daha kısa: suyu doğrudan
+reaktör kabının içinde kaynat.
+
+61
+00:02:58,560 --> 00:03:02,730
+Su aşağıdan yukarı, çekirdeğin içinden
+yükselir ve buharlaşır.
+
+62
+00:03:02,780 --> 00:03:05,650
+Kabın üst kısmında buhar damlalarından
+ayrılır.
+
+63
+00:03:05,700 --> 00:03:07,570
+Sonra doğrudan türbine gider.
+
+64
+00:03:07,620 --> 00:03:09,370
+Arada buhar üreteci yoktur.
+
+65
+00:03:09,420 --> 00:03:11,770
+Basınç, ötekinin yaklaşık yarısıdır.
+
+66
+00:03:11,820 --> 00:03:14,130
+O yüzden kabın çeliği daha incedir.
+
+67
+00:03:14,180 --> 00:03:16,601
+Ama buharı ayıran donanım da içeride
+olduğu için kap daha büyüktür.
+
+68
+00:03:16,651 --> 00:03:19,510
+Yaklaşık 22 metre.
+
+69
+00:03:19,560 --> 00:03:22,870
+Üst taraf dolu olunca kontrol çubukları da
+yer değiştirir.
+
+70
+00:03:22,920 --> 00:03:25,470
+Burada çubuklar çekirdeğe alttan girer.
+
+71
+00:03:25,520 --> 00:03:27,290
+Bu sadeliğin bir bedeli var.
+
+72
+00:03:27,340 --> 00:03:29,810
+Çekirdekten geçen buhar radyoaktif olur.
+
+73
+00:03:29,860 --> 00:03:33,170
+Bu yüzden türbin tarafının da kalkanla
+çevrilmesi gerekir.
+
+74
+00:03:33,220 --> 00:03:36,910
+Biri fazladan bir devre kurar, öteki
+fazladan bir kalkan.
+
+75
+00:03:36,960 --> 00:03:38,610
+Aynı fikir, iki farklı hesap.
+
+76
+00:03:39,860 --> 00:03:42,270
+Şimdi bambaşka bir gövdeye bakıyoruz.
+
+77
+00:03:42,320 --> 00:03:44,450
+Yan yatmış dev bir silindir.
+
+78
+00:03:44,500 --> 00:03:46,850
+İçinden yüzlerce boru geçiyor.
+
+79
+00:03:46,900 --> 00:03:49,530
+Bu, basınçlı ağır su reaktörü.
+
+80
+00:03:49,580 --> 00:03:52,390
+Kanada'nın geliştirdiği tasarımın adı
+CANDU.
+
+81
+00:03:52,440 --> 00:03:55,450
+Dünyada bu aileden 46 reaktör çalışıyor.
+
+82
+00:03:55,500 --> 00:03:57,450
+Peki ağır su nedir?
+
+83
+00:03:57,500 --> 00:03:59,810
+O da hidrojen ve oksijenden oluşur.
+
+84
+00:03:59,860 --> 00:04:03,850
+Ama içindeki hidrojenin çekirdeğinde
+fazladan bir nötron vardır.
+
+85
+00:04:03,900 --> 00:04:06,070
+Bu hidrojene döteryum denir.
+
+86
+00:04:06,120 --> 00:04:10,613
+Ağır su nötronları neredeyse hiç yutmadığı
+için, bu reaktör doğal uranyumla
+
+87
+00:04:10,663 --> 00:04:11,350
+çalışabilir.
+
+88
+00:04:11,400 --> 00:04:13,090
+Zenginleştirme gerekmez.
+
+89
+00:04:13,140 --> 00:04:16,490
+Asıl hoş ayrıntı yakıtın biçiminde.
+
+90
+00:04:16,540 --> 00:04:18,890
+Burada 4 metrelik uzun demetler yok.
+
+91
+00:04:18,940 --> 00:04:23,651
+Yakıt, yaklaşık yarım metre boyunda ve 10
+santimetre çapında kısa demetlere
+
+92
+00:04:23,701 --> 00:04:24,230
+bölünmüş.
+
+93
+00:04:24,280 --> 00:04:27,770
+Her basınç borusunun içinde bu demetler
+art arda dizilir.
+
+94
+00:04:27,820 --> 00:04:32,170
+Büyük tanktaki ağır su basınçsızdır;
+yalnızca nötronları yavaşlatır.
+
+95
+00:04:32,220 --> 00:04:34,890
+Yüksek basınç, ince boruların içinde
+kalır.
+
+96
+00:04:34,940 --> 00:04:38,870
+Bunun bir güzelliği var: tek bir boruyu
+açıp yakıtını değiştirebilirsin.
+
+97
+00:04:38,920 --> 00:04:40,670
+Üstelik reaktör çalışırken.
+
+98
+00:04:40,720 --> 00:04:43,350
+Yolda giderken deposu dolan bir kamyon
+düşün.
+
+99
+00:04:43,400 --> 00:04:44,329
+İşte öyle.
+
+100
+00:04:44,379 --> 00:04:46,890
+Her tasarım gibi bunun da bir bedeli var.
+
+101
+00:04:46,940 --> 00:04:50,710
+Ağır suyu üretmek pahalıdır ve kaybını
+yerine koymak gerekir.
+
+102
+00:04:50,760 --> 00:04:54,950
+Demek ki yavaşlatıcıyı değiştirince, yakıt
+da gövde de değişti.
+
+103
+00:04:55,000 --> 00:04:58,210
+Peki yavaşlatıcı sıvı değil de, katı bir
+blok olsaydı?
+
+104
+00:04:59,400 --> 00:05:01,710
+Kurşun kalemin ucundaki grafiti bilirsin.
+
+105
+00:05:01,760 --> 00:05:03,470
+Karbonun bir hâlidir.
+
+106
+00:05:03,520 --> 00:05:06,080
+Dünyanın ilk reaktöründe de grafit vardı.
+
+107
+00:05:06,130 --> 00:05:11,590
+1942'de Enrico Fermi'nin kurduğu reaktörde
+nötronları grafit yavaşlatıyordu.
+
+108
+00:05:11,640 --> 00:05:13,610
+Grafit katıdır, akmaz.
+
+109
+00:05:13,660 --> 00:05:16,670
+Isıyı taşıması için yanına bir soğutucu
+gerekir.
+
+110
+00:05:16,720 --> 00:05:18,330
+İngilizler gazı seçti.
+
+111
+00:05:18,380 --> 00:05:21,450
+Grafit blokların arasından karbondioksit
+geçirdiler.
+
+112
+00:05:21,500 --> 00:05:25,030
+Bu gaz, 650 °C'ye kadar çıkabiliyor.
+
+113
+00:05:25,080 --> 00:05:29,750
+2025'in sonunda bu türden 8 reaktör vardı,
+hepsi Birleşik Krallık'ta.
+
+114
+00:05:29,800 --> 00:05:32,728
+Sovyetler Birliği ise suyu seçti.
+
+115
+00:05:32,778 --> 00:05:36,810
+Grafit yığınının içinden borular geçirdi,
+su bu boruların içinde kaynadı.
+
+116
+00:05:36,860 --> 00:05:40,050
+Çernobil'deki reaktör bu türdendi.
+
+117
+00:05:40,100 --> 00:05:44,833
+Atom Enerjisi Ajansı'nın eğitim belgesine
+göre bu tasarımın önemli bir özelliği,
+
+118
+00:05:44,883 --> 00:05:46,710
+düşük güçte kararsız olmasıdır.
+
+119
+00:05:46,760 --> 00:05:51,775
+Ajans bunu, güvenlik kültürünün
+eksikliğiyle birlikte, 1986'daki kazanın
+
+120
+00:05:51,825 --> 00:05:53,130
+ana nedeni sayıyor.
+
+121
+00:05:53,180 --> 00:05:56,310
+Kazadan sonra kalan reaktörlerde
+değişiklikler yapıldı.
+
+122
+00:05:56,360 --> 00:05:58,428
+Yenisi artık kurulmuyor.
+
+123
+00:05:58,478 --> 00:06:02,090
+2025'in sonunda 7 tanesi çalışıyordu,
+hepsi Rusya'da.
+
+124
+00:06:02,140 --> 00:06:05,179
+Grafitin üçüncü bir yüzü daha var.
+
+125
+00:06:05,229 --> 00:06:09,522
+Çin'de, 2023'ün Aralık ayında ticari
+işletmeye giren bir reaktörde yakıt çubuk
+
+126
+00:06:09,572 --> 00:06:10,030
+değildir.
+
+127
+00:06:10,080 --> 00:06:12,350
+Bilardo topu büyüklüğünde kürelerdir.
+
+128
+00:06:12,400 --> 00:06:17,310
+İçlerinde haşhaş tohumu kadar küçük, kat
+kat kaplanmış yakıt parçacıkları bulunur.
+
+129
+00:06:17,360 --> 00:06:19,810
+Kürelerin arasından helyum gazı geçer.
+
+130
+00:06:19,860 --> 00:06:22,670
+Aynı malzeme, üç bambaşka makine.
+
+131
+00:06:22,720 --> 00:06:25,130
+Şimdiye kadar hep nötronları yavaşlattık.
+
+132
+00:06:25,180 --> 00:06:26,830
+Peki ya hiç yavaşlatmazsak?
+
+133
+00:06:27,960 --> 00:06:31,130
+Bütün gördüğümüz reaktörlerde bir
+yavaşlatıcı vardı.
+
+134
+00:06:31,180 --> 00:06:32,690
+Hızlı reaktörde yok.
+
+135
+00:06:32,740 --> 00:06:35,790
+Nötronlar doğdukları hızla yeni
+çekirdekleri böler.
+
+136
+00:06:35,840 --> 00:06:39,690
+Adındaki hız buradan gelir; türbin daha
+hızlı döndüğü için değil.
+
+137
+00:06:39,740 --> 00:06:43,550
+O zaman su kullanılamaz, çünkü su
+nötronları yavaşlatır.
+
+138
+00:06:43,600 --> 00:06:46,350
+Soğutucu olarak çoğunlukla sıvı sodyum
+seçilir.
+
+139
+00:06:46,400 --> 00:06:49,990
+Sodyum bir metaldir ve çekirdeğin
+çevresinde sıvı hâlde akar.
+
+140
+00:06:50,040 --> 00:06:52,230
+Kaynama noktası oldukça yüksektir.
+
+141
+00:06:52,280 --> 00:06:56,230
+Bu yüzden normal basınçta çalışabilir;
+kalın bir basınç kabı gerekmez.
+
+142
+00:06:56,280 --> 00:06:59,430
+Ama sodyum çekirdekten geçerken radyoaktif
+olur.
+
+143
+00:06:59,480 --> 00:07:02,370
+Isısını önce ikinci bir sodyum devresine
+verir.
+
+144
+00:07:02,420 --> 00:07:05,010
+Suyu buhara çeviren, o ikinci devredir.
+
+145
+00:07:05,060 --> 00:07:07,830
+Peki bunca zahmet neden?
+
+146
+00:07:07,880 --> 00:07:10,733
+Doğal uranyumun çok büyük kısmı U-238'dir.
+
+147
+00:07:10,783 --> 00:07:15,230
+U-235'ten yaklaşık 140 kat fazladır.
+
+148
+00:07:15,280 --> 00:07:18,170
+Sıradan reaktörlerde yakıt olarak pek işe
+yaramaz.
+
+149
+00:07:18,220 --> 00:07:21,450
+Ama bir nötron yutarsa, sonunda plütonyuma
+dönüşür.
+
+150
+00:07:21,500 --> 00:07:23,010
+Plütonyum da bölünebilir.
+
+151
+00:07:23,060 --> 00:07:27,390
+Hızlı reaktör, harcadığından daha çok
+yakıt üretecek biçimde tasarlanabilir.
+
+152
+00:07:27,440 --> 00:07:32,201
+Atom Enerjisi Ajansı'na göre bu yöntem,
+doğal uranyumdan alınan enerjiyi çok büyük
+
+153
+00:07:32,251 --> 00:07:33,330
+ölçüde artırabilir.
+
+154
+00:07:33,380 --> 00:07:36,290
+Uzun ömürlü atığın bir kısmını azaltmaya
+da yarayabilir.
+
+155
+00:07:36,340 --> 00:07:38,781
+Yine de teknolojisi daha zorludur.
+
+156
+00:07:38,831 --> 00:07:44,196
+2025'in sonunda dünyada bu türden yalnızca
+2 santral reaktörü çalışıyordu, ikisi de
+
+157
+00:07:44,246 --> 00:07:44,790
+Rusya'da.
+
+158
+00:07:44,840 --> 00:07:48,790
+Demek ki otoparktaki en sıra dışı arabalar
+hâlâ azınlıkta.
+
+159
+00:07:48,840 --> 00:07:50,030
+Ama yeni modeller yolda.
+
+160
+00:07:51,260 --> 00:07:52,610
+Bir reaktör düşün.
+
+161
+00:07:52,660 --> 00:07:56,530
+Parçaları fabrikada hazırlanıyor ve
+kamyonla sahaya taşınıyor.
+
+162
+00:07:56,580 --> 00:08:00,250
+Sahada sıfırdan inşa edilmek yerine, orada
+yerine oturtuluyor.
+
+163
+00:08:00,300 --> 00:08:02,590
+Buna küçük modüler reaktör deniyor.
+
+164
+00:08:02,640 --> 00:08:07,821
+Uluslararası Atom Enerjisi Ajansı'na göre
+gücü, ünite başına en fazla 300 megavat
+
+165
+00:08:07,871 --> 00:08:08,410
+elektrik.
+
+166
+00:08:08,460 --> 00:08:11,670
+Bu, alışılmış büyük bir reaktörün yaklaşık
+üçte biri.
+
+167
+00:08:11,720 --> 00:08:14,010
+Dünyada 80'den fazla tasarım var.
+
+168
+00:08:14,060 --> 00:08:15,850
+Bazıları denize bile çıktı.
+
+169
+00:08:15,900 --> 00:08:21,473
+Rusya'daki yüzer santral, 35'er megavatlık
+2 küçük reaktörle 2020'den beri elektrik
+
+170
+00:08:21,523 --> 00:08:22,090
+üretiyor.
+
+171
+00:08:22,140 --> 00:08:24,310
+Bir başka fikir de erimiş tuz.
+
+172
+00:08:24,360 --> 00:08:29,190
+Bazı tasarımlarda yakıt katı değildir,
+sıcak ve sıvı tuzun içinde çözünür.
+
+173
+00:08:29,240 --> 00:08:33,392
+Ajans temkinli bir not da düşüyor: küçük
+reaktörlerin ekonomik olarak
+
+174
+00:08:33,442 --> 00:08:36,790
+yarışabileceği, ancak kurulup
+çalıştıklarında görülecek.
+
+175
+00:08:36,840 --> 00:08:39,470
+Artık sorumuzu cevaplayabiliriz.
+
+176
+00:08:39,520 --> 00:08:42,250
+Aynı fikir neden farklı tasarlanır?
+
+177
+00:08:42,300 --> 00:08:45,830
+Çünkü her karar bir şey kazandırır, bir
+şey ister.
+
+178
+00:08:45,880 --> 00:08:49,230
+Kaynar su, devreyi kısaltır ama kalkan
+ister.
+
+179
+00:08:49,280 --> 00:08:52,810
+Ağır su, doğal uranyuma izin verir ama
+pahalıdır.
+
+180
+00:08:52,860 --> 00:08:57,930
+Grafit, hem gazla hem suyla çalışır ama
+tasarımın bütünü iyi kurulmalıdır.
+
+181
+00:08:57,980 --> 00:09:01,550
+Hızlı reaktör, yakıtı daha iyi kullanır
+ama zordur.
+
+182
+00:09:01,600 --> 00:09:03,250
+Tek bir en iyi araba yok.
+
+183
+00:09:03,300 --> 00:09:05,210
+Gideceğin yola uygun araba var.
+
+184
+00:09:05,260 --> 00:09:07,590
+Böylece ilk sezonun sonuna geldik.
+
+185
+00:09:07,640 --> 00:09:09,430
+Bir atomun içinden yola çıktık.
+
+186
+00:09:09,480 --> 00:09:14,439
+Çekirdeği böldük, tepkimeyi dengede
+tuttuk, suyu kaynattık, türbini döndürdük,
+
+187
+00:09:14,489 --> 00:09:16,390
+yakıtı son durağına uğurladık.
+
+188
+00:09:16,440 --> 00:09:20,230
+Artık yolda bir santral gördüğünde, içinde
+neler olduğunu biliyorsun.
+
+189
+00:09:20,280 --> 00:09:22,670
+Peki işler ters gittiğinde ne oldu?
+
+190
+00:09:22,720 --> 00:09:27,625
+İkinci sezonda kazaların içine gireceğiz,
+yaygın yanlışları tek tek sınayacağız ve
+
+191
+00:09:27,675 --> 00:09:28,910
+Türkiye'ye geleceğiz.
+
+192
+00:09:28,960 --> 00:09:31,950
+Sen olsan otoparktan hangi reaktörü
+seçerdin?
+
+193
+00:09:32,000 --> 00:09:32,830
+Yorumlarda buluşalım.
+

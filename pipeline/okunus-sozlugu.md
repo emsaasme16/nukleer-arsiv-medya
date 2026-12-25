@@ -47,3 +47,4 @@ KULLANICI KARARI 2026-11-30: Kısaltmalar seste HARF HARF okunmaz ('A-Be-De', 'N
 - 2026-12-23 (üç Short: türbin hızı, teknesyum, mavi topaz): bağımsız transkript (ayrı flow'lar; etiket yok): bütün sayılar, "teknesyum", "molibden", "topaz", "karatlık", "milirem" doğru. Kulakla doğrulanmalı: "aynı mile bağlı" → transkriptte "aynı mil bağlı".
 
 2026-12-24 (ikinci parti; bağımsız transkriptle doğrulandı): Browns Ferry → "Brauns Feri"; Curie'lerin → "Kürilerin"; 1.600'den → "bin altı yüzden"; 628'i → "altı yüz yirmi sekizi"; 2 megawatt → "iki megavat"; 1920'lerde → "bin dokuz yüz yirmilerde".
+- 2026-12-25 (Bölüm 10, reaktör türleri): bağımsız transkript (ayrı flow 4ZUzi2bbssYM5871roCi; etiket yok): "Kandu" → "candu" (CANDU), "Enriko Fermi" → "Enrico Fermi"; "döteryum", "plütonyum", "sodyum", "grafit", "Akkuyu" ve bütün sayılar doğru. Kulakla doğrulanmalı: CANDU → "Kandu", Enrico → "Enriko".

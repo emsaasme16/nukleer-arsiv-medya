@@ -217,3 +217,9 @@ mp4 `split -b 90M -d -a 2 x.mp4 x.mp4.part` ile parçalanıp yerelde `cat x.mp4.
 
 modeller/voyager.py (2026-12-20): arac(S,T,sicak,cihaz,manyeto), rtg_yer(i), rtg_kesit(S,T,t,isi,akim). Uzayda genis los dolgu parcaciklari
 yalniz S.parca_maskesiz=True ile; aksi halde parcaciklar birbirini keser ve gokyuzunde keskin yay kenarlari cikar.
+
+modeller/turler.py + bolum10.py (2026-12-25): bwr_kap, kandu, kandu_demet, yakit_makinesi, molekul, grafit_gaz, kure_yatak, kure_kesit,
+parcacik_kesit, sodyum_kap, modul, yuzer_santral, kamyon, motor, kalem, ilk_yigin, tuz_dongusu, portal_vinc. Parcaciklar saydam (alpha) yuzeyin
+arkasinda kalirsa gorunmez: yuzeyin onune (z) konmali. Yakin planda B.kab_ici cekirdegi parlar: bolum10.kab_ici_m kullan.
+SSAO hatasi (2026-12-25): kamera ufka paralel ya da yukari bakinca gercekci.py zemin normalini ters ceviriyor, zemin aniden kararip aciliyor.
+Cozum bolum10.py'de (G.FS_SSAO yamasi: dot(n, p) > 0 ise n = -n); motora alinmadi, yeni betiklerde ayni yama kullanilabilir.
