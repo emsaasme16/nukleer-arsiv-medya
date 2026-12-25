@@ -1,0 +1,7 @@
+[curious] Nükleer santralde acil durumun dört basamağı var. Dördüncüsünde yakıt eriyor olabilir.
+Birinci basamak, olağan dışı olay. Dışarıda önlem gerektirecek bir sızıntı beklenmiyor.
+İkinci basamak, alarm. Güvenlikte ciddi bir düşüş var ya da olabilir.
+Üçüncüsü, saha acil durumu. Halkı koruyan sistemlerde büyük bir arıza var ya da bekleniyor.
+Dördüncüsü, genel acil durum. Yakıt ağır hasar görüyor ya da eriyor. Sızıntı, santralin yakın çevresini aşabilir.
+Peki haberi kim bekliyor? Amerika'da özel eğitimli ekiplerin çalıştığı merkez, yirmi dört saat açık.
+[calm] Devamı kanalda. Takip et, kaçırma.

@@ -1363,12 +1363,25 @@ class Renderer:
         self._draw(p, opaque, planes=pl)
         if trans:
             ctx.depth_mask = False
+            # 2026-12-25: ctx.depth_mask etkisiz; S.saydam_maskesiz=True olan sahnede saydam yuzey derinlik yazmaz (kure/cam cizgileri)
+            maskesiz = getattr(S, "saydam_maskesiz", False)
+            if maskesiz:
+                self.ms.depth_mask = False
             trans.sort(key=lambda it: -np.linalg.norm(it[2][:3, 3] - cam.eye))
             for it in trans:
                 if it[3].add:
                     ctx.blend_func = (mgl.ONE, mgl.ONE)
-                self._draw(p, [it])
+                if maskesiz:                          # once arka, sonra on yuz: kure icinde sira karismaz
+                    ctx.enable(mgl.CULL_FACE)
+                    for yuz in ("front", "back"):
+                        ctx.cull_face = yuz
+                        self._draw(p, [it])
+                    ctx.disable(mgl.CULL_FACE)
+                else:
+                    self._draw(p, [it])
                 ctx.blend_func = (mgl.ONE, mgl.ONE_MINUS_SRC_ALPHA)
+            if maskesiz:
+                self.ms.depth_mask = True
             ctx.depth_mask = True
         if S.parts:
             self._particles(S, cam)
