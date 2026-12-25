@@ -75,7 +75,7 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Santralin üstünde dron uçarsa ne olur? -> santralin-ustunde-dron-ucarsa-ne-olur.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - STOKTA: Yeni reaktör kurmadan güç nasıl arttı? -> yeni-reaktor-kurmadan-guc-nasil-artti.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - STOKTA: Reaktör kabı neden yaşlanır? -> reaktor-kabi-neden-yaslanir.mp4 (yerel üretici, 2026-12-25T09:24Z)
-- ÜRETİLİYOR: Nükleer santral internete bağlı mı? -> nukleer-santral-internete-bagli-mi.mp4 (yerel üretici, 2026-12-25T09:24Z)
+- STOKTA: Nükleer santral internete bağlı mı? -> nukleer-santral-internete-bagli-mi.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - ÜRETİLİYOR: Santralde acil durumun dört basamağı -> santralde-alarm-kac-basamak.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - ÜRETİLİYOR: Tuğla evde neden daha çok radyasyon var? -> tugla-evde-neden-daha-cok-radyasyon-var.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - ÜRETİLİYOR: Yol yaparken neden radyoaktif madde kullanılır? -> yol-yaparken-neden-radyoaktif-madde-kullanilir.mp4 (yerel üretici, 2026-12-25T16:15Z)
