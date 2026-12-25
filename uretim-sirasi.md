@@ -82,6 +82,6 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Silah plütonyumu elektrik üretir mi? -> silah-plutonyumu-elektrik-uretir-mi.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - STOKTA: Santral yakınında kanser riski -> santral-yakininda-kanser-daha-mi-cok.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - STOKTA: Çernobil'de radyasyon hastaları -> cernobilde-kac-kisi-radyasyon-hastasi-oldu.mp4 (yerel üretici, 2026-12-25T16:15Z)
-- ÜRETİLİYOR: Işınlama tesisinde neden havuz var? -> isinlama-tesisinde-neden-havuz-var.mp4 (yerel üretici, 2026-12-25T17:18Z)
+- STOKTA: Işınlama tesisinde neden havuz var? -> isinlama-tesisinde-neden-havuz-var.mp4 (yerel üretici, 2026-12-25T17:18Z)
 - ÜRETİLİYOR: Kanser tohumu nasıl çalışır? -> kanser-tohumu-nasil-calisir.mp4 (yerel üretici, 2026-12-25T17:18Z)
 - ÜRETİLİYOR: Polonyum fabrikada ne işe yarar? -> polonyum-fabrikada-ne-ise-yarar.mp4 (yerel üretici, 2026-12-25T17:22Z)
