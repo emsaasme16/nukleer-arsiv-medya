@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 9. santraldeki-mufettis-neden-7-yil-kalir.mp4 (40,9 sn)
-
-**YouTube başlığı:** Santraldeki müfettiş neden en çok 7 yıl kalabilir? #Shorts
-
-**YouTube açıklaması:**
-Amerika'da her nükleer santralde en az 2 yerleşik müfettiş bulunur. Santralin çalışanı değil, Amerikan Nükleer Düzenleme Kurulu'nun (NRC) gözü kulağıdırlar: kontrol odasını, kayıtları, testleri ve onarımları izler, önemli sorunları bildirirler. Bir müfettiş aynı santralde 7 yıldan fazla kalamaz; tarafsızlığı korumak için santral çalışanlarının sosyal etkinliklerine katılması da istenmez. Program 1978'de başladı, bugün yaklaşık 150 yerleşik müfettiş var. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on NRC Resident Inspectors Program": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-nrc-resident-inspectors-program
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #reaktör #müfettiş #santral #güvenlik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu müfettiş her gün santralde ama aynı yerde 7 yıldan fazla kalamaz. Sebebi tarafsızlık: çalışanların sosyal etkinliklerine katılması bile istenmiyor. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #müfettiş #santral #güvenlik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "Each plant has at least two such inspectors"; "If any problems are significant enough, the NRC will consider whether enforcement action is warranted."; "The agency has about 150 resident inspectors"; "It was launched in 1978"; "resident inspectors are discouraged from participating in social activities in which plant employees are involved"; "resident inspectors can remain at any given plant no longer than seven years.".
-- 150 sayısına yakıt tesisleri ve yeni santral şantiyelerindeki müfettişler de dahildir.
-
----
-
 ## 10. kapatilan-nukleer-santrale-ne-olur.mp4 (43,4 sn)
 
 **YouTube başlığı:** Kapatılan nükleer santrale ne olur? 60 yıl sürebilen iş #Shorts
