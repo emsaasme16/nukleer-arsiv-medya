@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 13. nukleer-santralde-yangini-mum-mu-cikardi.mp4 (43,3 sn)
-
-**YouTube başlığı:** Bir mum nükleer santralde 1.600 kabloyu nasıl etkiledi? #Shorts
-
-**YouTube açıklaması:**
-22 Mart 1975'te Amerika'daki Browns Ferry nükleer santralinde işçiler, kabloların duvardan geçtiği yerde hava kaçağını mum aleviyle arıyordu. Hava akımı alevi yalıtıma ve kablolara taşıdı; yangın yaklaşık 7 saat sonra söndürüldü. 1.600'den fazla kablo etkilendi, bunların 628'i güvenlik için önemliydi. Operatörler santrali normal şekilde izleyemedi ve reaktörü güvenle durdurmak için acil onarım yaptı. Olay, yangın kurallarını kökten değiştirdi: bugün yangın engelleri, dedektörler ve yedek kapatma ekipmanı gerekiyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Fire Protection for Nuclear Power Plants": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-fire-protection-for-nuclear-power-plants
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #reaktör #yangın #tarih #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu yangını tek bir mum başlattı, ama nükleer santralde 1.600'den fazla kablo etkilendi. 1975'teki Browns Ferry yangını, santrallerin yangın kurallarını kökten değiştirdi. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #yangın #tarih #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "The March 22, 1975, fire at the Browns Ferry Nuclear Power Plant ... fundamentally changed how the NRC dealt with fire protection"; "The workers used a lit candle to check for air leaks. An air leak caused the candle flame to ignite both seal material and the cables passing through it."; "Firefighters extinguished the fire almost seven hours later. More than 1,600 electrical cables were affected, 628 of which were important to plant safety."; "prevented operators from monitoring the plant normally"; "Operators had to perform emergency repairs on fire-affected systems in order to shut the reactor down safely."; "fire barriers ... smoke detectors and sprinklers ... redundant shutdown equipment available".
-- Sahneler ve kişiler temsilidir; dış görüntüdeki santral Browns Ferry'nin kendisi değildir.
-
----
-
 ## 14. santrale-neden-sahte-saldiri-duzenlenir.mp4 (38,8 sn)
 
 **YouTube başlığı:** Nükleer santrale neden 3 yılda bir saldırı düzenleniyor? #Shorts
