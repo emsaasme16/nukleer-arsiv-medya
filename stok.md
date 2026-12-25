@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 8. radyum-boyali-saat-neden-parlardi.mp4 (42,1 sn)
-
-**YouTube başlığı:** Radyum boyalı saat neden parlardı? #Shorts
-
-**YouTube açıklaması:**
-Karanlıkta parlayan eski saatlerin boyasında radyum vardı. Curie'lerin 1898'de keşfettiği element kısa sürede moda oldu ve sağlığa iyi geldiği söylenen ürünlerde bile satıldı. 1920'lerde fabrika işçisi kadınlar saat kadranlarını bu boyayla boyuyor, fırçanın ucunu dudaklarıyla inceltiyordu. Sonra enfeksiyonlar ve çene kanseri ortaya çıktı; tarih onları “radyum kızları” diye andı. Zamanla radyumun yerini daha güvenli maddeler aldı. Amerikan Nükleer Düzenleme Kurulu (NRC) radyumun denetimini 2009'da tam olarak üstlendi. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Radium": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-radium
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #reaktör #radyum #saat #tarih #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu saat pilsizdi ama karanlıkta parlıyordu, çünkü boyasında radyum vardı. 1920'lerde kadranları boyayan kadınlar fırçayı dudaklarıyla inceltiyordu; tarih onları “radyum kızları” diye andı. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #radyum #saat #tarih #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "Marie and Pierre Curie unlocked the atom's secrets in 1898"; "Soon there were many radium products on the market that purported to improve health and vitality."; "factory workers who, in the 1920s, painted watch faces with glow-in-the-dark radium paint and developed infections and jaw cancer from licking their brushes into fine points."; "Radium use declined in medical and consumer products in favor of other, safer materials."; "fully assumed oversight in 2009".
-- Kişiler, atölye ve ürün şişeleri temsilidir; gerçek kişi ya da marka yok.
-
----
-
 ## 9. santraldeki-mufettis-neden-7-yil-kalir.mp4 (40,9 sn)
 
 **YouTube başlığı:** Santraldeki müfettiş neden en çok 7 yıl kalabilir? #Shorts
