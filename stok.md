@@ -182,6 +182,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 19. santralin-ustunde-dron-ucarsa-ne-olur.mp4 (40,3 sn)
+
+**YouTube başlığı:** Nükleer santralin üstünde dron uçarsa ne olur? #Shorts
+
+**YouTube açıklaması:**
+Amerika'da nükleer santralin güvenlik ekibinin, tesisin üstünden geçen bir hava aracını ya da dronu düşürme yetkisi yok. Bunun yerine dronu bildirmek zorunlu; bu kural 2024'te geldi. Bazı santrallerin üstünde dron uçuşu da kısıtlandı. Santraller kasırgaya, hortuma ve depreme dayanacak şekilde yapılıyor; içeride silahlı güvenlik ekibi, fiziksel engeller ve izinsiz girişi algılayan sistemler var. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Drones and Nuclear Power Plant Security": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/drones-and-nuclear-power-plant-security
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #dron #drone #güvenlik #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Nükleer santralin üstünde bir dron görüldü. Güvenlik ekibi onu vuramıyor, ama haber dört ayrı yere gidiyor. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #dron #drone #güvenlik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-25 açıldı ve okundu): "nuclear power plant security forces do not have the authority to interdict or shoot down aircraft, including drones, flying over their facilities"; "updated its regulations in 2024 to require nuclear power plant licensees to report sightings of drones over their facilities"; "restrict drone overflights over certain nuclear power plants"; "They are built to withstand hurricanes, tornadoes and earthquakes"; "well-trained and armed security forces, physical barriers, and intrusion detection and surveillance systems".
+- Yerleşim, kişiler ve belgeler temsilidir; gerçek bir tesisin güvenlik düzeni gösterilmez.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -784,3 +809,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 153,5 → 148,3 Hz (-%3,4) → geçti.
 - Yeni betik: render_kalp_pili_3d.py (kesitli kalp pili, nötron yutan uranyum çekirdeği, kağıtta duran alfa, akciğer, 100'de 1 yakıt); ortak modeller maket.py ve maket2.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %12,0.
 - Render: yerel GPU, 6 işçi, 6,6 dk, 82,8 MB, kodlama h264_nvenc cq 23 (VMAF x264 crf 17 ile denk); denetim: parlama %0,25, sıçrama %13,3, -14,1 LUFS, boş kutu yok.
+- santralin-ustunde-dron-ucarsa-ne-olur.mp4 (açılış kalıbı: somut olay + merak boşluğu): ElevenLabs flow (generation kimliğiyle), ana kayıt w1OcoEncXgEYRAgWTbh3 (eleven_v4, Can Seçkin, 'tr'), partideki 6 ses toplam 1.936 kredi; dinleme transkripti MLsAHjAZRBO078zPnj8U, partide toplam ~1.277 kredi.
+- Açılış cümlesi (5 aday; puanlar ses üretiminden ÖNCE yazıldı): kullanılan "Nukleer santralin ustunde bir dron goruldu. Guvenlik ekibi onu vuramiyor." 10 | "Santralin ustunde dron ucarsa ne olur?" 9 | "Dron gorulunce dort yere haber gider" 8 | "Santral kasirgaya dayanir mi?" 7 | "Bu gokyuzu neden kisitli?" 7.
+- Haftalık ders: açılış somut olay; açılışta sayı ve ama yok.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 153,6 → 148,3 Hz (-%3,5) → geçti.
+- Yeni betik: render_dron_3d.py (dört pervaneli dron, telsizli görevli, dört kurum panosu, kısıtlı bölge kubbesi, hortum); ortak modeller maket.py ve maket2.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %10,9.
+- Render: yerel GPU, 2 işçi, 6,5 dk (18 dilim önceden), 57 MB, kodlama h264_nvenc cq 25; denetim: %18'i aşan parlaklık sıçraması yok, boş kutu yok, sık kareler gözle incelendi.

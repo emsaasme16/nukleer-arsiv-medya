@@ -72,7 +72,7 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Santral çevresinde neden inek sütü ölçülür? -> santral-cevresinde-neden-sut-olculur.mp4 (yerel üretici, 2026-12-24T19:29Z)
 - STOKTA: Santralin sigortası kaç dolar? -> santralin-sigortasi-kac-dolar.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - STOKTA: Kalp pilinde neden plütonyum vardı? -> kalp-pilinde-neden-plutonyum-vardi.mp4 (yerel üretici, 2026-12-25T09:24Z)
-- ÜRETİLİYOR: Santralin üstünde dron uçarsa ne olur? -> santralin-ustunde-dron-ucarsa-ne-olur.mp4 (yerel üretici, 2026-12-25T09:24Z)
+- STOKTA: Santralin üstünde dron uçarsa ne olur? -> santralin-ustunde-dron-ucarsa-ne-olur.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - ÜRETİLİYOR: Yeni reaktör kurmadan güç nasıl arttı? -> yeni-reaktor-kurmadan-guc-nasil-artti.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - ÜRETİLİYOR: Reaktör kabı neden yaşlanır? -> reaktor-kabi-neden-yaslanir.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - ÜRETİLİYOR: Nükleer santral internete bağlı mı? -> nukleer-santral-internete-bagli-mi.mp4 (yerel üretici, 2026-12-25T09:24Z)
