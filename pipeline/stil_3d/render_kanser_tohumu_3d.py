@@ -117,7 +117,7 @@ def bicak(u, t, e0, e1, k, fov=40):
     h = np.array((0.012, 1.70, 0.01))
 
     def ek(S):
-        n = 0
+        S.saydam_maskesiz = True; n = 0
         for kat in range(4):
             el = 0.12 + kat * 0.30
             m = 14 - 3 * kat
@@ -166,7 +166,7 @@ def sh_tir(u, t):
     k = sm(clamp01((t - Z["tir"] - 0.1) / 1.4))
 
     def ek(S):
-        b = 1.0 - 0.38 * k
+        S.saydam_maskesiz = True; b = 1.0 - 0.38 * k
         c = np.array((0, 1.515, 0.052))
         for s in (-1, 1):
             S.add(SPH, TRS(tuple(c + np.array((0.024 * s * b, 0, 0))), rz(0.25 * s), (0.017 * b, 0.034 * b, 0.014 * b)), r((214, 90, 80), 0.35))
@@ -201,7 +201,7 @@ SHOTS = [(-1.0, sh_a1), (Z["kan"] - 0.4, sh_a2), (Z["toh"] - 0.1, sh_t1), (Z["is
 def yazilar(img, t):
     kutu(img, t, -1.0, Z["toh"] - 0.1, [("BU KÜÇÜCÜK TOHUM", WHITE, 76, None), ("KANSERİN İÇİNE KONUYOR", AMBER, 62, Z["kan"])])
     kutu(img, t, Z["toh"], Z["bu"] - 0.1, [("1. İÇERİDEN IŞIN", AMBER, 84, None), ("EN ÇOK TÜMÖRE", WHITE, 80, Z["isi"])])
-    kutu(img, t, Z["bu"], Z["iki"] - 0.1, [("MEME, PROSTAT", WHITE, 82, Z["mem"] - 0.2), ("RAHİM AĞZI", WHITE, 82, Z["mem"] + 0.7)])
+    kutu(img, t, Z["bu"], Z["iki"] - 0.1, [("MEME, PROSTAT", WHITE, 82, None), ("RAHİM AĞZI", WHITE, 82, Z["mem"] + 0.7)])
     kutu(img, t, Z["iki"], Z["uc"] - 0.1, [("2. DIŞARIDAN IŞIN", CYAN, 80, None), ("GAMA BIÇAĞI: TEK NOKTA", WHITE, 62, Z["gam"])])
     kutu(img, t, Z["uc"], Z["amer"] - 0.1, [("3. İLAÇLA", YES, 92, None), ("İYOT TİROİDDE TOPLANIR", WHITE, 64, Z["rad"])])
     kutu(img, t, Z["amer"], END0, [("AMERİKA'DA YATAN HASTALAR", WHITE, 56, None), ("3'TE 1'İNDE RADYASYON", AMBER, 66, Z["ucte"])])
