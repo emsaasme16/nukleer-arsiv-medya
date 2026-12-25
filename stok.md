@@ -410,6 +410,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 30. trityum-sudan-neden-filtreyle-ayrilmaz.mp4 (35,8 sn)
+
+**YouTube başlığı:** Trityum sudan neden filtreyle ayrılmaz? #Shorts
+
+**YouTube açıklaması:**
+Trityum, hidrojenin radyoaktif hâli. Oksijenle birleşince suyun kendisi oluyor, bu yüzden süzülerek ayrılamıyor. Uzaydan gelen ışınlar havaya çarpınca doğada da oluşuyor; Amerika'daki santrallerde ise çoğu, bor nötron yutunca ortaya çıkıyor. Yaydığı ışın deriyi geçemiyor. Vücuda girerse yarısı yaklaşık 10 günde atılıyor. Santraller trityumlu suyu seyreltip ölçerek bırakıyor. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Tritium, Radiation Protection Limits, and Drinking Water Standards": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-tritium-radiation-protection-limits-and-drinking-water-standards
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #trityum #su #kimya #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+İki bardakta da su var, ama birini hiçbir filtre temizleyemez. Sebebi, suyun içinde değil, kendisinde. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #trityum #su #kimya #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-25 açıldı ve okundu): "Tritium is a naturally occurring radioactive form of hydrogen that is produced in the atmosphere when cosmic rays collide with air molecules"; "Most of the tritium produced in nuclear power plants stems from a chemical, known as boron, absorbing neutrons"; "the tritium cannot be filtered out of the water"; "cannot penetrate the skin"; "Half of the tritium is excreted within approximately 10 days after exposure"; "routinely and safely release dilute concentrations of tritiated water".
+- Atomlar, moleküller, tanecik sayıları ve vücut modeli temsilidir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -1089,3 +1114,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 153,3 → 148,3 Hz (-%3,3) → geçti.
 - Yeni betik: render_polonyum_3d.py (cam fanusta numune, bayrak, deri kesiti, statik giderici ve film bandı, folyo ve kafes, terazi); ortak modeller maket.py, maket2.py ve maket3.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %13,9.
 - Render: yerel GPU, 6 işçi, 5,0 dk, 57,8 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,01, sıçrama %11,8, -14,0 LUFS; 20. saniyedeki boş kutu uyarısı başlığın belirme anı.
+- trityum-sudan-neden-filtreyle-ayrilmaz.mp4 (açılış kalıbı: somut nesne + "ama"): ElevenLabs flow (generation kimliğiyle), ana kayıt ZKnkOLAJR9ldvjoI0OSa (eleven_v4, Can Seçkin, 'tr'), partideki 5 ses toplam 1.428 kredi; dinleme transkripti x6QO0j1sOcQjjhHTpfmV, partide toplam ~990 kredi.
+- Açılış cümlesi (5 aday; puanlar ses üretiminden ÖNCE yazıldı): kullanılan "Bu iki bardakta da su var. Ama birini hiçbir filtre temizleyemez." 10 | "Yağmurda doğan radyoaktif su" 8 | "Trityum vücuttan kaç günde çıkar?" 8 | "Filtre bu suyu neden ayıramaz?" 8 | "Her gün trityum alıyoruz" 7.
+- Haftalık ders: açılış somut nesne + ama.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 163,1 → 156,0 Hz (-%4,4; kapanış kaydı %2,2 tizleştirildi) → geçti.
+- Yeni betik: render_trityum_su_3d.py (iki bardak, huni ve filtre, hidrojen ile trityum atomu, su molekülleri, nötron yutan bor, deri kesiti); ortak modeller maket.py, maket2.py ve maket3.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,35, sıçrama %10,7.
+- Render: yerel GPU, 6 işçi, 6,0 dk, 52,9 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,19, sıçrama %13,4, -14,1 LUFS; 9,5. saniyedeki boş kutu uyarısı sahne geçişi.
