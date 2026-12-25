@@ -78,7 +78,7 @@ Konu seçmeden önce oku; buradaki konuları seçme. Konu seçilince '- ÜRETİL
 - STOKTA: Nükleer santral internete bağlı mı? -> nukleer-santral-internete-bagli-mi.mp4 (yerel üretici, 2026-12-25T09:24Z)
 - STOKTA: Santralde acil durumun dört basamağı -> santralde-alarm-kac-basamak.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - STOKTA: Tuğla evde neden daha çok radyasyon var? -> tugla-evde-neden-daha-cok-radyasyon-var.mp4 (yerel üretici, 2026-12-25T16:15Z)
-- ÜRETİLİYOR: Yol yaparken neden radyoaktif madde kullanılır? -> yol-yaparken-neden-radyoaktif-madde-kullanilir.mp4 (yerel üretici, 2026-12-25T16:15Z)
+- STOKTA: Yol yaparken neden radyoaktif madde kullanılır? -> yol-yaparken-neden-radyoaktif-madde-kullanilir.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - STOKTA: Silah plütonyumu elektrik üretir mi? -> silah-plutonyumu-elektrik-uretir-mi.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - STOKTA: Santral yakınında kanser riski -> santral-yakininda-kanser-daha-mi-cok.mp4 (yerel üretici, 2026-12-25T16:15Z)
 - STOKTA: Çernobil'de radyasyon hastaları -> cernobilde-kac-kisi-radyasyon-hastasi-oldu.mp4 (yerel üretici, 2026-12-25T16:15Z)

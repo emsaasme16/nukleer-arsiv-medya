@@ -206,7 +206,7 @@ def yazilar(img, t):
     kutu(img, t, Z["ayni"], Z["pet"] - 0.1, [("BORUDAKİ AKIŞ", WHITE, 84, None), ("KAYNAKTAKİ KUSUR", AMBER, 78, Z["boru"])])
     kutu(img, t, Z["pet"], Z["peki"] - 0.1, [("PETROL VE DOĞAL GAZ", AMBER, 72, None), ("YATAK HARİTASI", WHITE, 80, Z["pet"] + 1.5)])
     kutu(img, t, Z["peki"], Z["ame"] - 0.1, [("YA KAYBOLURSA?", KIRMIZI_Y, 86, None)])
-    kutu(img, t, Z["ame"], Z["kay"] - 0.1, [("77.000+ KAYNAK", AMBER, 88, Z["bin"]), ("BAŞTAN SONA İZLENİYOR", WHITE, 66, Z["ure"])])
+    kutu(img, t, Z["ame"], Z["kay"] - 0.1, [("77.000+ KAYNAK", AMBER, 88, None), ("BAŞTAN SONA İZLENİYOR", WHITE, 66, Z["ure"])])
     kutu(img, t, Z["kay"], END0, [("KAYBOLANLARIN ÇOĞU", WHITE, 72, None), ("KISA SÜREDE BULUNUYOR", YES, 64, Z["kisa"])])
 
 

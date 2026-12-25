@@ -486,6 +486,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 33. yol-yaparken-neden-radyoaktif-madde-kullanilir.mp4 (35,9 sn)
+
+**YouTube başlığı:** Yol yaparken neden radyoaktif madde kullanılıyor? #Shorts
+
+**YouTube açıklaması:**
+Yol ve bina yapımında toprağın nemi, içinde radyoaktif kaynak olan ölçüm cihazlarıyla ölçülebiliyor. Kaynak genellikle kapalı bir kapsülün içinde. Radyoaktif kaynak kullanan başka cihazlar da borulardaki akışı ölçüyor, boru kaynaklarındaki kusurları buluyor ve petrol ile doğal gaz yataklarının haritalanmasına yardım ediyor. Amerika'da en riskli 77 binden fazla kaynak üretiminden atılmasına kadar izleniyor; kaybolan ya da çalınanların çoğu kısa sürede bulunuyor. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Protection and Security of Radiation Sources": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-protection-and-security-of-radiation-sources
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #yol #inşaat #mühendislik #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu yol yapılırken toprağın nemini radyoaktif bir madde ölçtü. Peki o madde kaybolursa ne olur? Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #yol #inşaat #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-25 açıldı ve okundu): "Gauges measure the moisture in soil during construction of roads and buildings, or the flow of liquids through pipes"; "Radiography cameras detect structural flaws in buildings or pipe welds"; "Well-logging devices help map oil and natural gas deposits"; "typically sealed in a capsule"; "more than 77,000 risk-significant sources"; "tracks … from manufacture or import through disposal or export"; "Most lost or stolen sources are quickly found".
+- Cihaz, kapsül, toprak kesiti, kuyu ve raf temsilidir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -1186,3 +1211,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 156,3 → 148,3 Hz (-%5,1) → geçti.
 - Yeni betik: render_kanser_tohumu_3d.py (kesitli tohum, tümör içinde tohumlar, saydam vücut, gama bıçağı ışınları, tiroit); ortak modeller maket.py, maket2.py ve maket3.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,36, sıçrama %11,4.
 - Render: yerel GPU, 6 işçi, 16,4 dk, 55,1 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,56, sıçrama %13,9, -14,0 LUFS, boş kutu yok.
+- yol-yaparken-neden-radyoaktif-madde-kullanilir.mp4 (açılış kalıbı: beklenmedik bilgi): ElevenLabs flow (generation kimliğiyle), ana kayıt W6EfPjwzBLwho5hMz3O5 (eleven_v4, Can Seçkin, 'tr'), partideki 6 ses + 1 yeniden kayıt toplam 2.017 kredi; dinleme transkripti iPGTbglgc7paSNwMd2Rv, partide toplam 1.359 kredi.
+- Açılış cümlesi (5 aday; puanlar ses üretiminden ÖNCE yazıldı): kullanılan "Bu yol yapılırken, toprağın nemini radyoaktif bir madde ölçtü." 10 | "77 bin radyoaktif kaynak nasıl izleniyor?" 9 | "Borudaki gizli çatlağı ne bulur?" 8 | "Petrol nasıl aranır?" 6 | "Radyoaktif kaynak kaybolursa ne olur?" 8.
+- Haftalık ders: açılış beklenmedik bilgi; sayı ve ama yok; ses ikinci kayıt (ilkinde 'Bu yol' transkriptte 'Brol' çıktı).
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 148,9 → 148,3 Hz (~%0) → geçti.
+- Yeni betik: render_yol_nem_3d.py (yol şantiyesi ve nem ölçer, açılan kapsül, toprak kesiti, boru akışı, kaynak filmi, petrol kuyusu, raf); ortak modeller maket.py, maket2.py, maket3.py ve maket4.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %10,3.
+- Render: yerel GPU, 6 işçi, 4,6 dk (3 dilim sonradan yenilendi, 2,2 dk), 50,5 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,00, sıçrama %14,2, -14,0 LUFS, boş kutu yok.
