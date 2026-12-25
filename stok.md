@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 11. universitede-neden-nukleer-reaktor-var.mp4 (43,5 sn)
-
-**YouTube başlığı:** Üniversitede neden nükleer reaktör var? #Shorts
-
-**YouTube açıklaması:**
-Bazı üniversitelerde çalışan nükleer reaktörler var, ama elektrik üretmiyorlar. Bunlara araştırma reaktörü denir. Amerikan Nükleer Düzenleme Kurulu (NRC) çalışan 31 araştırma ve test reaktörünü denetliyor; çoğu üniversitelerde. Fizikten tıbba, jeolojiden arkeolojiye kadar birçok alanda kullanılıyorlar. İçlerinde sınırlı miktarda radyoaktif madde olduğu için risk düşük görülüyor. Yine de 2 megawatt ve üstündekiler her yıl, daha küçükler iki yılda bir denetleniyor; operatörler 6 yıllık lisans alıyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Research and Test Reactors": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-research-and-test-reactors
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #reaktör #üniversite #araştırma #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu reaktör bir üniversitede çalışıyor ama elektrik üretmiyor. Amerika'da böyle 31 araştırma ve test reaktörü var; tıptan arkeolojiye kadar birçok alanda kullanılıyorlar. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #üniversite #araştırma #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "Nuclear Regulatory Commission regulates 31 operating research and test reactors."; "Most research and test reactors in the United States are at universities or colleges."; "almost every field of science including physics, chemistry, biology, medicine, geology, archeology"; "limited amount of radioactive material on site and therefore pose a low risk"; "2 megawatts or greater, the inspection program is completed annually"; altı "every two years"; "The NRC issues six-year licenses to operators".
-- Kampüs ve kişiler temsilidir.
-
----
-
 ## 12. negatif-iyon-bilekligi-radyoaktif-mi.mp4 (39,6 sn)
 
 **YouTube başlığı:** Negatif iyon bilekliği radyoaktif mi? #Shorts
