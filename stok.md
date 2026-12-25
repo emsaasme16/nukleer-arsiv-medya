@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 12. negatif-iyon-bilekligi-radyoaktif-mi.mp4 (39,6 sn)
-
-**YouTube başlığı:** Negatif iyon bilekliği radyoaktif mi? #Shorts
-
-**YouTube açıklaması:**
-Bazı bileklik, kolye, yastık ve yoga matları "negatif iyon yayıyor" iddiasıyla satılıyor. Amerikan Nükleer Düzenleme Kurulu (NRC) için incelenen bazı bileklik ve kolyelerde, lisans gerektirecek kadar (ağırlıkça %0,05'ten fazla) uranyum ve toryum bulundu. Kurula göre vücudun aldığı doz büyük olasılıkla düşük; ancak sürekli takıldığında cildin aldığı doz yükselebilir. Her ürün radyoaktif değil: mıknatıslı ya da hologramlı olanlar büyük olasılıkla değil. Kurulun önerisi bu ürünleri çöpe atmak; özel bir işlem gerekmiyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Negative Ion Products Containing Radioactive Material": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/negative-ion-products-containing-radioactive-material
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #radyasyon #uranyum #toryum #bileklik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu bileklik negatif iyon yayıyor diye satılıyor, ama incelenenlerin içinden uranyum ve toryum çıktı. Vücut dozu büyük olasılıkla düşük; yine de Kurulun önerisi basit: çöpe atın. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #radyasyon #uranyum #bileklik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "wrist bands and pendants, kinesiology tape and feminine products, bedroom pillows and mattresses, and yoga pads"; "contained enough uranium and thorium (greater than 0.05 percent by weight) to require a radioactive material license"; "the whole-body radiation dose ... is likely to be low"; "wearing pendants continuously can result in an elevated skin dose due to beta radiation"; "If the item has a magnet or hologram incorporated into the product, it probably is not radioactive."; "our best advice is to throw them away"; "it does not require any special handling or disposal".
-- Ürünler temsilidir, marka yok. Doz çubuğu ölçek değil, temsili gösterimdir.
-
----
-
 ## 13. nukleer-santralde-yangini-mum-mu-cikardi.mp4 (43,3 sn)
 
 **YouTube başlığı:** Bir mum nükleer santralde 1.600 kabloyu nasıl etkiledi? #Shorts
