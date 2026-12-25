@@ -207,6 +207,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 18. kalp-pilinde-neden-plutonyum-vardi.mp4 (39,1 sn)
+
+**YouTube başlığı:** Kalp pilinde neden plütonyum vardı? #Shorts
+
+**YouTube açıklaması:**
+Bazı kalp pilleri plütonyum-238 ile çalıştı. Plütonyumun neredeyse tamamı insan yapımı: Reaktördeki uranyum atomları nötron yutunca oluşuyor. Yaydığı radyasyon çoğunlukla alfa; menzili kısa ve kolayca durduruluyor, ama solunursa akciğere yerleşip zarar verebiliyor. Aynı madde NASA'nın uzay görevlerine de uzun süre ısı sağlıyor. Amerika'daki santrallerden çıkan kullanılmış yakıtın da ağırlıkça yaklaşık yüzde 1'i plütonyum. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Plutonium": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-plutonium
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #plütonyum #kalppili #uzay #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bazı kalp pilleri plütonyumla çalıştı. Aynı madde uzay araçlarına da ısı sağlıyor. Peki bu madde nereden geliyor? Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #plütonyum #kalppili #uzay #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-25 açıldı ve okundu): "Plutonium-238 has been used to power batteries for some heart pacemakers, as well as provide a long-lived heat source to power NASA space missions"; "Plutonium is created in a reactor when uranium atoms absorb neutrons"; "Nearly all plutonium is man-made"; "predominantly emits alpha particles – a type of radiation that is easily stopped and has a short range"; "if it were to be inhaled it could deposit in the lungs and eventually cause damage"; "reactors contains about 1 percent plutonium by weight".
+- Kalp pilinin iç düzeni ve akciğer modeli temsilidir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -802,3 +827,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 147,7 → 148,3 Hz (+%0,4) → geçti.
 - Yeni betik: render_sigorta_3d.py (küçük ve büyük kasa, ortak kasaya ödeme, 0,5/15 milyar sütunları, aileye ödeme); ortak modeller maket.py ve maket2.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %12,4.
 - Render: yerel GPU, 3 işçi, 11,7 dk, 33,7 MB; denetim: parlama %0,01, sıçrama %15,1, -14,1 LUFS, boş kutu yok.
+- kalp-pilinde-neden-plutonyum-vardi.mp4 (açılış kalıbı: somut nesne + soru): ElevenLabs flow (generation kimliğiyle), ana kayıt uy9w0G5LtXwJ93uHBeQF (eleven_v4, Can Seçkin, 'tr'), partideki 6 ses toplam 1.936 kredi; dinleme transkripti MLsAHjAZRBO078zPnj8U, partide toplam ~1.277 kredi.
+- Açılış cümlesi (5 aday; puanlar ses üretiminden ÖNCE yazıldı): kullanılan "Bazi kalp pilleri plutonyumla calisti. Peki bu madde nereden geliyor?" 10 | "Plutonyum dogada var mi?" 7 | "Kullanilmis yakitin yuzde 1'i ne?" 7 | "Uzay araci ve kalp pilinin ortak yani" 9 | "Plutonyumu kagit durdurur mu?" 8.
+- Haftalık ders: açılış somut nesne + soru; açılışta sayı yok.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 153,5 → 148,3 Hz (-%3,4) → geçti.
+- Yeni betik: render_kalp_pili_3d.py (kesitli kalp pili, nötron yutan uranyum çekirdeği, kağıtta duran alfa, akciğer, 100'de 1 yakıt); ortak modeller maket.py ve maket2.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %12,0.
+- Render: yerel GPU, 6 işçi, 6,6 dk, 82,8 MB, kodlama h264_nvenc cq 23 (VMAF x264 crf 17 ile denk); denetim: parlama %0,25, sıçrama %13,3, -14,1 LUFS, boş kutu yok.
