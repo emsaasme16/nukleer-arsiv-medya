@@ -1,0 +1,10 @@
+dosya: bolum-10-reaktor-turleri.mp4
+boyut: 617799308
+sha256: 6fe298acaed7e0f28f920c13bab22093f89d5af1d8a70896aeb27f679a30f978
+parca-00
+parca-01
+parca-02
+parca-03
+parca-04
+parca-05
+parca-06
