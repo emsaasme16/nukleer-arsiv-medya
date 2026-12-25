@@ -207,6 +207,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 21. reaktor-kabi-neden-yaslanir.mp4 (40,9 sn)
+
+**YouTube başlığı:** Reaktörün çelik kabı neden içeriden yaşlanıyor? #Shorts
+
+**YouTube açıklaması:**
+Reaktör çalışırken çekirdekten kaçan nötronlar, çelik kabın duvarına çarpıyor. Zamanla çeliğin çatlamaya karşı direnci azalabiliyor; buna gevrekleşme deniyor. En çok, kabın yakıta en yakın orta bölümü etkileniyor. Hesaplanan tehlike, basınç altındaki kaba soğuk su girmesi. Bu yüzden basınçlı su reaktörlerinin birçoğunda çekirdek, duvara daha az nötron çarpacak şekilde düzenleniyor. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Reactor Pressure Vessel Issues": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-reactor-pressure-vessel-issues
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #çelik #malzeme #nötron #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu kalın çelik kap, içeriden yaşlanıyor. Sebebi, gözle görülmeyen nötronlar. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #çelik #malzeme #nötron #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-25 açıldı ve okundu): "This embrittlement is generally most significant in a vessel's middle section, closest to the reactor fuel"; "In this accident scenario, cold water enters a reactor while the vessel is pressurized"; "Many pressurized-water reactors design their cores to reduce the number of neutrons hitting the vessel wall".
+- Nötronlar, atom dizilimi, çubuk deneyi ve gerilme renkleri temsilidir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -823,3 +848,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 161,2 → 148,3 Hz (-%8,0, sınırda) → geçti.
 - Yeni betik: render_guc_artisi_3d.py (8 maket, güç göstergesi, debi ölçer ve daralan belirsizlik bandı, %2/%20 blokları); ortak modeller maket.py ve maket2.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,37, sıçrama %12,2.
 - Render: yerel GPU, 2 işçi, 13,8 dk, 62,5 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,04, sıçrama %11,5, -14,1 LUFS, boş kutu yok.
+- reaktor-kabi-neden-yaslanir.mp4 (açılış kalıbı: somut nesne + merak boşluğu): ElevenLabs flow (generation kimliğiyle), ana kayıt OekYBQszQ1LJlCAMO2IQ (eleven_v4, Can Seçkin, 'tr'), partideki 6 ses toplam 1.936 kredi; dinleme transkripti MLsAHjAZRBO078zPnj8U, partide toplam ~1.277 kredi.
+- Açılış cümlesi (5 aday; puanlar ses üretiminden ÖNCE yazıldı): kullanılan "Bu kalin celik kap, iceriden yaslaniyor. Sebebi, gozle gorulmeyen notronlar." 10 | "Celik neden camlasir?" 7 | "Reaktorun degismeyen parcasi" 7 | "Reaktor kabina soguk su girerse ne olur?" 9 | "Celigi atom atom doven sey" 8.
+- Haftalık ders: açılış somut nesne; açılışta sayı ve ama yok.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 142,2 → 148,3 Hz (+%4,3) → geçti.
+- Yeni betik: render_kap_yaslanma_3d.py (kapalı ve kesik kab, demir atom dizilimi, çubuk kırma deneyi, orta bölüm halkası, soğuk su ve gerilme kesiti); ortak modeller maket.py ve maket2.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,68, sıçrama %13,8.
+- Render: yerel GPU, 2 işçi, 19,7 dk, 62,4 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,05, sıçrama %13,9, -14,1 LUFS, boş kutu yok.
