@@ -435,6 +435,32 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 31. uranyum-kazmadan-nasil-cikarilir.mp4 (38,5 sn)
+
+**YouTube başlığı:** Uranyum hiç kazmadan nasıl çıkarılıyor? #Shorts
+
+**YouTube açıklaması:**
+Yerinde çözme yönteminde uranyumlu kayaya kuyular açılıyor ve içine oksijen gibi maddeler katılmış su basılıyor. Su, uranyumu yerin altında çözüyor; uranyumlu su başka bir kuyudan çekiliyor ve tesiste ayrılıyor. Suyun çevreye yayılmaması için basılandan daha fazlası geri çekiliyor, çevredeki kuyular da izleniyor. Bu anlatım Amerika'daki yöntem için; Kazakistan gibi ülkelerde suya asit katılıyor. Klasik yöntemde ise cevher kırılıyor ve geriye kum gibi radyoaktif atık kalıyor. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Uranium Recovery": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-uranium-recovery
+- World Nuclear Association, "In Situ Leach Mining of Uranium": https://world-nuclear.org/information-library/nuclear-fuel-cycle/mining-of-uranium/in-situ-leach-mining-of-uranium
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #uranyum #maden #jeoloji #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Uranyum çıkarmak için her zaman kazmak gerekmiyor. Bazen yere su basılıyor. Peki o su çevreye yayılmaz mı? Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #uranyum #maden #jeoloji #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-25 açıldı ve okundu): "wells are drilled into rock with uranium ore. Water, usually mixed with oxygen, hydrogen peroxide and sodium bicarbonate, is injected down the wells to dissolve the uranium"; "Operators control the solution underground by pumping out more than is injected"; "Wells must be monitored to ensure…"; "a large amount of radioactive sandy residue known as mill tailings". Asit bilgisi: World Nuclear Association, In Situ Leach Mining of Uranium (2026-12-25 denetimde açıldı).
+- Yer kesiti, kuyular ve sütunların oranı temsilidir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -1121,3 +1147,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 163,1 → 156,0 Hz (-%4,4; kapanış kaydı %2,2 tizleştirildi) → geçti.
 - Yeni betik: render_trityum_su_3d.py (iki bardak, huni ve filtre, hidrojen ile trityum atomu, su molekülleri, nötron yutan bor, deri kesiti); ortak modeller maket.py, maket2.py ve maket3.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,35, sıçrama %10,7.
 - Render: yerel GPU, 6 işçi, 6,0 dk, 52,9 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,19, sıçrama %13,4, -14,1 LUFS; 9,5. saniyedeki boş kutu uyarısı sahne geçişi.
+- uranyum-kazmadan-nasil-cikarilir.mp4 (açılış kalıbı: beklenmedik bilgi): ElevenLabs flow (generation kimliğiyle), ana kayıt J3aPksPgUywU9fkxKom6 (eleven_v4, Can Seçkin, 'tr'), partideki 5 ses toplam 1.428 kredi; dinleme transkripti x6QO0j1sOcQjjhHTpfmV, partide toplam ~990 kredi.
+- Açılış cümlesi (5 aday; puanlar ses üretiminden ÖNCE yazıldı): kullanılan "Uranyum çıkarmak için her zaman kazmak gerekmiyor. Bazen yere su basılıyor." 10 | "Uranyum yer altında eritiliyor" 9 | "Kazmasız maden olur mu?" 8 | "Bu kuyudan uranyum çıkıyor" 8 | "Uranyum suda çözünür mü?" 7.
+- Haftalık ders: açılış beklenmedik bilgi; açılışta sayı ve ama yok.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 157,4 → 148,3 Hz (-%5,8) → geçti.
+- Yeni betik: render_uranyum_kuyu_3d.py (kesik yer bloğu, basma ve çekme kuyuları, izleme kuyuları); ortak modeller maket.py, maket2.py ve maket3.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %13,8.
+- Render: yerel GPU, 6 işçi, 10,2 dk, 54,7 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,00, sıçrama %11,7, -14,1 LUFS, boş kutu yok.
