@@ -410,6 +410,31 @@ Takip et · Kaydet 🔖
 
 ---
 
+## 29. polonyum-fabrikada-ne-ise-yarar.mp4 (40,5 sn)
+
+**YouTube başlığı:** Kâğıdın durdurduğu bu madde neden tehlikeli? #Shorts
+
+**YouTube açıklaması:**
+Polonyum-210 alfa ışını yayıyor. Bu ışın kâğıdı da deriyi de geçemiyor, ama saf hâli yutulur ya da solunursa çok az miktarı bile öldürebiliyor. Marie Curie 1898'de keşfetti ve adını ülkesi Polonya'dan verdi. Fabrikalarda statik elektriği gideren cihazlarda, koruyucu kafesin içindeki ince folyoda kullanılıyor. Gücünün yarısını 138 günde kaybediyor. Dünyada yılda yalnızca 100 gram kadar üretildiği düşünülüyor. Seslendirme yapay ses ile yapılmıştır.
+
+Kaynaklar:
+- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Polonium-210": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-polonium-210
+
+Devamı kanalda.
+
+#NükleerArşiv #nükleer #polonyum #mariecurie #kimya #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
+
+**Instagram metni:**
+Bu maddeyi bir kâğıt parçası durdurur. Ama saf hâli yutulursa öldürebilir. Peki fabrikada ne işi var? Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
+Takip et · Kaydet 🔖
+#NükleerArşiv #nükleer #polonyum #mariecurie #kimya #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
+
+**Kaynaktan okunan cümleler:**
+- NRC (2026-12-25 açıldı ve okundu): "Polonium was discovered by Marie Curie in 1898; she later named it for her homeland of Poland"; "Only about 100 grams … is believed to be produced worldwide each year"; "cannot penetrate paper or skin"; "losing half its radiation in 138 days"; "If swallowed or inhaled, this form can be fatal in very small amounts"; "used in manufacturing in devices that eliminate static"; "in a foil mounted inside a protective cage".
+- Numune, makine, folyo ve vücut modeli temsilidir; 100 gramlık parça temsilidir.
+
+---
+
 ## Üretim notu
 
 - Ses: ElevenLabs `eleven_v4`, Cem (`mScWJwY9Ty24PwwvyNcA`), tek take. Flow'lar: NZHOcMGWVNOweRRCQKbI (radyasyon, 46,16 sn, 774 kredi), 0vaC2x7BATDHaeOocCvP (yakıt, 49,60 sn, 887 kredi).
@@ -1082,3 +1107,10 @@ yerel GPU (RTX 4060), 4,5 dk, 6 işçi; -14,1 LUFS, tepe -2,4 dBFS; 58 MB, 53,6 
 - Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 148,5 → 148,3 Hz (~%0) → geçti.
 - Yeni betik: render_isinlama_havuzu_3d.py (camlı havuzda inip çıkan kobalt rafı, ürün masası, ışını durduran duvar); ortak modeller maket.py, maket2.py ve maket3.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %14,1.
 - Render: yerel GPU, 6 işçi, 4,8 dk, 55,9 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,02, sıçrama %15,0, -14,1 LUFS, boş kutu yok.
+- polonyum-fabrikada-ne-ise-yarar.mp4 (açılış kalıbı: somut nesne + "ama"): ElevenLabs flow (generation kimliğiyle), ana kayıt xhKpLX6i1p9IHT46SY5F (eleven_v4, Can Seçkin, 'tr'), partideki 5 ses toplam 1.428 kredi; dinleme transkripti x6QO0j1sOcQjjhHTpfmV, partide toplam ~990 kredi.
+- Açılış cümlesi (5 aday; puanlar ses üretiminden ÖNCE yazıldı): kullanılan "Bu maddeyi bir kağıt parçası durdurur. Ama saf hali yutulursa öldürebilir." 10 | "Tütünde de bulunan radyoaktif madde" 8 | "Dünyada yılda yalnız 100 gram üretiliyor" 9 | "Fabrikalar statik elektriği neyle siler?" 7 | "Adını Polonya'dan alan madde" 6.
+- Haftalık ders: açılış somut nesne + ama; açılışta sayı yok.
+- Dinleme kontrolü (bağımsız transkript): metinle aynı, bütün sayılar doğru.
+- Kapanış ton kontrolü: V2 kapanış kaydı eklendi, anlatım → kapanış 153,3 → 148,3 Hz (-%3,3) → geçti.
+- Yeni betik: render_polonyum_3d.py (cam fanusta numune, bayrak, deri kesiti, statik giderici ve film bandı, folyo ve kafes, terazi); ortak modeller maket.py, maket2.py ve maket3.py. Still kontrolü 3 tur; kadraj, kesik etiket ve altyazıya binen yazılar düzeltildi. Ölçüm: oran %0,29, sıçrama %13,9.
+- Render: yerel GPU, 6 işçi, 5,0 dk, 57,8 MB, kodlama h264_nvenc cq 25; denetim: parlama %0,01, sıçrama %11,8, -14,0 LUFS; 20. saniyedeki boş kutu uyarısı başlığın belirme anı.
