@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 16. santral-cevresinde-neden-sut-olculur.mp4 (38,6 sn)
-
-**YouTube başlığı:** Nükleer santralin yanında inek sütü neden ölçülüyor? #Shorts
-
-**YouTube açıklaması:**
-Nükleer santraller çalışırken çevreye az miktarda radyoaktif madde salıyor, bu yüzden çevreyi izlemek zorundalar. Havadan, göl suyundan, içme suyundan, balıktan, sütten ve kıyı çamurundan örnek alınıyor. Bağımsız laboratuvarlar ölçüm sistemlerini düzenli olarak doğruluyor. Amerikan Nükleer Düzenleme Kurulu'na göre reaktörün radyasyonu genellikle bir milden (yaklaşık 1,5 km) ötede ölçülemiyor. Raporlar her yıl herkese açık yayımlanıyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Environmental Monitoring at Nuclear Power Plants": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-environmental-monitoring-at-nuclear-power-plants
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #süt #çevre #radyasyon #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Nükleer santralin çevresinde inek sütü bile ölçülüyor. Hava, su, balık ve kıyı çamurundan da örnek alınıyor; raporlar her yıl herkese açık yayımlanıyor. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #süt #çevre #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "Nuclear power plants release small amounts of radiation and radioactive materials while they are operating"; "Environmental samples come from the air, surface water …, groundwater, drinking water, milk, fish and shoreline sediment. Independent labs regularly verify the accuracy of licensees' measuring systems."; "Radiation from a reactor generally cannot be detected further than one mile away."; raporlar yıllık ve NRC sitesinde.
-- Numuneler, harita ve mesafeler temsilidir. Kulenin buharı radyoaktif sanılmasın diye salım cümlesinde buharsız görüntü kullanıldı.
-
----
-
 ## 17. santralin-sigortasi-kac-dolar.mp4 (43,8 sn)
 
 **YouTube başlığı:** Nükleer santralin sigortası kaç dolar? 500 milyon mu, 15 milyar mı? #Shorts
