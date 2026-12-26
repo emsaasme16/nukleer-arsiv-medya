@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 15. nukleer-santral-depreme-gore-nasil-tasarlanir.mp4 (39,1 sn)
-
-**YouTube başlığı:** Nükleer santral hangi depreme göre tasarlanıyor? #Shorts
-
-**YouTube açıklaması:**
-Nükleer santraller, bölgesinde bilinen en şiddetli depreme göre tasarlanıyor ve üstüne hata payı ekleniyor. Sarsıntının gücü depremin büyüklüğüne ve uzaklığına bağlı; yumuşak kaya ve toprak sarsıntıyı büyütebiliyor. 2011'deki Fukuşima kazasından sonra Amerika'daki bütün santrallerden deprem tehlikesini yeniden hesaplaması istendi. Yeni sonuç eski tasarımı aşıyorsa ek adım atmak şarttı. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Seismic Reviews at U.S. Nuclear Power Plants": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-seismic-reviews-at-us-nuclear-power-plants
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #deprem #santral #mühendislik #fukuşima #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Nükleer santral, bölgesinde bilinen en şiddetli depreme göre tasarlanıyor. Üstüne bir de hata payı ekleniyor. Zemin de önemli: Toprak, sarsıntıyı büyütebiliyor. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #deprem #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "the most severe natural phenomena historically reported for the site and surrounding area. This includes a margin for error"; "The ground motion's strength at a plant depends on the quake's size and distance"; "can be amplified at plants sitting on softer rock and soil layers"; "could also estimate the maximum ground motion expected in the next 10,000 years at the site"; "the NRC asked all U.S. nuclear power plants to develop a new ground motion response spectrum"; "if the new hazard was greater, additional actions were required".
-- Sütun yükseklikleri ve sarsıntı büyüklükleri temsilidir, ölçekli değildir.
-
----
-
 ## 16. santral-cevresinde-neden-sut-olculur.mp4 (38,6 sn)
 
 **YouTube başlığı:** Nükleer santralin yanında inek sütü neden ölçülüyor? #Shorts
