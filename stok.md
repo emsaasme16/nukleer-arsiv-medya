@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 14. santrale-neden-sahte-saldiri-duzenlenir.mp4 (38,8 sn)
-
-**YouTube başlığı:** Nükleer santrale neden 3 yılda bir saldırı düzenleniyor? #Shorts
-
-**YouTube açıklaması:**
-Amerika'da nükleer santraller, 1991'den beri düzenli olarak sahte saldırılarla sınanıyor. Müfettişler komando tarzı bir baskın tasarlıyor ve savunmadaki zayıf noktaları arıyor. Santrale önceden haber veriliyor, çünkü bir güvenlik ekibi sınava girerken ikinci ekip gerçek nöbeti sürdürüyor. 11 Eylül 2001'den önce bu sınav yaklaşık sekiz yılda birdi, bugün her santral üç yılda bir sınanıyor. Önemli bir zayıflık bulunursa santral hemen gideriyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Force-on-Force Security Inspections": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-force-on-force-security-inspections
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #güvenlik #tatbikat #santral #mühendislik #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu nükleer santrale üç yılda bir saldırı düzenleniyor, ama saldırganlar sahte. Amaç, savunmadaki zayıf noktayı gerçek bir saldırgandan önce bulmak. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #güvenlik #tatbikat #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-24 açıldı ve okundu): "The Nuclear Regulatory Commission has carried out force-on-force (FOF) inspections regularly at commercial operating nuclear power plants since 1991"; "Before Sept. 11, 2001, NRC conducted FOF inspections about once every eight years"; "Today, the NRC evaluates each plant site every three years"; "design commando-style attacks to probe for potential weaknesses in the plant's defenses"; "two sets of security officers"; "mock adversary force specifically trained to NRC standards"; "active-duty military advisors from the U.S. Special Operations Command"; "Any potentially significant weakness … is promptly addressed by the site".
-- Sahneler, kişiler ve santral planı temsilidir; gerçek bir tesisin yerleşimi gösterilmez.
-
----
-
 ## 15. nukleer-santral-depreme-gore-nasil-tasarlanir.mp4 (39,1 sn)
 
 **YouTube başlığı:** Nükleer santral hangi depreme göre tasarlanıyor? #Shorts
