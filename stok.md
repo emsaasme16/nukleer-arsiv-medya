@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 19. santralin-ustunde-dron-ucarsa-ne-olur.mp4 (40,3 sn)
-
-**YouTube başlığı:** Nükleer santralin üstünde dron uçarsa ne olur? #Shorts
-
-**YouTube açıklaması:**
-Amerika'da nükleer santralin güvenlik ekibinin, tesisin üstünden geçen bir hava aracını ya da dronu düşürme yetkisi yok. Bunun yerine dronu bildirmek zorunlu; bu kural 2024'te geldi. Bazı santrallerin üstünde dron uçuşu da kısıtlandı. Santraller kasırgaya, hortuma ve depreme dayanacak şekilde yapılıyor; içeride silahlı güvenlik ekibi, fiziksel engeller ve izinsiz girişi algılayan sistemler var. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Drones and Nuclear Power Plant Security": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/drones-and-nuclear-power-plant-security
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #dron #drone #güvenlik #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Nükleer santralin üstünde bir dron görüldü. Güvenlik ekibi onu vuramıyor, ama haber dört ayrı yere gidiyor. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #dron #drone #güvenlik #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "nuclear power plant security forces do not have the authority to interdict or shoot down aircraft, including drones, flying over their facilities"; "updated its regulations in 2024 to require nuclear power plant licensees to report sightings of drones over their facilities"; "restrict drone overflights over certain nuclear power plants"; "They are built to withstand hurricanes, tornadoes and earthquakes"; "well-trained and armed security forces, physical barriers, and intrusion detection and surveillance systems".
-- Yerleşim, kişiler ve belgeler temsilidir; gerçek bir tesisin güvenlik düzeni gösterilmez.
-
----
-
 ## 20. yeni-reaktor-kurmadan-guc-nasil-artti.mp4 (41,0 sn)
 
 **YouTube başlığı:** Yeni reaktör kurmadan 8 reaktörlük elektrik nasıl kazanıldı? #Shorts
