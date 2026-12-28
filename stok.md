@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 18. kalp-pilinde-neden-plutonyum-vardi.mp4 (39,1 sn)
-
-**YouTube başlığı:** Kalp pilinde neden plütonyum vardı? #Shorts
-
-**YouTube açıklaması:**
-Bazı kalp pilleri plütonyum-238 ile çalıştı. Plütonyumun neredeyse tamamı insan yapımı: Reaktördeki uranyum atomları nötron yutunca oluşuyor. Yaydığı radyasyon çoğunlukla alfa; menzili kısa ve kolayca durduruluyor, ama solunursa akciğere yerleşip zarar verebiliyor. Aynı madde NASA'nın uzay görevlerine de uzun süre ısı sağlıyor. Amerika'daki santrallerden çıkan kullanılmış yakıtın da ağırlıkça yaklaşık yüzde 1'i plütonyum. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Plutonium": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-plutonium
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #plütonyum #kalppili #uzay #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bazı kalp pilleri plütonyumla çalıştı. Aynı madde uzay araçlarına da ısı sağlıyor. Peki bu madde nereden geliyor? Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #plütonyum #kalppili #uzay #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "Plutonium-238 has been used to power batteries for some heart pacemakers, as well as provide a long-lived heat source to power NASA space missions"; "Plutonium is created in a reactor when uranium atoms absorb neutrons"; "Nearly all plutonium is man-made"; "predominantly emits alpha particles – a type of radiation that is easily stopped and has a short range"; "if it were to be inhaled it could deposit in the lungs and eventually cause damage"; "reactors contains about 1 percent plutonium by weight".
-- Kalp pilinin iç düzeni ve akciğer modeli temsilidir.
-
----
-
 ## 19. santralin-ustunde-dron-ucarsa-ne-olur.mp4 (40,3 sn)
 
 **YouTube başlığı:** Nükleer santralin üstünde dron uçarsa ne olur? #Shorts
