@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 21. reaktor-kabi-neden-yaslanir.mp4 (40,9 sn)
-
-**YouTube başlığı:** Reaktörün çelik kabı neden içeriden yaşlanıyor? #Shorts
-
-**YouTube açıklaması:**
-Reaktör çalışırken çekirdekten kaçan nötronlar, çelik kabın duvarına çarpıyor. Zamanla çeliğin çatlamaya karşı direnci azalabiliyor; buna gevrekleşme deniyor. En çok, kabın yakıta en yakın orta bölümü etkileniyor. Hesaplanan tehlike, basınç altındaki kaba soğuk su girmesi. Bu yüzden basınçlı su reaktörlerinin birçoğunda çekirdek, duvara daha az nötron çarpacak şekilde düzenleniyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Reactor Pressure Vessel Issues": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-reactor-pressure-vessel-issues
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #çelik #malzeme #nötron #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bu kalın çelik kap, içeriden yaşlanıyor. Sebebi, gözle görülmeyen nötronlar. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #çelik #malzeme #nötron #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "This embrittlement is generally most significant in a vessel's middle section, closest to the reactor fuel"; "In this accident scenario, cold water enters a reactor while the vessel is pressurized"; "Many pressurized-water reactors design their cores to reduce the number of neutrons hitting the vessel wall".
-- Nötronlar, atom dizilimi, çubuk deneyi ve gerilme renkleri temsilidir.
-
----
-
 ## 22. nukleer-santral-internete-bagli-mi.mp4 (40,3 sn)
 
 **YouTube başlığı:** Nükleer santral internete bağlı mı? #Shorts
