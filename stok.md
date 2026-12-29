@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 20. yeni-reaktor-kurmadan-guc-nasil-artti.mp4 (41,0 sn)
-
-**YouTube başlığı:** Yeni reaktör kurmadan 8 reaktörlük elektrik nasıl kazanıldı? #Shorts
-
-**YouTube açıklaması:**
-Amerika, var olan nükleer santrallerin gücünü artırarak yaklaşık sekiz yeni reaktöre denk elektrik kapasitesi kazandı. Ocak 2022'ye kadar 171 güç artışı onaylandı. En küçük adım yüzde 2'den az ve suyun akışını daha hassas ölçmeye dayanıyor. En büyük adım yüzde 20'ye kadar çıkıyor; bunun için türbin gibi büyük parçaların değişmesi gerekebiliyor. Her artış için Nükleer Düzenleme Kurulu'nun onayı şart. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Power Uprates for Nuclear Plants": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-power-uprates-for-nuclear-plants
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #elektrik #enerji #türbin #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Amerika, sekiz reaktörlük elektriği yeni reaktör kurmadan kazandı. Sırrı, var olan santrallerin gücünü adım adım artırmak. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #elektrik #enerji #türbin #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "As of January 2022, the NRC has approved 171 uprates"; "Collectively, these uprates have added generating capacity equivalent to about eight new reactors"; "Measurement uncertainty recapture power uprates increase the licensed power level by less than 2 percent"; "Extended power uprates … have been approved for increases as high as 20 percent"; "the NRC's permission is required before a plant can change its maximum power level"; "slightly more enriched uranium fuel or a higher percentage of new fuel".
-- Gösterge ve boru temsilidir; %2 ve %20 bloklarının oranı gerçektir.
-
----
-
 ## 21. reaktor-kabi-neden-yaslanir.mp4 (40,9 sn)
 
 **YouTube başlığı:** Reaktörün çelik kabı neden içeriden yaşlanıyor? #Shorts
