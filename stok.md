@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 22. nukleer-santral-internete-bagli-mi.mp4 (40,3 sn)
-
-**YouTube başlığı:** Nükleer santral internete bağlı mı? #Shorts
-
-**YouTube açıklaması:**
-Amerika'da nükleer santrallerin güvenliği için kritik dijital sistemler, internet dahil dış ağlardan ayrı tutuluyor. Bu ayrım pek çok siber tehdidi engelliyor, ama tek başına yeterli sayılmıyor: Her santralin bir siber güvenlik planı olmak zorunda. Çalışan santrallerin planları 2010'da incelenip onaylandı, müfettişler uygulamayı da denetliyor. Bir siber olay yaşanırsa Nükleer Düzenleme Kurulu'nun özel ekibi devreye giriyor. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Cyber Security": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-cyber-security
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #sibergüvenlik #hacker #internet #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Bir bilgisayar korsanı nükleer santrale internetten girebilir mi? Kritik sistemler internetten ayrı, ama bu tek başına yeterli sayılmıyor. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #sibergüvenlik #hacker #internet #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "Digital assets critical to plant systems for performing safety and security functions are isolated from the external networks, including the Internet"; "All operating power reactor licensees have developed cyber security plans that the NRC reviewed and approved in 2010"; "The NRC conducts inspections to ensure that operating power reactor licensees are implementing the cyber security programs"; "The NRC's Cyber Assessment Team responds to cyber events at licensed facilities".
-- Ağ, ekranlar ve kişiler temsilidir; gerçek bir tesisin sistem düzeni gösterilmez.
-
----
-
 ## 23. tugla-evde-neden-daha-cok-radyasyon-var.mp4 (36,2 sn)
 
 **YouTube başlığı:** Tuğla evde neden daha çok radyasyon var? #Shorts
