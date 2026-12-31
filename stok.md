@@ -7,32 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 23. tugla-evde-neden-daha-cok-radyasyon-var.mp4 (36,2 sn)
-
-**YouTube başlığı:** Tuğla evde neden daha çok radyasyon var? #Shorts
-
-**YouTube açıklaması:**
-Tuğla ve taş evlerde radyasyon, ahşap evlerden daha yüksek; bu doğal bir durum. Çünkü tuğla ve taşta çok az miktarda doğal uranyum ve toryum bulunuyor. Radyasyon uzaydan, topraktan ve kendi vücudumuzdan geliyor. Muz ve Brezilya cevizi de doğal olarak daha fazla radyasyon içeriyor. Büyük bölümü granitten yapılan Amerikan Kongre binası çoğu evden daha radyoaktif. Amerika'da bir insan doğadan yılda ortalama 310 milirem alıyor; bunun üçte ikisi topraktan çıkan radon ve toron gazlarından. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Biological Effects of Radiation": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-biological-effects-of-radiation
-- ABD Çevre Koruma Ajansı (EPA), "Natural Radioactivity in Building Materials": https://19january2025snapshot.epa.gov/radtown/natural-radioactivity-building-materials
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #radyasyon #ev #radon #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Tuğla evde ahşap evden daha çok radyasyon var. Ama bu doğal. Sebebi, tuğladaki çok az miktarda doğal uranyum ve toryum. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #radyasyon #ev #radon #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "Brick and stone homes have higher radiation levels than homes made of other materials such as wood"; "The U.S. Capitol, which is largely built of granite, contains more radiation than most homes"; "bananas and Brazil nuts naturally contain higher levels of radiation"; "about 310 millirem"; "Radon and thoron gases account for two-thirds of this exposure". Tuğladaki uranyum ve toryum: ABD EPA, Natural Radioactivity in Building Materials (2026-12-25 denetimde açıldı).
-- Evler, parlak noktalar, bina ve dilimler temsilidir.
-
----
-
 ## 24. santralde-alarm-kac-basamak.mp4 (40,4 sn)
 
 **YouTube başlığı:** Nükleer santralde alarm kaç basamak? #Shorts
