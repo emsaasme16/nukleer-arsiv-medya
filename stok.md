@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 24. santralde-alarm-kac-basamak.mp4 (40,4 sn)
-
-**YouTube başlığı:** Nükleer santralde alarm kaç basamak? #Shorts
-
-**YouTube açıklaması:**
-Amerika'da nükleer santral acil durumlarının dört basamağı var: olağan dışı olay, alarm, saha acil durumu ve genel acil durum. İlk basamakta dışarıda önlem gerektirecek bir sızıntı beklenmiyor. Dördüncüde yakıt ağır hasar görüyor, eriyor ya da bunun olması an meselesi; sızıntı santralin yakın çevresini aşabiliyor. Nükleer Düzenleme Kurulu'nun özel eğitimli ekiplerinin çalıştığı merkez 24 saat açık. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Incident Response; Backgrounder on Emergency Preparedness at Nuclear Power Plants": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-incident-response
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #acildurum #güvenlik #santral #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Nükleer santralde her alarm aynı değil. Dört basamak var ve sonuncusunda yakıt eriyor olabilir. Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #acildurum #güvenlik #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "headquarters Operations Center is staffed 24 hours a day with specially trained responders"; "use four emergency classifications"; "No release of radioactive material requiring offsite response or monitoring is expected"; "actual or potentially substantial decline in the level of plant safety"; "actual or potential major failure of the plant's ability to protect the public"; "actual or imminent substantial core damage or melting of reactor fuel" (ikinci belge: backgrounder-on-emergency-preparedness-at-nuclear-power-plants).
-- Basamaklar, eriyen yakıt kesiti ve sızıntı haritası temsilidir.
-
----
-
 ## 25. silah-plutonyumu-elektrik-uretir-mi.mp4 (39,8 sn)
 
 **YouTube başlığı:** Silahtan çıkan plütonyum elektrik üretir mi? #Shorts
