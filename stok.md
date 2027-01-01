@@ -7,31 +7,6 @@ Etiketler (hepsi için): `#NükleerArşiv #nükleer #atom #fizik #bilim #shorts`
 
 ---
 
-## 26. santral-yakininda-kanser-daha-mi-cok.mp4 (37,3 sn)
-
-**YouTube başlığı:** Santral yakınında kanser riski daha mı fazla? #Shorts
-
-**YouTube açıklaması:**
-Amerika'da 1990'da yayımlanan büyük raporda, kanserden ölüm oranı yakında reaktör olsa da olmasa da aynı bulundu. 2010'da daha ayrıntılı bir çalışma istendi, ama makul sürede işe yarar sonuç çıkması zor görüldüğü için 2015'te durduruldu. Çok küçük bir risk farkını görebilmek için çok büyük insan grupları gerekiyor; insanların taşınması da işi zorlaştırıyor. Bu video tıbbi tavsiye değildir. Seslendirme yapay ses ile yapılmıştır.
-
-Kaynaklar:
-- Amerikan Nükleer Düzenleme Kurulu (NRC), "Backgrounder on Analysis of Cancer Risks in Populations Near Nuclear Facilities": https://www.nrc.gov/regulations-legislation/fact-sheets-brochures/backgrounder-on-analysis-of-cancer-risks-in-populations-near-nuclear-facilities
-
-Devamı kanalda.
-
-#NükleerArşiv #nükleer #sağlık #istatistik #araştırma #santral #bilim #shorts #keşfet #keşfetbeniöneçıkar #eğitim #trending
-
-**Instagram metni:**
-Nükleer santralin yanında yaşayanlarda kanser daha mı çok? 1990'daki büyük rapor ne buldu, yeni çalışma neden durduruldu? Kaynak: Amerikan Nükleer Düzenleme Kurulu (NRC). Bağlantılar YouTube açıklamasında. Seslendirme yapay sestir.
-Takip et · Kaydet 🔖
-#NükleerArşiv #nükleer #sağlık #istatistik #araştırma #bilim #shorts #keşfet #keşfetbeniöneçıkar #reels #eğitim
-
-**Kaynaktan okunan cümleler:**
-- NRC (2026-12-25 açıldı ve okundu): "The 1990 NCI report concluded that cancer mortality rates were the same whether a reactor was nearby or not"; "In 2010 … asking the National Academy of Sciences"; "In 2015, the NRC ended the project after concluding the work had a low likelihood of getting usable results in a reasonable time frame"; "The need for large groups of people to detect very small changes in risk"; "population movement".
-- Kişiler, sütunlar, belgeler ve evler temsilidir.
-
----
-
 ## 27. cernobilde-kac-kisi-radyasyon-hastasi-oldu.mp4 (36,3 sn)
 
 **YouTube başlığı:** Çernobil'de kaç kişi radyasyon hastası oldu? #Shorts
